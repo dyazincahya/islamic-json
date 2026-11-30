@@ -1,244 +1,1298 @@
 {
-    "87": {
-        "number": "87",
-        "name": "الاعلى",
-        "name_latin": "Al-A'la",
-        "number_of_ayah": "19",
-        "text": {
-            "1": "سَبِّحِ اسْمَ رَبِّكَ الْاَعْلَىۙ ",
-            "2": "الَّذِيْ خَلَقَ فَسَوّٰىۖ ",
-            "3": "وَالَّذِيْ قَدَّرَ فَهَدٰىۖ ",
-            "4": "وَالَّذِيْٓ اَخْرَجَ الْمَرْعٰىۖ ",
-            "5": "فَجَعَلَهٗ غُثَاۤءً اَحْوٰىۖ ",
-            "6": "سَنُقْرِئُكَ فَلَا تَنْسٰىٓ  ۖ ",
-            "7": "اِلَّا مَا شَاۤءَ اللّٰهُ ۗاِنَّهٗ يَعْلَمُ الْجَهْرَ وَمَا يَخْفٰىۗ ",
-            "8": "وَنُيَسِّرُكَ لِلْيُسْرٰىۖ ",
-            "9": "فَذَكِّرْ اِنْ نَّفَعَتِ الذِّكْرٰىۗ ",
-            "10": "سَيَذَّكَّرُ مَنْ يَّخْشٰىۙ ",
-            "11": "وَيَتَجَنَّبُهَا الْاَشْقَىۙ ",
-            "12": "الَّذِيْ يَصْلَى النَّارَ الْكُبْرٰىۚ ",
-            "13": "ثُمَّ لَا يَمُوْتُ فِيْهَا وَلَا يَحْيٰىۗ ",
-            "14": "قَدْ اَفْلَحَ مَنْ تَزَكّٰىۙ ",
-            "15": "وَذَكَرَ اسْمَ رَبِّهٖ فَصَلّٰىۗ ",
-            "16": "بَلْ تُؤْثِرُوْنَ الْحَيٰوةَ الدُّنْيَاۖ ",
-            "17": "وَالْاٰخِرَةُ خَيْرٌ وَّاَبْقٰىۗ ",
-            "18": "اِنَّ هٰذَا لَفِى الصُّحُفِ الْاُوْلٰىۙ ",
-            "19": "صُحُفِ اِبْرٰهِيْمَ وَمُوْسٰى ࣖ "
+  "87": {
+    "kemenag": {
+      "ayah": {
+        "1": {
+          "arabic": "سَبِّحِ اسْمَ رَبِّكَ الْاَعْلَىۙ ",
+          "arabic_words": [
+            "سَبِّحِ",
+            "اسْمَ",
+            "رَبِّكَ",
+            "الْاَعْلَىۙ"
+          ],
+          "ayah": 1,
+          "footnotes": null,
+          "id": 5949,
+          "juz": 30,
+          "kitabah": "سَبِّحِ اسْمَ رَبِّكَ الْاَعْلَىۙ ",
+          "latin": "Sabbiḥisma rabbikal-a‘lā.",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الاعلى",
+            "id": 87,
+            "latin": "Al-A‘lā",
+            "location": "Makkiyah",
+            "num_ayah": 19,
+            "page": 591,
+            "translation": "Yang Maha Tinggi",
+            "transliteration": "Al-A‘la"
+          },
+          "surah_id": 87,
+          "translation": "Sucikanlah nama Tuhanmu Yang Maha Tinggi,",
+          "updated_at": null
         },
-        "translations": {
-            "id": {
-                "name": "Maha Tinggi",
-                "text": {
-                    "1": "Sucikanlah nama Tuhanmu Yang Mahatinggi,",
-                    "2": "Yang menciptakan, lalu menyempurnakan (ciptaan-Nya).",
-                    "3": "Yang menentukan kadar (masing-masing) dan memberi petunjuk,",
-                    "4": "dan Yang menumbuhkan rerumputan,",
-                    "5": "lalu dijadikan-Nya (rumput-rumput) itu kering kehitam-hitaman.",
-                    "6": "Kami akan membacakan (Al-Qur'an) kepadamu (Muhammad) sehingga engkau tidak akan lupa,",
-                    "7": "kecuali jika Allah menghendaki. Sungguh, Dia mengetahui yang terang dan yang tersembunyi.",
-                    "8": "Dan Kami akan memudahkan bagimu ke jalan kemudahan (mencapai kebahagiaan dunia dan akhirat),",
-                    "9": "oleh sebab itu berikanlah peringatan, karena peringatan itu bermanfaat,",
-                    "10": "orang yang takut (kepada Allah) akan mendapat pelajaran,",
-                    "11": "dan orang-orang yang celaka (kafir) akan menjauhinya,",
-                    "12": "(yaitu) orang yang akan memasuki api yang besar (neraka),",
-                    "13": "selanjutnya dia di sana tidak mati dan tidak (pula) hidup.",
-                    "14": "Sungguh beruntung orang yang menyucikan diri (dengan beriman),",
-                    "15": "dan mengingat nama Tuhannya, lalu dia salat.",
-                    "16": "Sedangkan kamu (orang-orang kafir) memilih kehidupan dunia,",
-                    "17": "padahal kehidupan akhirat itu lebih baik dan lebih kekal.",
-                    "18": "Sesungguhnya ini terdapat dalam kitab-kitab yang dahulu,",
-                    "19": "(yaitu) kitab-kitab Ibrahim dan Musa. "
-                }
-            },
-            "en": {
-                "name": "al-A'la",
-                "text": {
-                    "1": "Praise the Name of your Lord, the Most High.",
-                    "2": "He who creates and regulates.",
-                    "3": "He who measures and guides.",
-                    "4": "He who produces the pasture.",
-                    "5": "And then turns it into light debris.",
-                    "6": "We will make you read, so do not forget.",
-                    "7": "Except what God wills. He knows what is declared, and what is hidden.",
-                    "8": "We will ease you into the Easy Way.",
-                    "9": "So remind, if reminding helps.",
-                    "10": "The reverent will remember.",
-                    "11": "But the wretched will avoid it.",
-                    "12": "He who will enter the Gigantic Fire.",
-                    "13": "Where he will neither die, nor live.",
-                    "14": "Successful is he who purifies himself.",
-                    "15": "And mentions the name of his Lord, and prays.",
-                    "16": "But you prefer the present life.",
-                    "17": "Though the Hereafter is better, and more lasting.",
-                    "18": "This is in the former scriptures.",
-                    "19": "The Scriptures of Abraham and Moses."
-                }
-            }
+        "10": {
+          "arabic": "سَيَذَّكَّرُ مَنْ يَّخْشٰىۙ ",
+          "arabic_words": [
+            "سَيَذَّكَّرُ",
+            "مَنْ",
+            "يَّخْشٰىۙ"
+          ],
+          "ayah": 10,
+          "footnotes": null,
+          "id": 5958,
+          "juz": 30,
+          "kitabah": "سَيَذَّكَّرُ مَنْ يَّخْشٰىۙ ",
+          "latin": "Sayażżakkaru may yakhsyā.",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الاعلى",
+            "id": 87,
+            "latin": "Al-A‘lā",
+            "location": "Makkiyah",
+            "num_ayah": 19,
+            "page": 591,
+            "translation": "Yang Maha Tinggi",
+            "transliteration": "Al-A‘la"
+          },
+          "surah_id": 87,
+          "translation": "Orang yang takut (kepada Allah) akan mengambil pelajaran,",
+          "updated_at": null
         },
-        "tafsir": {
-            "id": {
-                "text": {
-                    "1": "Allah memerintahkan Rasul-Nya agar menyucikan nama-Nya dari segala sesuatu yang tidak sesuai dengan kebesaran serta kemuliaan zat dan sifat-Nya. Nama Allah hanya diucapkan dalam rangka memuji-Nya, tidak boleh sesuatu dinamai dengan nama-Nya. Mahasuci Allah Yang Mahatinggi.",
-                    "2": "Allah menerangkan bahwa Dialah yang menciptakan dan menyempurnakan penciptaan segala makhluk. Allah pula yang menentukan segala sesuatu menurut bentuk dan ukuran yang tepat dan seimbang. Di samping itu, Dia menetapkan ketentuan-ketentuan dan hukum-hukum yang berlaku bagi tiap-tiap makhluk-Nya, sehingga dapat hidup berkembang biak, dan menjaga hidupnya masing-masing.\n\nAllah-lah yang menumbuhkan rumput-rumputan yang hijau dan segar untuk makanan binatang dan ternak yang kemudian dijadikan-Nya kering dengan warna kehitam-hitaman. Allah-lah yang menumbuhkan rumput-rumputan dan mengubahnya menjadi kering, bukanlah patung-patung yang disembah oleh orang kafir itu.",
-                    "3": "Allah menerangkan bahwa Dialah yang menciptakan dan menyempurnakan penciptaan segala makhluk. Allah pula yang menentukan segala sesuatu menurut bentuk dan ukuran yang tepat dan seimbang. Di samping itu, Dia menetapkan ketentuan-ketentuan dan hukum-hukum yang berlaku bagi tiap-tiap makhluk-Nya, sehingga dapat hidup berkembang biak, dan menjaga hidupnya masing-masing.\n\nAllah-lah yang menumbuhkan rumput-rumputan yang hijau dan segar untuk makanan binatang dan ternak yang kemudian dijadikan-Nya kering dengan warna kehitam-hitaman. Allah-lah yang menumbuhkan rumput-rumputan dan mengubahnya menjadi kering, bukanlah patung-patung yang disembah oleh orang kafir itu.",
-                    "4": "Allah menerangkan bahwa Dialah yang menciptakan dan menyempurnakan penciptaan segala makhluk. Allah pula yang menentukan segala sesuatu menurut bentuk dan ukuran yang tepat dan seimbang. Di samping itu, Dia menetapkan ketentuan-ketentuan dan hukum-hukum yang berlaku bagi tiap-tiap makhluk-Nya, sehingga dapat hidup berkembang biak, dan menjaga hidupnya masing-masing.\n\nAllah-lah yang menumbuhkan rumput-rumputan yang hijau dan segar untuk makanan binatang dan ternak yang kemudian dijadikan-Nya kering dengan warna kehitam-hitaman. Allah-lah yang menumbuhkan rumput-rumputan dan mengubahnya menjadi kering, bukanlah patung-patung yang disembah oleh orang kafir itu.",
-                    "5": "Allah menerangkan bahwa Dialah yang menciptakan dan menyempurnakan penciptaan segala makhluk. Allah pula yang menentukan segala sesuatu menurut bentuk dan ukuran yang tepat dan seimbang. Di samping itu, Dia menetapkan ketentuan-ketentuan dan hukum-hukum yang berlaku bagi tiap-tiap makhluk-Nya, sehingga dapat hidup berkembang biak, dan menjaga hidupnya masing-masing.\n\nAllah-lah yang menumbuhkan rumput-rumputan yang hijau dan segar untuk makanan binatang dan ternak yang kemudian dijadikan-Nya kering dengan warna kehitam-hitaman. Allah-lah yang menumbuhkan rumput-rumputan dan mengubahnya menjadi kering, bukanlah patung-patung yang disembah oleh orang kafir itu.",
-                    "6": "Dalam ayat ini diterangkan bahwa Allah menurunkan Al-Qur'an kepada Nabi Muhammad untuk dibacanya dan Ia akan membukakan hati Nabi-Nya dan menguatkan ingatannya. Dengan demikian, setelah mendengarnya satu kali, maka ia tidak akan lupa apa yang telah didengarnya. Allah berfirman:\n\nMaka Mahatinggi Allah, Raja yang sebenar-benarnya. Dan janganlah engkau (Muhammad) tergesa-gesa (membaca) Al-Qur'an sebelum selesai diwahyukan kepadamu, dan katakanlah, \"Ya Tuhanku, tambahkanlah ilmu kepadaku.\" (thaha/20: 114)\n\nDan firman-Nya:\n\nJangan engkau (Muhammad) gerakkan lidahmu (untuk membaca Al-Qur'an) karena hendak cepat-cepat (menguasai)nya. Sesungguhnya Kami yang akan mengumpulkannya (di dadamu) dan membacakannya. (al-Qiyamah/75: 16-17)",
-                    "7": "Dalam ayat ini, Allah menerangkan bahwa bila Ia menghendaki agar Nabi Muhammad melupakan apa yang telah diwahyukan, maka hal itu dapat dilakukan-Nya. Allah berfirman:\n\nDan sesungguhnya jika Kami menghendaki, niscaya Kami lenyapkan apa yang telah Kami wahyukan kepadamu (Muhammad), dan engkau tidak akan mendapatkan seorang pembela pun terhadap Kami. (al-Isra'/17: 86)\n\nTidak lupa apa yang sudah didengar Nabi Muhammad satu kali itu adalah karunia dan kebaikan dari Allah. Sesungguhnya Dia mengetahui apa yang terang dan apa yang tersembunyi, apa yang disebutkan dan apa yang dirahasiakan.",
-                    "8": "Dalam ayat ini, Allah menerangkan bahwa Ia akan memberi Nabi-Nya taufik kepada jalan yang mudah, yang membawa kepada kebahagiaan di dunia dan di akhirat. Dialah yang memberinya agama yang mudah diterima jiwa dan tidak sukar dipahami oleh akal.",
-                    "9": "Dalam ayat ini, Allah memerintahkan Rasul-Nya agar memperingatkan umat manusia tentang yang telah ia terima dari-Nya. Allah menyatakan bahwa peringatan itu amat besar kegunaan dan faedahnya bagi manusia, karena peringatan itu memberi petunjuk kepadanya tentang cara-cara mencapai kebahagiaan hidup di dunia dan di akhirat. Akan tetapi, ternyata mereka tetap saja membangkang dan ingkar. Maka Rasulullah janganlah bersedih hati.",
-                    "10": "Dalam ayat ini, Allah menjelaskan bahwa mereka yang beruntung adalah yang dapat menerima panggilan atau peringatan Rasul-Nya, serta takut kepada Allah dan siksaan-Nya. Mereka inilah yang mempergunakan pikiran mereka yang waras untuk mencapai kebenaran yang kelak akan menjadi pegangan hidup mereka.",
-                    "11": "Dalam ayat-ayat ini, Allah menerangkan bahwa bagi orang yang ingkar, durhaka, dan menjauhkan diri dari petunjuk-petunjuk yang diberikan Nabi Muhammad, tidak akan berfaedah peringatan yang disampaikan. Oleh karena itu, mereka tetap dalam kekafiran dan akan dilemparkan ke dalam neraka yang paling bawah.\n\nSecara ringkas, orang yang menghadapi panggilan Nabi Muhammad ke jalan Allah itu ada tiga golongan:\n\n1.Golongan orang yang mengetahui dan yakin akan kebenarannya, tidak ada keraguan sedikit pun di dalam hatinya. Orang ini adalah orang mukmin yang sempurna (mu'min kamil) yang takut kepada Tuhannya.\n\n2.Golongan orang yang dalam menerima petunjuk, kemudian ia yakin akan petunjuk itu, lalu menyatakan keimanannya. Orang ini adalah golongan yang agak kurang nilainya dari yang pertama.\n\n3.Golongan yang durhaka dan ingkar, yang telah tertutup hatinya dari panggilan ke jalan Allah. Mereka ini adalah golongan yang paling jahat dan paling jauh dari kebaikan.",
-                    "12": "Dalam ayat-ayat ini, Allah menerangkan bahwa bagi orang yang ingkar, durhaka, dan menjauhkan diri dari petunjuk-petunjuk yang diberikan Nabi Muhammad, tidak akan berfaedah peringatan yang disampaikan. Oleh karena itu, mereka tetap dalam kekafiran dan akan dilemparkan ke dalam neraka yang paling bawah.\n\nSecara ringkas, orang yang menghadapi panggilan Nabi Muhammad ke jalan Allah itu ada tiga golongan:\n\n1.Golongan orang yang mengetahui dan yakin akan kebenarannya, tidak ada keraguan sedikit pun di dalam hatinya. Orang ini adalah orang mukmin yang sempurna (mu'min kamil) yang takut kepada Tuhannya.\n\n2.Golongan orang yang dalam menerima petunjuk, kemudian ia yakin akan petunjuk itu, lalu menyatakan keimanannya. Orang ini adalah golongan yang agak kurang nilainya dari yang pertama.\n\n3.Golongan yang durhaka dan ingkar, yang telah tertutup hatinya dari panggilan ke jalan Allah. Mereka ini adalah golongan yang paling jahat dan paling jauh dari kebaikan.",
-                    "13": "Dalam ayat ini, Allah menerangkan bahwa orang-orang yang dimasukkan ke dalam neraka itu menjalani siksaan yang tidak ada habis-habisnya. Mereka merasakan sakit yang tidak ada batasnya, tidak mati di dalamnya dan tidak pula hidup. Allah berfirman:\n\nDan orang-orang yang kafir, bagi mereka neraka Jahanam. Mereka tidak dibinasakan hingga mereka mati, dan tidak diringankan dari mereka azabnya. Demikianlah Kami membalas setiap orang yang sangat kafir. (Fathir/35: 36)",
-                    "14": "Allah menerangkan bahwa orang yang beruntung, yaitu terhindar dari siksa akhirat, adalah orang yang bersih, beriman kepada Allah dan tidak mempersekutukan-Nya, serta percaya kepada yang disampaikan oleh Nabi Muhammad saw.\n\nBila terlintas dalam hatinya dan ia ingat sifat-sifat Tuhan yang mempunyai kebesaran dan kemuliaan, maka ketika itu pula ia tunduk kepada kekuasaan-Nya lalu sujud melakukan salat. Allah berfirman:\n\nSesungguhnya orang-orang yang beriman adalah mereka yang apabila disebut nama Allah gemetar hatinya, dan apabila dibacakan ayat-ayat-Nya kepada mereka, bertambah (kuat) imannya dan hanya kepada Tuhan mereka bertawakal. (al-Anfal/8: 2)",
-                    "15": "Allah menerangkan bahwa orang yang beruntung, yaitu terhindar dari siksa akhirat, adalah orang yang bersih, beriman kepada Allah dan tidak mempersekutukan-Nya, serta percaya kepada yang disampaikan oleh Nabi Muhammad saw.\n\nBila terlintas dalam hatinya dan ia ingat sifat-sifat Tuhan yang mempunyai kebesaran dan kemuliaan, maka ketika itu pula ia tunduk kepada kekuasaan-Nya lalu sujud melakukan salat. Allah berfirman:\n\nSesungguhnya orang-orang yang beriman adalah mereka yang apabila disebut nama Allah gemetar hatinya, dan apabila dibacakan ayat-ayat-Nya kepada mereka, bertambah (kuat) imannya dan hanya kepada Tuhan mereka bertawakal. (al-Anfal/8: 2)",
-                    "16": "Dalam ayat-ayat ini, Allah menerangkan bahwa orang kafir lebih mengutamakan kesenangan di dunia daripada kesenangan di akhirat. Padahal, semestinya mereka memilih kesenangan akhirat, sesuai dengan yang dikehendaki oleh agama Allah. Kesenangan akhirat itu lebih baik dan kekal abadi, sedangkan kesenangan di dunia akan lenyap diliputi oleh kekotoran dan kesedihan. Meskipun begitu, secara umum manusia perlu seimbang dalam usaha dan mengatur porsi waktu untuk kepentingan dunia dan akhirat, sebagaimana firman Allah:\n\nDan carilah (pahala) negeri akhirat dengan apa yang telah dianugerahkan Allah kepadamu, tetapi janganlah kamu lupakan bagianmu di dunia dan berbuat baiklah (kepada orang lain) sebagaimana Allah telah berbuat baik kepadamu, dan janganlah kamu berbuat kerusakan di bumi. Sungguh, Allah tidak menyukai orang yang berbuat kerusakan. (al-Qasas/28: 77)",
-                    "17": "Dalam ayat-ayat ini, Allah menerangkan bahwa orang kafir lebih mengutamakan kesenangan di dunia daripada kesenangan di akhirat. Padahal, semestinya mereka memilih kesenangan akhirat, sesuai dengan yang dikehendaki oleh agama Allah. Kesenangan akhirat itu lebih baik dan kekal abadi, sedangkan kesenangan di dunia akan lenyap diliputi oleh kekotoran dan kesedihan. Meskipun begitu, secara umum manusia perlu seimbang dalam usaha dan mengatur porsi waktu untuk kepentingan dunia dan akhirat, sebagaimana firman Allah:\n\nDan carilah (pahala) negeri akhirat dengan apa yang telah dianugerahkan Allah kepadamu, tetapi janganlah kamu lupakan bagianmu di dunia dan berbuat baiklah (kepada orang lain) sebagaimana Allah telah berbuat baik kepadamu, dan janganlah kamu berbuat kerusakan di bumi. Sungguh, Allah tidak menyukai orang yang berbuat kerusakan. (al-Qasas/28: 77)",
-                    "18": "Dalam ayat ini, Allah menerangkan bahwa apa yang disampaikan-Nya kepada Nabi Muhammad tentang perintah dan larangan, janji anugerah dan peringatan adalah sama dengan apa yang telah terdapat di dalam kitab Nabi Ibrahim dan Nabi Musa. Dengan demikian, Nabi Muhammad hanya mengingatkan kembali kepada agama-Nya yang terdahulu yang telah dilupakan oleh manusia. Agama yang ada itu telah diubah oleh tangan-tangan manusia, dirusak oleh hawa nafsu dan adat istiadat nenek moyang mereka sehingga telah menyimpang dari yang sebenarnya. Firman Allah:\n\nDan sungguh, (Al-Qur'an) ini benar-benar diturunkan oleh Tuhan seluruh alam, Yang dibawa turun oleh ar-Ruh al-Amin (Jibril), ke dalam hatimu (Muhammad) agar engkau termasuk orang yang memberi peringatan, dengan bahasa Arab yang jelas. Dan sungguh, (Al-Qur'an) itu (disebut) dalam kitab-kitab orang yang terdahulu. (asy-Syu'ara'/26: 192-196)\n\nDia (Allah) telah mensyariatkan kepadamu agama yang telah diwasiatkan-Nya kepada Nuh dan apa yang telah Kami wahyukan kepadamu (Muhammad) dan apa yang telah Kami wasiatkan kepada Ibrahim, Musa dan Isa yaitu tegakkanlah agama (keimanan dan ketakwaan) dan janganlah kamu berpecah-belah di dalamnya. Sangat berat bagi orang-orang musyrik (untuk mengikuti) agama yang kamu serukan kepada mereka. Allah memilih orang yang Dia kehendaki kepada agama tauhid dan memberi petunjuk kepada (agama)-Nya bagi orang yang kembali (kepada-Nya). (asy-Syura/42: 13)",
-                    "19": "Dalam ayat ini, Allah menerangkan bahwa apa yang disampaikan-Nya kepada Nabi Muhammad tentang perintah dan larangan, janji anugerah dan peringatan adalah sama dengan apa yang telah terdapat di dalam kitab Nabi Ibrahim dan Nabi Musa. Dengan demikian, Nabi Muhammad hanya mengingatkan kembali kepada agama-Nya yang terdahulu yang telah dilupakan oleh manusia. Agama yang ada itu telah diubah oleh tangan-tangan manusia, dirusak oleh hawa nafsu dan adat istiadat nenek moyang mereka sehingga telah menyimpang dari yang sebenarnya. Firman Allah:\n\nDan sungguh, (Al-Qur'an) ini benar-benar diturunkan oleh Tuhan seluruh alam, Yang dibawa turun oleh ar-Ruh al-Amin (Jibril), ke dalam hatimu (Muhammad) agar engkau termasuk orang yang memberi peringatan, dengan bahasa Arab yang jelas. Dan sungguh, (Al-Qur'an) itu (disebut) dalam kitab-kitab orang yang terdahulu. (asy-Syu'ara'/26: 192-196)\n\nDia (Allah) telah mensyariatkan kepadamu agama yang telah diwasiatkan-Nya kepada Nuh dan apa yang telah Kami wahyukan kepadamu (Muhammad) dan apa yang telah Kami wasiatkan kepada Ibrahim, Musa dan Isa yaitu tegakkanlah agama (keimanan dan ketakwaan) dan janganlah kamu berpecah-belah di dalamnya. Sangat berat bagi orang-orang musyrik (untuk mengikuti) agama yang kamu serukan kepada mereka. Allah memilih orang yang Dia kehendaki kepada agama tauhid dan memberi petunjuk kepada (agama)-Nya bagi orang yang kembali (kepada-Nya). (asy-Syura/42: 13)"
-                }
-            }
+        "11": {
+          "arabic": "وَيَتَجَنَّبُهَا الْاَشْقَىۙ ",
+          "arabic_words": [
+            "وَيَتَجَنَّبُهَا",
+            "الْاَشْقَىۙ"
+          ],
+          "ayah": 11,
+          "footnotes": null,
+          "id": 5959,
+          "juz": 30,
+          "kitabah": "وَيَتَجَنَّبُهَا الْاَشْقَىۙ ",
+          "latin": "Wa yatajannabuhal-asyqā.",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الاعلى",
+            "id": 87,
+            "latin": "Al-A‘lā",
+            "location": "Makkiyah",
+            "num_ayah": 19,
+            "page": 591,
+            "translation": "Yang Maha Tinggi",
+            "transliteration": "Al-A‘la"
+          },
+          "surah_id": 87,
+          "translation": "sedangkan orang-orang yang celaka (kafir) akan menjauhinya,",
+          "updated_at": null
         },
-        "tajweed": {
-            "1": [],
-            "2": [],
-            "3": [],
-            "4": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 8,
-                    "end": 12
-                }
-            ],
-            "5": [
-                {
-                    "class": "madd-wajib",
-                    "start": 15,
-                    "end": 17
-                }
-            ],
-            "6": [
-                {
-                    "class": "qalqalah",
-                    "start": 4,
-                    "end": 5
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 21,
-                    "end": 25
-                }
-            ],
-            "7": [
-                {
-                    "class": "madd-wajib",
-                    "start": 13,
-                    "end": 15
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 29,
-                    "end": 31
-                }
-            ],
-            "8": [],
-            "9": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 12,
-                    "end": 17
-                }
-            ],
-            "10": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 15,
-                    "end": 20
-                }
-            ],
-            "11": [
-                {
-                    "class": "ghunnah",
-                    "start": 8,
-                    "end": 10
-                }
-            ],
-            "12": [
-                {
-                    "class": "ghunnah",
-                    "start": 19,
-                    "end": 21
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 31,
-                    "end": 32
-                }
-            ],
-            "13": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                }
-            ],
-            "14": [
-                {
-                    "class": "qalqalah",
-                    "start": 2,
-                    "end": 3
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 16,
-                    "end": 21
-                }
-            ],
-            "15": [],
-            "16": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 34,
-                    "end": 38
-                }
-            ],
-            "17": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 18,
-                    "end": 23
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 26,
-                    "end": 27
-                }
-            ],
-            "18": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 33,
-                    "end": 35
-                }
-            ],
-            "19": [
-                {
-                    "class": "qalqalah",
-                    "start": 9,
-                    "end": 10
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 24,
-                    "end": 26
-                }
-            ]
+        "12": {
+          "arabic": "الَّذِيْ يَصْلَى النَّارَ الْكُبْرٰىۚ ",
+          "arabic_words": [
+            "الَّذِيْ",
+            "يَصْلَى",
+            "النَّارَ",
+            "الْكُبْرٰىۚ"
+          ],
+          "ayah": 12,
+          "footnotes": null,
+          "id": 5960,
+          "juz": 30,
+          "kitabah": "الَّذِيْ يَصْلَى النَّارَ الْكُبْرٰىۚ ",
+          "latin": "Allażī yaṣlan-nāral-kubrā.",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الاعلى",
+            "id": 87,
+            "latin": "Al-A‘lā",
+            "location": "Makkiyah",
+            "num_ayah": 19,
+            "page": 591,
+            "translation": "Yang Maha Tinggi",
+            "transliteration": "Al-A‘la"
+          },
+          "surah_id": 87,
+          "translation": "(yaitu) orang yang akan memasuki api (neraka) yang besar.",
+          "updated_at": null
+        },
+        "13": {
+          "arabic": "ثُمَّ لَا يَمُوْتُ فِيْهَا وَلَا يَحْيٰىۗ ",
+          "arabic_words": [
+            "ثُمَّ",
+            "لَا",
+            "يَمُوْتُ",
+            "فِيْهَا",
+            "وَلَا",
+            "يَحْيٰىۗ"
+          ],
+          "ayah": 13,
+          "footnotes": null,
+          "id": 5961,
+          "juz": 30,
+          "kitabah": "ثُمَّ لَا يَمُوْتُ فِيْهَا وَلَا يَحْيٰىۗ ",
+          "latin": "Ṡumma lā yamūtu fīhā wa lā yaḥyā.",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الاعلى",
+            "id": 87,
+            "latin": "Al-A‘lā",
+            "location": "Makkiyah",
+            "num_ayah": 19,
+            "page": 591,
+            "translation": "Yang Maha Tinggi",
+            "transliteration": "Al-A‘la"
+          },
+          "surah_id": 87,
+          "translation": "Selanjutnya, dia tidak mati dan tidak (pula) hidup di sana.",
+          "updated_at": null
+        },
+        "14": {
+          "arabic": "قَدْ اَفْلَحَ مَنْ تَزَكّٰىۙ ",
+          "arabic_words": [
+            "قَدْ",
+            "اَفْلَحَ",
+            "مَنْ",
+            "تَزَكّٰىۙ"
+          ],
+          "ayah": 14,
+          "footnotes": null,
+          "id": 5962,
+          "juz": 30,
+          "kitabah": "قَدْ اَفْلَحَ مَنْ تَزَكّٰىۙ ",
+          "latin": "Qad aflaḥa man tazakkā.",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الاعلى",
+            "id": 87,
+            "latin": "Al-A‘lā",
+            "location": "Makkiyah",
+            "num_ayah": 19,
+            "page": 591,
+            "translation": "Yang Maha Tinggi",
+            "transliteration": "Al-A‘la"
+          },
+          "surah_id": 87,
+          "translation": "Sungguh, beruntung orang yang menyucikan diri (dari kekafiran)",
+          "updated_at": null
+        },
+        "15": {
+          "arabic": "وَذَكَرَ اسْمَ رَبِّهٖ فَصَلّٰىۗ ",
+          "arabic_words": [
+            "وَذَكَرَ",
+            "اسْمَ",
+            "رَبِّهٖ",
+            "فَصَلّٰىۗ"
+          ],
+          "ayah": 15,
+          "footnotes": null,
+          "id": 5963,
+          "juz": 30,
+          "kitabah": "وَذَكَرَ اسْمَ رَبِّهٖ فَصَلّٰىۗ ",
+          "latin": "Wa żakarasma rabbihī fa ṣallā.",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الاعلى",
+            "id": 87,
+            "latin": "Al-A‘lā",
+            "location": "Makkiyah",
+            "num_ayah": 19,
+            "page": 591,
+            "translation": "Yang Maha Tinggi",
+            "transliteration": "Al-A‘la"
+          },
+          "surah_id": 87,
+          "translation": "dan mengingat nama Tuhannya, lalu dia salat.",
+          "updated_at": null
+        },
+        "16": {
+          "arabic": "بَلْ تُؤْثِرُوْنَ الْحَيٰوةَ الدُّنْيَاۖ ",
+          "arabic_words": [
+            "بَلْ",
+            "تُؤْثِرُوْنَ",
+            "الْحَيٰوةَ",
+            "الدُّنْيَاۖ"
+          ],
+          "ayah": 16,
+          "footnotes": null,
+          "id": 5964,
+          "juz": 30,
+          "kitabah": "بَلْ تُؤْثِرُوْنَ الْحَيٰوةَ الدُّنْيَاۖ ",
+          "latin": "Bal tu'ṡirūnal-ḥayātad-dun-yā.",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الاعلى",
+            "id": 87,
+            "latin": "Al-A‘lā",
+            "location": "Makkiyah",
+            "num_ayah": 19,
+            "page": 591,
+            "translation": "Yang Maha Tinggi",
+            "transliteration": "Al-A‘la"
+          },
+          "surah_id": 87,
+          "translation": "Adapun kamu (orang-orang kafir) mengutamakan kehidupan dunia,",
+          "updated_at": null
+        },
+        "17": {
+          "arabic": "وَالْاٰخِرَةُ خَيْرٌ وَّاَبْقٰىۗ ",
+          "arabic_words": [
+            "وَالْاٰخِرَةُ",
+            "خَيْرٌ",
+            "وَّاَبْقٰىۗ"
+          ],
+          "ayah": 17,
+          "footnotes": null,
+          "id": 5965,
+          "juz": 30,
+          "kitabah": "وَالْاٰخِرَةُ خَيْرٌ وَّاَبْقٰىۗ ",
+          "latin": "Wal-ākhiratu khairuw wa abqā.",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الاعلى",
+            "id": 87,
+            "latin": "Al-A‘lā",
+            "location": "Makkiyah",
+            "num_ayah": 19,
+            "page": 591,
+            "translation": "Yang Maha Tinggi",
+            "transliteration": "Al-A‘la"
+          },
+          "surah_id": 87,
+          "translation": "padahal kehidupan akhirat itu lebih baik dan lebih kekal.",
+          "updated_at": null
+        },
+        "18": {
+          "arabic": "اِنَّ هٰذَا لَفِى الصُّحُفِ الْاُوْلٰىۙ ",
+          "arabic_words": [
+            "اِنَّ",
+            "هٰذَا",
+            "لَفِى",
+            "الصُّحُفِ",
+            "الْاُوْلٰىۙ"
+          ],
+          "ayah": 18,
+          "footnotes": null,
+          "id": 5966,
+          "juz": 30,
+          "kitabah": "اِنَّ هٰذَا لَفِى الصُّحُفِ الْاُوْلٰىۙ ",
+          "latin": "Inna hāżā lafiṣ-ṣuḥufil-ūlā.",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الاعلى",
+            "id": 87,
+            "latin": "Al-A‘lā",
+            "location": "Makkiyah",
+            "num_ayah": 19,
+            "page": 591,
+            "translation": "Yang Maha Tinggi",
+            "transliteration": "Al-A‘la"
+          },
+          "surah_id": 87,
+          "translation": "Sesungguhnya (penjelasan) ini terdapat dalam suhuf (lembaran-lembaran) yang terdahulu,",
+          "updated_at": null
+        },
+        "19": {
+          "arabic": "صُحُفِ اِبْرٰهِيْمَ وَمُوْسٰى ࣖ ",
+          "arabic_words": [
+            "صُحُفِ",
+            "اِبْرٰهِيْمَ",
+            "وَمُوْسٰى ࣖ"
+          ],
+          "ayah": 19,
+          "footnotes": null,
+          "id": 5967,
+          "juz": 30,
+          "kitabah": "صُحُفِ اِبْرٰهِيْمَ وَمُوْسٰى ࣖ ",
+          "latin": "Ṣuḥufi ibrāhīma wa mūsā.",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الاعلى",
+            "id": 87,
+            "latin": "Al-A‘lā",
+            "location": "Makkiyah",
+            "num_ayah": 19,
+            "page": 591,
+            "translation": "Yang Maha Tinggi",
+            "transliteration": "Al-A‘la"
+          },
+          "surah_id": 87,
+          "translation": "(yaitu) suhuf (yang diturunkan kepada) Ibrahim dan Musa.",
+          "updated_at": null
+        },
+        "2": {
+          "arabic": "الَّذِيْ خَلَقَ فَسَوّٰىۖ ",
+          "arabic_words": [
+            "الَّذِيْ",
+            "خَلَقَ",
+            "فَسَوّٰى ۖ"
+          ],
+          "ayah": 2,
+          "footnotes": null,
+          "id": 5950,
+          "juz": 30,
+          "kitabah": "الَّذِيْ خَلَقَ فَسَوّٰىۖ ",
+          "latin": "Allażī khalaqa fasawwā.",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الاعلى",
+            "id": 87,
+            "latin": "Al-A‘lā",
+            "location": "Makkiyah",
+            "num_ayah": 19,
+            "page": 591,
+            "translation": "Yang Maha Tinggi",
+            "transliteration": "Al-A‘la"
+          },
+          "surah_id": 87,
+          "translation": "yang menciptakan, lalu menyempurnakan (ciptaan-Nya),",
+          "updated_at": null
+        },
+        "3": {
+          "arabic": "وَالَّذِيْ قَدَّرَ فَهَدٰىۖ ",
+          "arabic_words": [
+            "وَالَّذِيْ",
+            "قَدَّرَ",
+            "فَهَدٰىۖ"
+          ],
+          "ayah": 3,
+          "footnotes": null,
+          "id": 5951,
+          "juz": 30,
+          "kitabah": "وَالَّذِيْ قَدَّرَ فَهَدٰىۖ ",
+          "latin": "Wal-lażī qaddara fahadā.",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الاعلى",
+            "id": 87,
+            "latin": "Al-A‘lā",
+            "location": "Makkiyah",
+            "num_ayah": 19,
+            "page": 591,
+            "translation": "Yang Maha Tinggi",
+            "transliteration": "Al-A‘la"
+          },
+          "surah_id": 87,
+          "translation": "yang menentukan kadar (masing-masing) dan memberi petunjuk,",
+          "updated_at": null
+        },
+        "4": {
+          "arabic": "وَالَّذِيْٓ اَخْرَجَ الْمَرْعٰىۖ ",
+          "arabic_words": [
+            "وَالَّذِيْٓ",
+            "اَخْرَجَ",
+            "الْمَرْعٰىۖ"
+          ],
+          "ayah": 4,
+          "footnotes": null,
+          "id": 5952,
+          "juz": 30,
+          "kitabah": "وَالَّذِيْٓ اَخْرَجَ الْمَرْعٰىۖ ",
+          "latin": "Wal-lażī akhrajal-mar‘ā.",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الاعلى",
+            "id": 87,
+            "latin": "Al-A‘lā",
+            "location": "Makkiyah",
+            "num_ayah": 19,
+            "page": 591,
+            "translation": "Yang Maha Tinggi",
+            "transliteration": "Al-A‘la"
+          },
+          "surah_id": 87,
+          "translation": "dan yang menumbuhkan (rerumputan) padang gembala,",
+          "updated_at": null
+        },
+        "5": {
+          "arabic": "فَجَعَلَهٗ غُثَاۤءً اَحْوٰىۖ ",
+          "arabic_words": [
+            "فَجَعَلَهٗ",
+            "غُثَاۤءً",
+            "اَحْوٰىۖ"
+          ],
+          "ayah": 5,
+          "footnotes": null,
+          "id": 5953,
+          "juz": 30,
+          "kitabah": "فَجَعَلَهٗ غُثَاۤءً اَحْوٰىۖ ",
+          "latin": "Fa ja‘alahū guṡā'an aḥwā.",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الاعلى",
+            "id": 87,
+            "latin": "Al-A‘lā",
+            "location": "Makkiyah",
+            "num_ayah": 19,
+            "page": 591,
+            "translation": "Yang Maha Tinggi",
+            "transliteration": "Al-A‘la"
+          },
+          "surah_id": 87,
+          "translation": "lalu menjadikannya kering kehitam-hitaman.",
+          "updated_at": null
+        },
+        "6": {
+          "arabic": "سَنُقْرِئُكَ فَلَا تَنْسٰىٓ  ۖ ",
+          "arabic_words": [
+            "سَنُقْرِئُكَ",
+            "فَلَا",
+            "تَنْسٰىٓ ۖ"
+          ],
+          "ayah": 6,
+          "footnotes": null,
+          "id": 5954,
+          "juz": 30,
+          "kitabah": "سَنُقْرِئُكَ فَلَا تَنْسٰىٓ  ۖ ",
+          "latin": "Sanuqri'uka falā tansā.",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الاعلى",
+            "id": 87,
+            "latin": "Al-A‘lā",
+            "location": "Makkiyah",
+            "num_ayah": 19,
+            "page": 591,
+            "translation": "Yang Maha Tinggi",
+            "transliteration": "Al-A‘la"
+          },
+          "surah_id": 87,
+          "translation": "Kami akan membacakan (Al-Qur’an) kepadamu (Nabi Muhammad) sehingga engkau tidak akan lupa,",
+          "updated_at": null
+        },
+        "7": {
+          "arabic": "اِلَّا مَا شَاۤءَ اللّٰهُ ۗاِنَّهٗ يَعْلَمُ الْجَهْرَ وَمَا يَخْفٰىۗ ",
+          "arabic_words": [
+            "اِلَّا",
+            "مَا",
+            "شَاۤءَ",
+            "اللّٰهُ ۗ",
+            "اِنَّهٗ",
+            "يَعْلَمُ",
+            "الْجَهْرَ",
+            "وَمَا",
+            "يَخْفٰىۗ"
+          ],
+          "ayah": 7,
+          "footnotes": null,
+          "id": 5955,
+          "juz": 30,
+          "kitabah": "اِلَّا مَا شَاۤءَ اللّٰهُ ۗاِنَّهٗ يَعْلَمُ الْجَهْرَ وَمَا يَخْفٰىۗ ",
+          "latin": "Illā mā syā'allāh(u), innahū ya‘lamul-jahra wa mā yakhfā.",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الاعلى",
+            "id": 87,
+            "latin": "Al-A‘lā",
+            "location": "Makkiyah",
+            "num_ayah": 19,
+            "page": 591,
+            "translation": "Yang Maha Tinggi",
+            "transliteration": "Al-A‘la"
+          },
+          "surah_id": 87,
+          "translation": "kecuali jika Allah menghendaki. Sesungguhnya Dia mengetahui yang terang dan yang tersembunyi.",
+          "updated_at": null
+        },
+        "8": {
+          "arabic": "وَنُيَسِّرُكَ لِلْيُسْرٰىۖ ",
+          "arabic_words": [
+            "وَنُيَسِّرُكَ",
+            "لِلْيُسْرٰىۖ"
+          ],
+          "ayah": 8,
+          "footnotes": null,
+          "id": 5956,
+          "juz": 30,
+          "kitabah": "وَنُيَسِّرُكَ لِلْيُسْرٰىۖ ",
+          "latin": "Wa nuyassiruka lil-yusrā.",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الاعلى",
+            "id": 87,
+            "latin": "Al-A‘lā",
+            "location": "Makkiyah",
+            "num_ayah": 19,
+            "page": 591,
+            "translation": "Yang Maha Tinggi",
+            "transliteration": "Al-A‘la"
+          },
+          "surah_id": 87,
+          "translation": "Kami akan melapangkan bagimu jalan kemudahan (dalam segala urusan).",
+          "updated_at": null
+        },
+        "9": {
+          "arabic": "فَذَكِّرْ اِنْ نَّفَعَتِ الذِّكْرٰىۗ ",
+          "arabic_words": [
+            "فَذَكِّرْ",
+            "اِنْ",
+            "نَّفَعَتِ",
+            "الذِّكْرٰىۗ"
+          ],
+          "ayah": 9,
+          "footnotes": null,
+          "id": 5957,
+          "juz": 30,
+          "kitabah": "فَذَكِّرْ اِنْ نَّفَعَتِ الذِّكْرٰىۗ ",
+          "latin": "Fa żakkir in nafa‘atiż-żikrā.",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الاعلى",
+            "id": 87,
+            "latin": "Al-A‘lā",
+            "location": "Makkiyah",
+            "num_ayah": 19,
+            "page": 591,
+            "translation": "Yang Maha Tinggi",
+            "transliteration": "Al-A‘la"
+          },
+          "surah_id": 87,
+          "translation": "Maka, sampaikanlah peringatan jika peringatan itu bermanfaat.",
+          "updated_at": null
         }
+      },
+      "surah": {
+        "arabic": " الاعلى",
+        "id": 87,
+        "latin": "Al-A‘lā",
+        "location": "Makkiyah",
+        "num_ayah": 19,
+        "page": 591,
+        "translation": "Yang Maha Tinggi",
+        "transliteration": "Al-A‘la"
+      }
+    },
+    "name": " الاعلى",
+    "name_latin": "Al-A‘la",
+    "number": "87",
+    "number_of_ayah": "19",
+    "tafsir": {
+      "id": {
+        "text": {
+          "1": "Allah memerintahkan Rasul-Nya agar menyucikan nama-Nya dari segala sesuatu yang tidak sesuai dengan kebesaran serta kemuliaan zat dan sifat-Nya. Nama Allah hanya diucapkan dalam rangka memuji-Nya, tidak boleh sesuatu dinamai dengan nama-Nya. Mahasuci Allah Yang Mahatinggi.",
+          "10": "Dalam ayat ini, Allah menjelaskan bahwa mereka yang beruntung adalah yang dapat menerima panggilan atau peringatan Rasul-Nya, serta takut kepada Allah dan siksaan-Nya. Mereka inilah yang mempergunakan pikiran mereka yang waras untuk mencapai kebenaran yang kelak akan menjadi pegangan hidup mereka.",
+          "11": "Dalam ayat-ayat ini, Allah menerangkan bahwa bagi orang yang ingkar, durhaka, dan menjauhkan diri dari petunjuk-petunjuk yang diberikan Nabi Muhammad, tidak akan berfaedah peringatan yang disampaikan. Oleh karena itu, mereka tetap dalam kekafiran dan akan dilemparkan ke dalam neraka yang paling bawah.\n\nSecara ringkas, orang yang menghadapi panggilan Nabi Muhammad ke jalan Allah itu ada tiga golongan:\n\n1.Golongan orang yang mengetahui dan yakin akan kebenarannya, tidak ada keraguan sedikit pun di dalam hatinya. Orang ini adalah orang mukmin yang sempurna (mu'min kamil) yang takut kepada Tuhannya.\n\n2.Golongan orang yang dalam menerima petunjuk, kemudian ia yakin akan petunjuk itu, lalu menyatakan keimanannya. Orang ini adalah golongan yang agak kurang nilainya dari yang pertama.\n\n3.Golongan yang durhaka dan ingkar, yang telah tertutup hatinya dari panggilan ke jalan Allah. Mereka ini adalah golongan yang paling jahat dan paling jauh dari kebaikan.",
+          "12": "Dalam ayat-ayat ini, Allah menerangkan bahwa bagi orang yang ingkar, durhaka, dan menjauhkan diri dari petunjuk-petunjuk yang diberikan Nabi Muhammad, tidak akan berfaedah peringatan yang disampaikan. Oleh karena itu, mereka tetap dalam kekafiran dan akan dilemparkan ke dalam neraka yang paling bawah.\n\nSecara ringkas, orang yang menghadapi panggilan Nabi Muhammad ke jalan Allah itu ada tiga golongan:\n\n1.Golongan orang yang mengetahui dan yakin akan kebenarannya, tidak ada keraguan sedikit pun di dalam hatinya. Orang ini adalah orang mukmin yang sempurna (mu'min kamil) yang takut kepada Tuhannya.\n\n2.Golongan orang yang dalam menerima petunjuk, kemudian ia yakin akan petunjuk itu, lalu menyatakan keimanannya. Orang ini adalah golongan yang agak kurang nilainya dari yang pertama.\n\n3.Golongan yang durhaka dan ingkar, yang telah tertutup hatinya dari panggilan ke jalan Allah. Mereka ini adalah golongan yang paling jahat dan paling jauh dari kebaikan.",
+          "13": "Dalam ayat ini, Allah menerangkan bahwa orang-orang yang dimasukkan ke dalam neraka itu menjalani siksaan yang tidak ada habis-habisnya. Mereka merasakan sakit yang tidak ada batasnya, tidak mati di dalamnya dan tidak pula hidup. Allah berfirman:\n\nDan orang-orang yang kafir, bagi mereka neraka Jahanam. Mereka tidak dibinasakan hingga mereka mati, dan tidak diringankan dari mereka azabnya. Demikianlah Kami membalas setiap orang yang sangat kafir. (Fathir/35: 36)",
+          "14": "Allah menerangkan bahwa orang yang beruntung, yaitu terhindar dari siksa akhirat, adalah orang yang bersih, beriman kepada Allah dan tidak mempersekutukan-Nya, serta percaya kepada yang disampaikan oleh Nabi Muhammad saw.\n\nBila terlintas dalam hatinya dan ia ingat sifat-sifat Tuhan yang mempunyai kebesaran dan kemuliaan, maka ketika itu pula ia tunduk kepada kekuasaan-Nya lalu sujud melakukan salat. Allah berfirman:\n\nSesungguhnya orang-orang yang beriman adalah mereka yang apabila disebut nama Allah gemetar hatinya, dan apabila dibacakan ayat-ayat-Nya kepada mereka, bertambah (kuat) imannya dan hanya kepada Tuhan mereka bertawakal. (al-Anfal/8: 2)",
+          "15": "Allah menerangkan bahwa orang yang beruntung, yaitu terhindar dari siksa akhirat, adalah orang yang bersih, beriman kepada Allah dan tidak mempersekutukan-Nya, serta percaya kepada yang disampaikan oleh Nabi Muhammad saw.\n\nBila terlintas dalam hatinya dan ia ingat sifat-sifat Tuhan yang mempunyai kebesaran dan kemuliaan, maka ketika itu pula ia tunduk kepada kekuasaan-Nya lalu sujud melakukan salat. Allah berfirman:\n\nSesungguhnya orang-orang yang beriman adalah mereka yang apabila disebut nama Allah gemetar hatinya, dan apabila dibacakan ayat-ayat-Nya kepada mereka, bertambah (kuat) imannya dan hanya kepada Tuhan mereka bertawakal. (al-Anfal/8: 2)",
+          "16": "Dalam ayat-ayat ini, Allah menerangkan bahwa orang kafir lebih mengutamakan kesenangan di dunia daripada kesenangan di akhirat. Padahal, semestinya mereka memilih kesenangan akhirat, sesuai dengan yang dikehendaki oleh agama Allah. Kesenangan akhirat itu lebih baik dan kekal abadi, sedangkan kesenangan di dunia akan lenyap diliputi oleh kekotoran dan kesedihan. Meskipun begitu, secara umum manusia perlu seimbang dalam usaha dan mengatur porsi waktu untuk kepentingan dunia dan akhirat, sebagaimana firman Allah:\n\nDan carilah (pahala) negeri akhirat dengan apa yang telah dianugerahkan Allah kepadamu, tetapi janganlah kamu lupakan bagianmu di dunia dan berbuat baiklah (kepada orang lain) sebagaimana Allah telah berbuat baik kepadamu, dan janganlah kamu berbuat kerusakan di bumi. Sungguh, Allah tidak menyukai orang yang berbuat kerusakan. (al-Qasas/28: 77)",
+          "17": "Dalam ayat-ayat ini, Allah menerangkan bahwa orang kafir lebih mengutamakan kesenangan di dunia daripada kesenangan di akhirat. Padahal, semestinya mereka memilih kesenangan akhirat, sesuai dengan yang dikehendaki oleh agama Allah. Kesenangan akhirat itu lebih baik dan kekal abadi, sedangkan kesenangan di dunia akan lenyap diliputi oleh kekotoran dan kesedihan. Meskipun begitu, secara umum manusia perlu seimbang dalam usaha dan mengatur porsi waktu untuk kepentingan dunia dan akhirat, sebagaimana firman Allah:\n\nDan carilah (pahala) negeri akhirat dengan apa yang telah dianugerahkan Allah kepadamu, tetapi janganlah kamu lupakan bagianmu di dunia dan berbuat baiklah (kepada orang lain) sebagaimana Allah telah berbuat baik kepadamu, dan janganlah kamu berbuat kerusakan di bumi. Sungguh, Allah tidak menyukai orang yang berbuat kerusakan. (al-Qasas/28: 77)",
+          "18": "Dalam ayat ini, Allah menerangkan bahwa apa yang disampaikan-Nya kepada Nabi Muhammad tentang perintah dan larangan, janji anugerah dan peringatan adalah sama dengan apa yang telah terdapat di dalam kitab Nabi Ibrahim dan Nabi Musa. Dengan demikian, Nabi Muhammad hanya mengingatkan kembali kepada agama-Nya yang terdahulu yang telah dilupakan oleh manusia. Agama yang ada itu telah diubah oleh tangan-tangan manusia, dirusak oleh hawa nafsu dan adat istiadat nenek moyang mereka sehingga telah menyimpang dari yang sebenarnya. Firman Allah:\n\nDan sungguh, (Al-Qur'an) ini benar-benar diturunkan oleh Tuhan seluruh alam, Yang dibawa turun oleh ar-Ruh al-Amin (Jibril), ke dalam hatimu (Muhammad) agar engkau termasuk orang yang memberi peringatan, dengan bahasa Arab yang jelas. Dan sungguh, (Al-Qur'an) itu (disebut) dalam kitab-kitab orang yang terdahulu. (asy-Syu'ara'/26: 192-196)\n\nDia (Allah) telah mensyariatkan kepadamu agama yang telah diwasiatkan-Nya kepada Nuh dan apa yang telah Kami wahyukan kepadamu (Muhammad) dan apa yang telah Kami wasiatkan kepada Ibrahim, Musa dan Isa yaitu tegakkanlah agama (keimanan dan ketakwaan) dan janganlah kamu berpecah-belah di dalamnya. Sangat berat bagi orang-orang musyrik (untuk mengikuti) agama yang kamu serukan kepada mereka. Allah memilih orang yang Dia kehendaki kepada agama tauhid dan memberi petunjuk kepada (agama)-Nya bagi orang yang kembali (kepada-Nya). (asy-Syura/42: 13)",
+          "19": "Dalam ayat ini, Allah menerangkan bahwa apa yang disampaikan-Nya kepada Nabi Muhammad tentang perintah dan larangan, janji anugerah dan peringatan adalah sama dengan apa yang telah terdapat di dalam kitab Nabi Ibrahim dan Nabi Musa. Dengan demikian, Nabi Muhammad hanya mengingatkan kembali kepada agama-Nya yang terdahulu yang telah dilupakan oleh manusia. Agama yang ada itu telah diubah oleh tangan-tangan manusia, dirusak oleh hawa nafsu dan adat istiadat nenek moyang mereka sehingga telah menyimpang dari yang sebenarnya. Firman Allah:\n\nDan sungguh, (Al-Qur'an) ini benar-benar diturunkan oleh Tuhan seluruh alam, Yang dibawa turun oleh ar-Ruh al-Amin (Jibril), ke dalam hatimu (Muhammad) agar engkau termasuk orang yang memberi peringatan, dengan bahasa Arab yang jelas. Dan sungguh, (Al-Qur'an) itu (disebut) dalam kitab-kitab orang yang terdahulu. (asy-Syu'ara'/26: 192-196)\n\nDia (Allah) telah mensyariatkan kepadamu agama yang telah diwasiatkan-Nya kepada Nuh dan apa yang telah Kami wahyukan kepadamu (Muhammad) dan apa yang telah Kami wasiatkan kepada Ibrahim, Musa dan Isa yaitu tegakkanlah agama (keimanan dan ketakwaan) dan janganlah kamu berpecah-belah di dalamnya. Sangat berat bagi orang-orang musyrik (untuk mengikuti) agama yang kamu serukan kepada mereka. Allah memilih orang yang Dia kehendaki kepada agama tauhid dan memberi petunjuk kepada (agama)-Nya bagi orang yang kembali (kepada-Nya). (asy-Syura/42: 13)",
+          "2": "Allah menerangkan bahwa Dialah yang menciptakan dan menyempurnakan penciptaan segala makhluk. Allah pula yang menentukan segala sesuatu menurut bentuk dan ukuran yang tepat dan seimbang. Di samping itu, Dia menetapkan ketentuan-ketentuan dan hukum-hukum yang berlaku bagi tiap-tiap makhluk-Nya, sehingga dapat hidup berkembang biak, dan menjaga hidupnya masing-masing.\n\nAllah-lah yang menumbuhkan rumput-rumputan yang hijau dan segar untuk makanan binatang dan ternak yang kemudian dijadikan-Nya kering dengan warna kehitam-hitaman. Allah-lah yang menumbuhkan rumput-rumputan dan mengubahnya menjadi kering, bukanlah patung-patung yang disembah oleh orang kafir itu.",
+          "3": "Allah menerangkan bahwa Dialah yang menciptakan dan menyempurnakan penciptaan segala makhluk. Allah pula yang menentukan segala sesuatu menurut bentuk dan ukuran yang tepat dan seimbang. Di samping itu, Dia menetapkan ketentuan-ketentuan dan hukum-hukum yang berlaku bagi tiap-tiap makhluk-Nya, sehingga dapat hidup berkembang biak, dan menjaga hidupnya masing-masing.\n\nAllah-lah yang menumbuhkan rumput-rumputan yang hijau dan segar untuk makanan binatang dan ternak yang kemudian dijadikan-Nya kering dengan warna kehitam-hitaman. Allah-lah yang menumbuhkan rumput-rumputan dan mengubahnya menjadi kering, bukanlah patung-patung yang disembah oleh orang kafir itu.",
+          "4": "Allah menerangkan bahwa Dialah yang menciptakan dan menyempurnakan penciptaan segala makhluk. Allah pula yang menentukan segala sesuatu menurut bentuk dan ukuran yang tepat dan seimbang. Di samping itu, Dia menetapkan ketentuan-ketentuan dan hukum-hukum yang berlaku bagi tiap-tiap makhluk-Nya, sehingga dapat hidup berkembang biak, dan menjaga hidupnya masing-masing.\n\nAllah-lah yang menumbuhkan rumput-rumputan yang hijau dan segar untuk makanan binatang dan ternak yang kemudian dijadikan-Nya kering dengan warna kehitam-hitaman. Allah-lah yang menumbuhkan rumput-rumputan dan mengubahnya menjadi kering, bukanlah patung-patung yang disembah oleh orang kafir itu.",
+          "5": "Allah menerangkan bahwa Dialah yang menciptakan dan menyempurnakan penciptaan segala makhluk. Allah pula yang menentukan segala sesuatu menurut bentuk dan ukuran yang tepat dan seimbang. Di samping itu, Dia menetapkan ketentuan-ketentuan dan hukum-hukum yang berlaku bagi tiap-tiap makhluk-Nya, sehingga dapat hidup berkembang biak, dan menjaga hidupnya masing-masing.\n\nAllah-lah yang menumbuhkan rumput-rumputan yang hijau dan segar untuk makanan binatang dan ternak yang kemudian dijadikan-Nya kering dengan warna kehitam-hitaman. Allah-lah yang menumbuhkan rumput-rumputan dan mengubahnya menjadi kering, bukanlah patung-patung yang disembah oleh orang kafir itu.",
+          "6": "Dalam ayat ini diterangkan bahwa Allah menurunkan Al-Qur'an kepada Nabi Muhammad untuk dibacanya dan Ia akan membukakan hati Nabi-Nya dan menguatkan ingatannya. Dengan demikian, setelah mendengarnya satu kali, maka ia tidak akan lupa apa yang telah didengarnya. Allah berfirman:\n\nMaka Mahatinggi Allah, Raja yang sebenar-benarnya. Dan janganlah engkau (Muhammad) tergesa-gesa (membaca) Al-Qur'an sebelum selesai diwahyukan kepadamu, dan katakanlah, \"Ya Tuhanku, tambahkanlah ilmu kepadaku.\" (thaha/20: 114)\n\nDan firman-Nya:\n\nJangan engkau (Muhammad) gerakkan lidahmu (untuk membaca Al-Qur'an) karena hendak cepat-cepat (menguasai)nya. Sesungguhnya Kami yang akan mengumpulkannya (di dadamu) dan membacakannya. (al-Qiyamah/75: 16-17)",
+          "7": "Dalam ayat ini, Allah menerangkan bahwa bila Ia menghendaki agar Nabi Muhammad melupakan apa yang telah diwahyukan, maka hal itu dapat dilakukan-Nya. Allah berfirman:\n\nDan sesungguhnya jika Kami menghendaki, niscaya Kami lenyapkan apa yang telah Kami wahyukan kepadamu (Muhammad), dan engkau tidak akan mendapatkan seorang pembela pun terhadap Kami. (al-Isra'/17: 86)\n\nTidak lupa apa yang sudah didengar Nabi Muhammad satu kali itu adalah karunia dan kebaikan dari Allah. Sesungguhnya Dia mengetahui apa yang terang dan apa yang tersembunyi, apa yang disebutkan dan apa yang dirahasiakan.",
+          "8": "Dalam ayat ini, Allah menerangkan bahwa Ia akan memberi Nabi-Nya taufik kepada jalan yang mudah, yang membawa kepada kebahagiaan di dunia dan di akhirat. Dialah yang memberinya agama yang mudah diterima jiwa dan tidak sukar dipahami oleh akal.",
+          "9": "Dalam ayat ini, Allah memerintahkan Rasul-Nya agar memperingatkan umat manusia tentang yang telah ia terima dari-Nya. Allah menyatakan bahwa peringatan itu amat besar kegunaan dan faedahnya bagi manusia, karena peringatan itu memberi petunjuk kepadanya tentang cara-cara mencapai kebahagiaan hidup di dunia dan di akhirat. Akan tetapi, ternyata mereka tetap saja membangkang dan ingkar. Maka Rasulullah janganlah bersedih hati."
+        }
+      }
+    },
+    "tajweed": {
+      "1": [],
+      "10": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 20,
+          "start": 15
+        }
+      ],
+      "11": [
+        {
+          "class": "ghunnah",
+          "end": 10,
+          "start": 8
+        }
+      ],
+      "12": [
+        {
+          "class": "ghunnah",
+          "end": 21,
+          "start": 19
+        },
+        {
+          "class": "qalqalah",
+          "end": 32,
+          "start": 31
+        }
+      ],
+      "13": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        }
+      ],
+      "14": [
+        {
+          "class": "qalqalah",
+          "end": 3,
+          "start": 2
+        },
+        {
+          "class": "ikhfa",
+          "end": 21,
+          "start": 16
+        }
+      ],
+      "15": [],
+      "16": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 38,
+          "start": 34
+        }
+      ],
+      "17": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 23,
+          "start": 18
+        },
+        {
+          "class": "qalqalah",
+          "end": 27,
+          "start": 26
+        }
+      ],
+      "18": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 35,
+          "start": 33
+        }
+      ],
+      "19": [
+        {
+          "class": "qalqalah",
+          "end": 10,
+          "start": 9
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 26,
+          "start": 24
+        }
+      ],
+      "2": [],
+      "3": [],
+      "4": [
+        {
+          "class": "madd-jaiz",
+          "end": 12,
+          "start": 8
+        }
+      ],
+      "5": [
+        {
+          "class": "madd-wajib",
+          "end": 17,
+          "start": 15
+        }
+      ],
+      "6": [
+        {
+          "class": "qalqalah",
+          "end": 5,
+          "start": 4
+        },
+        {
+          "class": "ikhfa",
+          "end": 25,
+          "start": 21
+        }
+      ],
+      "7": [
+        {
+          "class": "madd-wajib",
+          "end": 15,
+          "start": 13
+        },
+        {
+          "class": "ghunnah",
+          "end": 31,
+          "start": 29
+        }
+      ],
+      "8": [],
+      "9": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 17,
+          "start": 12
+        }
+      ]
+    },
+    "tajweed_basic": {
+      "1": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "9b40d0db8ec0672015d5dd4c650b482e31eb530c5d4f207aedfe795269d1cee4",
+          "ayah": 1,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 87
+        },
+        "payload_sha256": "16be2f3c3fdcfef1a9a757cddad2f5dd462496a80926398fede43dcbd613c0f5",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "10": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 21,
+              "rule": "idgham-bighunnah",
+              "start": 15
+            }
+          ],
+          "arabic_sha256": "d021da12506148da9cab24d98e2417e2cc4748933ed8809227fd4c322dd30970",
+          "ayah": 10,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 87
+        },
+        "payload_sha256": "38c99a18771989c1305e756e5ed676781a59a21542fc4c16b942d871e2c1c5fe",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "11": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 11,
+              "rule": "ghunnah",
+              "start": 8
+            }
+          ],
+          "arabic_sha256": "46e51c3e46c02bde111274692b5c5b87a930044fb9f9528ab433a9f8fd5007e2",
+          "ayah": 11,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 87
+        },
+        "payload_sha256": "efb78399a6d9aed92aa53869160d955cab6cad4215047a272375ec40e5abdf1e",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "12": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 22,
+              "rule": "ghunnah",
+              "start": 19
+            }
+          ],
+          "arabic_sha256": "09274a5bad45175e43250a8de66b6d965a3457290b867da84a2df17e2e9829ab",
+          "ayah": 12,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 87
+        },
+        "payload_sha256": "a5642a9d2b26574e6ec6e9311c579deb37e4efd93f282ba6fe594cdb3cf31bd8",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "13": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            }
+          ],
+          "arabic_sha256": "ae5a53c1a11fbc8a82ac9dc836cb575ab831f426355c201d79b575f787710836",
+          "ayah": 13,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 87
+        },
+        "payload_sha256": "e1536c1e2a99bec673b7af492613aa8a57afb713c474acb3bf0716077589d091",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "14": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 18,
+              "rule": "ikhfa",
+              "start": 16
+            }
+          ],
+          "arabic_sha256": "262d414f733126dca440fe1281e4705b4e377ca4ff347dd58194805255379272",
+          "ayah": 14,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 87
+        },
+        "payload_sha256": "c6ffa77a4e6a150845616ab0232bcd201dd17a07116ecf9a38f299932b2db201",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "15": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "c79e05c0a7ad7d579aba49623185b3004419997b081fd11c98be76c5415049e4",
+          "ayah": 15,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 87
+        },
+        "payload_sha256": "88aa18ece5c2b43597d386ee189574787062d945472eea54ef97fd01c6650e1a",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "16": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "54bbc6df7e30e34e8f4826b4ba32ba9ef6e298972ecd550fdf566a517dad8974",
+          "ayah": 16,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 87
+        },
+        "payload_sha256": "c1a0db1bb726242114cf4f790bdc679101a098da952f448c0bad0edf28bd3ce7",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "17": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 24,
+              "rule": "idgham-bighunnah",
+              "start": 18
+            }
+          ],
+          "arabic_sha256": "731d07e2eda51d091726e72f7a854b72c37f1523b97b221c7a0b46bc6a83ec86",
+          "ayah": 17,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 87
+        },
+        "payload_sha256": "1e76039835331a04dcee79b07774ece4695b136a1601da7f931629c8f5fc3a48",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "18": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            }
+          ],
+          "arabic_sha256": "1c2ed7274e694ab3324fb64a58b848371db4ef9f9d16f26a7197e312938e2240",
+          "ayah": 18,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 87
+        },
+        "payload_sha256": "ea2b879b1b4fe5ea4d27e7473ad4fa2ea447991f2ad923c8b6dd2e144ae8772c",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "19": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "17f85d273708f88675c6119694152592e3dc791039292ee932de23f78268e771",
+          "ayah": 19,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 87
+        },
+        "payload_sha256": "d379cad8e4cc1b9af707378cd613ee880ce469587cbb8e9b4f58fdeaa09a64da",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "2": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "256136a895884f462d88288935e227c80ed588bd4edeb08501bbdc3ed07eb155",
+          "ayah": 2,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 87
+        },
+        "payload_sha256": "89318c560121a874a61e7afe8bc168996ab336573ac94988a991c88fedda7431",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "3": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "a92235d25aff007f939f62dab0840a90318dc7796ca849795b64a45c624c29cf",
+          "ayah": 3,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 87
+        },
+        "payload_sha256": "1c83c5e59b0c12fa6ba3c87be1346fe49bf553b42c6e6d20148400cf28a6d309",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "4": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "ba81a7e048f0aa8a67da8f68b893f3628886705091582ee92eb59c736125b333",
+          "ayah": 4,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 87
+        },
+        "payload_sha256": "8cd35e4141d18753d8206c4ed90c21fb1504e087953088e11b92e04066e9c693",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "5": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "51379ca7611ca0e29d038f5bff03ef1178b57dfcb7181c25fcb7b5243c42aa27",
+          "ayah": 5,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 87
+        },
+        "payload_sha256": "d6d0cc61c0d38c02363e19503f29b8a9b28a00c29d35d5440d62caa34b121fdb",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "6": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "e139aecbd2e1a9bfd768048082e250bd82818475b796991073d31685d123891f",
+          "ayah": 6,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 87
+        },
+        "payload_sha256": "5509c922cc7a131a7be86198d986a65c189ca9b59109edc8b0db2c27182ab741",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "7": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 32,
+              "rule": "ghunnah",
+              "start": 29
+            }
+          ],
+          "arabic_sha256": "0575f1ac74e4d5833732562a1c6d77da58048dafc769f211281f5cd277c751dc",
+          "ayah": 7,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 87
+        },
+        "payload_sha256": "225bcf869c2401381fdaf885be9727e4056883be2ed78b30bc791c02702e1c1c",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "8": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "a18df9a43c44622472bfff6568cd10a172f7bca631440d09bafda53272ee0c46",
+          "ayah": 8,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 87
+        },
+        "payload_sha256": "8f693d6914725630570353d2a9d2bb2dfa140651333e79b62f1ed7c96ddc8f3b",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "9": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 18,
+              "rule": "idgham-bighunnah",
+              "start": 12
+            }
+          ],
+          "arabic_sha256": "0dbeaa6ef9a61d057bdfd758d907898e90621da8053c120f19f819538a23d2c2",
+          "ayah": 9,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 87
+        },
+        "payload_sha256": "8e23225c75728ec158ac050746cb878661caebad429f8f58ecfd6105ef8d59ad",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      }
+    },
+    "text": {
+      "1": "سَبِّحِ اسْمَ رَبِّكَ الْاَعْلَىۙ ",
+      "10": "سَيَذَّكَّرُ مَنْ يَّخْشٰىۙ ",
+      "11": "وَيَتَجَنَّبُهَا الْاَشْقَىۙ ",
+      "12": "الَّذِيْ يَصْلَى النَّارَ الْكُبْرٰىۚ ",
+      "13": "ثُمَّ لَا يَمُوْتُ فِيْهَا وَلَا يَحْيٰىۗ ",
+      "14": "قَدْ اَفْلَحَ مَنْ تَزَكّٰىۙ ",
+      "15": "وَذَكَرَ اسْمَ رَبِّهٖ فَصَلّٰىۗ ",
+      "16": "بَلْ تُؤْثِرُوْنَ الْحَيٰوةَ الدُّنْيَاۖ ",
+      "17": "وَالْاٰخِرَةُ خَيْرٌ وَّاَبْقٰىۗ ",
+      "18": "اِنَّ هٰذَا لَفِى الصُّحُفِ الْاُوْلٰىۙ ",
+      "19": "صُحُفِ اِبْرٰهِيْمَ وَمُوْسٰى ࣖ ",
+      "2": "الَّذِيْ خَلَقَ فَسَوّٰىۖ ",
+      "3": "وَالَّذِيْ قَدَّرَ فَهَدٰىۖ ",
+      "4": "وَالَّذِيْٓ اَخْرَجَ الْمَرْعٰىۖ ",
+      "5": "فَجَعَلَهٗ غُثَاۤءً اَحْوٰىۖ ",
+      "6": "سَنُقْرِئُكَ فَلَا تَنْسٰىٓ  ۖ ",
+      "7": "اِلَّا مَا شَاۤءَ اللّٰهُ ۗاِنَّهٗ يَعْلَمُ الْجَهْرَ وَمَا يَخْفٰىۗ ",
+      "8": "وَنُيَسِّرُكَ لِلْيُسْرٰىۖ ",
+      "9": "فَذَكِّرْ اِنْ نَّفَعَتِ الذِّكْرٰىۗ "
+    },
+    "translations": {
+      "en": {
+        "name": "al-A'la",
+        "text": {
+          "1": "Praise the Name of your Lord, the Most High.",
+          "10": "The reverent will remember.",
+          "11": "But the wretched will avoid it.",
+          "12": "He who will enter the Gigantic Fire.",
+          "13": "Where he will neither die, nor live.",
+          "14": "Successful is he who purifies himself.",
+          "15": "And mentions the name of his Lord, and prays.",
+          "16": "But you prefer the present life.",
+          "17": "Though the Hereafter is better, and more lasting.",
+          "18": "This is in the former scriptures.",
+          "19": "The Scriptures of Abraham and Moses.",
+          "2": "He who creates and regulates.",
+          "3": "He who measures and guides.",
+          "4": "He who produces the pasture.",
+          "5": "And then turns it into light debris.",
+          "6": "We will make you read, so do not forget.",
+          "7": "Except what God wills. He knows what is declared, and what is hidden.",
+          "8": "We will ease you into the Easy Way.",
+          "9": "So remind, if reminding helps."
+        }
+      },
+      "id": {
+        "name": "Yang Maha Tinggi",
+        "text": {
+          "1": "Sucikanlah nama Tuhanmu Yang Maha Tinggi,",
+          "10": "Orang yang takut (kepada Allah) akan mengambil pelajaran,",
+          "11": "sedangkan orang-orang yang celaka (kafir) akan menjauhinya,",
+          "12": "(yaitu) orang yang akan memasuki api (neraka) yang besar.",
+          "13": "Selanjutnya, dia tidak mati dan tidak (pula) hidup di sana.",
+          "14": "Sungguh, beruntung orang yang menyucikan diri (dari kekafiran)",
+          "15": "dan mengingat nama Tuhannya, lalu dia salat.",
+          "16": "Adapun kamu (orang-orang kafir) mengutamakan kehidupan dunia,",
+          "17": "padahal kehidupan akhirat itu lebih baik dan lebih kekal.",
+          "18": "Sesungguhnya (penjelasan) ini terdapat dalam suhuf (lembaran-lembaran) yang terdahulu,",
+          "19": "(yaitu) suhuf (yang diturunkan kepada) Ibrahim dan Musa.",
+          "2": "yang menciptakan, lalu menyempurnakan (ciptaan-Nya),",
+          "3": "yang menentukan kadar (masing-masing) dan memberi petunjuk,",
+          "4": "dan yang menumbuhkan (rerumputan) padang gembala,",
+          "5": "lalu menjadikannya kering kehitam-hitaman.",
+          "6": "Kami akan membacakan (Al-Qur’an) kepadamu (Nabi Muhammad) sehingga engkau tidak akan lupa,",
+          "7": "kecuali jika Allah menghendaki. Sesungguhnya Dia mengetahui yang terang dan yang tersembunyi.",
+          "8": "Kami akan melapangkan bagimu jalan kemudahan (dalam segala urusan).",
+          "9": "Maka, sampaikanlah peringatan jika peringatan itu bermanfaat."
+        }
+      }
     }
+  }
 }

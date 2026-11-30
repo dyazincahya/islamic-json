@@ -1,416 +1,1184 @@
 {
-    "62": {
-        "number": "62",
-        "name": "الجمعة",
-        "name_latin": "Al-Jumu'ah",
-        "number_of_ayah": "11",
-        "text": {
-            "1": "يُسَبِّحُ لِلّٰهِ مَا فِى السَّمٰوٰتِ وَمَا فِى الْاَرْضِ الْمَلِكِ الْقُدُّوْسِ الْعَزِيْزِ الْحَكِيْمِ ",
-            "2": "هُوَ الَّذِيْ بَعَثَ فِى الْاُمِّيّٖنَ رَسُوْلًا مِّنْهُمْ يَتْلُوْا عَلَيْهِمْ اٰيٰتِهٖ وَيُزَكِّيْهِمْ وَيُعَلِّمُهُمُ الْكِتٰبَ وَالْحِكْمَةَ وَاِنْ كَانُوْا مِنْ قَبْلُ لَفِيْ ضَلٰلٍ مُّبِيْنٍۙ ",
-            "3": "وَّاٰخَرِيْنَ مِنْهُمْ لَمَّا يَلْحَقُوْا بِهِمْۗ وَهُوَ الْعَزِيْزُ الْحَكِيْمُۙ ",
-            "4": "ذٰلِكَ فَضْلُ اللّٰهِ يُؤْتِيْهِ مَنْ يَّشَاۤءُۗ وَاللّٰهُ ذُو الْفَضْلِ الْعَظِيْمِ",
-            "5": "مَثَلُ الَّذِيْنَ حُمِّلُوا التَّوْرٰىةَ ثُمَّ لَمْ يَحْمِلُوْهَا كَمَثَلِ الْحِمَارِ يَحْمِلُ اَسْفَارًاۗ بِئْسَ مَثَلُ الْقَوْمِ الَّذِيْنَ كَذَّبُوْا بِاٰيٰتِ اللّٰهِ ۗوَاللّٰهُ لَا يَهْدِى الْقَوْمَ الظّٰلِمِيْنَ ",
-            "6": "قُلْ يٰٓاَيُّهَا الَّذِيْنَ هَادُوْٓا اِنْ زَعَمْتُمْ اَنَّكُمْ اَوْلِيَاۤءُ لِلّٰهِ مِنْ دُوْنِ النَّاسِ فَتَمَنَّوُا الْمَوْتَ اِنْ كُنْتُمْ صٰدِقِيْنَ ",
-            "7": "وَلَا يَتَمَنَّوْنَهٗٓ اَبَدًاۢ بِمَا قَدَّمَتْ اَيْدِيْهِمْۗ وَاللّٰهُ عَلِيْمٌۢ بِالظّٰلِمِيْنَ ",
-            "8": "قُلْ اِنَّ الْمَوْتَ الَّذِيْ تَفِرُّوْنَ مِنْهُ فَاِنَّهٗ مُلٰقِيْكُمْ ثُمَّ تُرَدُّوْنَ اِلٰى عَالِمِ الْغَيْبِ وَالشَّهَادَةِ فَيُنَبِّئُكُمْ بِمَا كُنْتُمْ تَعْمَلُوْنَ ࣖ ",
-            "9": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اِذَا نُوْدِيَ لِلصَّلٰوةِ مِنْ يَّوْمِ الْجُمُعَةِ فَاسْعَوْا اِلٰى ذِكْرِ اللّٰهِ وَذَرُوا الْبَيْعَۗ ذٰلِكُمْ خَيْرٌ لَّكُمْ اِنْ كُنْتُمْ تَعْلَمُوْنَ ",
-            "10": "فَاِذَا قُضِيَتِ الصَّلٰوةُ فَانْتَشِرُوْا فِى الْاَرْضِ وَابْتَغُوْا مِنْ فَضْلِ اللّٰهِ وَاذْكُرُوا اللّٰهَ كَثِيْرًا لَّعَلَّكُمْ تُفْلِحُوْنَ ",
-            "11": "وَاِذَا رَاَوْا تِجَارَةً اَوْ لَهْوًا ۨانْفَضُّوْٓا اِلَيْهَا وَتَرَكُوْكَ قَاۤىِٕمًاۗ قُلْ مَا عِنْدَ اللّٰهِ خَيْرٌ مِّنَ اللَّهْوِ وَمِنَ التِّجَارَةِۗ وَاللّٰهُ خَيْرُ الرّٰزِقِيْنَ ࣖ "
+  "62": {
+    "kemenag": {
+      "ayah": {
+        "1": {
+          "arabic": "يُسَبِّحُ لِلّٰهِ مَا فِى السَّمٰوٰتِ وَمَا فِى الْاَرْضِ الْمَلِكِ الْقُدُّوْسِ الْعَزِيْزِ الْحَكِيْمِ ",
+          "arabic_words": null,
+          "ayah": 1,
+          "footnotes": null,
+          "id": 5178,
+          "juz": 28,
+          "kitabah": "يُسَبِّحُ لِلّٰهِ مَا فِى السَّمٰوٰتِ وَمَا فِى الْاَرْضِ الْمَلِكِ الْقُدُّوْسِ الْعَزِيْزِ الْحَكِيْمِ ",
+          "latin": "Yusabbiḥu lillāhi mā fis-samāwāti wa mā fil-arḍil-malikil-quddūsil-‘azīzil-ḥakīm(i).",
+          "manzil": 7,
+          "page": 553,
+          "quarter_hizb": 56,
+          "surah": {
+            "arabic": " الجمعة",
+            "id": 62,
+            "latin": "Al-Jumu‘ah",
+            "location": "Madaniyah",
+            "num_ayah": 11,
+            "page": 553,
+            "translation": "Jumat",
+            "transliteration": "Al-Jumu‘ah"
+          },
+          "surah_id": 62,
+          "translation": "Apa yang ada di langit dan apa yang ada di bumi senantiasa bertasbih kepada Allah Yang Maha Raja, Maha Suci, Maha Perkasa, lagi Maha Bijaksana.",
+          "updated_at": null
         },
-        "translations": {
-            "id": {
-                "name": "Jumat",
-                "text": {
-                    "1": "Apa yang ada di langit dan apa yang ada di bumi senantiasa bertasbih kepada Allah. Maharaja, Yang Mahasuci, Yang Mahaperkasa, Mahabijaksana.",
-                    "2": "Dialah yang mengutus seorang Rasul kepada kaum yang buta huruf dari kalangan mereka sendiri, yang membacakan kepada mereka ayat-ayat-Nya, menyucikan (jiwa) mereka dan mengajarkan kepada mereka Kitab dan Hikmah (Sunnah), meskipun sebelumnya, mereka benar-benar dalam kesesatan yang nyata.",
-                    "3": "Dan (juga) kepada kaum yang lain dari mereka yang belum berhubungan dengan mereka. Dan Dialah Yang Mahaperkasa, Mahabijaksana. ",
-                    "4": "Demikianlah karunia Allah, yang diberikan kepada siapa yang Dia kehendaki; dan Allah memiliki karunia yang besar. ",
-                    "5": "Perumpamaan orang-orang yang diberi tugas membawa Taurat, kemudian mereka tidak membawanya (tidak mengamalkannya) adalah seperti keledai yang membawa kitab-kitab yang tebal. Sangat buruk perumpamaan kaum yang mendustakan ayat-ayat Allah. Dan Allah tidak memberi petunjuk kepada orang-orang yang zalim. ",
-                    "6": "Katakanlah (Muhammad), “Wahai orang-orang Yahudi! Jika kamu mengira bahwa kamulah kekasih Allah, bukan orang-orang yang lain, maka harapkanlah kematianmu, jika kamu orang yang benar.” ",
-                    "7": "Dan mereka tidak akan mengharapkan kematian itu selamanya disebabkan kejahatan yang telah mereka perbuat dengan tangan mereka sendiri. Dan Allah Maha Mengetahui orang-orang yang zalim. ",
-                    "8": "Katakanlah, “Sesungguhnya kematian yang kamu lari dari padanya, ia pasti menemui kamu, kemudian kamu akan dikembalikan kepada (Allah), yang mengetahui yang gaib dan yang nyata, lalu Dia beritakan kepadamu apa yang telah kamu kerjakan.” ",
-                    "9": "Wahai orang-orang yang beriman! Apabila telah diseru untuk melaksanakan salat pada hari Jum‘at, maka segeralah kamu mengingat Allah dan tinggalkanlah jual beli. Yang demikian itu lebih baik bagimu jika kamu mengetahui.",
-                    "10": "Apabila salat telah dilaksanakan, maka bertebaranlah kamu di bumi; carilah karunia Allah dan ingatlah Allah banyak-banyak agar kamu beruntung. ",
-                    "11": "Dan apabila mereka melihat perdagangan atau permainan, mereka segera menuju kepadanya dan mereka tinggalkan engkau (Muhammad) sedang berdiri (berkhotbah). Katakanlah, “Apa yang ada di sisi Allah lebih baik daripada permainan dan perdagangan,” dan Allah pemberi rezeki yang terbaik."
-                }
-            },
-            "en": {
-                "name": "al-Jumu'ah",
-                "text": {
-                    "1": "Everything in the heavens and the earth glorifies God the Sovereign, the Holy, the Almighty, the Wise.",
-                    "2": "It is He who sent among the unlettered a messenger from themselves; reciting His revelations to them, and purifying them, and teaching them the Scripture and wisdom; although they were in obvious error before that.",
-                    "3": "And others from them, who have not yet joined them. He is the Glorious, the Wise.",
-                    "4": "That is God's grace, which He grants to whomever He wills. God is Possessor of limitless grace.",
-                    "5": "The example of those who were entrusted with the Torah, but then failed to uphold it, is like the donkey carrying works of literature. Miserable is the example of the people who denounce God's revelations. God does not guide the wrongdoing people.",
-                    "6": "Say, \"O you who follow Judaism; if you claim to be the chosen of God, to the exclusion of the rest of mankind, then wish for death if you are sincere.\"",
-                    "7": "But they will not wish for it, ever, due to what their hands have advanced. God knows well the wrongdoers.",
-                    "8": "Say, \"The death from which you flee will catch up with you; then you will be returned to the Knower of the Invisible and the Visible, and He will inform you of what you used to do.\"",
-                    "9": "O you who believe! When the call is made for prayer on Congregation Day, hasten to the remembrance of God, and drop all business. That is better for you, if you only knew.",
-                    "10": "Then, when the prayer is concluded, disperse through the land, and seek God's bounty, and remember God much, so that you may prosper.",
-                    "11": "Yet whenever they come across some business, or some entertainment, they scramble towards it, and leave you standing. Say, \"What is with God is better than entertainment and business; and God is the Best of providers.\""
-                }
-            }
+        "10": {
+          "arabic": "فَاِذَا قُضِيَتِ الصَّلٰوةُ فَانْتَشِرُوْا فِى الْاَرْضِ وَابْتَغُوْا مِنْ فَضْلِ اللّٰهِ وَاذْكُرُوا اللّٰهَ كَثِيْرًا لَّعَلَّكُمْ تُفْلِحُوْنَ ",
+          "arabic_words": null,
+          "ayah": 10,
+          "footnotes": null,
+          "id": 5187,
+          "juz": 28,
+          "kitabah": "فَاِذَا قُضِيَتِ الصَّلٰوةُ فَانْتَشِرُوْا فِى الْاَرْضِ وَابْتَغُوْا مِنْ فَضْلِ اللّٰهِ وَاذْكُرُوا اللّٰهَ كَثِيْرًا لَّعَلَّكُمْ تُفْلِحُوْنَ ",
+          "latin": "Fa iżā quḍiyatiṣ-ṣalātu fantasyirū fil-arḍi wabtagū min faḍlillāhi ważkurullāha kaṡīral la‘allakum tufliḥūn(a).  ",
+          "manzil": 7,
+          "page": 554,
+          "quarter_hizb": 56,
+          "surah": {
+            "arabic": " الجمعة",
+            "id": 62,
+            "latin": "Al-Jumu‘ah",
+            "location": "Madaniyah",
+            "num_ayah": 11,
+            "page": 553,
+            "translation": "Jumat",
+            "transliteration": "Al-Jumu‘ah"
+          },
+          "surah_id": 62,
+          "translation": "Apabila salat (Jumat) telah dilaksanakan, bertebaranlah kamu di bumi, carilah karunia Allah, dan ingatlah Allah sebanyak-banyaknya agar kamu beruntung.",
+          "updated_at": null
         },
-        "tafsir": {
-            "id": {
-                "text": {
-                    "1": "Pada ayat ini Allah menerangkan bahwa segala sesuatu yang ada di langit dan di bumi baik yang bernyawa maupun tidak, benda keras ataupun cair, pepohonan, dan sebagainya, bertasbih kepada Allah, menyucikan-Nya dari hal-hal yang tidak wajar, seperti sifat-sifat kekurangan dan sebagainya. Setiap kita melihat dan memandang kepada apa yang ada di bumi dan di langit, semuanya itu menunjukkan kepada kita atas keesaan penciptanya yaitu Allah dan kebesaran kekuasaan-Nya. Ini sejalan dengan firman Allah:\n\nDan tidak ada sesuatu pun melainkan bertasbih dengan memuji-Nya. (al-Isra'/17: 44)\n\nAyat pertama ini ditutup dengan satu ketegasan bahwa Allah itu merajai segala apa yang ada di bumi dan di langit, bertasbih kepada-Nya dengan kehendak-Nya berdasarkan kekuasaan dan kebijaksanaan-Nya, suci dari segala yang tidak layak dan tidak sesuai dengan ketinggian dan kesempurnaan-Nya. Tuhan Yang Mahaperkasa, menundukkan segala makhluk-Nya dengan kekuasaan-Nya. Mahabijaksana dalam mengatur hal ihwal mereka. Dialah yang lebih mengetahui kemaslahatan mereka, yang akan membawa mereka kepada kebahagiaan di dunia dan di akhirat.",
-                    "2": "Allah menerangkan bahwa Dialah yang mengutus kepada bangsa Arab yang masih buta huruf, yang pada saat itu belum tahu membaca dan menulis, seorang rasul dari kalangan mereka sendiri, yaitu Nabi Muhammad saw dengan tugas sebagai berikut:\n\n1.Membacakan ayat suci Al-Qur'an yang di dalamnya terdapat petunjuk dan bimbingan untuk memperoleh kebaikan dunia dan akhirat.\n\n2.Membersihkan mereka dari akidah yang menyesatkan, kemusyrikan, sifat-sifat jahiliah yang biadab sehingga mereka itu berakidah tauhid mengesakan Allah, tidak tunduk kepada pemimpin-pemimpin yang menyesatkan dan tidak percaya lagi kepada sesembahan mereka seperti batu, berhala, pohon kayu, dan sebagainya.\n\n3.Mengajarkan kepada mereka al-Kitab yang berisi syariat agama beserta hukum-hukum dan hikmah-hikmah yang terkandung di dalamnya.\n\nDisebutkan secara khusus bangsa Arab yang buta huruf tidaklah berarti bahwa kerasulan Nabi Muhammad saw itu ditujukan terbatas hanya kepada bangsa Arab saja. Akan tetapi, kerasulan Nabi Muhammad saw itu diperuntukkan bagi semua makhluk terutama jin dan manusia, sebagaimana firman Allah:\n\nDan Kami tidak mengutus engkau (Muhammad) melainkan untuk (menjadi) rahmat bagi seluruh alam. (al-Anbiya'/21: 107)\n\nDan firman-Nya:\n\nKatakanlah (Muhammad), \"Wahai manusia! Sesungguhnya aku ini utusan Allah bagi kamu semua,\" (al-A'raf/7: 158) \n\nAyat kedua Surah al-Jumu'ah ini diakhiri dengan ungkapan bahwa orang Arab itu sebelumnya benar-benar dalam kesesatan yang nyata. Mereka itu pada umumnya menganut dan berpegang teguh kepada agama samawi yaitu agama Nabi Ibrahim. Mereka lalu mengubah dan menukar akidah tauhid dengan syirik, keyakinan mereka dengan keraguan, dan mengadakan sesembahan selain dari Allah.",
-                    "3": "Allah menjelaskan bahwa kerasulan Muhammad saw tidaklah terbatas kepada bangsa Arab yang ada pada waktu itu, tetapi juga kepada orang-orang yang belum bergabung kepada mereka sampai hari Kiamat, yaitu orang-orang yang datang sesudah para sahabat Nabi saw, sampai hari Pembalasan, seperti bangsa Persia, Romawi dan lain-lain. Di dalam suatu hadis yang diriwayatkan oleh al-Bukhari dari Abu Hurairah, ia berkata:\n\nAbu Hurairah meriwayatkan bahwa ketika kami duduk bersama Nabi saw, lalu diturunkan kepadanya Surah al-Jumu'ah \"wa akharina minhum lamma yalhaqu bihim.\" Abu Hurairah bertanya, \"Siapa mereka wahai Rasulullah? Namun Nabi saw tidak menjawab sampai ia bertanya tiga kali. Abu Hurairah berkata, \"Pada saat itu ada Salman al-Farisi bersama kami. Kemudian Nabi meletakkan tangannya di pundak Salman, seraya berkata, 'Seandainya keimanan terdapat pada bintang-bintang, maka tentulah akan dicapai oleh orang-orang dari mereka (bangsa Persia).\" (Riwayat al-Bukhari)\n\nAllah itu Mahaperkasa, kuasa meningkatkan kecerdasan orang yang bodoh, dan menguatkan umat yang lemah dengan mengutus seorang rasul dari kalangan mereka juga, untuk menyelamatkan mereka dari kesesatan, dan membawa kepada petunjuk kebenaran, dari kegelapan kepada cahaya terang-benderang. Allah juga Mahabijaksana dalam mengatur kepentingan makhluk-Nya yang akan membawa mereka kepada kebaikan dan keuntungan.",
-                    "4": "Pada ayat ini, Allah menerangkan bahwa diutusnya rasul kepada manusia, untuk membersihkan mereka dari kemusyrikan dan sifat-sifat kebiadaban. Hal tersebut merupakan nikmat dan karunia Allah yang terbesar diberikan kepada siapa yang dikehendaki-Nya, dari hamba-hamba-Nya yang telah dipilih-Nya, karena kebersihan hati mereka dan kesediaan menerimanya.",
-                    "5": "Pada ayat ini Allah menyatakan kemurkaan-Nya kepada orang-orang Yahudi yang telah diturunkan kepada mereka kitab Taurat untuk diamalkan, tetapi mereka tidak melaksanakan isinya. Mereka itu tidak ada bedanya dengan keledai yang memikul kitab yang banyak, tetapi tidak mengetahui apa yang dipikulnya itu. Bahkan mereka lebih bodoh lagi dari keledai, karena keledai itu memang tidak mempunyai akal untuk memahaminya, sedangkan mereka itu mempunyai akal, tetapi tidak dipergunakan. Di sisi lain, ketika menggunakan akal, mereka menggunakannya untuk menyelewengkan Taurat dengan mengurangi, menambah, mengubah, atau menakwilkannya kepada arti yang mereka inginkan. Keadaan mereka itu digambarkan dalam ayat ini, sebagai berikut:\n\nMereka seperti hewan ternak, bahkan lebih sesat lagi. Mereka itulah orang-orang yang lengah. (al-A'raf/7: 179)\n\nAlangkah buruknya perumpamaan yang diberikan kepada mereka. Itu tidak lain karena mereka mendustakan ayat-ayat Allah yang dibawa oleh rasul mereka. Allah tidak akan memberikan petunjuk kepada orang-orang yang zalim terhadap dirinya sendiri, yang bergelimang dosa sehingga matanya tidak dapat melihat cahaya kebenaran. Hatinya merana tidak dapat merasakan hal-hal yang benar, bahkan dia berada dalam kegelapan yang menyebabkannya tidak dapat melihat jalan sampai kepada sasaran.",
-                    "6": "Pada ayat ini Allah memberi peringatan kepada orang-orang Yahudi bahwa kalau memang mereka mendakwakan dan menyangkal bahwa mereka adalah kekasih dan kesayangan Allah, maka silakan memohon kepada Allah agar mereka itu cepat-cepat mati, dan segera bertemu dengan Tuhan mereka. Biasanya orang yang ingin cepat-cepat bertemu dengan kekasih dan kesayangannya, ingin cepat-cepat bebas dari kesusahan dan kesulitan dunia dan menempati surga yang penuh dengan segala macam kenikmatan. Firman Allah:\n\nKatakanlah (Muhammad), \"Jika negeri akhirat di sisi Allah, khusus untukmu saja bukan untuk orang lain, maka mintalah kematian jika kamu orang yang benar.\" (al-Baqarah/2: 94)",
-                    "7": "Allah menegaskan bahwa para penganut agama Yahudi tidak akan meminta cepat mati, karena mereka menyadari dan mengetahui kesalahan dan keadaan mereka yang bergelimang dosa. Kalau mereka betul-betul menginginkan agar cepat mati, pasti akan terlaksana atas iradat dan kodrat Allah, dan kepada mereka itu akan ditimpakan siksa Allah yang amat pedih.\n\nDan sungguh, engkau (Muhammad) akan mendapati mereka (orang-orang Yahudi), manusia yang paling tamak akan kehidupan (dunia), bahkan (lebih tamak) dari orang-orang musyrik. Masing-masing dari mereka, ingin diberi umur seribu tahun, padahal umur panjang itu tidak akan menjauhkan mereka dari azab. Dan Allah Maha Melihat apa yang mereka kerjakan. (al-Baqarah/2: 96)",
-                    "8": "Pada ayat ini Allah menerangkan bahwa orang-orang Yahudi sangat takut menghadapi kematian dan berusaha menghindarinya. Oleh karena itu, Allah memerintahkan Rasulullah agar menyampaikan kepada mereka bahwa kematian pasti datang menemui mereka. Kemudian mereka dikembalikan kepada Allah Yang Maha Mengetahui yang gaib dan yang kelihatan, baik di langit maupun di bumi. Maka Allah memberitahukan kepada mereka segala apa yang telah mereka kerjakan, lalu dibalas sesuai dengan amal perbuatannya. Jahat dibalas dengan jahat, yaitu neraka, baik dibalas dengan baik, yaitu surga, sebagaimana firman Allah:\n\nMereka tidak dibalas melainkan sesuai dengan apa yang telah mereka kerjakan. (Saba'/34: 33)\n\nDan firman-Nya:\n\nDan milik Allah-lah apa yang ada di langit dan apa yang ada di bumi. (Dengan demikian) Dia akan memberi balasan kepada orang-orang yang berbuat jahat sesuai dengan apa yang telah mereka kerjakan dan Dia akan memberi balasan kepada orang-orang yang berbuat baik dengan pahala yang lebih baik (surga). (an-Najm/53: 31)",
-                    "9": "Allah menerangkan bahwa apabila muazin mengumandangkan azan pada hari Jumat, maka hendaklah kita meninggalkan perniagaan dan segala usaha dunia serta bersegera ke masjid untuk mendengarkan khutbah dan melaksanakan salat Jumat, dengan cara yang wajar, tidak berlari-lari, tetapi berjalan dengan tenang sampai ke masjid, sebagaimana sabda Nabi saw:\n\nApabila salat telah diikamahkan, maka janganlah kamu mendatanginya dengan tergesa-gesa. Namun datangilah salat dalam keadaan berjalan biasa penuh ketenangan. Lalu, berapa rakaat yang kamu dapatkan maka ikutilah, sedangkan rakaat yang ketinggalan maka sempurnakanlah. (Riwayat al-Bukhari dan Muslim dari Abu Hurairah)\n\nSeandainya seseorang mengetahui betapa besar pahala yang akan diperoleh orang yang mengerjakan salat Jumat dengan baik, maka melaksanakan perintah itu (memenuhi panggilan salat dan meninggalkan jual-beli), adalah lebih baik daripada tetap di tempat melaksanakan jual-beli dan meneruskan usaha untuk memperoleh keuntungan dunia. Firman Allah:\n\nPadahal kehidupan akhirat itu lebih baik dan lebih kekal. (al-A'la/87: 17)",
-                    "10": "Pada ayat ini Allah menerangkan bahwa setelah selesai melakukan salat Jumat, umat Islam boleh bertebaran di muka bumi untuk melaksanakan urusan duniawi, dan berusaha mencari rezeki yang halal, sesudah menunaikan yang bermanfaat untuk akhirat. Hendaklah mengingat Allah sebanyak-banyaknya dalam mengerjakan usahanya dengan menghindarkan diri dari kecurangan, penyelewengan, dan lain-lainnya. Allah Maha Mengetahui segala sesuatu yang tersembunyi apalagi yang tampak nyata, sebagaimana firman Allah:\n\nYang Mengetahui yang gaib dan yang nyata. Yang Mahaperkasa, Mahabijaksana. (at-Tagabun/64: 18)\n\nDengan demikian, tercapailah kebahagiaan dan keberuntungan di dunia dan di akhirat. Dianjurkan kepada siapa yang telah selesai salat Jumat membaca doa yang biasa dilakukan oleh Arrak bin Malik\n\n\"Ya Allah! Sesungguhnya aku telah memenuhi panggilan-Mu, dan melaksanakan kewajiban kepada-Mu, dan bertebaran (di muka bumi) sebagaimana Engkau perintahkan kepadaku, maka anugerahkanlah kepadaku karunia-Mu. Engkaulah sebaik-baik Pemberi rezeki.\" (Riwayat Ibnu Abi hatim)",
-                    "11": "Diriwayatkan oleh al-Bukhari, Muslim, Ahmad, dan at-Tirmidhi dari Jabir bin 'Abdullah bahwa ketika Nabi saw berdiri berkhotbah pada hari Jumat, tiba-tiba datanglah rombongan unta (pembawa dagangan), maka para sahabat Rasulullah bergegas mendatanginya sehingga tidak ada yang tinggal mendengarkan khotbah kecuali 12 orang. Saya (Jabir), Abu Bakar, dan Umar termasuk mereka yang tinggal, maka Allah Ta'ala menurunkan ayat: wa idha ra'au tijaratan au lahwan, sampai akhir surah). \n\nPada ayat ini Allah mencela perbuatan orang-orang mukmin yang lebih mementingkan kafilah dagang yang baru tiba dari pada Rasulullah, sehingga mereka meninggalkan Nabi saw dalam keadaan berdiri berkhotbah. Ayat ini ada hubungannya dengan peristiwa kedatangan Dihyah al-Kalbi dari Syam (Suriah), bersama rombongan untanya membawa barang dagangannya seperti tepung, gandum, minyak dan lain-lainnya. Menurut kebiasaan apabila rombongan unta dagangan tiba, wanita-wanita muda keluar menyambutnya dengan menabuh gendang, sebagai pemberitahuan atas kedatangan rombongan itu, supaya orang-orang datang berbelanja membeli barang dagangan yang dibawanya. \n\nSelanjutnya Allah memerintahkan Nabi-Nya supaya menyampaikan kekeliruan perbuatan mereka dengan menegaskan bahwa apa yang di sisi Allah jauh lebih baik daripada keuntungan dan kesenangan dunia. Kebahagiaan akhirat itu kekal, sedangkan keuntungan dunia akan lenyap.\n\nAyat ini ditutup dengan satu penegasan bahwa Allah itu sebaik-baik pemberi rezeki. Oleh karena itu, kepada-Nyalah kita harus mengarahkan segala usaha dan ikhtiar untuk memperoleh rezeki yang halal, mengikuti petunjuk-petunjuk-Nya dan rida-Nya."
-                }
-            }
+        "11": {
+          "arabic": "وَاِذَا رَاَوْا تِجَارَةً اَوْ لَهْوًا ۨانْفَضُّوْٓا اِلَيْهَا وَتَرَكُوْكَ قَاۤىِٕمًاۗ قُلْ مَا عِنْدَ اللّٰهِ خَيْرٌ مِّنَ اللَّهْوِ وَمِنَ التِّجَارَةِۗ وَاللّٰهُ خَيْرُ الرّٰزِقِيْنَ ࣖ ",
+          "arabic_words": null,
+          "ayah": 11,
+          "footnotes": null,
+          "id": 5188,
+          "juz": 28,
+          "kitabah": "وَاِذَا رَاَوْا تِجَارَةً اَوْ لَهْوًا ۨانْفَضُّوْٓا اِلَيْهَا وَتَرَكُوْكَ قَاۤىِٕمًاۗ قُلْ مَا عِنْدَ اللّٰهِ خَيْرٌ مِّنَ اللَّهْوِ وَمِنَ التِّجَارَةِۗ وَاللّٰهُ خَيْرُ الرّٰزِقِيْنَ ࣖ",
+          "latin": "Wa iżā ra'au tijāratan au lahwaninfaḍḍū ilaihā wa tarakūka qā'imā(n), qul mā ‘indallāhi khairum minal-lahwi wa minat-tijārah(ti), wallāhu khairur-rāziqīn(a).",
+          "manzil": 7,
+          "page": 554,
+          "quarter_hizb": 56,
+          "surah": {
+            "arabic": " الجمعة",
+            "id": 62,
+            "latin": "Al-Jumu‘ah",
+            "location": "Madaniyah",
+            "num_ayah": 11,
+            "page": 553,
+            "translation": "Jumat",
+            "transliteration": "Al-Jumu‘ah"
+          },
+          "surah_id": 62,
+          "translation": "Apabila (sebagian) mereka melihat perdagangan atau permainan, mereka segera berpencar (menuju) padanya dan meninggalkan engkau (Nabi Muhammad) yang sedang berdiri (berkhotbah). Katakanlah, “Apa yang ada di sisi Allah lebih baik daripada permainan dan perdagangan.” Allah pemberi rezeki yang terbaik.",
+          "updated_at": null
         },
-        "tajweed": {
-            "1": [
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 100,
-                    "end": 102
-                }
-            ],
-            "2": [
-                {
-                    "class": "ghunnah",
-                    "start": 30,
-                    "end": 32
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 45,
-                    "end": 47
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 48,
-                    "end": 50
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 149,
-                    "end": 154
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 163,
-                    "end": 168
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 168,
-                    "end": 169
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 184,
-                    "end": 189
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 192,
-                    "end": 194
-                }
-            ],
-            "3": [
-                {
-                    "class": "ghunnah",
-                    "start": 25,
-                    "end": 27
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 76,
-                    "end": 78
-                }
-            ],
-            "4": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 35,
-                    "end": 40
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 43,
-                    "end": 45
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 80,
-                    "end": 82
-                }
-            ],
-            "5": [
-                {
-                    "class": "ghunnah",
-                    "start": 20,
-                    "end": 22
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 43,
-                    "end": 45
-                },
-                {
-                    "class": "iqlab",
-                    "start": 102,
-                    "end": 104
-                },
-                {
-                    "class": "iqlab",
-                    "start": 106,
-                    "end": 108
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 212,
-                    "end": 214
-                }
-            ],
-            "6": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 5,
-                    "end": 8
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 33,
-                    "end": 36
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 40,
-                    "end": 45
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 56,
-                    "end": 58
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 72,
-                    "end": 74
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 87,
-                    "end": 92
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 99,
-                    "end": 101
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 112,
-                    "end": 114
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 131,
-                    "end": 136
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 136,
-                    "end": 140
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 149,
-                    "end": 151
-                }
-            ],
-            "7": [
-                {
-                    "class": "ghunnah",
-                    "start": 12,
-                    "end": 14
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 19,
-                    "end": 23
-                },
-                {
-                    "class": "iqlab",
-                    "start": 27,
-                    "end": 29
-                },
-                {
-                    "class": "iqlab",
-                    "start": 31,
-                    "end": 33
-                },
-                {
-                    "class": "iqlab",
-                    "start": 78,
-                    "end": 80
-                },
-                {
-                    "class": "iqlab",
-                    "start": 81,
-                    "end": 83
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 93,
-                    "end": 95
-                }
-            ],
-            "8": [
-                {
-                    "class": "ghunnah",
-                    "start": 7,
-                    "end": 9
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 53,
-                    "end": 55
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 74,
-                    "end": 76
-                },
-                {
-                    "class": "ikhfa-syafawi",
-                    "start": 142,
-                    "end": 147
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 153,
-                    "end": 157
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 168,
-                    "end": 170
-                }
-            ],
-            "9": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 0,
-                    "end": 3
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 29,
-                    "end": 32
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 63,
-                    "end": 68
-                },
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 151,
-                    "end": 156
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 164,
-                    "end": 169
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 169,
-                    "end": 173
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 184,
-                    "end": 186
-                }
-            ],
-            "10": [
-                {
-                    "class": "ikhfa",
-                    "start": 31,
-                    "end": 35
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 60,
-                    "end": 61
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 72,
-                    "end": 77
-                },
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 116,
-                    "end": 118
-                },
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 119,
-                    "end": 121
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 141,
-                    "end": 143
-                }
-            ],
-            "11": [
-                {
-                    "class": "ikhfa",
-                    "start": 41,
-                    "end": 45
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 48,
-                    "end": 51
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 78,
-                    "end": 81
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 83,
-                    "end": 85
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 87,
-                    "end": 89
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 99,
-                    "end": 103
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 116,
-                    "end": 121
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 182,
-                    "end": 184
-                }
-            ]
+        "2": {
+          "arabic": "هُوَ الَّذِيْ بَعَثَ فِى الْاُمِّيّٖنَ رَسُوْلًا مِّنْهُمْ يَتْلُوْا عَلَيْهِمْ اٰيٰتِهٖ وَيُزَكِّيْهِمْ وَيُعَلِّمُهُمُ الْكِتٰبَ وَالْحِكْمَةَ وَاِنْ كَانُوْا مِنْ قَبْلُ لَفِيْ ضَلٰلٍ مُّبِيْنٍۙ ",
+          "arabic_words": null,
+          "ayah": 2,
+          "footnotes": null,
+          "id": 5179,
+          "juz": 28,
+          "kitabah": "هُوَ الَّذِيْ بَعَثَ فِى الْاُمِّيّٖنَ رَسُوْلًا مِّنْهُمْ يَتْلُوْا عَلَيْهِمْ اٰيٰتِهٖ وَيُزَكِّيْهِمْ وَيُعَلِّمُهُمُ الْكِتٰبَ وَالْحِكْمَةَ وَاِنْ كَانُوْا مِنْ قَبْلُ لَفِيْ ضَلٰلٍ مُّبِيْنٍۙ ",
+          "latin": "Huwal-lażī ba‘aṡa fil-ummiyyīna rasūlam minhum yatlū ‘alaihim āyātihī wa yuzakkīhim wa yu‘allimuhumul-kitāba wal-ḥikmata wa in kānū min qablu lafī ḍalālim mubīn(in).",
+          "manzil": 7,
+          "page": 553,
+          "quarter_hizb": 56,
+          "surah": {
+            "arabic": " الجمعة",
+            "id": 62,
+            "latin": "Al-Jumu‘ah",
+            "location": "Madaniyah",
+            "num_ayah": 11,
+            "page": 553,
+            "translation": "Jumat",
+            "transliteration": "Al-Jumu‘ah"
+          },
+          "surah_id": 62,
+          "translation": "Dialah yang mengutus seorang Rasul (Nabi Muhammad) kepada kaum yang buta huruf dari (kalangan) mereka sendiri, yang membacakan kepada mereka ayat-ayat-Nya, menyucikan (jiwa) mereka, serta mengajarkan kepada mereka Kitab (Al-Qur’an) dan Hikmah (sunah), meskipun sebelumnya mereka benar-benar dalam kesesatan yang nyata.",
+          "updated_at": null
+        },
+        "3": {
+          "arabic": "وَّاٰخَرِيْنَ مِنْهُمْ لَمَّا يَلْحَقُوْا بِهِمْۗ وَهُوَ الْعَزِيْزُ الْحَكِيْمُۙ ",
+          "arabic_words": null,
+          "ayah": 3,
+          "footnotes": null,
+          "id": 5180,
+          "juz": 28,
+          "kitabah": "وَّاٰخَرِيْنَ مِنْهُمْ لَمَّا يَلْحَقُوْا بِهِمْۗ وَهُوَ الْعَزِيْزُ الْحَكِيْمُۙ ",
+          "latin": "Wa ākharīna minhum lammā yalḥaqū bihim, wa huwal-‘azīzul-ḥakīm(u).",
+          "manzil": 7,
+          "page": 553,
+          "quarter_hizb": 56,
+          "surah": {
+            "arabic": " الجمعة",
+            "id": 62,
+            "latin": "Al-Jumu‘ah",
+            "location": "Madaniyah",
+            "num_ayah": 11,
+            "page": 553,
+            "translation": "Jumat",
+            "transliteration": "Al-Jumu‘ah"
+          },
+          "surah_id": 62,
+          "translation": "(Allah juga mengutus Nabi Muhammad) kepada (kaum) selain mereka yang belum (datang) menyusul mereka. Dialah Yang Maha Perkasa lagi Maha Bijaksana.",
+          "updated_at": null
+        },
+        "4": {
+          "arabic": "ذٰلِكَ فَضْلُ اللّٰهِ يُؤْتِيْهِ مَنْ يَّشَاۤءُۗ وَاللّٰهُ ذُو الْفَضْلِ الْعَظِيْمِ",
+          "arabic_words": null,
+          "ayah": 4,
+          "footnotes": null,
+          "id": 5181,
+          "juz": 28,
+          "kitabah": "ذٰلِكَ فَضْلُ اللّٰهِ يُؤْتِيْهِ مَنْ يَّشَاۤءُۗ وَاللّٰهُ ذُو الْفَضْلِ الْعَظِيْمِ",
+          "latin": "Żālika faḍlullāhi yu'tīhi may yasyā'(u), wallāhu żul-faḍlil-‘aẓīm(i).",
+          "manzil": 7,
+          "page": 553,
+          "quarter_hizb": 56,
+          "surah": {
+            "arabic": " الجمعة",
+            "id": 62,
+            "latin": "Al-Jumu‘ah",
+            "location": "Madaniyah",
+            "num_ayah": 11,
+            "page": 553,
+            "translation": "Jumat",
+            "transliteration": "Al-Jumu‘ah"
+          },
+          "surah_id": 62,
+          "translation": "Itulah karunia Allah yang dianugerahkan kepada siapa yang Dia kehendaki. Allah memiliki karunia yang besar. ",
+          "updated_at": null
+        },
+        "5": {
+          "arabic": "مَثَلُ الَّذِيْنَ حُمِّلُوا التَّوْرٰىةَ ثُمَّ لَمْ يَحْمِلُوْهَا كَمَثَلِ الْحِمَارِ يَحْمِلُ اَسْفَارًاۗ بِئْسَ مَثَلُ الْقَوْمِ الَّذِيْنَ كَذَّبُوْا بِاٰيٰتِ اللّٰهِ ۗوَاللّٰهُ لَا يَهْدِى الْقَوْمَ الظّٰلِمِيْنَ ",
+          "arabic_words": null,
+          "ayah": 5,
+          "footnotes": null,
+          "id": 5182,
+          "juz": 28,
+          "kitabah": "مَثَلُ الَّذِيْنَ حُمِّلُوا التَّوْرٰىةَ ثُمَّ لَمْ يَحْمِلُوْهَا كَمَثَلِ الْحِمَارِ يَحْمِلُ اَسْفَارًاۗ بِئْسَ مَثَلُ الْقَوْمِ الَّذِيْنَ كَذَّبُوْا بِاٰيٰتِ اللّٰهِ ۗوَاللّٰهُ لَا يَهْدِى الْقَوْمَ الظّٰلِمِيْنَ ",
+          "latin": "Maṡalul-lażīna ḥummilut-taurāta ṡumma lam yaḥmilūhā kamaṡalil-ḥimāri yaḥmilu asfārā(n), bi'sa maṡalul-qaumil-lażīna każżabū bi'āyātillāh(i), wallāhu lā yahdil-qaumaẓ-ẓālimīn(a).",
+          "manzil": 7,
+          "page": 553,
+          "quarter_hizb": 56,
+          "surah": {
+            "arabic": " الجمعة",
+            "id": 62,
+            "latin": "Al-Jumu‘ah",
+            "location": "Madaniyah",
+            "num_ayah": 11,
+            "page": 553,
+            "translation": "Jumat",
+            "transliteration": "Al-Jumu‘ah"
+          },
+          "surah_id": 62,
+          "translation": "Perumpamaan orang-orang yang dibebani tugas mengamalkan Taurat, kemudian tidak mengamalkannya, adalah seperti keledai yang membawa kitab-kitab (tebal tanpa mengerti kandungannya). Sangat buruk perumpamaan kaum yang mendustakan ayat-ayat Allah. Allah tidak memberi petunjuk kepada kaum yang zalim. ",
+          "updated_at": null
+        },
+        "6": {
+          "arabic": "قُلْ يٰٓاَيُّهَا الَّذِيْنَ هَادُوْٓا اِنْ زَعَمْتُمْ اَنَّكُمْ اَوْلِيَاۤءُ لِلّٰهِ مِنْ دُوْنِ النَّاسِ فَتَمَنَّوُا الْمَوْتَ اِنْ كُنْتُمْ صٰدِقِيْنَ ",
+          "arabic_words": null,
+          "ayah": 6,
+          "footnotes": null,
+          "id": 5183,
+          "juz": 28,
+          "kitabah": "قُلْ يٰٓاَيُّهَا الَّذِيْنَ هَادُوْٓا اِنْ زَعَمْتُمْ اَنَّكُمْ اَوْلِيَاۤءُ لِلّٰهِ مِنْ دُوْنِ النَّاسِ فَتَمَنَّوُا الْمَوْتَ اِنْ كُنْتُمْ صٰدِقِيْنَ ",
+          "latin": "Qul yā ayyuhal-lażīna hādū in za‘amtum annakum auliyā'u lillāhi min dūnin-nāsi fa tamannawul-mauta in kuntum ṣādiqīn(a).",
+          "manzil": 7,
+          "page": 553,
+          "quarter_hizb": 56,
+          "surah": {
+            "arabic": " الجمعة",
+            "id": 62,
+            "latin": "Al-Jumu‘ah",
+            "location": "Madaniyah",
+            "num_ayah": 11,
+            "page": 553,
+            "translation": "Jumat",
+            "transliteration": "Al-Jumu‘ah"
+          },
+          "surah_id": 62,
+          "translation": "Katakanlah (Nabi Muhammad), “Wahai orang-orang Yahudi, jika kamu mengira bahwa kamulah kekasih Allah (dan) bukan orang lain, harapkanlah kematianmu, jika kamu orang-orang benar.” ",
+          "updated_at": null
+        },
+        "7": {
+          "arabic": "وَلَا يَتَمَنَّوْنَهٗٓ اَبَدًاۢ بِمَا قَدَّمَتْ اَيْدِيْهِمْۗ وَاللّٰهُ عَلِيْمٌۢ بِالظّٰلِمِيْنَ ",
+          "arabic_words": null,
+          "ayah": 7,
+          "footnotes": null,
+          "id": 5184,
+          "juz": 28,
+          "kitabah": "وَلَا يَتَمَنَّوْنَهٗٓ اَبَدًاۢ بِمَا قَدَّمَتْ اَيْدِيْهِمْۗ وَاللّٰهُ عَلِيْمٌۢ بِالظّٰلِمِيْنَ ",
+          "latin": "Wa lā yatamannaunahū abadam bimā qaddamat aidīhim, wallāhu ‘alīmum biẓ-ẓālimīn(a).",
+          "manzil": 7,
+          "page": 553,
+          "quarter_hizb": 56,
+          "surah": {
+            "arabic": " الجمعة",
+            "id": 62,
+            "latin": "Al-Jumu‘ah",
+            "location": "Madaniyah",
+            "num_ayah": 11,
+            "page": 553,
+            "translation": "Jumat",
+            "transliteration": "Al-Jumu‘ah"
+          },
+          "surah_id": 62,
+          "translation": "Mereka tidak akan mengharapkan kematian itu selamanya disebabkan apa (keburukan) yang telah mereka perbuat dengan tangan mereka sendiri. Allah Maha Mengetahui orang-orang zalim. ",
+          "updated_at": null
+        },
+        "8": {
+          "arabic": "قُلْ اِنَّ الْمَوْتَ الَّذِيْ تَفِرُّوْنَ مِنْهُ فَاِنَّهٗ مُلٰقِيْكُمْ ثُمَّ تُرَدُّوْنَ اِلٰى عَالِمِ الْغَيْبِ وَالشَّهَادَةِ فَيُنَبِّئُكُمْ بِمَا كُنْتُمْ تَعْمَلُوْنَ ࣖ ",
+          "arabic_words": null,
+          "ayah": 8,
+          "footnotes": null,
+          "id": 5185,
+          "juz": 28,
+          "kitabah": "قُلْ اِنَّ الْمَوْتَ الَّذِيْ تَفِرُّوْنَ مِنْهُ فَاِنَّهٗ مُلٰقِيْكُمْ ثُمَّ تُرَدُّوْنَ اِلٰى عَالِمِ الْغَيْبِ وَالشَّهَادَةِ فَيُنَبِّئُكُمْ بِمَا كُنْتُمْ تَعْمَلُوْنَ ࣖ ",
+          "latin": "Qul innal-mautal-lażī tafirrūna minhu fa innahū mulāqīkum ṡumma turaddūna ilā ‘ālimil-gaibi wasy-syahādati fa yunabbi'ukum bimā kuntum ta‘malūn(a).",
+          "manzil": 7,
+          "page": 553,
+          "quarter_hizb": 56,
+          "surah": {
+            "arabic": " الجمعة",
+            "id": 62,
+            "latin": "Al-Jumu‘ah",
+            "location": "Madaniyah",
+            "num_ayah": 11,
+            "page": 553,
+            "translation": "Jumat",
+            "transliteration": "Al-Jumu‘ah"
+          },
+          "surah_id": 62,
+          "translation": "Katakanlah, “Sesungguhnya kematian yang kamu lari darinya pasti akan menemuimu. Kamu kemudian akan dikembalikan kepada Yang Maha Mengetahui yang gaib dan yang nyata, lalu Dia beritakan kepadamu apa yang selama ini kamu kerjakan.”",
+          "updated_at": null
+        },
+        "9": {
+          "arabic": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اِذَا نُوْدِيَ لِلصَّلٰوةِ مِنْ يَّوْمِ الْجُمُعَةِ فَاسْعَوْا اِلٰى ذِكْرِ اللّٰهِ وَذَرُوا الْبَيْعَۗ ذٰلِكُمْ خَيْرٌ لَّكُمْ اِنْ كُنْتُمْ تَعْلَمُوْنَ ",
+          "arabic_words": null,
+          "ayah": 9,
+          "footnotes": null,
+          "id": 5186,
+          "juz": 28,
+          "kitabah": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اِذَا نُوْدِيَ لِلصَّلٰوةِ مِنْ يَّوْمِ الْجُمُعَةِ فَاسْعَوْا اِلٰى ذِكْرِ اللّٰهِ وَذَرُوا الْبَيْعَۗ ذٰلِكُمْ خَيْرٌ لَّكُمْ اِنْ كُنْتُمْ تَعْلَمُوْنَ ",
+          "latin": "Yā ayyuhal-lażīna āmanū iżā nūdiya liṣ-ṣalāti miy yaumil-jumu‘ati fas‘au ilā żikrillāhi wa żarul-bai‘(a), żālikum khairul lakum in kuntum ta‘lamūn(a).",
+          "manzil": 7,
+          "page": 554,
+          "quarter_hizb": 56,
+          "surah": {
+            "arabic": " الجمعة",
+            "id": 62,
+            "latin": "Al-Jumu‘ah",
+            "location": "Madaniyah",
+            "num_ayah": 11,
+            "page": 553,
+            "translation": "Jumat",
+            "transliteration": "Al-Jumu‘ah"
+          },
+          "surah_id": 62,
+          "translation": "Wahai orang-orang yang beriman, apabila (seruan)  untuk melaksanakan salat pada hari Jumat telah dikumandangkan, segeralah mengingat Allah dan tinggalkanlah jual beli. Yang demikian itu lebih baik bagimu jika kamu mengetahui.",
+          "updated_at": null
         }
+      },
+      "surah": {
+        "arabic": " الجمعة",
+        "id": 62,
+        "latin": "Al-Jumu‘ah",
+        "location": "Madaniyah",
+        "num_ayah": 11,
+        "page": 553,
+        "translation": "Jumat",
+        "transliteration": "Al-Jumu‘ah"
+      }
+    },
+    "name": " الجمعة",
+    "name_latin": "Al-Jumu‘ah",
+    "number": "62",
+    "number_of_ayah": "11",
+    "tafsir": {
+      "id": {
+        "text": {
+          "1": "Pada ayat ini Allah menerangkan bahwa segala sesuatu yang ada di langit dan di bumi baik yang bernyawa maupun tidak, benda keras ataupun cair, pepohonan, dan sebagainya, bertasbih kepada Allah, menyucikan-Nya dari hal-hal yang tidak wajar, seperti sifat-sifat kekurangan dan sebagainya. Setiap kita melihat dan memandang kepada apa yang ada di bumi dan di langit, semuanya itu menunjukkan kepada kita atas keesaan penciptanya yaitu Allah dan kebesaran kekuasaan-Nya. Ini sejalan dengan firman Allah:\n\nDan tidak ada sesuatu pun melainkan bertasbih dengan memuji-Nya. (al-Isra'/17: 44)\n\nAyat pertama ini ditutup dengan satu ketegasan bahwa Allah itu merajai segala apa yang ada di bumi dan di langit, bertasbih kepada-Nya dengan kehendak-Nya berdasarkan kekuasaan dan kebijaksanaan-Nya, suci dari segala yang tidak layak dan tidak sesuai dengan ketinggian dan kesempurnaan-Nya. Tuhan Yang Mahaperkasa, menundukkan segala makhluk-Nya dengan kekuasaan-Nya. Mahabijaksana dalam mengatur hal ihwal mereka. Dialah yang lebih mengetahui kemaslahatan mereka, yang akan membawa mereka kepada kebahagiaan di dunia dan di akhirat.",
+          "10": "Pada ayat ini Allah menerangkan bahwa setelah selesai melakukan salat Jumat, umat Islam boleh bertebaran di muka bumi untuk melaksanakan urusan duniawi, dan berusaha mencari rezeki yang halal, sesudah menunaikan yang bermanfaat untuk akhirat. Hendaklah mengingat Allah sebanyak-banyaknya dalam mengerjakan usahanya dengan menghindarkan diri dari kecurangan, penyelewengan, dan lain-lainnya. Allah Maha Mengetahui segala sesuatu yang tersembunyi apalagi yang tampak nyata, sebagaimana firman Allah:\n\nYang Mengetahui yang gaib dan yang nyata. Yang Mahaperkasa, Mahabijaksana. (at-Tagabun/64: 18)\n\nDengan demikian, tercapailah kebahagiaan dan keberuntungan di dunia dan di akhirat. Dianjurkan kepada siapa yang telah selesai salat Jumat membaca doa yang biasa dilakukan oleh Arrak bin Malik\n\n\"Ya Allah! Sesungguhnya aku telah memenuhi panggilan-Mu, dan melaksanakan kewajiban kepada-Mu, dan bertebaran (di muka bumi) sebagaimana Engkau perintahkan kepadaku, maka anugerahkanlah kepadaku karunia-Mu. Engkaulah sebaik-baik Pemberi rezeki.\" (Riwayat Ibnu Abi hatim)",
+          "11": "Diriwayatkan oleh al-Bukhari, Muslim, Ahmad, dan at-Tirmidhi dari Jabir bin 'Abdullah bahwa ketika Nabi saw berdiri berkhotbah pada hari Jumat, tiba-tiba datanglah rombongan unta (pembawa dagangan), maka para sahabat Rasulullah bergegas mendatanginya sehingga tidak ada yang tinggal mendengarkan khotbah kecuali 12 orang. Saya (Jabir), Abu Bakar, dan Umar termasuk mereka yang tinggal, maka Allah Ta'ala menurunkan ayat: wa idha ra'au tijaratan au lahwan, sampai akhir surah). \n\nPada ayat ini Allah mencela perbuatan orang-orang mukmin yang lebih mementingkan kafilah dagang yang baru tiba dari pada Rasulullah, sehingga mereka meninggalkan Nabi saw dalam keadaan berdiri berkhotbah. Ayat ini ada hubungannya dengan peristiwa kedatangan Dihyah al-Kalbi dari Syam (Suriah), bersama rombongan untanya membawa barang dagangannya seperti tepung, gandum, minyak dan lain-lainnya. Menurut kebiasaan apabila rombongan unta dagangan tiba, wanita-wanita muda keluar menyambutnya dengan menabuh gendang, sebagai pemberitahuan atas kedatangan rombongan itu, supaya orang-orang datang berbelanja membeli barang dagangan yang dibawanya. \n\nSelanjutnya Allah memerintahkan Nabi-Nya supaya menyampaikan kekeliruan perbuatan mereka dengan menegaskan bahwa apa yang di sisi Allah jauh lebih baik daripada keuntungan dan kesenangan dunia. Kebahagiaan akhirat itu kekal, sedangkan keuntungan dunia akan lenyap.\n\nAyat ini ditutup dengan satu penegasan bahwa Allah itu sebaik-baik pemberi rezeki. Oleh karena itu, kepada-Nyalah kita harus mengarahkan segala usaha dan ikhtiar untuk memperoleh rezeki yang halal, mengikuti petunjuk-petunjuk-Nya dan rida-Nya.",
+          "2": "Allah menerangkan bahwa Dialah yang mengutus kepada bangsa Arab yang masih buta huruf, yang pada saat itu belum tahu membaca dan menulis, seorang rasul dari kalangan mereka sendiri, yaitu Nabi Muhammad saw dengan tugas sebagai berikut:\n\n1.Membacakan ayat suci Al-Qur'an yang di dalamnya terdapat petunjuk dan bimbingan untuk memperoleh kebaikan dunia dan akhirat.\n\n2.Membersihkan mereka dari akidah yang menyesatkan, kemusyrikan, sifat-sifat jahiliah yang biadab sehingga mereka itu berakidah tauhid mengesakan Allah, tidak tunduk kepada pemimpin-pemimpin yang menyesatkan dan tidak percaya lagi kepada sesembahan mereka seperti batu, berhala, pohon kayu, dan sebagainya.\n\n3.Mengajarkan kepada mereka al-Kitab yang berisi syariat agama beserta hukum-hukum dan hikmah-hikmah yang terkandung di dalamnya.\n\nDisebutkan secara khusus bangsa Arab yang buta huruf tidaklah berarti bahwa kerasulan Nabi Muhammad saw itu ditujukan terbatas hanya kepada bangsa Arab saja. Akan tetapi, kerasulan Nabi Muhammad saw itu diperuntukkan bagi semua makhluk terutama jin dan manusia, sebagaimana firman Allah:\n\nDan Kami tidak mengutus engkau (Muhammad) melainkan untuk (menjadi) rahmat bagi seluruh alam. (al-Anbiya'/21: 107)\n\nDan firman-Nya:\n\nKatakanlah (Muhammad), \"Wahai manusia! Sesungguhnya aku ini utusan Allah bagi kamu semua,\" (al-A'raf/7: 158) \n\nAyat kedua Surah al-Jumu'ah ini diakhiri dengan ungkapan bahwa orang Arab itu sebelumnya benar-benar dalam kesesatan yang nyata. Mereka itu pada umumnya menganut dan berpegang teguh kepada agama samawi yaitu agama Nabi Ibrahim. Mereka lalu mengubah dan menukar akidah tauhid dengan syirik, keyakinan mereka dengan keraguan, dan mengadakan sesembahan selain dari Allah.",
+          "3": "Allah menjelaskan bahwa kerasulan Muhammad saw tidaklah terbatas kepada bangsa Arab yang ada pada waktu itu, tetapi juga kepada orang-orang yang belum bergabung kepada mereka sampai hari Kiamat, yaitu orang-orang yang datang sesudah para sahabat Nabi saw, sampai hari Pembalasan, seperti bangsa Persia, Romawi dan lain-lain. Di dalam suatu hadis yang diriwayatkan oleh al-Bukhari dari Abu Hurairah, ia berkata:\n\nAbu Hurairah meriwayatkan bahwa ketika kami duduk bersama Nabi saw, lalu diturunkan kepadanya Surah al-Jumu'ah \"wa akharina minhum lamma yalhaqu bihim.\" Abu Hurairah bertanya, \"Siapa mereka wahai Rasulullah? Namun Nabi saw tidak menjawab sampai ia bertanya tiga kali. Abu Hurairah berkata, \"Pada saat itu ada Salman al-Farisi bersama kami. Kemudian Nabi meletakkan tangannya di pundak Salman, seraya berkata, 'Seandainya keimanan terdapat pada bintang-bintang, maka tentulah akan dicapai oleh orang-orang dari mereka (bangsa Persia).\" (Riwayat al-Bukhari)\n\nAllah itu Mahaperkasa, kuasa meningkatkan kecerdasan orang yang bodoh, dan menguatkan umat yang lemah dengan mengutus seorang rasul dari kalangan mereka juga, untuk menyelamatkan mereka dari kesesatan, dan membawa kepada petunjuk kebenaran, dari kegelapan kepada cahaya terang-benderang. Allah juga Mahabijaksana dalam mengatur kepentingan makhluk-Nya yang akan membawa mereka kepada kebaikan dan keuntungan.",
+          "4": "Pada ayat ini, Allah menerangkan bahwa diutusnya rasul kepada manusia, untuk membersihkan mereka dari kemusyrikan dan sifat-sifat kebiadaban. Hal tersebut merupakan nikmat dan karunia Allah yang terbesar diberikan kepada siapa yang dikehendaki-Nya, dari hamba-hamba-Nya yang telah dipilih-Nya, karena kebersihan hati mereka dan kesediaan menerimanya.",
+          "5": "Pada ayat ini Allah menyatakan kemurkaan-Nya kepada orang-orang Yahudi yang telah diturunkan kepada mereka kitab Taurat untuk diamalkan, tetapi mereka tidak melaksanakan isinya. Mereka itu tidak ada bedanya dengan keledai yang memikul kitab yang banyak, tetapi tidak mengetahui apa yang dipikulnya itu. Bahkan mereka lebih bodoh lagi dari keledai, karena keledai itu memang tidak mempunyai akal untuk memahaminya, sedangkan mereka itu mempunyai akal, tetapi tidak dipergunakan. Di sisi lain, ketika menggunakan akal, mereka menggunakannya untuk menyelewengkan Taurat dengan mengurangi, menambah, mengubah, atau menakwilkannya kepada arti yang mereka inginkan. Keadaan mereka itu digambarkan dalam ayat ini, sebagai berikut:\n\nMereka seperti hewan ternak, bahkan lebih sesat lagi. Mereka itulah orang-orang yang lengah. (al-A'raf/7: 179)\n\nAlangkah buruknya perumpamaan yang diberikan kepada mereka. Itu tidak lain karena mereka mendustakan ayat-ayat Allah yang dibawa oleh rasul mereka. Allah tidak akan memberikan petunjuk kepada orang-orang yang zalim terhadap dirinya sendiri, yang bergelimang dosa sehingga matanya tidak dapat melihat cahaya kebenaran. Hatinya merana tidak dapat merasakan hal-hal yang benar, bahkan dia berada dalam kegelapan yang menyebabkannya tidak dapat melihat jalan sampai kepada sasaran.",
+          "6": "Pada ayat ini Allah memberi peringatan kepada orang-orang Yahudi bahwa kalau memang mereka mendakwakan dan menyangkal bahwa mereka adalah kekasih dan kesayangan Allah, maka silakan memohon kepada Allah agar mereka itu cepat-cepat mati, dan segera bertemu dengan Tuhan mereka. Biasanya orang yang ingin cepat-cepat bertemu dengan kekasih dan kesayangannya, ingin cepat-cepat bebas dari kesusahan dan kesulitan dunia dan menempati surga yang penuh dengan segala macam kenikmatan. Firman Allah:\n\nKatakanlah (Muhammad), \"Jika negeri akhirat di sisi Allah, khusus untukmu saja bukan untuk orang lain, maka mintalah kematian jika kamu orang yang benar.\" (al-Baqarah/2: 94)",
+          "7": "Allah menegaskan bahwa para penganut agama Yahudi tidak akan meminta cepat mati, karena mereka menyadari dan mengetahui kesalahan dan keadaan mereka yang bergelimang dosa. Kalau mereka betul-betul menginginkan agar cepat mati, pasti akan terlaksana atas iradat dan kodrat Allah, dan kepada mereka itu akan ditimpakan siksa Allah yang amat pedih.\n\nDan sungguh, engkau (Muhammad) akan mendapati mereka (orang-orang Yahudi), manusia yang paling tamak akan kehidupan (dunia), bahkan (lebih tamak) dari orang-orang musyrik. Masing-masing dari mereka, ingin diberi umur seribu tahun, padahal umur panjang itu tidak akan menjauhkan mereka dari azab. Dan Allah Maha Melihat apa yang mereka kerjakan. (al-Baqarah/2: 96)",
+          "8": "Pada ayat ini Allah menerangkan bahwa orang-orang Yahudi sangat takut menghadapi kematian dan berusaha menghindarinya. Oleh karena itu, Allah memerintahkan Rasulullah agar menyampaikan kepada mereka bahwa kematian pasti datang menemui mereka. Kemudian mereka dikembalikan kepada Allah Yang Maha Mengetahui yang gaib dan yang kelihatan, baik di langit maupun di bumi. Maka Allah memberitahukan kepada mereka segala apa yang telah mereka kerjakan, lalu dibalas sesuai dengan amal perbuatannya. Jahat dibalas dengan jahat, yaitu neraka, baik dibalas dengan baik, yaitu surga, sebagaimana firman Allah:\n\nMereka tidak dibalas melainkan sesuai dengan apa yang telah mereka kerjakan. (Saba'/34: 33)\n\nDan firman-Nya:\n\nDan milik Allah-lah apa yang ada di langit dan apa yang ada di bumi. (Dengan demikian) Dia akan memberi balasan kepada orang-orang yang berbuat jahat sesuai dengan apa yang telah mereka kerjakan dan Dia akan memberi balasan kepada orang-orang yang berbuat baik dengan pahala yang lebih baik (surga). (an-Najm/53: 31)",
+          "9": "Allah menerangkan bahwa apabila muazin mengumandangkan azan pada hari Jumat, maka hendaklah kita meninggalkan perniagaan dan segala usaha dunia serta bersegera ke masjid untuk mendengarkan khutbah dan melaksanakan salat Jumat, dengan cara yang wajar, tidak berlari-lari, tetapi berjalan dengan tenang sampai ke masjid, sebagaimana sabda Nabi saw:\n\nApabila salat telah diikamahkan, maka janganlah kamu mendatanginya dengan tergesa-gesa. Namun datangilah salat dalam keadaan berjalan biasa penuh ketenangan. Lalu, berapa rakaat yang kamu dapatkan maka ikutilah, sedangkan rakaat yang ketinggalan maka sempurnakanlah. (Riwayat al-Bukhari dan Muslim dari Abu Hurairah)\n\nSeandainya seseorang mengetahui betapa besar pahala yang akan diperoleh orang yang mengerjakan salat Jumat dengan baik, maka melaksanakan perintah itu (memenuhi panggilan salat dan meninggalkan jual-beli), adalah lebih baik daripada tetap di tempat melaksanakan jual-beli dan meneruskan usaha untuk memperoleh keuntungan dunia. Firman Allah:\n\nPadahal kehidupan akhirat itu lebih baik dan lebih kekal. (al-A'la/87: 17)"
+        }
+      }
+    },
+    "tajweed": {
+      "1": [
+        {
+          "class": "madd-arid-lissukun",
+          "end": 102,
+          "start": 100
+        }
+      ],
+      "10": [
+        {
+          "class": "ikhfa",
+          "end": 35,
+          "start": 31
+        },
+        {
+          "class": "qalqalah",
+          "end": 61,
+          "start": 60
+        },
+        {
+          "class": "ikhfa",
+          "end": 77,
+          "start": 72
+        },
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 118,
+          "start": 116
+        },
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 121,
+          "start": 119
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 143,
+          "start": 141
+        }
+      ],
+      "11": [
+        {
+          "class": "ikhfa",
+          "end": 45,
+          "start": 41
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 51,
+          "start": 48
+        },
+        {
+          "class": "madd-wajib",
+          "end": 81,
+          "start": 78
+        },
+        {
+          "class": "ikhfa",
+          "end": 85,
+          "start": 83
+        },
+        {
+          "class": "ikhfa",
+          "end": 89,
+          "start": 87
+        },
+        {
+          "class": "ikhfa",
+          "end": 103,
+          "start": 99
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 121,
+          "start": 116
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 184,
+          "start": 182
+        }
+      ],
+      "2": [
+        {
+          "class": "ghunnah",
+          "end": 32,
+          "start": 30
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 47,
+          "start": 45
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 50,
+          "start": 48
+        },
+        {
+          "class": "ikhfa",
+          "end": 154,
+          "start": 149
+        },
+        {
+          "class": "ikhfa",
+          "end": 168,
+          "start": 163
+        },
+        {
+          "class": "qalqalah",
+          "end": 169,
+          "start": 168
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 189,
+          "start": 184
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 194,
+          "start": 192
+        }
+      ],
+      "3": [
+        {
+          "class": "ghunnah",
+          "end": 27,
+          "start": 25
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 78,
+          "start": 76
+        }
+      ],
+      "4": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 40,
+          "start": 35
+        },
+        {
+          "class": "madd-wajib",
+          "end": 45,
+          "start": 43
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 82,
+          "start": 80
+        }
+      ],
+      "5": [
+        {
+          "class": "ghunnah",
+          "end": 22,
+          "start": 20
+        },
+        {
+          "class": "ghunnah",
+          "end": 45,
+          "start": 43
+        },
+        {
+          "class": "iqlab",
+          "end": 104,
+          "start": 102
+        },
+        {
+          "class": "iqlab",
+          "end": 108,
+          "start": 106
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 214,
+          "start": 212
+        }
+      ],
+      "6": [
+        {
+          "class": "madd-jaiz",
+          "end": 8,
+          "start": 5
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 36,
+          "start": 33
+        },
+        {
+          "class": "ikhfa",
+          "end": 45,
+          "start": 40
+        },
+        {
+          "class": "ghunnah",
+          "end": 58,
+          "start": 56
+        },
+        {
+          "class": "madd-wajib",
+          "end": 74,
+          "start": 72
+        },
+        {
+          "class": "ikhfa",
+          "end": 92,
+          "start": 87
+        },
+        {
+          "class": "ghunnah",
+          "end": 101,
+          "start": 99
+        },
+        {
+          "class": "ghunnah",
+          "end": 114,
+          "start": 112
+        },
+        {
+          "class": "ikhfa",
+          "end": 136,
+          "start": 131
+        },
+        {
+          "class": "ikhfa",
+          "end": 140,
+          "start": 136
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 151,
+          "start": 149
+        }
+      ],
+      "7": [
+        {
+          "class": "ghunnah",
+          "end": 14,
+          "start": 12
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 23,
+          "start": 19
+        },
+        {
+          "class": "iqlab",
+          "end": 29,
+          "start": 27
+        },
+        {
+          "class": "iqlab",
+          "end": 33,
+          "start": 31
+        },
+        {
+          "class": "iqlab",
+          "end": 80,
+          "start": 78
+        },
+        {
+          "class": "iqlab",
+          "end": 83,
+          "start": 81
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 95,
+          "start": 93
+        }
+      ],
+      "8": [
+        {
+          "class": "ghunnah",
+          "end": 9,
+          "start": 7
+        },
+        {
+          "class": "ghunnah",
+          "end": 55,
+          "start": 53
+        },
+        {
+          "class": "ghunnah",
+          "end": 76,
+          "start": 74
+        },
+        {
+          "class": "ikhfa-syafawi",
+          "end": 147,
+          "start": 142
+        },
+        {
+          "class": "ikhfa",
+          "end": 157,
+          "start": 153
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 170,
+          "start": 168
+        }
+      ],
+      "9": [
+        {
+          "class": "madd-jaiz",
+          "end": 3,
+          "start": 0
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 32,
+          "start": 29
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 68,
+          "start": 63
+        },
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 156,
+          "start": 151
+        },
+        {
+          "class": "ikhfa",
+          "end": 169,
+          "start": 164
+        },
+        {
+          "class": "ikhfa",
+          "end": 173,
+          "start": 169
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 186,
+          "start": 184
+        }
+      ]
+    },
+    "tajweed_basic": {
+      "1": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "977fd8469789d71859413b53ce9fa16ae316ef13ad8d8861139ec63494964e0a",
+          "ayah": 1,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 62
+        },
+        "payload_sha256": "2b51458741b9c9f341d1877dd1dbf1628ddf09e9e3c9cf00df35970fd0eefe6d",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "10": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 33,
+              "rule": "ikhfa",
+              "start": 31
+            },
+            {
+              "end": 74,
+              "rule": "ikhfa",
+              "start": 72
+            },
+            {
+              "end": 132,
+              "rule": "izhar-syafawi",
+              "start": 130
+            }
+          ],
+          "arabic_sha256": "18813a0ba56a5c13b63d780b1f51976096c7e121259440a0ad5679ef694d215f",
+          "ayah": 10,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 62
+        },
+        "payload_sha256": "22c1d84185f84f3eae995f87af4837bd3eefec40720e5a61df6328670f8243c8",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "11": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 43,
+              "rule": "ikhfa",
+              "start": 41
+            },
+            {
+              "end": 101,
+              "rule": "ikhfa",
+              "start": 99
+            },
+            {
+              "end": 122,
+              "rule": "idgham-bighunnah",
+              "start": 116
+            }
+          ],
+          "arabic_sha256": "4113b082a9232082a36849201c24cfcf18d351aa67eb26e5f8959b870ddbfebd",
+          "ayah": 11,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 62
+        },
+        "payload_sha256": "18719e1d084d461a2f950c544be1849e5d8d49d5a7607a0b239134eb29c3deb5",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "2": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 33,
+              "rule": "ghunnah",
+              "start": 30
+            },
+            {
+              "end": 52,
+              "rule": "ghunnah",
+              "start": 49
+            },
+            {
+              "end": 54,
+              "rule": "izhar-halqi",
+              "start": 52
+            },
+            {
+              "end": 58,
+              "rule": "izhar-syafawi",
+              "start": 56
+            },
+            {
+              "end": 104,
+              "rule": "izhar-syafawi",
+              "start": 102
+            },
+            {
+              "end": 151,
+              "rule": "ikhfa",
+              "start": 149
+            },
+            {
+              "end": 165,
+              "rule": "ikhfa",
+              "start": 163
+            },
+            {
+              "end": 190,
+              "rule": "idgham-bighunnah",
+              "start": 184
+            }
+          ],
+          "arabic_sha256": "dd409389e6d759b5816806bf731e41daa47b685194cd6d0137670310c901d960",
+          "ayah": 2,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 62
+        },
+        "payload_sha256": "2ca819b678d3afff3eb09ae4760c2e6a76208ac8d90531ec9da97b2d07195add",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "3": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 18,
+              "rule": "izhar-halqi",
+              "start": 16
+            },
+            {
+              "end": 22,
+              "rule": "izhar-syafawi",
+              "start": 20
+            },
+            {
+              "end": 28,
+              "rule": "ghunnah",
+              "start": 25
+            }
+          ],
+          "arabic_sha256": "9dc91d5325fcdfe1ec42de424e7f764c975062fda243425cfdbd18517b8e7443",
+          "ayah": 3,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 62
+        },
+        "payload_sha256": "b6f5ab545f30f16ca4761c8e40e14ab34ba0f36336343c2f0512ed39d1fd4935",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "4": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 41,
+              "rule": "idgham-bighunnah",
+              "start": 35
+            }
+          ],
+          "arabic_sha256": "2c4a3854c9461a79532dc2cdb9043a5d8fdbd700584e884ba8ed962225d7dcbe",
+          "ayah": 4,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 62
+        },
+        "payload_sha256": "d505fa7949f19c6937f1c08f9a16ea9aa4e9526897d0e32e87f537e04d2f31de",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "5": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 23,
+              "rule": "ghunnah",
+              "start": 20
+            },
+            {
+              "end": 46,
+              "rule": "ghunnah",
+              "start": 43
+            },
+            {
+              "end": 51,
+              "rule": "izhar-syafawi",
+              "start": 49
+            }
+          ],
+          "arabic_sha256": "6a3cf5781f27aa694e86c2f3612de55eb455ef55f8805535ad6bee26cab9d0de",
+          "ayah": 5,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 62
+        },
+        "payload_sha256": "15e843f26076b4338f4212a6ad4c39bacdc0e3aa3bed87bd4935d5519dc82aa2",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "6": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 42,
+              "rule": "ikhfa",
+              "start": 40
+            },
+            {
+              "end": 49,
+              "rule": "izhar-syafawi",
+              "start": 47
+            },
+            {
+              "end": 59,
+              "rule": "ghunnah",
+              "start": 56
+            },
+            {
+              "end": 89,
+              "rule": "ikhfa",
+              "start": 87
+            },
+            {
+              "end": 102,
+              "rule": "ghunnah",
+              "start": 99
+            },
+            {
+              "end": 115,
+              "rule": "ghunnah",
+              "start": 112
+            },
+            {
+              "end": 133,
+              "rule": "ikhfa",
+              "start": 131
+            },
+            {
+              "end": 138,
+              "rule": "ikhfa",
+              "start": 136
+            }
+          ],
+          "arabic_sha256": "534ab2e7108c502c79f27294a19d1cd70963d95304c5b0ace03dd61afe05b26f",
+          "ayah": 6,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 62
+        },
+        "payload_sha256": "8160937ca8b257450a85cf9b0c991426a7975af110b7d7ce261b2d48ba9787ac",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "7": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 15,
+              "rule": "ghunnah",
+              "start": 12
+            },
+            {
+              "end": 81,
+              "rule": "iqlab",
+              "start": 78
+            }
+          ],
+          "arabic_sha256": "aef9c23ac315c978f27a401bc1169245363f19b64b8c337cc9024699516cdb34",
+          "ayah": 7,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 62
+        },
+        "payload_sha256": "6d0293ae3144dc2c9ec2aa6661c40fe776d9cf27c5e7c6e75b64f7115401e533",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "8": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 10,
+              "rule": "ghunnah",
+              "start": 7
+            },
+            {
+              "end": 46,
+              "rule": "izhar-halqi",
+              "start": 44
+            },
+            {
+              "end": 56,
+              "rule": "ghunnah",
+              "start": 53
+            },
+            {
+              "end": 71,
+              "rule": "izhar-syafawi",
+              "start": 69
+            },
+            {
+              "end": 77,
+              "rule": "ghunnah",
+              "start": 74
+            },
+            {
+              "end": 144,
+              "rule": "ikhfa-syafawi",
+              "start": 142
+            },
+            {
+              "end": 155,
+              "rule": "ikhfa",
+              "start": 153
+            },
+            {
+              "end": 159,
+              "rule": "izhar-syafawi",
+              "start": 157
+            }
+          ],
+          "arabic_sha256": "072a90ff19b4e45d77e5cd7d255cd43ad22684c59b7e9a048480747959271cc2",
+          "ayah": 8,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 62
+        },
+        "payload_sha256": "6bf7f45371f340f8b8bfcc45767c9ebc608e5d7b649a89986d7bd51c00a91fef",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "9": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 69,
+              "rule": "idgham-bighunnah",
+              "start": 63
+            },
+            {
+              "end": 146,
+              "rule": "izhar-syafawi",
+              "start": 144
+            },
+            {
+              "end": 157,
+              "rule": "idgham-bilaghunnah",
+              "start": 151
+            },
+            {
+              "end": 166,
+              "rule": "ikhfa",
+              "start": 164
+            },
+            {
+              "end": 171,
+              "rule": "ikhfa",
+              "start": 169
+            },
+            {
+              "end": 175,
+              "rule": "izhar-syafawi",
+              "start": 173
+            }
+          ],
+          "arabic_sha256": "554dd6e9d88feb335044b887d3c54c76ca9322990cf6eb5d70665d09eabdfa1f",
+          "ayah": 9,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 62
+        },
+        "payload_sha256": "6b8176a208a3163382ff819ed5981c0642c0a7bc0e33bdfba7ed53f57837c62c",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      }
+    },
+    "text": {
+      "1": "يُسَبِّحُ لِلّٰهِ مَا فِى السَّمٰوٰتِ وَمَا فِى الْاَرْضِ الْمَلِكِ الْقُدُّوْسِ الْعَزِيْزِ الْحَكِيْمِ ",
+      "10": "فَاِذَا قُضِيَتِ الصَّلٰوةُ فَانْتَشِرُوْا فِى الْاَرْضِ وَابْتَغُوْا مِنْ فَضْلِ اللّٰهِ وَاذْكُرُوا اللّٰهَ كَثِيْرًا لَّعَلَّكُمْ تُفْلِحُوْنَ ",
+      "11": "وَاِذَا رَاَوْا تِجَارَةً اَوْ لَهْوًا ۨانْفَضُّوْٓا اِلَيْهَا وَتَرَكُوْكَ قَاۤىِٕمًاۗ قُلْ مَا عِنْدَ اللّٰهِ خَيْرٌ مِّنَ اللَّهْوِ وَمِنَ التِّجَارَةِۗ وَاللّٰهُ خَيْرُ الرّٰزِقِيْنَ ࣖ ",
+      "2": "هُوَ الَّذِيْ بَعَثَ فِى الْاُمِّيّٖنَ رَسُوْلًا مِّنْهُمْ يَتْلُوْا عَلَيْهِمْ اٰيٰتِهٖ وَيُزَكِّيْهِمْ وَيُعَلِّمُهُمُ الْكِتٰبَ وَالْحِكْمَةَ وَاِنْ كَانُوْا مِنْ قَبْلُ لَفِيْ ضَلٰلٍ مُّبِيْنٍۙ ",
+      "3": "وَّاٰخَرِيْنَ مِنْهُمْ لَمَّا يَلْحَقُوْا بِهِمْۗ وَهُوَ الْعَزِيْزُ الْحَكِيْمُۙ ",
+      "4": "ذٰلِكَ فَضْلُ اللّٰهِ يُؤْتِيْهِ مَنْ يَّشَاۤءُۗ وَاللّٰهُ ذُو الْفَضْلِ الْعَظِيْمِ",
+      "5": "مَثَلُ الَّذِيْنَ حُمِّلُوا التَّوْرٰىةَ ثُمَّ لَمْ يَحْمِلُوْهَا كَمَثَلِ الْحِمَارِ يَحْمِلُ اَسْفَارًاۗ بِئْسَ مَثَلُ الْقَوْمِ الَّذِيْنَ كَذَّبُوْا بِاٰيٰتِ اللّٰهِ ۗوَاللّٰهُ لَا يَهْدِى الْقَوْمَ الظّٰلِمِيْنَ ",
+      "6": "قُلْ يٰٓاَيُّهَا الَّذِيْنَ هَادُوْٓا اِنْ زَعَمْتُمْ اَنَّكُمْ اَوْلِيَاۤءُ لِلّٰهِ مِنْ دُوْنِ النَّاسِ فَتَمَنَّوُا الْمَوْتَ اِنْ كُنْتُمْ صٰدِقِيْنَ ",
+      "7": "وَلَا يَتَمَنَّوْنَهٗٓ اَبَدًاۢ بِمَا قَدَّمَتْ اَيْدِيْهِمْۗ وَاللّٰهُ عَلِيْمٌۢ بِالظّٰلِمِيْنَ ",
+      "8": "قُلْ اِنَّ الْمَوْتَ الَّذِيْ تَفِرُّوْنَ مِنْهُ فَاِنَّهٗ مُلٰقِيْكُمْ ثُمَّ تُرَدُّوْنَ اِلٰى عَالِمِ الْغَيْبِ وَالشَّهَادَةِ فَيُنَبِّئُكُمْ بِمَا كُنْتُمْ تَعْمَلُوْنَ ࣖ ",
+      "9": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اِذَا نُوْدِيَ لِلصَّلٰوةِ مِنْ يَّوْمِ الْجُمُعَةِ فَاسْعَوْا اِلٰى ذِكْرِ اللّٰهِ وَذَرُوا الْبَيْعَۗ ذٰلِكُمْ خَيْرٌ لَّكُمْ اِنْ كُنْتُمْ تَعْلَمُوْنَ "
+    },
+    "translations": {
+      "en": {
+        "name": "al-Jumu'ah",
+        "text": {
+          "1": "Everything in the heavens and the earth glorifies God the Sovereign, the Holy, the Almighty, the Wise.",
+          "10": "Then, when the prayer is concluded, disperse through the land, and seek God's bounty, and remember God much, so that you may prosper.",
+          "11": "Yet whenever they come across some business, or some entertainment, they scramble towards it, and leave you standing. Say, \"What is with God is better than entertainment and business; and God is the Best of providers.\"",
+          "2": "It is He who sent among the unlettered a messenger from themselves; reciting His revelations to them, and purifying them, and teaching them the Scripture and wisdom; although they were in obvious error before that.",
+          "3": "And others from them, who have not yet joined them. He is the Glorious, the Wise.",
+          "4": "That is God's grace, which He grants to whomever He wills. God is Possessor of limitless grace.",
+          "5": "The example of those who were entrusted with the Torah, but then failed to uphold it, is like the donkey carrying works of literature. Miserable is the example of the people who denounce God's revelations. God does not guide the wrongdoing people.",
+          "6": "Say, \"O you who follow Judaism; if you claim to be the chosen of God, to the exclusion of the rest of mankind, then wish for death if you are sincere.\"",
+          "7": "But they will not wish for it, ever, due to what their hands have advanced. God knows well the wrongdoers.",
+          "8": "Say, \"The death from which you flee will catch up with you; then you will be returned to the Knower of the Invisible and the Visible, and He will inform you of what you used to do.\"",
+          "9": "O you who believe! When the call is made for prayer on Congregation Day, hasten to the remembrance of God, and drop all business. That is better for you, if you only knew."
+        }
+      },
+      "id": {
+        "name": "Jumat",
+        "text": {
+          "1": "Apa yang ada di langit dan apa yang ada di bumi senantiasa bertasbih kepada Allah Yang Maha Raja, Maha Suci, Maha Perkasa, lagi Maha Bijaksana.",
+          "10": "Apabila salat (Jumat) telah dilaksanakan, bertebaranlah kamu di bumi, carilah karunia Allah, dan ingatlah Allah sebanyak-banyaknya agar kamu beruntung.",
+          "11": "Apabila (sebagian) mereka melihat perdagangan atau permainan, mereka segera berpencar (menuju) padanya dan meninggalkan engkau (Nabi Muhammad) yang sedang berdiri (berkhotbah). Katakanlah, “Apa yang ada di sisi Allah lebih baik daripada permainan dan perdagangan.” Allah pemberi rezeki yang terbaik.",
+          "2": "Dialah yang mengutus seorang Rasul (Nabi Muhammad) kepada kaum yang buta huruf dari (kalangan) mereka sendiri, yang membacakan kepada mereka ayat-ayat-Nya, menyucikan (jiwa) mereka, serta mengajarkan kepada mereka Kitab (Al-Qur’an) dan Hikmah (sunah), meskipun sebelumnya mereka benar-benar dalam kesesatan yang nyata.",
+          "3": "(Allah juga mengutus Nabi Muhammad) kepada (kaum) selain mereka yang belum (datang) menyusul mereka. Dialah Yang Maha Perkasa lagi Maha Bijaksana.",
+          "4": "Itulah karunia Allah yang dianugerahkan kepada siapa yang Dia kehendaki. Allah memiliki karunia yang besar. ",
+          "5": "Perumpamaan orang-orang yang dibebani tugas mengamalkan Taurat, kemudian tidak mengamalkannya, adalah seperti keledai yang membawa kitab-kitab (tebal tanpa mengerti kandungannya). Sangat buruk perumpamaan kaum yang mendustakan ayat-ayat Allah. Allah tidak memberi petunjuk kepada kaum yang zalim. ",
+          "6": "Katakanlah (Nabi Muhammad), “Wahai orang-orang Yahudi, jika kamu mengira bahwa kamulah kekasih Allah (dan) bukan orang lain, harapkanlah kematianmu, jika kamu orang-orang benar.” ",
+          "7": "Mereka tidak akan mengharapkan kematian itu selamanya disebabkan apa (keburukan) yang telah mereka perbuat dengan tangan mereka sendiri. Allah Maha Mengetahui orang-orang zalim. ",
+          "8": "Katakanlah, “Sesungguhnya kematian yang kamu lari darinya pasti akan menemuimu. Kamu kemudian akan dikembalikan kepada Yang Maha Mengetahui yang gaib dan yang nyata, lalu Dia beritakan kepadamu apa yang selama ini kamu kerjakan.”",
+          "9": "Wahai orang-orang yang beriman, apabila (seruan)  untuk melaksanakan salat pada hari Jumat telah dikumandangkan, segeralah mengingat Allah dan tinggalkanlah jual beli. Yang demikian itu lebih baik bagimu jika kamu mengetahui."
+        }
+      }
     }
+  }
 }

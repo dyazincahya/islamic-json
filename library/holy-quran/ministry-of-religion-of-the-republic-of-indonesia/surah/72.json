@@ -1,818 +1,2606 @@
 {
-    "72": {
-        "number": "72",
-        "name": "الجن",
-        "name_latin": "Al-Jinn",
-        "number_of_ayah": "28",
-        "text": {
-            "1": "قُلْ اُوْحِيَ اِلَيَّ اَنَّهُ اسْتَمَعَ نَفَرٌ مِّنَ الْجِنِّ فَقَالُوْٓا اِنَّا سَمِعْنَا قُرْاٰنًا عَجَبًاۙ",
-            "2": "يَّهْدِيْٓ اِلَى الرُّشْدِ فَاٰمَنَّا بِهٖۗ وَلَنْ نُّشْرِكَ بِرَبِّنَآ اَحَدًاۖ",
-            "3": "وَّاَنَّهٗ تَعٰلٰى جَدُّ رَبِّنَا مَا اتَّخَذَ صَاحِبَةً وَّلَا وَلَدًاۖ",
-            "4": "وَّاَنَّهٗ كَانَ يَقُوْلُ سَفِيْهُنَا عَلَى اللّٰهِ شَطَطًاۖ",
-            "5": "وَّاَنَّا ظَنَنَّآ اَنْ لَّنْ تَقُوْلَ الْاِنْسُ وَالْجِنُّ عَلَى اللّٰهِ كَذِبًاۙ",
-            "6": "وَّاَنَّهٗ كَانَ رِجَالٌ مِّنَ الْاِنْسِ يَعُوْذُوْنَ بِرِجَالٍ مِّنَ الْجِنِّ فَزَادُوْهُمْ رَهَقًاۖ",
-            "7": "وَّاَنَّهُمْ ظَنُّوْا كَمَا ظَنَنْتُمْ اَنْ لَّنْ يَّبْعَثَ اللّٰهُ اَحَدًاۖ",
-            "8": "وَّاَنَّا لَمَسْنَا السَّمَاۤءَ فَوَجَدْنٰهَا مُلِئَتْ حَرَسًا شَدِيْدًا وَّشُهُبًاۖ",
-            "9": "وَّاَنَّا كُنَّا نَقْعُدُ مِنْهَا مَقَاعِدَ لِلسَّمْعِۗ فَمَنْ يَّسْتَمِعِ الْاٰنَ يَجِدْ لَهٗ شِهَابًا رَّصَدًاۖ",
-            "10": "وَّاَنَّا لَا نَدْرِيْٓ اَشَرٌّ اُرِيْدَ بِمَنْ فِى الْاَرْضِ اَمْ اَرَادَ بِهِمْ رَبُّهُمْ رَشَدًاۙ",
-            "11": "وَّاَنَّا مِنَّا الصّٰلِحُوْنَ وَمِنَّا دُوْنَ ذٰلِكَۗ  كُنَّا طَرَاۤىِٕقَ قِدَدًاۙ",
-            "12": "وَّاَنَّا ظَنَنَّآ اَنْ لَّنْ نُّعْجِزَ اللّٰهَ فِى الْاَرْضِ وَلَنْ نُّعْجِزَهٗ هَرَبًاۖ",
-            "13": "وَّاَنَّا لَمَّا سَمِعْنَا الْهُدٰىٓ اٰمَنَّا بِهٖۗ فَمَنْ يُّؤْمِنْۢ بِرَبِّهٖ فَلَا يَخَافُ بَخْسًا وَّلَا رَهَقًاۖ",
-            "14": "وَّاَنَّا مِنَّا الْمُسْلِمُوْنَ وَمِنَّا الْقَاسِطُوْنَۗ فَمَنْ اَسْلَمَ فَاُولٰۤىِٕكَ تَحَرَّوْا رَشَدًا ",
-            "15": "وَاَمَّا الْقَاسِطُوْنَ فَكَانُوْا لِجَهَنَّمَ حَطَبًاۙ",
-            "16": "وَّاَنْ لَّوِ اسْتَقَامُوْا عَلَى الطَّرِيْقَةِ لَاَسْقَيْنٰهُمْ مَّاۤءً غَدَقًاۙ",
-            "17": "لِّنَفْتِنَهُمْ فِيْهِۗ وَمَنْ يُّعْرِضْ عَنْ ذِكْرِ رَبِّهٖ يَسْلُكْهُ عَذَابًا صَعَدًاۙ",
-            "18": "وَّاَنَّ الْمَسٰجِدَ لِلّٰهِ فَلَا تَدْعُوْا مَعَ اللّٰهِ اَحَدًاۖ",
-            "19": "وَّاَنَّهٗ لَمَّا قَامَ عَبْدُ اللّٰهِ يَدْعُوْهُ كَادُوْا يَكُوْنُوْنَ عَلَيْهِ لِبَدًاۗ  ࣖ",
-            "20": "قُلْ اِنَّمَآ اَدْعُوْا رَبِّيْ وَلَآ اُشْرِكُ بِهٖٓ اَحَدًا ",
-            "21": "قُلْ اِنِّيْ لَآ اَمْلِكُ لَكُمْ ضَرًّا وَّلَا رَشَدًا ",
-            "22": "قُلْ اِنِّيْ لَنْ يُّجِيْرَنِيْ مِنَ اللّٰهِ اَحَدٌ ەۙ وَّلَنْ اَجِدَ مِنْ دُوْنِهٖ مُلْتَحَدًا ۙ",
-            "23": "اِلَّا بَلٰغًا مِّنَ اللّٰهِ وَرِسٰلٰتِهٖۗ وَمَنْ يَّعْصِ اللّٰهَ وَرَسُوْلَهٗ فَاِنَّ لَهٗ نَارَ جَهَنَّمَ خٰلِدِيْنَ فِيْهَآ اَبَدًاۗ",
-            "24": "حَتّٰىٓ اِذَا رَاَوْا مَا يُوْعَدُوْنَ فَسَيَعْلَمُوْنَ مَنْ اَضْعَفُ نَاصِرًا وَّاَقَلُّ عَدَدًاۗ",
-            "25": "قُلْ اِنْ اَدْرِيْٓ اَقَرِيْبٌ مَّا تُوْعَدُوْنَ اَمْ يَجْعَلُ لَهٗ رَبِّيْٓ اَمَدًا ",
-            "26": "عٰلِمُ الْغَيْبِ فَلَا يُظْهِرُ عَلٰى غَيْبِهٖٓ اَحَدًاۙ",
-            "27": "اِلَّا مَنِ ارْتَضٰى مِنْ رَّسُوْلٍ فَاِنَّهٗ يَسْلُكُ مِنْۢ بَيْنِ يَدَيْهِ وَمِنْ خَلْفِهٖ رَصَدًاۙ",
-            "28": "لِّيَعْلَمَ اَنْ قَدْ اَبْلَغُوْا رِسٰلٰتِ رَبِّهِمْ وَاَحَاطَ بِمَا لَدَيْهِمْ وَاَحْصٰى كُلَّ شَيْءٍ عَدَدًا ࣖ"
+  "72": {
+    "kemenag": {
+      "ayah": {
+        "1": {
+          "arabic": "قُلْ اُوْحِيَ اِلَيَّ اَنَّهُ اسْتَمَعَ نَفَرٌ مِّنَ الْجِنِّ فَقَالُوْٓا اِنَّا سَمِعْنَا قُرْاٰنًا عَجَبًاۙ",
+          "arabic_words": null,
+          "ayah": 1,
+          "footnotes": null,
+          "id": 5448,
+          "juz": 29,
+          "kitabah": "قُلْ اُوْحِيَ اِلَيَّ اَنَّهُ اسْتَمَعَ نَفَرٌ مِّنَ الْجِنِّ فَقَالُوْٓا اِنَّا سَمِعْنَا قُرْاٰنًا عَجَبًاۙ",
+          "latin": "Qul ūḥiya ilayya annahustama‘a nafarum minal-jinni fa qālū innā sami‘nā qur'ānan ‘ajabā(n).",
+          "manzil": 7,
+          "page": 572,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "Katakanlah (Nabi Muhammad), “Telah diwahyukan kepadaku bahwa sekumpulan jin telah mendengarkan (Al-Qur’an yang kubaca).” Lalu, mereka berkata, “Kami telah mendengarkan bacaan yang menakjubkan,",
+          "updated_at": null
         },
-        "translations": {
-            "id": {
-                "name": "Jin",
-                "text": {
-                    "1": "Katakanlah (Muhammad), “Telah diwahyukan kepadaku bahwa sekumpulan jin telah mendengarkan (bacaan),” lalu mereka berkata, “Kami telah mendengarkan bacaan yang menakjubkan (Al-Qur'an),",
-                    "2": "(yang) memberi petunjuk kepada jalan yang benar, lalu kami beriman kepadanya. Dan kami sekali-kali tidak akan mempersekutukan sesuatu pun dengan Tuhan kami, ",
-                    "3": "dan sesungguhnya Mahatinggi keagungan Tuhan kami, Dia tidak beristri dan tidak beranak.”",
-                    "4": "Dan sesungguhnya orang yang bodoh di antara kami dahulu selalu mengucapkan (perkataan) yang melampaui batas terhadap Allah,",
-                    "5": "dan sesungguhnya kami mengira, bahwa manusia dan jin itu tidak akan mengatakan perkataan yang dusta terhadap Allah, ",
-                    "6": "dan sesungguhnya ada beberapa orang laki-laki dari kalangan manusia yang meminta perlindungan kepada beberapa laki-laki dari jin, tetapi mereka (jin) menjadikan mereka (manusia) bertambah sesat. ",
-                    "7": "Dan sesungguhnya mereka (jin) mengira seperti kamu (orang musyrik Mekah) yang juga mengira bahwa Allah tidak akan membangkitkan kembali siapa pun (pada hari Kiamat). ",
-                    "8": "Dan sesungguhnya kami (jin) telah mencoba mengetahui (rahasia) langit, maka kami mendapatinya penuh dengan penjagaan yang kuat dan panah-panah api, ",
-                    "9": "dan sesungguhnya kami (jin) dahulu dapat menduduki beberapa tempat di langit itu untuk mencuri dengar (berita-beritanya). Tetapi sekarang siapa (mencoba) mencuri dengar (seperti itu) pasti akan menjumpai panah-panah api yang mengintai (untuk membakarnya).",
-                    "10": "Dan sesungguhnya kami (jin) tidak mengetahui (adanya penjagaan itu) apakah keburukan yang dikehendaki orang yang di bumi ataukah Tuhan mereka menghendaki kebaikan baginya. ",
-                    "11": "Dan sesungguhnya di antara kami (jin) ada yang saleh dan ada (pula) kebalikannya. Kami menempuh jalan yang berbeda-beda. ",
-                    "12": "Dan sesungguhnya kami (jin) telah menduga, bahwa kami tidak akan mampu melepaskan diri (dari kekuasaan) Allah di bumi dan tidak (pula) dapat lari melepaskan diri (dari)-Nya. ",
-                    "13": "Dan sesungguhnya ketika kami (jin) mendengar petunjuk (Al-Qur'an), kami beriman kepadanya. Maka barangsiapa beriman kepada Tuhan, maka tidak perlu ia takut rugi atau berdosa. ",
-                    "14": "Dan di antara kami ada yang Islam dan ada yang menyimpang dari kebenaran. Siapa yang Islam, maka mereka itu telah memilih jalan yang lurus. ",
-                    "15": "Dan adapun yang menyimpang dari kebenaran, maka mereka menjadi bahan bakar bagi neraka Jahanam.” ",
-                    "16": "Dan sekiranya mereka tetap berjalan lurus di atas jalan itu (agama Islam), niscaya Kami akan mencurahkan kepada mereka air yang cukup.",
-                    "17": "Dengan (cara) itu Kami hendak menguji mereka. Dan barangsiapa berpaling dari peringatan Tuhannya, niscaya akan dimasukkan-Nya ke dalam azab yang sangat berat. ",
-                    "18": "Dan sesungguhnya masjid-masjid itu adalah untuk Allah. Maka janganlah kamu menyembah apa pun di dalamnya selain Allah. ",
-                    "19": "Dan sesungguhnya ketika hamba Allah (Muhammad) berdiri menyembah-Nya (melaksanakan salat), mereka (jin-jin) itu berdesakan mengerumuninya.",
-                    "20": "Katakanlah (Muhammad), “Sesungguhnya aku hanya menyembah Tuhanku dan aku tidak mempersekutukan sesuatu pun dengan-Nya.” ",
-                    "21": "Katakanlah (Muhammad), “Aku tidak kuasa menolak mudarat maupun mendatangkan kebaikan kepadamu.” ",
-                    "22": "Katakanlah (Muhammad), “Sesungguhnya tidak ada sesuatu pun yang dapat melindungiku dari (azab) Allah dan aku tidak akan memperoleh tempat berlindung selain dari-Nya. ",
-                    "23": "(Aku hanya) menyampaikan (peringatan) dari Allah dan risalah-Nya. Dan barangsiapa mendurhakai Allah dan Rasul-Nya maka sesungguhnya dia akan mendapat (azab) neraka Jahanam, mereka kekal di dalamnya selama-lamanya.” ",
-                    "24": "Sehingga apabila mereka melihat (azab) yang diancamkan kepadanya, maka mereka akan mengetahui siapakah yang lebih lemah penolongnya dan lebih sedikit jumlahnya. ",
-                    "25": "Katakanlah (Muhammad), “Aku tidak mengetahui, apakah azab yang diancamkan kepadamu itu sudah dekat ataukah Tuhanku menetapkan waktunya masih lama.” ",
-                    "26": "Dia Mengetahui yang gaib, tetapi Dia tidak memperlihatkan kepada siapa pun tentang yang gaib itu. ",
-                    "27": "Kecuali kepada rasul yang diridai-Nya, maka sesungguhnya Dia mengadakan penjaga-penjaga (malaikat) di depan dan di belakangnya. ",
-                    "28": "Agar Dia mengetahui bahwa rasul-rasul itu sungguh telah menyampaikan risalah Tuhannya, sedang (ilmu-Nya) meliputi apa yang ada pada mereka, dan Dia menghitung segala sesuatu satu persatu. "
-                }
-            },
-            "en": {
-                "name": "al-Jinn",
-                "text": {
-                    "1": "Say, \"It was revealed to me that a band of jinn listened in, and said, 'We have heard a wondrous Quran.",
-                    "2": "It guides to rectitude, so we have believed in it; and we will never associate anyone with our Lord.",
-                    "3": "And Exalted is the Grandeur of our Lord-He never had a mate, nor a child.",
-                    "4": "But the fools among us used to say nonsense about God.",
-                    "5": "And we thought that humans and jinn would never utter lies about God.",
-                    "6": "Some individual humans used to seek power through some individual jinn, but they only increased them in confusion.",
-                    "7": "They thought, as you thought, that God would never resurrect anyone.",
-                    "8": "We probed the heaven, and found it filled with stern guards and projectiles.",
-                    "9": "We used to take up positions to listen in; but whoever listens now finds a projectile in wait for him.",
-                    "10": "We do not know whether ill is intended for those on earth, or if their Lord intends goodness for them.",
-                    "11": "Some of us are righteous, but some of us are less than that; we follow divergent paths.",
-                    "12": "We realized that we cannot defeat God on earth, and that we cannot escape Him by fleeing.",
-                    "13": "And when we heard the guidance, we believed in it. Whoever believes in his Lord fears neither loss, nor burden.",
-                    "14": "Among us are those who are submitting, and among us are the compromisers. As for those who have submitted-it is they who pursue rectitude.",
-                    "15": "But as for the compromisers-they will be firewood for Hell.'\"",
-                    "16": "Had they kept true to the Path, We would have given them plenty water to drink.",
-                    "17": "To test them with it. Whoever turns away from the remembrance of his Lord, He will direct him to torment ever mounting.",
-                    "18": "The places of worship are for God. So do not call, besides God, upon anyone else.",
-                    "19": "And when the servant of God got up calling on Him, they almost fell on him in a mass.",
-                    "20": "Say, \"I pray only to my Lord, and I never associate anyone with Him.\"",
-                    "21": "Say, \"It is not in my power to harm you, nor to bring you to right conduct.\"",
-                    "22": "Say, \"No one can protect me from God, and I will not find any refuge except with Him.",
-                    "23": "Except for a proclamation from God and His messages. He who defies God and His Messenger-for him is the Fire of Hell, in which they will dwell forever.\"",
-                    "24": "Until, when they see what they were promised, they will know who is weaker in helpers, and fewer in numbers.",
-                    "25": "Say, \"I do not know whether what you are promised is near, or whether my Lord will extend it for a period.\"",
-                    "26": "The Knower of the Invisible; He does not disclose His Invisible to anyone.",
-                    "27": "Except to a Messenger of His choosing. He then dispatches guards before him and behind him.",
-                    "28": "That He may know that they have conveyed the messages of their Lord. He encompasses what they have, and has tallied everything by number."
-                }
-            }
+        "10": {
+          "arabic": "وَّاَنَّا لَا نَدْرِيْٓ اَشَرٌّ اُرِيْدَ بِمَنْ فِى الْاَرْضِ اَمْ اَرَادَ بِهِمْ رَبُّهُمْ رَشَدًاۙ",
+          "arabic_words": null,
+          "ayah": 10,
+          "footnotes": null,
+          "id": 5457,
+          "juz": 29,
+          "kitabah": "وَّاَنَّا لَا نَدْرِيْٓ اَشَرٌّ اُرِيْدَ بِمَنْ فِى الْاَرْضِ اَمْ اَرَادَ بِهِمْ رَبُّهُمْ رَشَدًاۙ",
+          "latin": "Wa annā lā nadrī asyarrun urīda biman fil-arḍi am arāda bihim rabbuhum rasyadā(n).",
+          "manzil": 7,
+          "page": 572,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "Sesungguhnya kami tidak mengetahui apakah keburukan yang dikehendaki terhadap siapa yang di bumi ataukah Tuhan mereka menghendaki kebaikan terhadap mereka. ",
+          "updated_at": null
         },
-        "tafsir": {
-            "id": {
-                "text": {
-                    "1": "Dalam ayat ini, Allah memerintahkan Rasul-Nya untuk menyampaikan kepada para sahabat tentang jin yang beriman kepada Allah. Keimanan jin itu mengandung arti:\n\n1.bahwa Nabi Muhammad adalah rasul bagi umat manusia dan juga bagi jin, sebagaimana juga diungkapkan dalam ayat yang lain.\n\n2.bahwa jin mendengar dan mengerti bahasa manusia, sebagaimana juga dinyatakan dalam ayat-ayat lain.\n\n3.bahwa jin juga akan dihisab sebagaimana halnya manusia.\n\n4.bahwa adanya jin yang juga yang berdakwah kepada kaumnya.\n\n5.agar orang-orang Quraisy mengetahui bahwa jin saja ketika mendengar Al-Qur'an mengakui kemukjizatannya dan beriman kepadanya.\n\nBerdasarkan pengertian ayat ini, dipahami bahwa Nabi Muhammad mengetahui bahwa jin mendengar bacaan beliau dengan perantaraan wahyu, bukan dengan menyaksikan dengan mata beliau sendiri.",
-                    "2": "Sebagaimana di ayat pertama, dalam ayat kedua ini Allah menyatakan bahwa jin telah mendengar Al-Qur'an yang membuat mereka takjub karena memberi petunjuk kepada jalan yang benar, lalu mereka beriman. Mereka bertekad tidak akan mempersekutukan Allah dengan apa pun. Apa yang mereka dengar dan sikap mereka setelah itu juga disampaikan kepada kaum mereka, sebagaimana disebutkan juga dalam ayat lain:\n\nMaka ketika telah selesai, mereka kembali kepada kaumnya (untuk) memberi peringatan. (al-Ahqaf/46: 29)",
-                    "3": "Dalam ayat ini, diterangkan bahwa sebagaimana mereka menghindarkan diri dari mempersekutukan Allah, para jin itu juga menyucikan-Nya dari mempunyai istri atau anak. Mempunyai teman istri dan anak hanyalah keperluan manusia, sebagaimana firman Allah:\n\nDan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya. (ar-Rum/30: 21)",
-                    "4": "Dalam ayat ini, diungkapkan bahwa di antara jin-jin itu ada yang mengucapkan perkataan yang jauh dari kebenaran, yaitu bahwa Allah mempunyai anak dan teman wanita.",
-                    "5": "Dalam ayat ini diterangkan bahwa jin itu menyatakan tidak pantas bila ada jin maupun manusia yang berani mengatakan Allah beranak dan mempunyai istri.",
-                    "6": "Jin itu juga mengatakan bahwa banyak di antara manusia yang berlindung dan memohon kepada jin. Hal itu mengakibatkan manusia dikuasai oleh jin, dan dibawa untuk berbuat kejahatan sehingga mereka durhaka dan berdosa. Firman Allah:\n\nDan (ingatlah) pada hari ketika Dia mengumpulkan mereka semua (dan Allah berfirman), \"Wahai golongan jin! Kamu telah banyak (menyesatkan) manusia¦.\" (al-An'am/6: 128)",
-                    "7": "Selanjutnya diterangkannya bahwa jin yang tidak beriman itu mengira sebagaimana perkiraan manusia, bahwa Allah tidak akan mengutus seorang rasul pun kepada makhluk-Nya untuk mengajak mereka kepada tauhid dan iman kepada-Nya dan hari kiamat.",
-                    "8": "Pada ayat ini, Allah menambah lagi pernyataan jin ketika Dia mengutus Nabi Muhammad dan menurunkan Al-Qur'an kepadanya serta menjaga beliau dari jin-jin itu. Langit ketika itu dijaga dengan ketat, dan panah-panah api disediakan di seluruh penjuru langit untuk mencegah jin-jin mendekatinya guna mencuri berita-berita yang dapat didengar, sebagaimana yang sering mereka lakukan.\n\nTelah diriwayatkan oleh at-Tirmidhi, dan ath-thabrani dari Ibnu 'Abbas, ia berkata: \n\nDahulu jin-jin itu dapat naik ke langit untuk mendengar wahyu. Ketika mereka mendengar suatu kata lalu mereka tambah dengan sembilan kata lainnya. Ucapan (yang mereka dengar) adalah benar tetapi tambahan-tambahan mereka semuanya bohong. Ketika Nabi saw diutus menjadi rasul, mereka dilarang menduduki tempat-tempat tersebut. Lalu mereka sampaikan larangan tersebut kepada Iblis; sedangkan ketika itu bintang-bintang belum dipakai untuk memanah jin-jin itu. Lalu iblis berkata kepada mereka, \"Larangan itu disebabkan suatu kejadian di muka bumi,\" lalu Iblis mengirim tentara-tentaranya untuk menyelidiki kejadian tersebut. Mereka mendapatkan Nabi saw yang sedang mengerjakan salat di antara dua gunung di Mekah, lalu mereka menemui Iblis dan menyampaikan penemuan mereka itu kepadanya, lalu Iblis berkata, \"Inilah kejadian yang terjadi di permukaan bumi.\" (Riwayat at-Tirmizi dan ath-thabrani)",
-                    "9": "Dalam ayat ini kembali dijelaskan tentang keterangan jin bahwa mereka menduduki tempat-tempat tersebut tanpa ada penjaga dan panah-panah api. Mereka lalu diusir dari sana sehingga tidak dapat mencuri atau mendengar Al-Qur'an sedikit pun untuk disampaikan kepada ahli-ahli nujum dan tukang-tukang tenung yang akan mencampuradukkan yang benar dengan yang batil. Yang demikian itu disebabkan kasih sayang Allah kepada hamba-Nya dan sebagai penjagaan terhadap kitab-Nya, Al-Qur'an. Maka barang siapa yang ingin mencuri berita-berita tersebut sejak itu dia akan diburu dengan panah-panah api yang akan menusuk dan membinasakannya.\n\nKita harus beriman kepada apa yang diberitakan oleh Al-Qur'an mengenai jin yang mencuri berita-berita yang dapat didengarkan, kemudian mereka dilarang sesudah pengutusan Nabi Muhammad, walaupun kita tidak tahu bagaimana cara mereka mencuri, cara bagaimana penjagaan, berapa banyak para penjaga. Kita juga tidak tahu apa yang dimaksud dengan panah-panah api yang mengintip mereka, sedangkan jin itu juga berasal dari api, maka bagaimana cara mereka dapat ditembusi oleh panah-panah api itu.\n\nDi antara mufassir ada yang berpendapat bahwa yang dimaksud dengan \"tempat-tempat untuk mencuri berita\" adalah tempat-tempat yang dipergunakan oleh jin di dalam dada manusia untuk menggoda mereka dan menghalangi mereka mengikuti jalan yang benar. Sedangkan yang dimaksud dengan \"penjaga\" adalah dalil-dalil akli (akal/rasio) yang dijadikan Allah sebagai petunjuk bagi hamba-hamba-Nya, dan yang dimaksud dengan \"panah-panah api\" adalah bukti-bukti alamiah yang tersebar dalam tubuh masing-masing dan di seluruh penjuru alam.\n\nDengan demikian, maksud ayat tersebut adalah sesungguhnya Al-Qur'an yang mengandung bukti-bukti akliah dan alamiah adalah penjaga agama dari kemasukan hal-hal syubhat yang dilontarkan oleh setan, sebagai alat untuk menggoda dan membimbangkan orang-orang yang dapat digodanya. Juga untuk mempengaruhi jiwa-jiwa orang yang sesat agar mereka tidak menghiraukan agama dan menolak petunjuk-petunjuknya. Maka barang siapa yang ingin mempengaruhi jiwa-jiwa orang yang beriman dengan keragu-raguan dan pikiran yang bukan-bukan, maka ia akan berhadapan dengan bukti-bukti yang dapat memusnahkan keragu-raguan itu dari akar-akarnya.",
-                    "10": "Dalam ayat ini, Allah menambah lagi keterangan jin tentang keyakinan mereka bahwa langit itu dijaga karena salah satu dari dua hal:\n\n1.karena Allah akan menurunkan siksa-Nya kepada penduduk bumi secara tiba-tiba.\n\n2.karena dia akan mengutus seorang rasul yang akan membimbing umat manusia dan memperbaiki keadaan mereka.\n\nSeolah-olah jin itu berkata, \"Apakah karena Allah akan menurunkan siksa atas penduduk bumi maka kita dilarang mencuri berita, dan merajam siapa yang berani mencuri berita tersebut dengan panah-panah api, atau karena Allah menghendaki memberi petunjuk kepada manusia dengan mengirim seorang rasul yang akan membimbing mereka ke jalan yang lurus?\"",
-                    "11": "Dalam keterangan selanjutnya, Allah menyatakan bahwa di antara jin-jin itu ada yang Islam, mengerjakan amal saleh, dan taat kepada Allah, tetapi ada pula yang sebaliknya, yaitu tidak beriman dan ingkar kepada perintah Allah. Jin-jin itu juga mempunyai kemauan bermacam-macam dan pendapat yang berbeda-beda, sehingga di antara mereka ada yang beriman, ada yang fasik, dan ada pula yang kafir, seperti halnya manusia.",
-                    "12": "Jin-jin itu juga menjelaskan bahwa mereka yakin tidak akan terlepas dari genggaman Allah, di mana pun mereka berada di dunia ini, dan juga tidak dapat melepaskan diri. Allah Maha Menguasai jin-jin itu di mana saja mereka berada dan tidak ada jalan untuk melarikan diri daripada-Nya.",
-                    "13": "Dijelaskan juga bahwa ketika jin-jin itu mendengar Al-Qur'an yang memberi petunjuk kepada jalan yang benar, mereka langsung beriman kepadanya serta mengakui bahwa Al-Qur'an itu dari Allah.\n\nMenurut Qatadah, ayat ini memiliki pengertian bahwa barang siapa beriman kepada Allah dan membenarkan apa yang dibawa oleh para rasul, tidak ada kekhawatiran baginya tentang pengurangan pahala kebajikannya dan tidak ada pula dosa orang lain yang harus dipertanggungjawabkannya. Ia akan menerima pahala amal baik sepenuhnya tanpa pengurangan sedikit pun.",
-                    "14": "Dalam ayat ini, dijelaskan bahwa di antara jin-jin itu ada yang beriman menaati Allah, khusyuk dan ikhlas, serta beramal saleh. Ada pula di antara mereka yang berpaling dari ajaran yang benar. Oleh karena itu, barang siapa yang beriman kepada Allah dan menaati-Nya, sesungguhnya dia telah menempuh jalan yang akan menyampaikannya kepada kebahagiaan. Hal itu juga berarti bahwa ia telah melakukan sesuatu yang menyelamatkannya dari siksa neraka.",
-                    "15": "Jin-jin yang beriman itu mencela jin yang kafir, dengan penegasan mereka sendiri, bahwa jin yang berpaling dari ketentuan-ketentuan Islam akan dijadikan bahan bakar neraka dan disiksa di dalamnya, sebagaimana manusia yang kafir. Mereka juga menyatakan bahwa barang siapa yang taat (Islam), maka mereka itu benar-benar telah memilih jalan yang lurus.\n\nSemua yang dijelaskan dalam ayat-ayat yang telah lalu adalah pernyataan jin yang diungkapkan Allah. Berikut ini, Allah meneruskan kembali wahyu-wahyu-Nya yang disampaikan kepada Rasulullah saw.",
-                    "16": "Dalam ayat ini, Allah mengungkapkan bahwa siapa saja di antara manusia atau jin yang tetap berpegang dan menjalankan ketentuan-ketentuan Islam, Allah akan melapangkan rezekinya serta memudahkan semua urusan dunia mereka.\n\nDalam rangka melapangkan rezeki, Allah mengungkapkannya dengan kata \"air yang segar\", karena air itu adalah sumber kehidupan. Banyak air berarti kebahagiaan yang luas. Firman Allah:\n\nDan sekiranya penduduk negeri beriman dan bertakwa, pasti Kami akan melimpahkan kepada mereka berkah dari langit dan bumi. (al-A'raf/7: 96)",
-                    "17": "Allah menjelaskan dalam ayat ini bahwa mereka diberi kelapangan hidup untuk menguji dan mengamati siapa di antara mereka yang mensyukuri nikmat-Nya dan siapa pula yang mengingkarinya. Bagi yang mensyukurinya, Allah menyediakan balasan yang paling sempurna, dan bagi mereka yang mengingkari, Allah memberikan kesempatan dan mengundurkan siksa-Nya. Kemudian barulah Allah menjatuhkan azab-Nya. Dalam ayat yang lain, Allah berfirman:\n\nDan Aku memberi tenggang waktu kepada mereka. Sungguh, rencana-Ku sangat teguh. (al-Qalam/68: 45)\n\nSelanjutnya Allah menjelaskan bahwa barang siapa yang berpaling dari Al-Qur'an dan petunjuk-Nya, tanpa mengikuti perintah-perintah-Nya serta tidak pula menjauhi larangan-larangan-Nya, Allah akan menyiksanya dengan azab yang paling dahsyat dan ia tidak dapat melepaskan diri daripada-Nya.",
-                    "18": "Dalam ayat ini, Allah menyatakan bahwa masjid-masjid itu adalah milik-Nya. Oleh sebab itu, seyogyanya tidak ada penyembahan di dalamnya selain kepada-Nya dan tidak pula mempersekutukan-Nya.\n\nQatadah berkata, \"Orang-orang Yahudi dan Nasrani bila masuk ke gereja dan tempat-tempat peribadatan, mereka mempersekutukan Allah dengan sembahan-sembahan lainnya. Lalu Allah memerintahkan kepada Nabi-Nya agar mengesakan-Nya dan mengabdi kepada-Nya dengan penuh khusyu. \n\nAl-hasan al-Basri berkata, \"Yang dimaksud dengan masjid-masjid adalah semua tempat sujud di bumi, baik yang telah disediakan untuk sujud maupun tidak, karena bumi seluruhnya adalah tempat sujud bagi umat Nabi Muhammad.\" Pengertian semacam ini adalah masjid dalam arti lugawi atau bahasa, sebagaimana sabda Rasulullah yang diriwayatkan oleh al-Bukhari, Muslim, dan an-Nasa'i dari Jabir:\n\nTelah dijadikan bumi ini seluruhnya bagiku sebagai tempat sujud dan menyucikan. (Riwayat al-Bukhari, Muslim, dan an-Nasa'i) \n\nMasjid bukan hanya untuk salat saja, melainkan untuk berbagai kegiatan ibadah-ibadah lainnya.",
-                    "19": "Dalam ayat ini, dijelaskan bahwa ketika Nabi Muhammad menyembah Allah, maka jin-jin yang menyaksikannya menjadi heran dan tercengang melihat cara Nabi dan para sahabat menyembah-Nya. Keheranan itu juga dikarenakan bacaan Al-Qur'an yang belum pernah mereka dengar. Lebih-lebih lagi ketika melihat para sahabat sebagai makmum mengikuti Nabi Muhammad salat dalam keadaan berdiri, rukuk, dan sujud.\n\nAl-hasan dan Qatadah berkata, \"Ketika hamba Allah menyiarkan risalah dengan memanggil untuk mentauhidkan Allah, berbeda dengan ibadah orang-orang musyrik kepada berhala-berhala mereka, maka hampir orang-orang kafir yang menentang dan memusuhi Nabi Muhammad, bersatu padu dan bantu-membantu dalam memusuhi-Nya.",
-                    "20": "Dalam ayat ini, Allah menyuruh Nabi Muhammad agar mengatakan kepada orang-orang yang memusuhinya bahwa beliau hanya menyembah Allah dan tidak mempersekutukan-Nya dengan suatu apa pun. Hal yang demikian itu bukanlah suatu yang luar biasa dan bukan pula suatu yang harus dibenci, sehingga mereka beramai-ramai memusuhinya.",
-                    "21": "Allah menyatakan bahwa Nabi Muhammad tidak dapat bertindak lain dalam persoalan tersebut, tidak sanggup memberi petunjuk, dan mendatangkan kebahagiaan atau kebajikan bagi mereka. Allah memerintahkan Nabi saw untuk menyampaikan kepada orang-orang kafir bahwa ia tidak dapat memberi suatu kemudaratan kepada mereka, baik dalam urusan agama maupun urusan dunia, dan tidak dapat pula memberi manfaat kepada mereka. Hanya Allah yang dapat berbuat demikian seluruhnya. Allah memiliki segala sesuatu dan Dialah yang Mahakuasa atas segala sesuatu. \n\nNabi Muhammad juga diperintahkan untuk bertawakal kepada Allah karena Dialah yang akan memberi pahala atas tindakannya yang baik. Dia pulalah yang akan memberi balasan kepada orang-orang kafir atas tindakan-tindakan buruk yang mereka lakukan. Hal ini berarti pula bahwa Nabi saw tidak akan meninggalkan dakwah walaupun orang-orang kafir terus menentang.",
-                    "22": "Dalam ayat-ayat ini, Allah menyatakan bahwa Nabi Muhammad tidak sanggup melindungi dirinya sebagaimana ia tidak sanggup pula melindungi orang lain. Oleh sebab itu, Allah menyuruh Nabi-Nya untuk mengatakan bahwa tidak ada seorang pun di antara makhluk Allah yang sanggup melindunginya dari kemudaratan bila Allah menghendakinya. Tidak ada yang dapat membantunya dan tidak ada tempat berlindung selain kepada Allah. Bila Nabi saw terus menjalankan risalah dan menaati-Nya, Allah pasti akan melindunginya. Maksudnya, tidak ada yang akan membela Nabi saw dari ancaman-ancaman Allah bila ia tidak menjalankan risalah-Nya. Nabi hanya bertugas untuk menyampaikan risalah dan peringatan Allah sebagaimana firman-Nya:\n\nWahai Rasul! Sampaikanlah apa yang diturunkan Tuhanmu kepadamu. Jika tidak engkau lakukan (apa yang diperintahkan itu) berarti engkau tidak menyampaikan amanat-Nya. Dan Allah memelihara engkau dari (gangguan) manusia. (al-Ma'idah/5: 67)\n\nSelanjutnya Allah menjelaskan bahwa barang siapa yang berani durhaka terhadap suatu perintah atau larangan-Nya serta mendustai Rasul-Nya maka baginya telah disediakan neraka yang akan ditempatinya untuk selama-lamanya. Ia tidak akan sanggup menghindarkan diri dari neraka itu.",
-                    "23": "Dalam ayat-ayat ini, Allah menyatakan bahwa Nabi Muhammad tidak sanggup melindungi dirinya sebagaimana ia tidak sanggup pula melindungi orang lain. Oleh sebab itu, Allah menyuruh Nabi-Nya untuk mengatakan bahwa tidak ada seorang pun di antara makhluk Allah yang sanggup melindunginya dari kemudaratan bila Allah menghendakinya. Tidak ada yang dapat membantunya dan tidak ada tempat berlindung selain kepada Allah. Bila Nabi saw terus menjalankan risalah dan menaati-Nya, Allah pasti akan melindunginya. Maksudnya, tidak ada yang akan membela Nabi saw dari ancaman-ancaman Allah bila ia tidak menjalankan risalah-Nya. Nabi hanya bertugas untuk menyampaikan risalah dan peringatan Allah sebagaimana firman-Nya:\n\nWahai Rasul! Sampaikanlah apa yang diturunkan Tuhanmu kepadamu. Jika tidak engkau lakukan (apa yang diperintahkan itu) berarti engkau tidak menyampaikan amanat-Nya. Dan Allah memelihara engkau dari (gangguan) manusia. (al-Ma'idah/5: 67)\n\nSelanjutnya Allah menjelaskan bahwa barang siapa yang berani durhaka terhadap suatu perintah atau larangan-Nya serta mendustai Rasul-Nya maka baginya telah disediakan neraka yang akan ditempatinya untuk selama-lamanya. Ia tidak akan sanggup menghindarkan diri dari neraka itu.",
-                    "24": "Allah lalu menghibur dan menenteramkan Nabi Muhammad serta mengejek orang-orang kafir karena kekurangperhatian mereka terhadap jin, sedangkan mereka mengaku sebagai cerdik pandai, dan juga karena kecerobohan mereka mendustakan dan mengejek sesuatu. Akan tetapi di samping itu, mereka cepat mengakui kebenaran jin serta mengharap petunjuk darinya. Dalam ayat ini, Allah menjelaskan bahwa orang-orang kafir senantiasa menghina dan mengejek orang-orang mukmin sehingga mereka melihat dengan mata kepala sendiri siksa-siksa yang dijanjikan kepada mereka. Ketika itu, barulah mereka sadar siapakah sebenarnya yang hina, apakah orang-orang mukmin yang mentauhidkan Allah ataukah orang-orang musyrik yang tidak mempunyai pembantu dan penolong?\n\n¦ sehingga apabila mereka telah melihat apa yang diancamkan kepada mereka, baik azab maupun Kiamat, maka mereka akan mengetahui siapa yang lebih jelek kedudukannya dan lebih lemah bala tentaranya. (Maryam/19: 75)",
-                    "25": "Ayat ini dan ayat-ayat sesudahnya adalah jawaban atas pertanyaan, \"Bilakah datangnya hari yang dijanjikan itu kepada kami.\" Allah menyuruh Nabi-Nya agar menyampaikan kepada manusia bahwa hari Kiamat itu pasti akan tiba, tidak ada keraguan padanya. Akan tetapi, tidak ada yang mengetahui kapan waktunya tiba, apakah dalam waktu dekat ataukah masih dalam jangka waktu yang panjang.\n\nNabi saw pernah ditanya Jibril tentang hari Kiamat ketika berhadapan dengan Nabi saw dalam rupa seorang Badui, tetapi beliau tidak menjawabnya. Antara lain Jibril bertanya, \"Hai Muhammad! Kabarkan kepadaku tentang hari Kiamat itu.\" Beliau menjawab, \"Orang yang ditanya tidak lebih tahu daripada yang bertanya.\" Kemudian orang Badui itu bertanya lagi dengan suara keras, \"Hai Muhammad! Bilakah tibanya hari Kiamat itu?\" Nabi menjawab, \"Jangan khawatir, ia pasti datang, tetapi apa yang telah engkau sediakan untuk menghadapinya?\" Badui menjawab, \"Saya tidak banyak mengerjakan salat atau puasa, tetapi saya cinta kepada Allah dan Rasul-Nya.\" Lalu Nabi saw bersabda, \"Maka engkau bersama orang-orang yang engkau cintai.\" Anas berkata, \"Orang-orang mukmin tidak gembira terhadap sesuatu sebagaimana gembira mereka mendengar hadis ini.\"",
-                    "26": "Dalam ayat ini, Allah menerangkan bahwa Dia mengetahui semua yang gaib, tidak terlihat, dan tidak diketahui oleh hamba-Nya. Semua yang gaib yang tidak dapat diketahui kecuali oleh Allah, dapat diketahui oleh para rasul yang diridai oleh-Nya dan Dia akan memperlihatkan kepada mereka sekadar apa yang dikehendaki-Nya. Allah berfirman:\n\nDan mereka tidak mengetahui sesuatu apa pun tentang ilmu-Nya melainkan apa yang Dia kehendaki. (al-Baqarah/2: 255)\n\nAyat ini menunjukkan bahwa pekerjaan tukang tenung, ahli nujum, dan tukang sihir semuanya itu salah karena mereka tidak termasuk orang-orang yang diridai Allah, bahkan mereka termasuk yang dibenci-Nya. Ayat ini juga menerangkan bahwa orang-orang yang mengaku bahwa bintang itu dapat menunjukkan siapa yang akan hidup dan siapa pula yang akan mati, adalah orang-orang yang telah kafir dan mengingkari Al-Qur'an.\n\nFakhruddin ar-Razi berkata, \"Yang dimaksud dengan tidak dapat menyaksikan yang gaib adalah gaib yang khusus yaitu tentang waktu tibanya hari Kiamat.\"",
-                    "27": "Selanjutnya Allah mengungkapkan bahwa para rasul yang memperoleh keridaan-Nya sehingga dapat menyaksikan alam gaib, dijaga oleh malaikat Hafadhah dengan penjagaan yang sangat ketat. Dengan penjagaan itu, godaan setan, jin, dan para pengacau lainnya tidak sampai kepada mereka, sehingga para rasul itu dapat menyampaikan wahyu-wahyu Allah menurut aslinya. Mereka juga dijaga dari rongrongan setan-setan manusia sehingga mereka selamat dari bahaya dan kemudaratan manusia.\n\nAdh-ahhak berkata, \"Allah tidak mengutus seorang rasul kecuali baginya telah disiapkan pengawal-pengawal dari malaikat untuk menjaganya dari setan-setan yang datang dalam bentuk rupa malaikat. Bila setan-setan itu datang, maka pengawalnya mengingatkannya agar hati-hati karena yang datang itu setan, dan bila yang menemui rasul itu malaikat, maka pengawal berkata, \"Ini adalah utusan Tuhanmu.\"\n\nPengawal-pengawal itu adalah malaikat yang bertugas menjaga kekuatan lahir dan batin para rasul dan untuk memelihara mereka dari bisikan-bisikan setan.",
-                    "28": "Dalam ayat ini, Allah menerangkan tujuan dari penjagaan yang sangat rapi itu, yaitu agar para rasul itu dapat menjalankan tugas dengan sempurna dan agar wahyu-wahyu yang disampaikan kepada mereka terpelihara dengan baik. Penjagaan itu juga bertujuan agar dapat dibuktikan dengan pasti bahwa para rasul itu telah menyampaikan risalah Tuhan mereka kepada manusia dengan sebaik-baiknya. Allah berfirman:\n\nDan Allah pasti mengetahui orang-orang yang beriman dan Dia pasti mengetahui orang-orang yang munafik. (al-'Ankabut/29: 11)\n\nSelanjutnya Allah menjelaskan bahwa ilmu-Nya meliputi apa yang diketahui oleh malaikat-malaikat pengawas, apa yang telah ada, dan yang akan ada satu persatu. Dia mengetahui segala sesuatu secara sempurna, tidak ada persamaan. Malaikat itu adalah perantara yang menyampaikan ilmu-ilmu-Nya kepada para rasul."
-                }
-            }
+        "11": {
+          "arabic": "وَّاَنَّا مِنَّا الصّٰلِحُوْنَ وَمِنَّا دُوْنَ ذٰلِكَۗ  كُنَّا طَرَاۤىِٕقَ قِدَدًاۙ",
+          "arabic_words": null,
+          "ayah": 11,
+          "footnotes": null,
+          "id": 5458,
+          "juz": 29,
+          "kitabah": "وَّاَنَّا مِنَّا الصّٰلِحُوْنَ وَمِنَّا دُوْنَ ذٰلِكَۗ  كُنَّا طَرَاۤىِٕقَ قِدَدًاۙ",
+          "latin": "Wa annā minnaṣ-ṣāliḥūna wa minnā dūna żālik(a), kunnā ṭarā'iqa qidadā(n).",
+          "manzil": 7,
+          "page": 572,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "Sesungguhnya di antara kami ada yang saleh dan di antara kami ada (pula) yang tidak demikian halnya. Kami menempuh jalan yang berbeda-beda.",
+          "updated_at": null
         },
-        "tajweed": {
-            "1": [
-                {
-                    "class": "ghunnah",
-                    "start": 24,
-                    "end": 26
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 44,
-                    "end": 49
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 58,
-                    "end": 60
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 69,
-                    "end": 72
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 76,
-                    "end": 78
-                }
-            ],
-            "2": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 7,
-                    "end": 11
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 33,
-                    "end": 35
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 48,
-                    "end": 53
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 70,
-                    "end": 73
-                }
-            ],
-            "3": [
-                {
-                    "class": "ghunnah",
-                    "start": 5,
-                    "end": 7
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 54,
-                    "end": 59
-                }
-            ],
-            "4": [
-                {
-                    "class": "ghunnah",
-                    "start": 5,
-                    "end": 7
-                }
-            ],
-            "5": [
-                {
-                    "class": "ghunnah",
-                    "start": 5,
-                    "end": 7
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 14,
-                    "end": 16
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 17,
-                    "end": 20
-                },
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 22,
-                    "end": 27
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 28,
-                    "end": 33
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 45,
-                    "end": 49
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 57,
-                    "end": 59
-                }
-            ],
-            "6": [
-                {
-                    "class": "ghunnah",
-                    "start": 5,
-                    "end": 7
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 22,
-                    "end": 27
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 36,
-                    "end": 40
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 61,
-                    "end": 66
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 75,
-                    "end": 77
-                }
-            ],
-            "7": [
-                {
-                    "class": "ghunnah",
-                    "start": 5,
-                    "end": 7
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 15,
-                    "end": 17
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 32,
-                    "end": 36
-                },
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 41,
-                    "end": 46
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 47,
-                    "end": 52
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 53,
-                    "end": 54
-                }
-            ],
-            "8": [
-                {
-                    "class": "ghunnah",
-                    "start": 5,
-                    "end": 7
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 27,
-                    "end": 29
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 38,
-                    "end": 39
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 59,
-                    "end": 61
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 62,
-                    "end": 64
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 69,
-                    "end": 71
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 72,
-                    "end": 74
-                }
-            ],
-            "9": [
-                {
-                    "class": "ghunnah",
-                    "start": 5,
-                    "end": 7
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 12,
-                    "end": 14
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 19,
-                    "end": 20
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 60,
-                    "end": 65
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 87,
-                    "end": 88
-                },
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 100,
-                    "end": 102
-                },
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 103,
-                    "end": 105
-                }
-            ],
-            "10": [
-                {
-                    "class": "ghunnah",
-                    "start": 5,
-                    "end": 7
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 16,
-                    "end": 17
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 20,
-                    "end": 24
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 45,
-                    "end": 50
-                }
-            ],
-            "11": [
-                {
-                    "class": "ghunnah",
-                    "start": 5,
-                    "end": 7
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 12,
-                    "end": 14
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 35,
-                    "end": 37
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 58,
-                    "end": 60
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 67,
-                    "end": 70
-                }
-            ],
-            "12": [
-                {
-                    "class": "ghunnah",
-                    "start": 5,
-                    "end": 7
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 14,
-                    "end": 16
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 17,
-                    "end": 20
-                },
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 22,
-                    "end": 27
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 28,
-                    "end": 33
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 67,
-                    "end": 72
-                }
-            ],
-            "13": [
-                {
-                    "class": "ghunnah",
-                    "start": 5,
-                    "end": 7
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 12,
-                    "end": 14
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 32,
-                    "end": 37
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 41,
-                    "end": 43
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 56,
-                    "end": 61
-                },
-                {
-                    "class": "iqlab",
-                    "start": 66,
-                    "end": 68
-                },
-                {
-                    "class": "iqlab",
-                    "start": 69,
-                    "end": 71
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 98,
-                    "end": 100
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 101,
-                    "end": 103
-                }
-            ],
-            "14": [
-                {
-                    "class": "ghunnah",
-                    "start": 5,
-                    "end": 7
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 12,
-                    "end": 14
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 37,
-                    "end": 39
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 79,
-                    "end": 83
-                }
-            ],
-            "15": [
-                {
-                    "class": "ghunnah",
-                    "start": 4,
-                    "end": 6
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 41,
-                    "end": 43
-                }
-            ],
-            "16": [
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 5,
-                    "end": 10
-                },
-                {
-                    "class": "idgham-mimi",
-                    "start": 62,
-                    "end": 67
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 68,
-                    "end": 70
-                }
-            ],
-            "17": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 28,
-                    "end": 33
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 43,
-                    "end": 48
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 77,
-                    "end": 79
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 80,
-                    "end": 82
-                }
-            ],
-            "18": [
-                {
-                    "class": "ghunnah",
-                    "start": 5,
-                    "end": 7
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 37,
-                    "end": 38
-                }
-            ],
-            "19": [
-                {
-                    "class": "ghunnah",
-                    "start": 5,
-                    "end": 7
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 13,
-                    "end": 15
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 26,
-                    "end": 27
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 41,
-                    "end": 42
-                }
-            ],
-            "20": [
-                {
-                    "class": "ghunnah",
-                    "start": 7,
-                    "end": 9
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 12,
-                    "end": 15
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 17,
-                    "end": 18
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 37,
-                    "end": 40
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 51,
-                    "end": 55
-                }
-            ],
-            "21": [
-                {
-                    "class": "ghunnah",
-                    "start": 7,
-                    "end": 9
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 15,
-                    "end": 18
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 36,
-                    "end": 39
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 40,
-                    "end": 42
-                }
-            ],
-            "22": [
-                {
-                    "class": "ghunnah",
-                    "start": 7,
-                    "end": 9
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 15,
-                    "end": 20
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 49,
-                    "end": 51
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 54,
-                    "end": 56
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 72,
-                    "end": 77
-                }
-            ],
-            "23": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 11,
-                    "end": 13
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 14,
-                    "end": 16
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 47,
-                    "end": 52
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 83,
-                    "end": 85
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 102,
-                    "end": 104
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 125,
-                    "end": 128
-                }
-            ],
-            "24": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 2,
-                    "end": 8
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 75,
-                    "end": 77
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 78,
-                    "end": 80
-                }
-            ],
-            "25": [
-                {
-                    "class": "qalqalah",
-                    "start": 12,
-                    "end": 13
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 16,
-                    "end": 20
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 28,
-                    "end": 33
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 56,
-                    "end": 57
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 73,
-                    "end": 77
-                }
-            ],
-            "26": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 44,
-                    "end": 48
-                }
-            ],
-            "27": [
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 23,
-                    "end": 28
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 33,
-                    "end": 38
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 40,
-                    "end": 42
-                },
-                {
-                    "class": "iqlab",
-                    "start": 57,
-                    "end": 59
-                },
-                {
-                    "class": "iqlab",
-                    "start": 60,
-                    "end": 62
-                }
-            ],
-            "28": [
-                {
-                    "class": "ikhfa",
-                    "start": 14,
-                    "end": 19
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 19,
-                    "end": 20
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 24,
-                    "end": 25
-                }
-            ]
+        "12": {
+          "arabic": "وَّاَنَّا ظَنَنَّآ اَنْ لَّنْ نُّعْجِزَ اللّٰهَ فِى الْاَرْضِ وَلَنْ نُّعْجِزَهٗ هَرَبًاۖ",
+          "arabic_words": null,
+          "ayah": 12,
+          "footnotes": null,
+          "id": 5459,
+          "juz": 29,
+          "kitabah": "وَّاَنَّا ظَنَنَّآ اَنْ لَّنْ نُّعْجِزَ اللّٰهَ فِى الْاَرْضِ وَلَنْ نُّعْجِزَهٗ هَرَبًاۖ",
+          "latin": "Wa annā ẓanannā allan nu‘jizallāha fil-arḍi wa lan nu‘jizahū harabā(n).",
+          "manzil": 7,
+          "page": 572,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "Sesungguhnya kami yakin bahwa kami tidak akan mampu melepaskan diri (dari kekuasaan) Allah di bumi dan tidak (pula) dapat lari melepaskan diri (dari)-Nya.",
+          "updated_at": null
+        },
+        "13": {
+          "arabic": "وَّاَنَّا لَمَّا سَمِعْنَا الْهُدٰىٓ اٰمَنَّا بِهٖۗ فَمَنْ يُّؤْمِنْۢ بِرَبِّهٖ فَلَا يَخَافُ بَخْسًا وَّلَا رَهَقًاۖ",
+          "arabic_words": null,
+          "ayah": 13,
+          "footnotes": null,
+          "id": 5460,
+          "juz": 29,
+          "kitabah": "وَّاَنَّا لَمَّا سَمِعْنَا الْهُدٰىٓ اٰمَنَّا بِهٖۗ فَمَنْ يُّؤْمِنْۢ بِرَبِّهٖ فَلَا يَخَافُ بَخْسًا وَّلَا رَهَقًاۖ",
+          "latin": "Wa annā lammā sami‘nal-hudā āmannā bih(ī), famay yu'mim birabbihī falā yakhāfu bakhsaw wa lā rahaqā(n).",
+          "manzil": 7,
+          "page": 572,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "Sesungguhnya ketika mendengar petunjuk (Al-Qur’an), kami pun beriman kepadanya. Maka, siapa yang beriman kepada Tuhannya tidak (perlu) takut akan pengurangan (pahala amalnya) dan tidak (takut pula) akan kesulitan (akibat penambahan dosa).",
+          "updated_at": null
+        },
+        "14": {
+          "arabic": "وَّاَنَّا مِنَّا الْمُسْلِمُوْنَ وَمِنَّا الْقٰسِطُوْنَۗ فَمَنْ اَسْلَمَ فَاُولٰۤىِٕكَ تَحَرَّوْا رَشَدًا ",
+          "arabic_words": null,
+          "ayah": 14,
+          "footnotes": null,
+          "id": 5461,
+          "juz": 29,
+          "kitabah": "وَّاَنَّا مِنَّا الْمُسْلِمُوْنَ وَمِنَّا الْقٰسِطُوْنَۗ فَمَنْ اَسْلَمَ فَاُولٰۤىِٕكَ تَحَرَّوْا رَشَدًا ",
+          "latin": "Wa annā minnal-muslimūna wa minnal-qāsiṭūn(a), faman aslama fa ulā'ika taḥarrau rasyadā(n).",
+          "manzil": 7,
+          "page": 573,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "Sesungguhnya di antara kami ada yang muslim dan ada (pula) yang menyimpang dari kebenaran. Siapa yang (memeluk) Islam telah memilih jalan yang benar.",
+          "updated_at": null
+        },
+        "15": {
+          "arabic": "وَاَمَّا الْقٰسِطُوْنَ فَكَانُوْا لِجَهَنَّمَ حَطَبًاۙ",
+          "arabic_words": null,
+          "ayah": 15,
+          "footnotes": null,
+          "id": 5462,
+          "juz": 29,
+          "kitabah": "وَاَمَّا الْقٰسِطُوْنَ فَكَانُوْا لِجَهَنَّمَ حَطَبًاۙ",
+          "latin": "Wa ammal-qāsiṭūna fa kānū lijahannama ḥaṭabā(n).",
+          "manzil": 7,
+          "page": 573,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "Adapun para penyimpang dari kebenaran menjadi bahan bakar (neraka) Jahanam.”",
+          "updated_at": null
+        },
+        "16": {
+          "arabic": "وَّاَنْ لَّوِ اسْتَقَامُوْا عَلَى الطَّرِيْقَةِ لَاَسْقَيْنٰهُمْ مَّاۤءً غَدَقًاۙ",
+          "arabic_words": null,
+          "ayah": 16,
+          "footnotes": null,
+          "id": 5463,
+          "juz": 29,
+          "kitabah": "وَّاَنْ لَّوِ اسْتَقَامُوْا عَلَى الطَّرِيْقَةِ لَاَسْقَيْنٰهُمْ مَّاۤءً غَدَقًاۙ",
+          "latin": "Wa allawistaqāmū ‘alaṭ-ṭarīqati la'asqaināhum mā'an gadaqā(n).",
+          "manzil": 7,
+          "page": 573,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "Seandainya mereka tetap berjalan lurus di atas jalan itu (agama Islam), niscaya Kami akan mencurahkan air yang banyak (rezeki yang cukup).",
+          "updated_at": null
+        },
+        "17": {
+          "arabic": "لِّنَفْتِنَهُمْ فِيْهِۗ وَمَنْ يُّعْرِضْ عَنْ ذِكْرِ رَبِّهٖ يَسْلُكْهُ عَذَابًا صَعَدًاۙ",
+          "arabic_words": null,
+          "ayah": 17,
+          "footnotes": null,
+          "id": 5464,
+          "juz": 29,
+          "kitabah": "لِّنَفْتِنَهُمْ فِيْهِۗ وَمَنْ يُّعْرِضْ عَنْ ذِكْرِ رَبِّهٖ يَسْلُكْهُ عَذَابًا صَعَدًاۙ",
+          "latin": "Linaftinahum fīh(i), wa may yu‘riḍ ‘an żikri rabbihī yasluk-hu ‘ażāban ṣa‘adā(n).",
+          "manzil": 7,
+          "page": 573,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "Dengan (cara) itu Kami hendak menguji mereka. Siapa yang berpaling dari peringatan Tuhannya niscaya akan dimasukkan-Nya ke dalam azab yang sangat berat. ",
+          "updated_at": null
+        },
+        "18": {
+          "arabic": "وَّاَنَّ الْمَسٰجِدَ لِلّٰهِ فَلَا تَدْعُوْا مَعَ اللّٰهِ اَحَدًاۖ",
+          "arabic_words": null,
+          "ayah": 18,
+          "footnotes": null,
+          "id": 5465,
+          "juz": 29,
+          "kitabah": "وَّاَنَّ الْمَسٰجِدَ لِلّٰهِ فَلَا تَدْعُوْا مَعَ اللّٰهِ اَحَدًاۖ",
+          "latin": "Wa annal-masājida lillāhi falā tad‘ū ma‘allāhi aḥadā(n).",
+          "manzil": 7,
+          "page": 573,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "Sesungguhnya masjid-masjid itu milik Allah. Maka, janganlah menyembah apa pun bersamaan dengan (menyembah) Allah. ",
+          "updated_at": null
+        },
+        "19": {
+          "arabic": "وَّاَنَّهٗ لَمَّا قَامَ عَبْدُ اللّٰهِ يَدْعُوْهُ كَادُوْا يَكُوْنُوْنَ عَلَيْهِ لِبَدًاۗ  ࣖ",
+          "arabic_words": null,
+          "ayah": 19,
+          "footnotes": null,
+          "id": 5466,
+          "juz": 29,
+          "kitabah": "وَّاَنَّهٗ لَمَّا قَامَ عَبْدُ اللّٰهِ يَدْعُوْهُ كَادُوْا يَكُوْنُوْنَ عَلَيْهِ لِبَدًاۗ  ࣖ",
+          "latin": "Wa annahū lammā qāma ‘abdullāhi yad‘ūhu kādū yakūnūna ‘alaihi libadā(n).",
+          "manzil": 7,
+          "page": 573,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "Sesungguhnya ketika hamba Allah (Nabi Muhammad) berdiri menyembah-Nya (melaksanakan salat), mereka (jin-jin) itu berdesakan mengerumuninya. ",
+          "updated_at": null
+        },
+        "2": {
+          "arabic": "يَّهْدِيْٓ اِلَى الرُّشْدِ فَاٰمَنَّا بِهٖۗ وَلَنْ نُّشْرِكَ بِرَبِّنَآ اَحَدًاۖ",
+          "arabic_words": null,
+          "ayah": 2,
+          "footnotes": null,
+          "id": 5449,
+          "juz": 29,
+          "kitabah": "يَّهْدِيْٓ اِلَى الرُّشْدِ فَاٰمَنَّا بِهٖۗ وَلَنْ نُّشْرِكَ بِرَبِّنَآ اَحَدًاۖ",
+          "latin": "Yahdī ilar-rusydi fa'āmannā bih(ī), wa lan nusyrika birabbinā aḥadā(n).",
+          "manzil": 7,
+          "page": 572,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "yang memberi petunjuk pada kebenaran, sehingga kami pun beriman padanya dan tidak akan mempersekutukan sesuatu pun dengan Tuhan kami. ",
+          "updated_at": null
+        },
+        "20": {
+          "arabic": "قُلْ اِنَّمَآ اَدْعُوْا رَبِّيْ وَلَآ اُشْرِكُ بِهٖٓ اَحَدًا ",
+          "arabic_words": null,
+          "ayah": 20,
+          "footnotes": null,
+          "id": 5467,
+          "juz": 29,
+          "kitabah": "قُلْ اِنَّمَآ اَدْعُوْا رَبِّيْ وَلَآ اُشْرِكُ بِهٖٓ اَحَدًا ",
+          "latin": "Qul innamā ad‘ū rabbī wa lā usyriku bihī aḥadā(n).",
+          "manzil": 7,
+          "page": 573,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "Katakanlah (Nabi Muhammad), “Sesungguhnya aku hanya menyembah Tuhanku dan aku tidak mempersekutukan-Nya dengan apa pun.”",
+          "updated_at": null
+        },
+        "21": {
+          "arabic": "قُلْ اِنِّيْ لَآ اَمْلِكُ لَكُمْ ضَرًّا وَّلَا رَشَدًا ",
+          "arabic_words": null,
+          "ayah": 21,
+          "footnotes": null,
+          "id": 5468,
+          "juz": 29,
+          "kitabah": "قُلْ اِنِّيْ لَآ اَمْلِكُ لَكُمْ ضَرًّا وَّلَا رَشَدًا ",
+          "latin": "Qul innī lā amliku lakum ḍarraw wa lā rasyadā(n).",
+          "manzil": 7,
+          "page": 573,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "Katakanlah, “Sesungguhnya aku tidak mampu (menolak) mudarat dan tidak (pula mampu mendatangkan) kebaikan kepadamu.”",
+          "updated_at": null
+        },
+        "22": {
+          "arabic": "قُلْ اِنِّيْ لَنْ يُّجِيْرَنِيْ مِنَ اللّٰهِ اَحَدٌ ەۙ وَّلَنْ اَجِدَ مِنْ دُوْنِهٖ مُلْتَحَدًا ۙ",
+          "arabic_words": null,
+          "ayah": 22,
+          "footnotes": null,
+          "id": 5469,
+          "juz": 29,
+          "kitabah": "قُلْ اِنِّيْ لَنْ يُّجِيْرَنِيْ مِنَ اللّٰهِ اَحَدٌ ەۙ وَّلَنْ اَجِدَ مِنْ دُوْنِهٖ مُلْتَحَدًا ۙ",
+          "latin": "Qul innī lay yujīranī minallāhi aḥad(un), wa lan ajida min dūnihī multaḥadā(n).",
+          "manzil": 7,
+          "page": 573,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "Katakanlah, “Sesungguhnya tidak ada seorang pun yang dapat melindungiku dari (azab) Allah dan aku tidak akan memperoleh tempat berlindung selain-Nya. ",
+          "updated_at": null
+        },
+        "23": {
+          "arabic": "اِلَّا بَلٰغًا مِّنَ اللّٰهِ وَرِسٰلٰتِهٖۗ وَمَنْ يَّعْصِ اللّٰهَ وَرَسُوْلَهٗ فَاِنَّ لَهٗ نَارَ جَهَنَّمَ خٰلِدِيْنَ فِيْهَآ اَبَدًاۗ",
+          "arabic_words": null,
+          "ayah": 23,
+          "footnotes": null,
+          "id": 5470,
+          "juz": 29,
+          "kitabah": "اِلَّا بَلٰغًا مِّنَ اللّٰهِ وَرِسٰلٰتِهٖۗ وَمَنْ يَّعْصِ اللّٰهَ وَرَسُوْلَهٗ فَاِنَّ لَهٗ نَارَ جَهَنَّمَ خٰلِدِيْنَ فِيْهَآ اَبَدًاۗ",
+          "latin": "Illā balāgam minallāhi wa risālātih(ī), wa may ya‘ṣillāha wa rasūlahū fa inna lahū nāra jahannama khālidīna fīhā abadā(n).",
+          "manzil": 7,
+          "page": 573,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "(Yang aku mampu lakukan) hanyalah menyampaikan (peringatan) dari Allah dan risalah-Nya. Siapa yang mendurhakai Allah dan Rasul-Nya sesungguhnya akan mendapat (azab) neraka Jahanam. Mereka kekal di dalamnya selama-lamanya.”",
+          "updated_at": null
+        },
+        "24": {
+          "arabic": "حَتّٰىٓ اِذَا رَاَوْا مَا يُوْعَدُوْنَ فَسَيَعْلَمُوْنَ مَنْ اَضْعَفُ نَاصِرًا وَّاَقَلُّ عَدَدًاۗ",
+          "arabic_words": null,
+          "ayah": 24,
+          "footnotes": null,
+          "id": 5471,
+          "juz": 29,
+          "kitabah": "حَتّٰىٓ اِذَا رَاَوْا مَا يُوْعَدُوْنَ فَسَيَعْلَمُوْنَ مَنْ اَضْعَفُ نَاصِرًا وَّاَقَلُّ عَدَدًاۗ",
+          "latin": "Ḥattā iżā ra'au mā yū‘adūna fasaya‘lamūna man aḍ‘afu nāṣiraw wa aqallu ‘adadā(n).  ",
+          "manzil": 7,
+          "page": 573,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "Dengan demikian, apabila melihat (azab) yang diancamkan kepadanya, mereka akan mengetahui siapakah yang lebih lemah penolongnya dan lebih sedikit jumlahnya. ",
+          "updated_at": null
+        },
+        "25": {
+          "arabic": "قُلْ اِنْ اَدْرِيْٓ اَقَرِيْبٌ مَّا تُوْعَدُوْنَ اَمْ يَجْعَلُ لَهٗ رَبِّيْٓ اَمَدًا ",
+          "arabic_words": null,
+          "ayah": 25,
+          "footnotes": null,
+          "id": 5472,
+          "juz": 29,
+          "kitabah": "قُلْ اِنْ اَدْرِيْٓ اَقَرِيْبٌ مَّا تُوْعَدُوْنَ اَمْ يَجْعَلُ لَهٗ رَبِّٓيْ اَمَدًا ",
+          "latin": "Qul in adrī aqarībum mā tū‘adūna am yaj‘alu lahū rabbī amadā(n).",
+          "manzil": 7,
+          "page": 573,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "Katakanlah (Nabi Muhammad), “Aku tidak mengetahui apakah (azab) yang diancamkan kepadamu itu sudah dekat atau Tuhanku menjadikan waktunya masih lama.”",
+          "updated_at": null
+        },
+        "26": {
+          "arabic": "عٰلِمُ الْغَيْبِ فَلَا يُظْهِرُ عَلٰى غَيْبِهٖٓ اَحَدًاۙ",
+          "arabic_words": null,
+          "ayah": 26,
+          "footnotes": null,
+          "id": 5473,
+          "juz": 29,
+          "kitabah": "عٰلِمُ الْغَيْبِ فَلَا يُظْهِرُ عَلٰى غَيْبِهٖٓ اَحَدًاۙ",
+          "latin": "‘Ālimul-gaibi falā yuẓhiru ‘alā gaibihī aḥadā(n).",
+          "manzil": 7,
+          "page": 573,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "Dia mengetahui yang gaib. Lalu, Dia tidak memperlihatkan yang gaib itu kepada siapa pun,",
+          "updated_at": null
+        },
+        "27": {
+          "arabic": "اِلَّا مَنِ ارْتَضٰى مِنْ رَّسُوْلٍ فَاِنَّهٗ يَسْلُكُ مِنْۢ بَيْنِ يَدَيْهِ وَمِنْ خَلْفِهٖ رَصَدًاۙ",
+          "arabic_words": null,
+          "ayah": 27,
+          "footnotes": null,
+          "id": 5474,
+          "juz": 29,
+          "kitabah": "اِلَّا مَنِ ارْتَضٰى مِنْ رَّسُوْلٍ فَاِنَّهٗ يَسْلُكُ مِنْۢ بَيْنِ يَدَيْهِ وَمِنْ خَلْفِهٖ رَصَدًاۙ",
+          "latin": "Illā manirtaḍā mir rasūlin fa innahū yasluku mim baini yadaihi wa min khalfihī raṣadā(n).",
+          "manzil": 7,
+          "page": 573,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "kecuali kepada rasul yang diridai-Nya. Sesungguhnya Dia menempatkan penjaga-penjaga (malaikat) di depan dan di belakangnya.",
+          "updated_at": null
+        },
+        "28": {
+          "arabic": "لِّيَعْلَمَ اَنْ قَدْ اَبْلَغُوْا رِسٰلٰتِ رَبِّهِمْ وَاَحَاطَ بِمَا لَدَيْهِمْ وَاَحْصٰى كُلَّ شَيْءٍ عَدَدًا ࣖ",
+          "arabic_words": null,
+          "ayah": 28,
+          "footnotes": null,
+          "id": 5475,
+          "juz": 29,
+          "kitabah": "لِّيَعْلَمَ اَنْ قَدْ اَبْلَغُوْا رِسٰلٰتِ رَبِّهِمْ وَاَحَاطَ بِمَا لَدَيْهِمْ وَاَحْصٰى كُلَّ شَيْءٍ عَدَدًا ࣖ",
+          "latin": "Liya‘lama an qad ablagū risālāti rabbihim wa aḥāṭa bimā ladaihim wa aḥṣā kulla syai'in ‘adadā(n).",
+          "manzil": 7,
+          "page": 573,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "(Yang demikian itu) agar Dia mengetahui bahwa (rasul-rasul itu) benar-benar telah menyampaikan risalah-risalah Tuhannya, sedangkan (ilmu-Nya) meliputi apa yang ada pada mereka. Dia menghitung segala sesuatu satu per satu.",
+          "updated_at": null
+        },
+        "3": {
+          "arabic": "وَّاَنَّهٗ تَعٰلٰى جَدُّ رَبِّنَا مَا اتَّخَذَ صَاحِبَةً وَّلَا وَلَدًاۖ",
+          "arabic_words": null,
+          "ayah": 3,
+          "footnotes": null,
+          "id": 5450,
+          "juz": 29,
+          "kitabah": "وَّاَنَّهٗ تَعٰلٰى جَدُّ رَبِّنَا مَا اتَّخَذَ صَاحِبَةً وَّلَا وَلَدًاۖ",
+          "latin": "Wa annahū ta‘ālā jaddu rabbinā mattakhaża ṣāḥibataw wa lā waladā(n).",
+          "manzil": 7,
+          "page": 572,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "Sesungguhnya Maha Tinggi keagungan Tuhan kami. Dia tidak beristri dan tidak (pula) beranak.",
+          "updated_at": null
+        },
+        "4": {
+          "arabic": "وَّاَنَّهٗ كَانَ يَقُوْلُ سَفِيْهُنَا عَلَى اللّٰهِ شَطَطًاۖ",
+          "arabic_words": null,
+          "ayah": 4,
+          "footnotes": null,
+          "id": 5451,
+          "juz": 29,
+          "kitabah": "وَّاَنَّهٗ كَانَ يَقُوْلُ سَفِيْهُنَا عَلَى اللّٰهِ شَطَطًاۖ",
+          "latin": "Wa annahū kāna yaqūlu safīhunā ‘alallāhi syaṭaṭā(n).",
+          "manzil": 7,
+          "page": 572,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "Sesungguhnya orang yang bodoh di antara kami selalu mengucapkan (perkataan) yang melampaui batas terhadap Allah.",
+          "updated_at": null
+        },
+        "5": {
+          "arabic": "وَّاَنَّا ظَنَنَّآ اَنْ لَّنْ تَقُوْلَ الْاِنْسُ وَالْجِنُّ عَلَى اللّٰهِ كَذِبًاۙ",
+          "arabic_words": null,
+          "ayah": 5,
+          "footnotes": null,
+          "id": 5452,
+          "juz": 29,
+          "kitabah": "وَّاَنَّا ظَنَنَّآ اَنْ لَّنْ تَقُوْلَ الْاِنْسُ وَالْجِنُّ عَلَى اللّٰهِ كَذِبًاۙ",
+          "latin": "Wa annā ẓanannā allan taqūlal-insu wal-jinnu ‘alallāhi każibā(n).",
+          "manzil": 7,
+          "page": 572,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "Sesungguhnya kami mengira bahwa manusia dan jin itu tidak akan mengatakan perkataan yang dusta terhadap Allah.” ",
+          "updated_at": null
+        },
+        "6": {
+          "arabic": "وَّاَنَّهٗ كَانَ رِجَالٌ مِّنَ الْاِنْسِ يَعُوْذُوْنَ بِرِجَالٍ مِّنَ الْجِنِّ فَزَادُوْهُمْ رَهَقًاۖ",
+          "arabic_words": null,
+          "ayah": 6,
+          "footnotes": null,
+          "id": 5453,
+          "juz": 29,
+          "kitabah": "وَّاَنَّهٗ كَانَ رِجَالٌ مِّنَ الْاِنْسِ يَعُوْذُوْنَ بِرِجَالٍ مِّنَ الْجِنِّ فَزَادُوْهُمْ رَهَقًاۖ",
+          "latin": "Wa annahū kāna rijālum minal insi ya‘ūżūna birijālim minal-jinni fa zādūhum rahaqā(n).",
+          "manzil": 7,
+          "page": 572,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "Sesungguhnya ada beberapa orang laki-laki dari (kalangan) manusia yang meminta perlindungan kepada beberapa laki-laki dari (kalangan) jin sehingga mereka (jin) menjadikan mereka (manusia) bertambah sesat.",
+          "updated_at": null
+        },
+        "7": {
+          "arabic": "وَّاَنَّهُمْ ظَنُّوْا كَمَا ظَنَنْتُمْ اَنْ لَّنْ يَّبْعَثَ اللّٰهُ اَحَدًاۖ",
+          "arabic_words": null,
+          "ayah": 7,
+          "footnotes": null,
+          "id": 5454,
+          "juz": 29,
+          "kitabah": "وَّاَنَّهُمْ ظَنُّوْا كَمَا ظَنَنْتُمْ اَنْ لَّنْ يَّبْعَثَ اللّٰهُ اَحَدًاۖ",
+          "latin": "Wa annahum ẓannū kamā ẓanantum allay yab‘aṡallāhu aḥadā(n).",
+          "manzil": 7,
+          "page": 572,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "Sesungguhnya mereka (jin) mengira sebagaimana kamu (orang musyrik Makkah) mengira bahwa Allah tidak akan membangkitkan kembali siapa pun (pada hari Kiamat). ",
+          "updated_at": null
+        },
+        "8": {
+          "arabic": "وَّاَنَّا لَمَسْنَا السَّمَاۤءَ فَوَجَدْنٰهَا مُلِئَتْ حَرَسًا شَدِيْدًا وَّشُهُبًاۖ",
+          "arabic_words": null,
+          "ayah": 8,
+          "footnotes": null,
+          "id": 5455,
+          "juz": 29,
+          "kitabah": "وَّاَنَّا لَمَسْنَا السَّمَاۤءَ فَوَجَدْنٰهَا مُلِئَتْ حَرَسًا شَدِيْدًا وَّشُهُبًاۖ",
+          "latin": "Wa annā lamasnas-samā'a fa wajadnāhā muli'at ḥarasan syadīdaw wa syuhubā(n).",
+          "manzil": 7,
+          "page": 572,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "(Jin berkata lagi,) “Sesungguhnya kami (jin) telah mencoba mengetahui (rahasia) langit. Maka, kami mendapatinya penuh dengan penjagaan yang kuat dan panah-panah api.",
+          "updated_at": null
+        },
+        "9": {
+          "arabic": "وَّاَنَّا كُنَّا نَقْعُدُ مِنْهَا مَقَاعِدَ لِلسَّمْعِۗ فَمَنْ يَّسْتَمِعِ الْاٰنَ يَجِدْ لَهٗ شِهَابًا رَّصَدًاۖ",
+          "arabic_words": null,
+          "ayah": 9,
+          "footnotes": "731) Yang dimaksud dengan sekarang adalah waktu setelah Nabi Muhammad saw. diutus menjadi rasul.",
+          "id": 5456,
+          "juz": 29,
+          "kitabah": "وَّاَنَّا كُنَّا نَقْعُدُ مِنْهَا مَقَاعِدَ لِلسَّمْعِۗ فَمَنْ يَّسْتَمِعِ الْاٰنَ يَجِدْ لَهٗ شِهَابًا رَّصَدًاۖ",
+          "latin": "Wa annā kunnā naq‘udu minhā maqā‘ida lis-sam‘(i), famay yastami‘il-āna yajid lahū syihābar raṣadā(n).",
+          "manzil": 7,
+          "page": 572,
+          "quarter_hizb": 58,
+          "surah": {
+            "arabic": "الجنّ",
+            "id": 72,
+            "latin": "Al-Jinn",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 572,
+            "translation": "Jin",
+            "transliteration": "Al-Jinn"
+          },
+          "surah_id": 72,
+          "translation": "Sesungguhnya kami (jin) dahulu selalu menduduki beberapa tempat (di langit) untuk mencuri dengar (berita-beritanya). Akan tetapi, sekarang731) siapa yang (mencoba) mencuri dengar pasti akan menjumpai panah api yang mengintai (untuk membakarnya).",
+          "updated_at": null
         }
+      },
+      "surah": {
+        "arabic": "الجنّ",
+        "id": 72,
+        "latin": "Al-Jinn",
+        "location": "Makkiyah",
+        "num_ayah": 28,
+        "page": 572,
+        "translation": "Jin",
+        "transliteration": "Al-Jinn"
+      }
+    },
+    "name": "الجنّ",
+    "name_latin": "Al-Jinn",
+    "number": "72",
+    "number_of_ayah": "28",
+    "tafsir": {
+      "id": {
+        "text": {
+          "1": "Dalam ayat ini, Allah memerintahkan Rasul-Nya untuk menyampaikan kepada para sahabat tentang jin yang beriman kepada Allah. Keimanan jin itu mengandung arti:\n\n1.bahwa Nabi Muhammad adalah rasul bagi umat manusia dan juga bagi jin, sebagaimana juga diungkapkan dalam ayat yang lain.\n\n2.bahwa jin mendengar dan mengerti bahasa manusia, sebagaimana juga dinyatakan dalam ayat-ayat lain.\n\n3.bahwa jin juga akan dihisab sebagaimana halnya manusia.\n\n4.bahwa adanya jin yang juga yang berdakwah kepada kaumnya.\n\n5.agar orang-orang Quraisy mengetahui bahwa jin saja ketika mendengar Al-Qur'an mengakui kemukjizatannya dan beriman kepadanya.\n\nBerdasarkan pengertian ayat ini, dipahami bahwa Nabi Muhammad mengetahui bahwa jin mendengar bacaan beliau dengan perantaraan wahyu, bukan dengan menyaksikan dengan mata beliau sendiri.",
+          "10": "Dalam ayat ini, Allah menambah lagi keterangan jin tentang keyakinan mereka bahwa langit itu dijaga karena salah satu dari dua hal:\n\n1.karena Allah akan menurunkan siksa-Nya kepada penduduk bumi secara tiba-tiba.\n\n2.karena dia akan mengutus seorang rasul yang akan membimbing umat manusia dan memperbaiki keadaan mereka.\n\nSeolah-olah jin itu berkata, \"Apakah karena Allah akan menurunkan siksa atas penduduk bumi maka kita dilarang mencuri berita, dan merajam siapa yang berani mencuri berita tersebut dengan panah-panah api, atau karena Allah menghendaki memberi petunjuk kepada manusia dengan mengirim seorang rasul yang akan membimbing mereka ke jalan yang lurus?\"",
+          "11": "Dalam keterangan selanjutnya, Allah menyatakan bahwa di antara jin-jin itu ada yang Islam, mengerjakan amal saleh, dan taat kepada Allah, tetapi ada pula yang sebaliknya, yaitu tidak beriman dan ingkar kepada perintah Allah. Jin-jin itu juga mempunyai kemauan bermacam-macam dan pendapat yang berbeda-beda, sehingga di antara mereka ada yang beriman, ada yang fasik, dan ada pula yang kafir, seperti halnya manusia.",
+          "12": "Jin-jin itu juga menjelaskan bahwa mereka yakin tidak akan terlepas dari genggaman Allah, di mana pun mereka berada di dunia ini, dan juga tidak dapat melepaskan diri. Allah Maha Menguasai jin-jin itu di mana saja mereka berada dan tidak ada jalan untuk melarikan diri daripada-Nya.",
+          "13": "Dijelaskan juga bahwa ketika jin-jin itu mendengar Al-Qur'an yang memberi petunjuk kepada jalan yang benar, mereka langsung beriman kepadanya serta mengakui bahwa Al-Qur'an itu dari Allah.\n\nMenurut Qatadah, ayat ini memiliki pengertian bahwa barang siapa beriman kepada Allah dan membenarkan apa yang dibawa oleh para rasul, tidak ada kekhawatiran baginya tentang pengurangan pahala kebajikannya dan tidak ada pula dosa orang lain yang harus dipertanggungjawabkannya. Ia akan menerima pahala amal baik sepenuhnya tanpa pengurangan sedikit pun.",
+          "14": "Dalam ayat ini, dijelaskan bahwa di antara jin-jin itu ada yang beriman menaati Allah, khusyuk dan ikhlas, serta beramal saleh. Ada pula di antara mereka yang berpaling dari ajaran yang benar. Oleh karena itu, barang siapa yang beriman kepada Allah dan menaati-Nya, sesungguhnya dia telah menempuh jalan yang akan menyampaikannya kepada kebahagiaan. Hal itu juga berarti bahwa ia telah melakukan sesuatu yang menyelamatkannya dari siksa neraka.",
+          "15": "Jin-jin yang beriman itu mencela jin yang kafir, dengan penegasan mereka sendiri, bahwa jin yang berpaling dari ketentuan-ketentuan Islam akan dijadikan bahan bakar neraka dan disiksa di dalamnya, sebagaimana manusia yang kafir. Mereka juga menyatakan bahwa barang siapa yang taat (Islam), maka mereka itu benar-benar telah memilih jalan yang lurus.\n\nSemua yang dijelaskan dalam ayat-ayat yang telah lalu adalah pernyataan jin yang diungkapkan Allah. Berikut ini, Allah meneruskan kembali wahyu-wahyu-Nya yang disampaikan kepada Rasulullah saw.",
+          "16": "Dalam ayat ini, Allah mengungkapkan bahwa siapa saja di antara manusia atau jin yang tetap berpegang dan menjalankan ketentuan-ketentuan Islam, Allah akan melapangkan rezekinya serta memudahkan semua urusan dunia mereka.\n\nDalam rangka melapangkan rezeki, Allah mengungkapkannya dengan kata \"air yang segar\", karena air itu adalah sumber kehidupan. Banyak air berarti kebahagiaan yang luas. Firman Allah:\n\nDan sekiranya penduduk negeri beriman dan bertakwa, pasti Kami akan melimpahkan kepada mereka berkah dari langit dan bumi. (al-A'raf/7: 96)",
+          "17": "Allah menjelaskan dalam ayat ini bahwa mereka diberi kelapangan hidup untuk menguji dan mengamati siapa di antara mereka yang mensyukuri nikmat-Nya dan siapa pula yang mengingkarinya. Bagi yang mensyukurinya, Allah menyediakan balasan yang paling sempurna, dan bagi mereka yang mengingkari, Allah memberikan kesempatan dan mengundurkan siksa-Nya. Kemudian barulah Allah menjatuhkan azab-Nya. Dalam ayat yang lain, Allah berfirman:\n\nDan Aku memberi tenggang waktu kepada mereka. Sungguh, rencana-Ku sangat teguh. (al-Qalam/68: 45)\n\nSelanjutnya Allah menjelaskan bahwa barang siapa yang berpaling dari Al-Qur'an dan petunjuk-Nya, tanpa mengikuti perintah-perintah-Nya serta tidak pula menjauhi larangan-larangan-Nya, Allah akan menyiksanya dengan azab yang paling dahsyat dan ia tidak dapat melepaskan diri daripada-Nya.",
+          "18": "Dalam ayat ini, Allah menyatakan bahwa masjid-masjid itu adalah milik-Nya. Oleh sebab itu, seyogyanya tidak ada penyembahan di dalamnya selain kepada-Nya dan tidak pula mempersekutukan-Nya.\n\nQatadah berkata, \"Orang-orang Yahudi dan Nasrani bila masuk ke gereja dan tempat-tempat peribadatan, mereka mempersekutukan Allah dengan sembahan-sembahan lainnya. Lalu Allah memerintahkan kepada Nabi-Nya agar mengesakan-Nya dan mengabdi kepada-Nya dengan penuh khusyu. \n\nAl-hasan al-Basri berkata, \"Yang dimaksud dengan masjid-masjid adalah semua tempat sujud di bumi, baik yang telah disediakan untuk sujud maupun tidak, karena bumi seluruhnya adalah tempat sujud bagi umat Nabi Muhammad.\" Pengertian semacam ini adalah masjid dalam arti lugawi atau bahasa, sebagaimana sabda Rasulullah yang diriwayatkan oleh al-Bukhari, Muslim, dan an-Nasa'i dari Jabir:\n\nTelah dijadikan bumi ini seluruhnya bagiku sebagai tempat sujud dan menyucikan. (Riwayat al-Bukhari, Muslim, dan an-Nasa'i) \n\nMasjid bukan hanya untuk salat saja, melainkan untuk berbagai kegiatan ibadah-ibadah lainnya.",
+          "19": "Dalam ayat ini, dijelaskan bahwa ketika Nabi Muhammad menyembah Allah, maka jin-jin yang menyaksikannya menjadi heran dan tercengang melihat cara Nabi dan para sahabat menyembah-Nya. Keheranan itu juga dikarenakan bacaan Al-Qur'an yang belum pernah mereka dengar. Lebih-lebih lagi ketika melihat para sahabat sebagai makmum mengikuti Nabi Muhammad salat dalam keadaan berdiri, rukuk, dan sujud.\n\nAl-hasan dan Qatadah berkata, \"Ketika hamba Allah menyiarkan risalah dengan memanggil untuk mentauhidkan Allah, berbeda dengan ibadah orang-orang musyrik kepada berhala-berhala mereka, maka hampir orang-orang kafir yang menentang dan memusuhi Nabi Muhammad, bersatu padu dan bantu-membantu dalam memusuhi-Nya.",
+          "2": "Sebagaimana di ayat pertama, dalam ayat kedua ini Allah menyatakan bahwa jin telah mendengar Al-Qur'an yang membuat mereka takjub karena memberi petunjuk kepada jalan yang benar, lalu mereka beriman. Mereka bertekad tidak akan mempersekutukan Allah dengan apa pun. Apa yang mereka dengar dan sikap mereka setelah itu juga disampaikan kepada kaum mereka, sebagaimana disebutkan juga dalam ayat lain:\n\nMaka ketika telah selesai, mereka kembali kepada kaumnya (untuk) memberi peringatan. (al-Ahqaf/46: 29)",
+          "20": "Dalam ayat ini, Allah menyuruh Nabi Muhammad agar mengatakan kepada orang-orang yang memusuhinya bahwa beliau hanya menyembah Allah dan tidak mempersekutukan-Nya dengan suatu apa pun. Hal yang demikian itu bukanlah suatu yang luar biasa dan bukan pula suatu yang harus dibenci, sehingga mereka beramai-ramai memusuhinya.",
+          "21": "Allah menyatakan bahwa Nabi Muhammad tidak dapat bertindak lain dalam persoalan tersebut, tidak sanggup memberi petunjuk, dan mendatangkan kebahagiaan atau kebajikan bagi mereka. Allah memerintahkan Nabi saw untuk menyampaikan kepada orang-orang kafir bahwa ia tidak dapat memberi suatu kemudaratan kepada mereka, baik dalam urusan agama maupun urusan dunia, dan tidak dapat pula memberi manfaat kepada mereka. Hanya Allah yang dapat berbuat demikian seluruhnya. Allah memiliki segala sesuatu dan Dialah yang Mahakuasa atas segala sesuatu. \n\nNabi Muhammad juga diperintahkan untuk bertawakal kepada Allah karena Dialah yang akan memberi pahala atas tindakannya yang baik. Dia pulalah yang akan memberi balasan kepada orang-orang kafir atas tindakan-tindakan buruk yang mereka lakukan. Hal ini berarti pula bahwa Nabi saw tidak akan meninggalkan dakwah walaupun orang-orang kafir terus menentang.",
+          "22": "Dalam ayat-ayat ini, Allah menyatakan bahwa Nabi Muhammad tidak sanggup melindungi dirinya sebagaimana ia tidak sanggup pula melindungi orang lain. Oleh sebab itu, Allah menyuruh Nabi-Nya untuk mengatakan bahwa tidak ada seorang pun di antara makhluk Allah yang sanggup melindunginya dari kemudaratan bila Allah menghendakinya. Tidak ada yang dapat membantunya dan tidak ada tempat berlindung selain kepada Allah. Bila Nabi saw terus menjalankan risalah dan menaati-Nya, Allah pasti akan melindunginya. Maksudnya, tidak ada yang akan membela Nabi saw dari ancaman-ancaman Allah bila ia tidak menjalankan risalah-Nya. Nabi hanya bertugas untuk menyampaikan risalah dan peringatan Allah sebagaimana firman-Nya:\n\nWahai Rasul! Sampaikanlah apa yang diturunkan Tuhanmu kepadamu. Jika tidak engkau lakukan (apa yang diperintahkan itu) berarti engkau tidak menyampaikan amanat-Nya. Dan Allah memelihara engkau dari (gangguan) manusia. (al-Ma'idah/5: 67)\n\nSelanjutnya Allah menjelaskan bahwa barang siapa yang berani durhaka terhadap suatu perintah atau larangan-Nya serta mendustai Rasul-Nya maka baginya telah disediakan neraka yang akan ditempatinya untuk selama-lamanya. Ia tidak akan sanggup menghindarkan diri dari neraka itu.",
+          "23": "Dalam ayat-ayat ini, Allah menyatakan bahwa Nabi Muhammad tidak sanggup melindungi dirinya sebagaimana ia tidak sanggup pula melindungi orang lain. Oleh sebab itu, Allah menyuruh Nabi-Nya untuk mengatakan bahwa tidak ada seorang pun di antara makhluk Allah yang sanggup melindunginya dari kemudaratan bila Allah menghendakinya. Tidak ada yang dapat membantunya dan tidak ada tempat berlindung selain kepada Allah. Bila Nabi saw terus menjalankan risalah dan menaati-Nya, Allah pasti akan melindunginya. Maksudnya, tidak ada yang akan membela Nabi saw dari ancaman-ancaman Allah bila ia tidak menjalankan risalah-Nya. Nabi hanya bertugas untuk menyampaikan risalah dan peringatan Allah sebagaimana firman-Nya:\n\nWahai Rasul! Sampaikanlah apa yang diturunkan Tuhanmu kepadamu. Jika tidak engkau lakukan (apa yang diperintahkan itu) berarti engkau tidak menyampaikan amanat-Nya. Dan Allah memelihara engkau dari (gangguan) manusia. (al-Ma'idah/5: 67)\n\nSelanjutnya Allah menjelaskan bahwa barang siapa yang berani durhaka terhadap suatu perintah atau larangan-Nya serta mendustai Rasul-Nya maka baginya telah disediakan neraka yang akan ditempatinya untuk selama-lamanya. Ia tidak akan sanggup menghindarkan diri dari neraka itu.",
+          "24": "Allah lalu menghibur dan menenteramkan Nabi Muhammad serta mengejek orang-orang kafir karena kekurangperhatian mereka terhadap jin, sedangkan mereka mengaku sebagai cerdik pandai, dan juga karena kecerobohan mereka mendustakan dan mengejek sesuatu. Akan tetapi di samping itu, mereka cepat mengakui kebenaran jin serta mengharap petunjuk darinya. Dalam ayat ini, Allah menjelaskan bahwa orang-orang kafir senantiasa menghina dan mengejek orang-orang mukmin sehingga mereka melihat dengan mata kepala sendiri siksa-siksa yang dijanjikan kepada mereka. Ketika itu, barulah mereka sadar siapakah sebenarnya yang hina, apakah orang-orang mukmin yang mentauhidkan Allah ataukah orang-orang musyrik yang tidak mempunyai pembantu dan penolong?\n\n¦ sehingga apabila mereka telah melihat apa yang diancamkan kepada mereka, baik azab maupun Kiamat, maka mereka akan mengetahui siapa yang lebih jelek kedudukannya dan lebih lemah bala tentaranya. (Maryam/19: 75)",
+          "25": "Ayat ini dan ayat-ayat sesudahnya adalah jawaban atas pertanyaan, \"Bilakah datangnya hari yang dijanjikan itu kepada kami.\" Allah menyuruh Nabi-Nya agar menyampaikan kepada manusia bahwa hari Kiamat itu pasti akan tiba, tidak ada keraguan padanya. Akan tetapi, tidak ada yang mengetahui kapan waktunya tiba, apakah dalam waktu dekat ataukah masih dalam jangka waktu yang panjang.\n\nNabi saw pernah ditanya Jibril tentang hari Kiamat ketika berhadapan dengan Nabi saw dalam rupa seorang Badui, tetapi beliau tidak menjawabnya. Antara lain Jibril bertanya, \"Hai Muhammad! Kabarkan kepadaku tentang hari Kiamat itu.\" Beliau menjawab, \"Orang yang ditanya tidak lebih tahu daripada yang bertanya.\" Kemudian orang Badui itu bertanya lagi dengan suara keras, \"Hai Muhammad! Bilakah tibanya hari Kiamat itu?\" Nabi menjawab, \"Jangan khawatir, ia pasti datang, tetapi apa yang telah engkau sediakan untuk menghadapinya?\" Badui menjawab, \"Saya tidak banyak mengerjakan salat atau puasa, tetapi saya cinta kepada Allah dan Rasul-Nya.\" Lalu Nabi saw bersabda, \"Maka engkau bersama orang-orang yang engkau cintai.\" Anas berkata, \"Orang-orang mukmin tidak gembira terhadap sesuatu sebagaimana gembira mereka mendengar hadis ini.\"",
+          "26": "Dalam ayat ini, Allah menerangkan bahwa Dia mengetahui semua yang gaib, tidak terlihat, dan tidak diketahui oleh hamba-Nya. Semua yang gaib yang tidak dapat diketahui kecuali oleh Allah, dapat diketahui oleh para rasul yang diridai oleh-Nya dan Dia akan memperlihatkan kepada mereka sekadar apa yang dikehendaki-Nya. Allah berfirman:\n\nDan mereka tidak mengetahui sesuatu apa pun tentang ilmu-Nya melainkan apa yang Dia kehendaki. (al-Baqarah/2: 255)\n\nAyat ini menunjukkan bahwa pekerjaan tukang tenung, ahli nujum, dan tukang sihir semuanya itu salah karena mereka tidak termasuk orang-orang yang diridai Allah, bahkan mereka termasuk yang dibenci-Nya. Ayat ini juga menerangkan bahwa orang-orang yang mengaku bahwa bintang itu dapat menunjukkan siapa yang akan hidup dan siapa pula yang akan mati, adalah orang-orang yang telah kafir dan mengingkari Al-Qur'an.\n\nFakhruddin ar-Razi berkata, \"Yang dimaksud dengan tidak dapat menyaksikan yang gaib adalah gaib yang khusus yaitu tentang waktu tibanya hari Kiamat.\"",
+          "27": "Selanjutnya Allah mengungkapkan bahwa para rasul yang memperoleh keridaan-Nya sehingga dapat menyaksikan alam gaib, dijaga oleh malaikat Hafadhah dengan penjagaan yang sangat ketat. Dengan penjagaan itu, godaan setan, jin, dan para pengacau lainnya tidak sampai kepada mereka, sehingga para rasul itu dapat menyampaikan wahyu-wahyu Allah menurut aslinya. Mereka juga dijaga dari rongrongan setan-setan manusia sehingga mereka selamat dari bahaya dan kemudaratan manusia.\n\nAdh-ahhak berkata, \"Allah tidak mengutus seorang rasul kecuali baginya telah disiapkan pengawal-pengawal dari malaikat untuk menjaganya dari setan-setan yang datang dalam bentuk rupa malaikat. Bila setan-setan itu datang, maka pengawalnya mengingatkannya agar hati-hati karena yang datang itu setan, dan bila yang menemui rasul itu malaikat, maka pengawal berkata, \"Ini adalah utusan Tuhanmu.\"\n\nPengawal-pengawal itu adalah malaikat yang bertugas menjaga kekuatan lahir dan batin para rasul dan untuk memelihara mereka dari bisikan-bisikan setan.",
+          "28": "Dalam ayat ini, Allah menerangkan tujuan dari penjagaan yang sangat rapi itu, yaitu agar para rasul itu dapat menjalankan tugas dengan sempurna dan agar wahyu-wahyu yang disampaikan kepada mereka terpelihara dengan baik. Penjagaan itu juga bertujuan agar dapat dibuktikan dengan pasti bahwa para rasul itu telah menyampaikan risalah Tuhan mereka kepada manusia dengan sebaik-baiknya. Allah berfirman:\n\nDan Allah pasti mengetahui orang-orang yang beriman dan Dia pasti mengetahui orang-orang yang munafik. (al-'Ankabut/29: 11)\n\nSelanjutnya Allah menjelaskan bahwa ilmu-Nya meliputi apa yang diketahui oleh malaikat-malaikat pengawas, apa yang telah ada, dan yang akan ada satu persatu. Dia mengetahui segala sesuatu secara sempurna, tidak ada persamaan. Malaikat itu adalah perantara yang menyampaikan ilmu-ilmu-Nya kepada para rasul.",
+          "3": "Dalam ayat ini, diterangkan bahwa sebagaimana mereka menghindarkan diri dari mempersekutukan Allah, para jin itu juga menyucikan-Nya dari mempunyai istri atau anak. Mempunyai teman istri dan anak hanyalah keperluan manusia, sebagaimana firman Allah:\n\nDan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya. (ar-Rum/30: 21)",
+          "4": "Dalam ayat ini, diungkapkan bahwa di antara jin-jin itu ada yang mengucapkan perkataan yang jauh dari kebenaran, yaitu bahwa Allah mempunyai anak dan teman wanita.",
+          "5": "Dalam ayat ini diterangkan bahwa jin itu menyatakan tidak pantas bila ada jin maupun manusia yang berani mengatakan Allah beranak dan mempunyai istri.",
+          "6": "Jin itu juga mengatakan bahwa banyak di antara manusia yang berlindung dan memohon kepada jin. Hal itu mengakibatkan manusia dikuasai oleh jin, dan dibawa untuk berbuat kejahatan sehingga mereka durhaka dan berdosa. Firman Allah:\n\nDan (ingatlah) pada hari ketika Dia mengumpulkan mereka semua (dan Allah berfirman), \"Wahai golongan jin! Kamu telah banyak (menyesatkan) manusia¦.\" (al-An'am/6: 128)",
+          "7": "Selanjutnya diterangkannya bahwa jin yang tidak beriman itu mengira sebagaimana perkiraan manusia, bahwa Allah tidak akan mengutus seorang rasul pun kepada makhluk-Nya untuk mengajak mereka kepada tauhid dan iman kepada-Nya dan hari kiamat.",
+          "8": "Pada ayat ini, Allah menambah lagi pernyataan jin ketika Dia mengutus Nabi Muhammad dan menurunkan Al-Qur'an kepadanya serta menjaga beliau dari jin-jin itu. Langit ketika itu dijaga dengan ketat, dan panah-panah api disediakan di seluruh penjuru langit untuk mencegah jin-jin mendekatinya guna mencuri berita-berita yang dapat didengar, sebagaimana yang sering mereka lakukan.\n\nTelah diriwayatkan oleh at-Tirmidhi, dan ath-thabrani dari Ibnu 'Abbas, ia berkata: \n\nDahulu jin-jin itu dapat naik ke langit untuk mendengar wahyu. Ketika mereka mendengar suatu kata lalu mereka tambah dengan sembilan kata lainnya. Ucapan (yang mereka dengar) adalah benar tetapi tambahan-tambahan mereka semuanya bohong. Ketika Nabi saw diutus menjadi rasul, mereka dilarang menduduki tempat-tempat tersebut. Lalu mereka sampaikan larangan tersebut kepada Iblis; sedangkan ketika itu bintang-bintang belum dipakai untuk memanah jin-jin itu. Lalu iblis berkata kepada mereka, \"Larangan itu disebabkan suatu kejadian di muka bumi,\" lalu Iblis mengirim tentara-tentaranya untuk menyelidiki kejadian tersebut. Mereka mendapatkan Nabi saw yang sedang mengerjakan salat di antara dua gunung di Mekah, lalu mereka menemui Iblis dan menyampaikan penemuan mereka itu kepadanya, lalu Iblis berkata, \"Inilah kejadian yang terjadi di permukaan bumi.\" (Riwayat at-Tirmizi dan ath-thabrani)",
+          "9": "Dalam ayat ini kembali dijelaskan tentang keterangan jin bahwa mereka menduduki tempat-tempat tersebut tanpa ada penjaga dan panah-panah api. Mereka lalu diusir dari sana sehingga tidak dapat mencuri atau mendengar Al-Qur'an sedikit pun untuk disampaikan kepada ahli-ahli nujum dan tukang-tukang tenung yang akan mencampuradukkan yang benar dengan yang batil. Yang demikian itu disebabkan kasih sayang Allah kepada hamba-Nya dan sebagai penjagaan terhadap kitab-Nya, Al-Qur'an. Maka barang siapa yang ingin mencuri berita-berita tersebut sejak itu dia akan diburu dengan panah-panah api yang akan menusuk dan membinasakannya.\n\nKita harus beriman kepada apa yang diberitakan oleh Al-Qur'an mengenai jin yang mencuri berita-berita yang dapat didengarkan, kemudian mereka dilarang sesudah pengutusan Nabi Muhammad, walaupun kita tidak tahu bagaimana cara mereka mencuri, cara bagaimana penjagaan, berapa banyak para penjaga. Kita juga tidak tahu apa yang dimaksud dengan panah-panah api yang mengintip mereka, sedangkan jin itu juga berasal dari api, maka bagaimana cara mereka dapat ditembusi oleh panah-panah api itu.\n\nDi antara mufassir ada yang berpendapat bahwa yang dimaksud dengan \"tempat-tempat untuk mencuri berita\" adalah tempat-tempat yang dipergunakan oleh jin di dalam dada manusia untuk menggoda mereka dan menghalangi mereka mengikuti jalan yang benar. Sedangkan yang dimaksud dengan \"penjaga\" adalah dalil-dalil akli (akal/rasio) yang dijadikan Allah sebagai petunjuk bagi hamba-hamba-Nya, dan yang dimaksud dengan \"panah-panah api\" adalah bukti-bukti alamiah yang tersebar dalam tubuh masing-masing dan di seluruh penjuru alam.\n\nDengan demikian, maksud ayat tersebut adalah sesungguhnya Al-Qur'an yang mengandung bukti-bukti akliah dan alamiah adalah penjaga agama dari kemasukan hal-hal syubhat yang dilontarkan oleh setan, sebagai alat untuk menggoda dan membimbangkan orang-orang yang dapat digodanya. Juga untuk mempengaruhi jiwa-jiwa orang yang sesat agar mereka tidak menghiraukan agama dan menolak petunjuk-petunjuknya. Maka barang siapa yang ingin mempengaruhi jiwa-jiwa orang yang beriman dengan keragu-raguan dan pikiran yang bukan-bukan, maka ia akan berhadapan dengan bukti-bukti yang dapat memusnahkan keragu-raguan itu dari akar-akarnya."
+        }
+      }
+    },
+    "tajweed": {
+      "1": [
+        {
+          "class": "ghunnah",
+          "end": 26,
+          "start": 24
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 49,
+          "start": 44
+        },
+        {
+          "class": "ghunnah",
+          "end": 60,
+          "start": 58
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 72,
+          "start": 69
+        },
+        {
+          "class": "ghunnah",
+          "end": 78,
+          "start": 76
+        }
+      ],
+      "10": [
+        {
+          "class": "ghunnah",
+          "end": 7,
+          "start": 5
+        },
+        {
+          "class": "qalqalah",
+          "end": 17,
+          "start": 16
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 24,
+          "start": 20
+        },
+        {
+          "class": "ikhfa",
+          "end": 50,
+          "start": 45
+        }
+      ],
+      "11": [
+        {
+          "class": "ghunnah",
+          "end": 7,
+          "start": 5
+        },
+        {
+          "class": "ghunnah",
+          "end": 14,
+          "start": 12
+        },
+        {
+          "class": "ghunnah",
+          "end": 37,
+          "start": 35
+        },
+        {
+          "class": "ghunnah",
+          "end": 60,
+          "start": 58
+        },
+        {
+          "class": "madd-wajib",
+          "end": 70,
+          "start": 67
+        }
+      ],
+      "12": [
+        {
+          "class": "ghunnah",
+          "end": 7,
+          "start": 5
+        },
+        {
+          "class": "ghunnah",
+          "end": 16,
+          "start": 14
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 20,
+          "start": 17
+        },
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 27,
+          "start": 22
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 33,
+          "start": 28
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 72,
+          "start": 67
+        }
+      ],
+      "13": [
+        {
+          "class": "ghunnah",
+          "end": 7,
+          "start": 5
+        },
+        {
+          "class": "ghunnah",
+          "end": 14,
+          "start": 12
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 37,
+          "start": 32
+        },
+        {
+          "class": "ghunnah",
+          "end": 43,
+          "start": 41
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 61,
+          "start": 56
+        },
+        {
+          "class": "iqlab",
+          "end": 68,
+          "start": 66
+        },
+        {
+          "class": "iqlab",
+          "end": 71,
+          "start": 69
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 100,
+          "start": 98
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 103,
+          "start": 101
+        }
+      ],
+      "14": [
+        {
+          "class": "ghunnah",
+          "end": 7,
+          "start": 5
+        },
+        {
+          "class": "ghunnah",
+          "end": 14,
+          "start": 12
+        },
+        {
+          "class": "ghunnah",
+          "end": 39,
+          "start": 37
+        },
+        {
+          "class": "madd-wajib",
+          "end": 83,
+          "start": 79
+        }
+      ],
+      "15": [
+        {
+          "class": "ghunnah",
+          "end": 6,
+          "start": 4
+        },
+        {
+          "class": "ghunnah",
+          "end": 43,
+          "start": 41
+        }
+      ],
+      "16": [
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 10,
+          "start": 5
+        },
+        {
+          "class": "idgham-mimi",
+          "end": 67,
+          "start": 62
+        },
+        {
+          "class": "madd-wajib",
+          "end": 70,
+          "start": 68
+        }
+      ],
+      "17": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 33,
+          "start": 28
+        },
+        {
+          "class": "ikhfa",
+          "end": 48,
+          "start": 43
+        },
+        {
+          "class": "ikhfa",
+          "end": 79,
+          "start": 77
+        },
+        {
+          "class": "ikhfa",
+          "end": 82,
+          "start": 80
+        }
+      ],
+      "18": [
+        {
+          "class": "ghunnah",
+          "end": 7,
+          "start": 5
+        },
+        {
+          "class": "qalqalah",
+          "end": 38,
+          "start": 37
+        }
+      ],
+      "19": [
+        {
+          "class": "ghunnah",
+          "end": 7,
+          "start": 5
+        },
+        {
+          "class": "ghunnah",
+          "end": 15,
+          "start": 13
+        },
+        {
+          "class": "qalqalah",
+          "end": 27,
+          "start": 26
+        },
+        {
+          "class": "qalqalah",
+          "end": 42,
+          "start": 41
+        }
+      ],
+      "2": [
+        {
+          "class": "madd-jaiz",
+          "end": 11,
+          "start": 7
+        },
+        {
+          "class": "ghunnah",
+          "end": 35,
+          "start": 33
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 53,
+          "start": 48
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 73,
+          "start": 70
+        }
+      ],
+      "20": [
+        {
+          "class": "ghunnah",
+          "end": 9,
+          "start": 7
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 15,
+          "start": 12
+        },
+        {
+          "class": "qalqalah",
+          "end": 18,
+          "start": 17
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 40,
+          "start": 37
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 55,
+          "start": 51
+        }
+      ],
+      "21": [
+        {
+          "class": "ghunnah",
+          "end": 9,
+          "start": 7
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 18,
+          "start": 15
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 39,
+          "start": 36
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 42,
+          "start": 40
+        }
+      ],
+      "22": [
+        {
+          "class": "ghunnah",
+          "end": 9,
+          "start": 7
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 20,
+          "start": 15
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 51,
+          "start": 49
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 56,
+          "start": 54
+        },
+        {
+          "class": "ikhfa",
+          "end": 77,
+          "start": 72
+        }
+      ],
+      "23": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 13,
+          "start": 11
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 16,
+          "start": 14
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 52,
+          "start": 47
+        },
+        {
+          "class": "ghunnah",
+          "end": 85,
+          "start": 83
+        },
+        {
+          "class": "ghunnah",
+          "end": 104,
+          "start": 102
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 128,
+          "start": 125
+        }
+      ],
+      "24": [
+        {
+          "class": "madd-jaiz",
+          "end": 8,
+          "start": 2
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 77,
+          "start": 75
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 80,
+          "start": 78
+        }
+      ],
+      "25": [
+        {
+          "class": "qalqalah",
+          "end": 13,
+          "start": 12
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 20,
+          "start": 16
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 33,
+          "start": 28
+        },
+        {
+          "class": "qalqalah",
+          "end": 57,
+          "start": 56
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 77,
+          "start": 73
+        }
+      ],
+      "26": [
+        {
+          "class": "madd-jaiz",
+          "end": 48,
+          "start": 44
+        }
+      ],
+      "27": [
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 28,
+          "start": 23
+        },
+        {
+          "class": "ikhfa",
+          "end": 38,
+          "start": 33
+        },
+        {
+          "class": "ghunnah",
+          "end": 42,
+          "start": 40
+        },
+        {
+          "class": "iqlab",
+          "end": 59,
+          "start": 57
+        },
+        {
+          "class": "iqlab",
+          "end": 62,
+          "start": 60
+        }
+      ],
+      "28": [
+        {
+          "class": "ikhfa",
+          "end": 19,
+          "start": 14
+        },
+        {
+          "class": "qalqalah",
+          "end": 20,
+          "start": 19
+        },
+        {
+          "class": "qalqalah",
+          "end": 25,
+          "start": 24
+        }
+      ],
+      "3": [
+        {
+          "class": "ghunnah",
+          "end": 7,
+          "start": 5
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 59,
+          "start": 54
+        }
+      ],
+      "4": [
+        {
+          "class": "ghunnah",
+          "end": 7,
+          "start": 5
+        }
+      ],
+      "5": [
+        {
+          "class": "ghunnah",
+          "end": 7,
+          "start": 5
+        },
+        {
+          "class": "ghunnah",
+          "end": 16,
+          "start": 14
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 20,
+          "start": 17
+        },
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 27,
+          "start": 22
+        },
+        {
+          "class": "ikhfa",
+          "end": 33,
+          "start": 28
+        },
+        {
+          "class": "ikhfa",
+          "end": 49,
+          "start": 45
+        },
+        {
+          "class": "ghunnah",
+          "end": 59,
+          "start": 57
+        }
+      ],
+      "6": [
+        {
+          "class": "ghunnah",
+          "end": 7,
+          "start": 5
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 27,
+          "start": 22
+        },
+        {
+          "class": "ikhfa",
+          "end": 40,
+          "start": 36
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 66,
+          "start": 61
+        },
+        {
+          "class": "ghunnah",
+          "end": 77,
+          "start": 75
+        }
+      ],
+      "7": [
+        {
+          "class": "ghunnah",
+          "end": 7,
+          "start": 5
+        },
+        {
+          "class": "ghunnah",
+          "end": 17,
+          "start": 15
+        },
+        {
+          "class": "ikhfa",
+          "end": 36,
+          "start": 32
+        },
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 46,
+          "start": 41
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 52,
+          "start": 47
+        },
+        {
+          "class": "qalqalah",
+          "end": 54,
+          "start": 53
+        }
+      ],
+      "8": [
+        {
+          "class": "ghunnah",
+          "end": 7,
+          "start": 5
+        },
+        {
+          "class": "madd-wajib",
+          "end": 29,
+          "start": 27
+        },
+        {
+          "class": "qalqalah",
+          "end": 39,
+          "start": 38
+        },
+        {
+          "class": "ikhfa",
+          "end": 61,
+          "start": 59
+        },
+        {
+          "class": "ikhfa",
+          "end": 64,
+          "start": 62
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 71,
+          "start": 69
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 74,
+          "start": 72
+        }
+      ],
+      "9": [
+        {
+          "class": "ghunnah",
+          "end": 7,
+          "start": 5
+        },
+        {
+          "class": "ghunnah",
+          "end": 14,
+          "start": 12
+        },
+        {
+          "class": "qalqalah",
+          "end": 20,
+          "start": 19
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 65,
+          "start": 60
+        },
+        {
+          "class": "qalqalah",
+          "end": 88,
+          "start": 87
+        },
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 102,
+          "start": 100
+        },
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 105,
+          "start": 103
+        }
+      ]
+    },
+    "tajweed_basic": {
+      "1": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 27,
+              "rule": "ghunnah",
+              "start": 24
+            },
+            {
+              "end": 50,
+              "rule": "idgham-bighunnah",
+              "start": 44
+            },
+            {
+              "end": 61,
+              "rule": "ghunnah",
+              "start": 58
+            },
+            {
+              "end": 79,
+              "rule": "ghunnah",
+              "start": 76
+            }
+          ],
+          "arabic_sha256": "9c7221ef5064f4e963405746c8b35b7457eaff20c91a0c11863d7bc8a4cc0e7e",
+          "ayah": 1,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "ffd7a2dc64d48ee449fdd06ab7543d11fa3aa5e363a752f4af97531a5c2be190",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "10": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 8,
+              "rule": "ghunnah",
+              "start": 5
+            },
+            {
+              "end": 47,
+              "rule": "ikhfa",
+              "start": 45
+            },
+            {
+              "end": 81,
+              "rule": "izhar-syafawi",
+              "start": 79
+            },
+            {
+              "end": 91,
+              "rule": "izhar-syafawi",
+              "start": 89
+            }
+          ],
+          "arabic_sha256": "ce361e7a983b8834d49e24929f86b603d5701473cd84e305874cc50a1cc3ae9c",
+          "ayah": 10,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "c10240dabeed0989f935dbcbf1e8a64663cbb14ae8a5dea5dba1afed0713cb17",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "11": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 8,
+              "rule": "ghunnah",
+              "start": 5
+            },
+            {
+              "end": 15,
+              "rule": "ghunnah",
+              "start": 12
+            },
+            {
+              "end": 38,
+              "rule": "ghunnah",
+              "start": 35
+            },
+            {
+              "end": 61,
+              "rule": "ghunnah",
+              "start": 58
+            }
+          ],
+          "arabic_sha256": "50ee3fdff70f95b71355b80d19f80250613bd9c939f1ea34cf1c5aa70a95b699",
+          "ayah": 11,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "14af6424d963e62a452360be202f2c4645166b0b7fa13b6c6038bc3b629fa912",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "12": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 8,
+              "rule": "ghunnah",
+              "start": 5
+            },
+            {
+              "end": 17,
+              "rule": "ghunnah",
+              "start": 14
+            },
+            {
+              "end": 28,
+              "rule": "idgham-bilaghunnah",
+              "start": 22
+            },
+            {
+              "end": 34,
+              "rule": "idgham-bighunnah",
+              "start": 28
+            },
+            {
+              "end": 73,
+              "rule": "idgham-bighunnah",
+              "start": 67
+            }
+          ],
+          "arabic_sha256": "4a1d4889805a5ba309a9defce819942c9b7ee4d66effe09fe48a4e20500a13b6",
+          "ayah": 12,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "2c363c6465323b8c3d9157fd6a961b25f970ca67a0023c3571fd72aef189baba",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "13": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 8,
+              "rule": "ghunnah",
+              "start": 5
+            },
+            {
+              "end": 15,
+              "rule": "ghunnah",
+              "start": 12
+            },
+            {
+              "end": 44,
+              "rule": "ghunnah",
+              "start": 41
+            },
+            {
+              "end": 62,
+              "rule": "idgham-bighunnah",
+              "start": 56
+            },
+            {
+              "end": 69,
+              "rule": "iqlab",
+              "start": 66
+            }
+          ],
+          "arabic_sha256": "bf4d107d63e2ff08f4867b2a8ee4abac4a7e6e01dd454cc79eb640d70d69a625",
+          "ayah": 13,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "0e1ed144cf50e152672d3179b8d6b615bec821ad3c53ac68036f2bb2579cb128",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "14": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 8,
+              "rule": "ghunnah",
+              "start": 5
+            },
+            {
+              "end": 15,
+              "rule": "ghunnah",
+              "start": 12
+            },
+            {
+              "end": 40,
+              "rule": "ghunnah",
+              "start": 37
+            }
+          ],
+          "arabic_sha256": "92e4454641dae0f951d6b62c1f4b977fd14500bb44eec5c3001c749eae3cfbe2",
+          "ayah": 14,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "c0ed8075dad42bb3afc6b5537e1ee0afd0c6b81650bc94160707ad5caaf4a47a",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "15": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 7,
+              "rule": "ghunnah",
+              "start": 4
+            },
+            {
+              "end": 43,
+              "rule": "ghunnah",
+              "start": 40
+            }
+          ],
+          "arabic_sha256": "4f5e6a0a113fe1112fcc6f7f968680b09f37b8d8d497c1a2dedc4530e312ab53",
+          "ayah": 15,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "0fc733e1eb3f25cceb92be88c8e5c9d1a06baf2a40bfe9f3cd6ff393d48376aa",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "16": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 11,
+              "rule": "idgham-bilaghunnah",
+              "start": 5
+            },
+            {
+              "end": 68,
+              "rule": "idgham-mimi",
+              "start": 62
+            },
+            {
+              "end": 72,
+              "rule": "izhar-halqi",
+              "start": 70
+            }
+          ],
+          "arabic_sha256": "1b46e05c99f6986e04314f88b4da48043032efcc3e6e7913b07f4a622ee9f6ef",
+          "ayah": 16,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "3bdc1825cee0c0d7e171e753688a45f5f5cff8138994715002c78442c33ceba2",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "17": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 15,
+              "rule": "izhar-syafawi",
+              "start": 13
+            },
+            {
+              "end": 34,
+              "rule": "idgham-bighunnah",
+              "start": 28
+            },
+            {
+              "end": 45,
+              "rule": "ikhfa",
+              "start": 43
+            }
+          ],
+          "arabic_sha256": "6113770bdc8ca8d609f29dceb8e5d6c0fbe84790da3775d6600646fdd0eff7ef",
+          "ayah": 17,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "57d096ad05215a7d0d28134fcf8c0d708fae259d86221eb8b2b980e86667d46e",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "18": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 8,
+              "rule": "ghunnah",
+              "start": 5
+            }
+          ],
+          "arabic_sha256": "62f7d55b98238403d85121dff544b237a78603d0f913bc6af8fe005f59896392",
+          "ayah": 18,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "2de501d60c0eb32aec34d92234ad3582d245fbae824bbf5b6de740ce56a6d980",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "19": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 8,
+              "rule": "ghunnah",
+              "start": 5
+            },
+            {
+              "end": 16,
+              "rule": "ghunnah",
+              "start": 13
+            }
+          ],
+          "arabic_sha256": "2c5fc5113d3af9bf768457ff7c1a779408d742251960f5fa03307c81ca949e53",
+          "ayah": 19,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "03e674d6776c75448fbdbf5ee634ad70dd37de6c5e39f8c55cc2ffa3238ef283",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "2": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 36,
+              "rule": "ghunnah",
+              "start": 33
+            },
+            {
+              "end": 54,
+              "rule": "idgham-bighunnah",
+              "start": 48
+            }
+          ],
+          "arabic_sha256": "87d8d279a5f695ee4b2ae80664738838f4d7576d29774bab846adc9516cf4dbd",
+          "ayah": 2,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "501abca46def649cd996bec4456b3ffd0db0c2d7b66466cb4eedfe61fdf2b58d",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "20": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 10,
+              "rule": "ghunnah",
+              "start": 7
+            }
+          ],
+          "arabic_sha256": "bd3b618908d9396a29e6e4930b43a1353d967b3e228257a3925c23547fe186af",
+          "ayah": 20,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "b28b7d8d54e7b05e36f9cc456f30069a232af1b4ac5a134a7bd3fd7014970d43",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "21": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 10,
+              "rule": "ghunnah",
+              "start": 7
+            },
+            {
+              "end": 22,
+              "rule": "izhar-syafawi",
+              "start": 20
+            },
+            {
+              "end": 33,
+              "rule": "izhar-syafawi",
+              "start": 31
+            }
+          ],
+          "arabic_sha256": "d893576a277aad76bc645c2ef20b862e39867972236c3d874389dc1e192a1d86",
+          "ayah": 21,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "83e40de37970f2bd950dabb00f6f26bebaad4f344ca31c1bf39527bdfed525ee",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "22": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 10,
+              "rule": "ghunnah",
+              "start": 7
+            },
+            {
+              "end": 21,
+              "rule": "idgham-bighunnah",
+              "start": 15
+            },
+            {
+              "end": 74,
+              "rule": "ikhfa",
+              "start": 72
+            }
+          ],
+          "arabic_sha256": "cae6e4726e955bd8c3d082c7674a42bec42ad97f7fed25da0f60ce396a21c3f5",
+          "ayah": 22,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "7eae6cc8c01bc9783025607f6329e77b05a42b683ca75003f3073d2a4ee91d39",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "23": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 18,
+              "rule": "ghunnah",
+              "start": 15
+            },
+            {
+              "end": 53,
+              "rule": "idgham-bighunnah",
+              "start": 47
+            },
+            {
+              "end": 86,
+              "rule": "ghunnah",
+              "start": 83
+            },
+            {
+              "end": 105,
+              "rule": "ghunnah",
+              "start": 102
+            }
+          ],
+          "arabic_sha256": "98e398679ecba8a172aaa8c11b00e2a2e9d3ddf6f08fea6d4e0375ef9a165d19",
+          "ayah": 23,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "67941b15ea690c3773824799d0259fc1498b4eaca051bc4e8b042d3f093f012f",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "24": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "88dba424afa8532ee4d4a68a52299019cfda4f8f610955a771c32f6e380892a0",
+          "ayah": 24,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "96543e4089ad87dbb2159716c9468a288be38fe38bf3a3a89cdbff0ab15f424f",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "25": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 34,
+              "rule": "idgham-bighunnah",
+              "start": 28
+            },
+            {
+              "end": 53,
+              "rule": "izhar-syafawi",
+              "start": 51
+            }
+          ],
+          "arabic_sha256": "d0c14e35157f835990c1067ad84d6f11e791d63dbb001512d981372ca6c9915c",
+          "ayah": 25,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "3290a627b4385c61a1421b3441daffb2934e0889921086ad85c575e71e2da171",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "26": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "e5272af377fb49175f083242754f03ac87cb70924275606a40ddda891e7aaaec",
+          "ayah": 26,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "7d0df2477633b44e0933c23dd867a499cd059d6bf153cca74502a80ca2349516",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "27": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 29,
+              "rule": "idgham-bilaghunnah",
+              "start": 23
+            },
+            {
+              "end": 35,
+              "rule": "ikhfa",
+              "start": 33
+            },
+            {
+              "end": 43,
+              "rule": "ghunnah",
+              "start": 40
+            },
+            {
+              "end": 60,
+              "rule": "iqlab",
+              "start": 57
+            },
+            {
+              "end": 83,
+              "rule": "izhar-halqi",
+              "start": 81
+            }
+          ],
+          "arabic_sha256": "19b49866479290e54996c58f6d538cac52ab6f65cb5c23797067902a38186332",
+          "ayah": 27,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "e5e3a1cd316c429a9a8aad209cee207cd1a1be39daa0f30c70bc4ef15c54b558",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "28": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 16,
+              "rule": "ikhfa",
+              "start": 14
+            },
+            {
+              "end": 52,
+              "rule": "izhar-syafawi",
+              "start": 50
+            },
+            {
+              "end": 79,
+              "rule": "izhar-syafawi",
+              "start": 77
+            },
+            {
+              "end": 102,
+              "rule": "izhar-halqi",
+              "start": 100
+            }
+          ],
+          "arabic_sha256": "3e001e77fe8b002727d1c22a681f98aed2110e82d88b61c9d2720bcc2fb0c269",
+          "ayah": 28,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "e1dc583d00cf33f1ddd6282c2d4ca026aa1a1cef0322cda128abce0ea23ce7e3",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "3": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 8,
+              "rule": "ghunnah",
+              "start": 5
+            },
+            {
+              "end": 60,
+              "rule": "idgham-bighunnah",
+              "start": 54
+            }
+          ],
+          "arabic_sha256": "a93830dfce9de56b795662408b1e99bd5a46819c60fb24c7b0eb22b9ca633c84",
+          "ayah": 3,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "801ffe626f877616650607e7dd274fee9817af6c6b7717d2b4f820200c696570",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "4": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 8,
+              "rule": "ghunnah",
+              "start": 5
+            }
+          ],
+          "arabic_sha256": "349e3f7e23f40207e8613ffb17db0456b26caf64ec9663a13e0d8bdf1b3c1145",
+          "ayah": 4,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "965eaca46ec18182361cb6a54a715a502ad23e55568aabb7f5c08b402441a6b2",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "5": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 8,
+              "rule": "ghunnah",
+              "start": 5
+            },
+            {
+              "end": 17,
+              "rule": "ghunnah",
+              "start": 14
+            },
+            {
+              "end": 28,
+              "rule": "idgham-bilaghunnah",
+              "start": 22
+            },
+            {
+              "end": 30,
+              "rule": "ikhfa",
+              "start": 28
+            },
+            {
+              "end": 47,
+              "rule": "ikhfa",
+              "start": 45
+            },
+            {
+              "end": 60,
+              "rule": "ghunnah",
+              "start": 57
+            }
+          ],
+          "arabic_sha256": "102bf577aca40d569d3d60494880dab03b75fa98e8233bfb3829d72b65d1487f",
+          "ayah": 5,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "c9b850b807913a7880c33a2a939e39717d06ece2d732a1106bc677bf173e22f0",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "6": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 8,
+              "rule": "ghunnah",
+              "start": 5
+            },
+            {
+              "end": 28,
+              "rule": "idgham-bighunnah",
+              "start": 22
+            },
+            {
+              "end": 38,
+              "rule": "ikhfa",
+              "start": 36
+            },
+            {
+              "end": 67,
+              "rule": "idgham-bighunnah",
+              "start": 61
+            },
+            {
+              "end": 78,
+              "rule": "ghunnah",
+              "start": 75
+            },
+            {
+              "end": 92,
+              "rule": "izhar-syafawi",
+              "start": 90
+            }
+          ],
+          "arabic_sha256": "aa2e94ad03bbf47813c3515d9cbdf99f524ff620029e89a6f3a91673ed387bcf",
+          "ayah": 6,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "de88973d558178bdd01915a9a2e7d57dc4dde5473547f44d3b4ae9aabbf1d114",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "7": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 8,
+              "rule": "ghunnah",
+              "start": 5
+            },
+            {
+              "end": 12,
+              "rule": "izhar-syafawi",
+              "start": 10
+            },
+            {
+              "end": 18,
+              "rule": "ghunnah",
+              "start": 15
+            },
+            {
+              "end": 34,
+              "rule": "ikhfa",
+              "start": 32
+            },
+            {
+              "end": 47,
+              "rule": "idgham-bilaghunnah",
+              "start": 41
+            },
+            {
+              "end": 53,
+              "rule": "idgham-bighunnah",
+              "start": 47
+            }
+          ],
+          "arabic_sha256": "4dfb2982e4fce394e457505303e57ce46cd73a55caaa317c3829b97bf86b5909",
+          "ayah": 7,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "d3ef3d3ca93078d02fab2aa7faf93d39ba65ffdcbbdb55ea43060442d006a936",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "8": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 8,
+              "rule": "ghunnah",
+              "start": 5
+            }
+          ],
+          "arabic_sha256": "01c980171f1f79a4f1bb3cb76cadea61a459a116bf4675de76034384c92cbed1",
+          "ayah": 8,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "72d07b49afca5c6e4561ff93444d1feeaa9e9b2dce14ed5790bee928d2294572",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "9": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 8,
+              "rule": "ghunnah",
+              "start": 5
+            },
+            {
+              "end": 15,
+              "rule": "ghunnah",
+              "start": 12
+            },
+            {
+              "end": 30,
+              "rule": "izhar-halqi",
+              "start": 28
+            },
+            {
+              "end": 66,
+              "rule": "idgham-bighunnah",
+              "start": 60
+            }
+          ],
+          "arabic_sha256": "b7191c7d8bdc2722957698515bbf850c8b7b7afa6f660cbf6997ceb1034c1834",
+          "ayah": 9,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 72
+        },
+        "payload_sha256": "a93f339e88220dc05dadcd8f03f4c4c8569b1b5d05fbb5855edce58468f18231",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      }
+    },
+    "text": {
+      "1": "قُلْ اُوْحِيَ اِلَيَّ اَنَّهُ اسْتَمَعَ نَفَرٌ مِّنَ الْجِنِّ فَقَالُوْٓا اِنَّا سَمِعْنَا قُرْاٰنًا عَجَبًاۙ",
+      "10": "وَّاَنَّا لَا نَدْرِيْٓ اَشَرٌّ اُرِيْدَ بِمَنْ فِى الْاَرْضِ اَمْ اَرَادَ بِهِمْ رَبُّهُمْ رَشَدًاۙ",
+      "11": "وَّاَنَّا مِنَّا الصّٰلِحُوْنَ وَمِنَّا دُوْنَ ذٰلِكَۗ  كُنَّا طَرَاۤىِٕقَ قِدَدًاۙ",
+      "12": "وَّاَنَّا ظَنَنَّآ اَنْ لَّنْ نُّعْجِزَ اللّٰهَ فِى الْاَرْضِ وَلَنْ نُّعْجِزَهٗ هَرَبًاۖ",
+      "13": "وَّاَنَّا لَمَّا سَمِعْنَا الْهُدٰىٓ اٰمَنَّا بِهٖۗ فَمَنْ يُّؤْمِنْۢ بِرَبِّهٖ فَلَا يَخَافُ بَخْسًا وَّلَا رَهَقًاۖ",
+      "14": "وَّاَنَّا مِنَّا الْمُسْلِمُوْنَ وَمِنَّا الْقٰسِطُوْنَۗ فَمَنْ اَسْلَمَ فَاُولٰۤىِٕكَ تَحَرَّوْا رَشَدًا ",
+      "15": "وَاَمَّا الْقٰسِطُوْنَ فَكَانُوْا لِجَهَنَّمَ حَطَبًاۙ",
+      "16": "وَّاَنْ لَّوِ اسْتَقَامُوْا عَلَى الطَّرِيْقَةِ لَاَسْقَيْنٰهُمْ مَّاۤءً غَدَقًاۙ",
+      "17": "لِّنَفْتِنَهُمْ فِيْهِۗ وَمَنْ يُّعْرِضْ عَنْ ذِكْرِ رَبِّهٖ يَسْلُكْهُ عَذَابًا صَعَدًاۙ",
+      "18": "وَّاَنَّ الْمَسٰجِدَ لِلّٰهِ فَلَا تَدْعُوْا مَعَ اللّٰهِ اَحَدًاۖ",
+      "19": "وَّاَنَّهٗ لَمَّا قَامَ عَبْدُ اللّٰهِ يَدْعُوْهُ كَادُوْا يَكُوْنُوْنَ عَلَيْهِ لِبَدًاۗ  ࣖ",
+      "2": "يَّهْدِيْٓ اِلَى الرُّشْدِ فَاٰمَنَّا بِهٖۗ وَلَنْ نُّشْرِكَ بِرَبِّنَآ اَحَدًاۖ",
+      "20": "قُلْ اِنَّمَآ اَدْعُوْا رَبِّيْ وَلَآ اُشْرِكُ بِهٖٓ اَحَدًا ",
+      "21": "قُلْ اِنِّيْ لَآ اَمْلِكُ لَكُمْ ضَرًّا وَّلَا رَشَدًا ",
+      "22": "قُلْ اِنِّيْ لَنْ يُّجِيْرَنِيْ مِنَ اللّٰهِ اَحَدٌ ەۙ وَّلَنْ اَجِدَ مِنْ دُوْنِهٖ مُلْتَحَدًا ۙ",
+      "23": "اِلَّا بَلٰغًا مِّنَ اللّٰهِ وَرِسٰلٰتِهٖۗ وَمَنْ يَّعْصِ اللّٰهَ وَرَسُوْلَهٗ فَاِنَّ لَهٗ نَارَ جَهَنَّمَ خٰلِدِيْنَ فِيْهَآ اَبَدًاۗ",
+      "24": "حَتّٰىٓ اِذَا رَاَوْا مَا يُوْعَدُوْنَ فَسَيَعْلَمُوْنَ مَنْ اَضْعَفُ نَاصِرًا وَّاَقَلُّ عَدَدًاۗ",
+      "25": "قُلْ اِنْ اَدْرِيْٓ اَقَرِيْبٌ مَّا تُوْعَدُوْنَ اَمْ يَجْعَلُ لَهٗ رَبِّيْٓ اَمَدًا ",
+      "26": "عٰلِمُ الْغَيْبِ فَلَا يُظْهِرُ عَلٰى غَيْبِهٖٓ اَحَدًاۙ",
+      "27": "اِلَّا مَنِ ارْتَضٰى مِنْ رَّسُوْلٍ فَاِنَّهٗ يَسْلُكُ مِنْۢ بَيْنِ يَدَيْهِ وَمِنْ خَلْفِهٖ رَصَدًاۙ",
+      "28": "لِّيَعْلَمَ اَنْ قَدْ اَبْلَغُوْا رِسٰلٰتِ رَبِّهِمْ وَاَحَاطَ بِمَا لَدَيْهِمْ وَاَحْصٰى كُلَّ شَيْءٍ عَدَدًا ࣖ",
+      "3": "وَّاَنَّهٗ تَعٰلٰى جَدُّ رَبِّنَا مَا اتَّخَذَ صَاحِبَةً وَّلَا وَلَدًاۖ",
+      "4": "وَّاَنَّهٗ كَانَ يَقُوْلُ سَفِيْهُنَا عَلَى اللّٰهِ شَطَطًاۖ",
+      "5": "وَّاَنَّا ظَنَنَّآ اَنْ لَّنْ تَقُوْلَ الْاِنْسُ وَالْجِنُّ عَلَى اللّٰهِ كَذِبًاۙ",
+      "6": "وَّاَنَّهٗ كَانَ رِجَالٌ مِّنَ الْاِنْسِ يَعُوْذُوْنَ بِرِجَالٍ مِّنَ الْجِنِّ فَزَادُوْهُمْ رَهَقًاۖ",
+      "7": "وَّاَنَّهُمْ ظَنُّوْا كَمَا ظَنَنْتُمْ اَنْ لَّنْ يَّبْعَثَ اللّٰهُ اَحَدًاۖ",
+      "8": "وَّاَنَّا لَمَسْنَا السَّمَاۤءَ فَوَجَدْنٰهَا مُلِئَتْ حَرَسًا شَدِيْدًا وَّشُهُبًاۖ",
+      "9": "وَّاَنَّا كُنَّا نَقْعُدُ مِنْهَا مَقَاعِدَ لِلسَّمْعِۗ فَمَنْ يَّسْتَمِعِ الْاٰنَ يَجِدْ لَهٗ شِهَابًا رَّصَدًاۖ"
+    },
+    "translations": {
+      "en": {
+        "name": "al-Jinn",
+        "text": {
+          "1": "Say, \"It was revealed to me that a band of jinn listened in, and said, 'We have heard a wondrous Quran.",
+          "10": "We do not know whether ill is intended for those on earth, or if their Lord intends goodness for them.",
+          "11": "Some of us are righteous, but some of us are less than that; we follow divergent paths.",
+          "12": "We realized that we cannot defeat God on earth, and that we cannot escape Him by fleeing.",
+          "13": "And when we heard the guidance, we believed in it. Whoever believes in his Lord fears neither loss, nor burden.",
+          "14": "Among us are those who are submitting, and among us are the compromisers. As for those who have submitted-it is they who pursue rectitude.",
+          "15": "But as for the compromisers-they will be firewood for Hell.'\"",
+          "16": "Had they kept true to the Path, We would have given them plenty water to drink.",
+          "17": "To test them with it. Whoever turns away from the remembrance of his Lord, He will direct him to torment ever mounting.",
+          "18": "The places of worship are for God. So do not call, besides God, upon anyone else.",
+          "19": "And when the servant of God got up calling on Him, they almost fell on him in a mass.",
+          "2": "It guides to rectitude, so we have believed in it; and we will never associate anyone with our Lord.",
+          "20": "Say, \"I pray only to my Lord, and I never associate anyone with Him.\"",
+          "21": "Say, \"It is not in my power to harm you, nor to bring you to right conduct.\"",
+          "22": "Say, \"No one can protect me from God, and I will not find any refuge except with Him.",
+          "23": "Except for a proclamation from God and His messages. He who defies God and His Messenger-for him is the Fire of Hell, in which they will dwell forever.\"",
+          "24": "Until, when they see what they were promised, they will know who is weaker in helpers, and fewer in numbers.",
+          "25": "Say, \"I do not know whether what you are promised is near, or whether my Lord will extend it for a period.\"",
+          "26": "The Knower of the Invisible; He does not disclose His Invisible to anyone.",
+          "27": "Except to a Messenger of His choosing. He then dispatches guards before him and behind him.",
+          "28": "That He may know that they have conveyed the messages of their Lord. He encompasses what they have, and has tallied everything by number.",
+          "3": "And Exalted is the Grandeur of our Lord-He never had a mate, nor a child.",
+          "4": "But the fools among us used to say nonsense about God.",
+          "5": "And we thought that humans and jinn would never utter lies about God.",
+          "6": "Some individual humans used to seek power through some individual jinn, but they only increased them in confusion.",
+          "7": "They thought, as you thought, that God would never resurrect anyone.",
+          "8": "We probed the heaven, and found it filled with stern guards and projectiles.",
+          "9": "We used to take up positions to listen in; but whoever listens now finds a projectile in wait for him."
+        }
+      },
+      "id": {
+        "name": "Jin",
+        "text": {
+          "1": "Katakanlah (Nabi Muhammad), “Telah diwahyukan kepadaku bahwa sekumpulan jin telah mendengarkan (Al-Qur’an yang kubaca).” Lalu, mereka berkata, “Kami telah mendengarkan bacaan yang menakjubkan,",
+          "10": "Sesungguhnya kami tidak mengetahui apakah keburukan yang dikehendaki terhadap siapa yang di bumi ataukah Tuhan mereka menghendaki kebaikan terhadap mereka. ",
+          "11": "Sesungguhnya di antara kami ada yang saleh dan di antara kami ada (pula) yang tidak demikian halnya. Kami menempuh jalan yang berbeda-beda.",
+          "12": "Sesungguhnya kami yakin bahwa kami tidak akan mampu melepaskan diri (dari kekuasaan) Allah di bumi dan tidak (pula) dapat lari melepaskan diri (dari)-Nya.",
+          "13": "Sesungguhnya ketika mendengar petunjuk (Al-Qur’an), kami pun beriman kepadanya. Maka, siapa yang beriman kepada Tuhannya tidak (perlu) takut akan pengurangan (pahala amalnya) dan tidak (takut pula) akan kesulitan (akibat penambahan dosa).",
+          "14": "Sesungguhnya di antara kami ada yang muslim dan ada (pula) yang menyimpang dari kebenaran. Siapa yang (memeluk) Islam telah memilih jalan yang benar.",
+          "15": "Adapun para penyimpang dari kebenaran menjadi bahan bakar (neraka) Jahanam.”",
+          "16": "Seandainya mereka tetap berjalan lurus di atas jalan itu (agama Islam), niscaya Kami akan mencurahkan air yang banyak (rezeki yang cukup).",
+          "17": "Dengan (cara) itu Kami hendak menguji mereka. Siapa yang berpaling dari peringatan Tuhannya niscaya akan dimasukkan-Nya ke dalam azab yang sangat berat. ",
+          "18": "Sesungguhnya masjid-masjid itu milik Allah. Maka, janganlah menyembah apa pun bersamaan dengan (menyembah) Allah. ",
+          "19": "Sesungguhnya ketika hamba Allah (Nabi Muhammad) berdiri menyembah-Nya (melaksanakan salat), mereka (jin-jin) itu berdesakan mengerumuninya. ",
+          "2": "yang memberi petunjuk pada kebenaran, sehingga kami pun beriman padanya dan tidak akan mempersekutukan sesuatu pun dengan Tuhan kami. ",
+          "20": "Katakanlah (Nabi Muhammad), “Sesungguhnya aku hanya menyembah Tuhanku dan aku tidak mempersekutukan-Nya dengan apa pun.”",
+          "21": "Katakanlah, “Sesungguhnya aku tidak mampu (menolak) mudarat dan tidak (pula mampu mendatangkan) kebaikan kepadamu.”",
+          "22": "Katakanlah, “Sesungguhnya tidak ada seorang pun yang dapat melindungiku dari (azab) Allah dan aku tidak akan memperoleh tempat berlindung selain-Nya. ",
+          "23": "(Yang aku mampu lakukan) hanyalah menyampaikan (peringatan) dari Allah dan risalah-Nya. Siapa yang mendurhakai Allah dan Rasul-Nya sesungguhnya akan mendapat (azab) neraka Jahanam. Mereka kekal di dalamnya selama-lamanya.”",
+          "24": "Dengan demikian, apabila melihat (azab) yang diancamkan kepadanya, mereka akan mengetahui siapakah yang lebih lemah penolongnya dan lebih sedikit jumlahnya. ",
+          "25": "Katakanlah (Nabi Muhammad), “Aku tidak mengetahui apakah (azab) yang diancamkan kepadamu itu sudah dekat atau Tuhanku menjadikan waktunya masih lama.”",
+          "26": "Dia mengetahui yang gaib. Lalu, Dia tidak memperlihatkan yang gaib itu kepada siapa pun,",
+          "27": "kecuali kepada rasul yang diridai-Nya. Sesungguhnya Dia menempatkan penjaga-penjaga (malaikat) di depan dan di belakangnya.",
+          "28": "(Yang demikian itu) agar Dia mengetahui bahwa (rasul-rasul itu) benar-benar telah menyampaikan risalah-risalah Tuhannya, sedangkan (ilmu-Nya) meliputi apa yang ada pada mereka. Dia menghitung segala sesuatu satu per satu.",
+          "3": "Sesungguhnya Maha Tinggi keagungan Tuhan kami. Dia tidak beristri dan tidak (pula) beranak.",
+          "4": "Sesungguhnya orang yang bodoh di antara kami selalu mengucapkan (perkataan) yang melampaui batas terhadap Allah.",
+          "5": "Sesungguhnya kami mengira bahwa manusia dan jin itu tidak akan mengatakan perkataan yang dusta terhadap Allah.” ",
+          "6": "Sesungguhnya ada beberapa orang laki-laki dari (kalangan) manusia yang meminta perlindungan kepada beberapa laki-laki dari (kalangan) jin sehingga mereka (jin) menjadikan mereka (manusia) bertambah sesat.",
+          "7": "Sesungguhnya mereka (jin) mengira sebagaimana kamu (orang musyrik Makkah) mengira bahwa Allah tidak akan membangkitkan kembali siapa pun (pada hari Kiamat). ",
+          "8": "(Jin berkata lagi,) “Sesungguhnya kami (jin) telah mencoba mengetahui (rahasia) langit. Maka, kami mendapatinya penuh dengan penjagaan yang kuat dan panah-panah api.",
+          "9": "Sesungguhnya kami (jin) dahulu selalu menduduki beberapa tempat (di langit) untuk mencuri dengar (berita-beritanya). Akan tetapi, sekarang731) siapa yang (mencoba) mencuri dengar pasti akan menjumpai panah api yang mengintai (untuk membakarnya)."
+        }
+      }
     }
+  }
 }

@@ -1,284 +1,1282 @@
 {
-    "86": {
-        "number": "86",
-        "name": "الطارق",
-        "name_latin": "At-Tariq",
-        "number_of_ayah": "17",
-        "text": {
-            "1": "وَالسَّمَاۤءِ وَالطَّارِقِۙ ",
-            "2": "وَمَآ اَدْرٰىكَ مَا الطَّارِقُۙ ",
-            "3": "النَّجْمُ الثَّاقِبُۙ ",
-            "4": "اِنْ كُلُّ نَفْسٍ لَّمَّا عَلَيْهَا حَافِظٌۗ ",
-            "5": "فَلْيَنْظُرِ الْاِنْسَانُ مِمَّ خُلِقَ ",
-            "6": "خُلِقَ مِنْ مَّاۤءٍ دَافِقٍۙ ",
-            "7": "يَّخْرُجُ مِنْۢ بَيْنِ الصُّلْبِ وَالتَّرَاۤىِٕبِۗ ",
-            "8": "اِنَّهٗ عَلٰى رَجْعِهٖ لَقَادِرٌۗ ",
-            "9": "يَوْمَ تُبْلَى السَّرَاۤىِٕرُۙ ",
-            "10": "فَمَا لَهٗ مِنْ قُوَّةٍ وَّلَا نَاصِرٍۗ ",
-            "11": "وَالسَّمَاۤءِ ذَاتِ الرَّجْعِۙ ",
-            "12": "وَالْاَرْضِ ذَاتِ الصَّدْعِۙ ",
-            "13": "اِنَّهٗ لَقَوْلٌ فَصْلٌۙ ",
-            "14": "وَّمَا هُوَ بِالْهَزْلِۗ ",
-            "15": "اِنَّهُمْ يَكِيْدُوْنَ كَيْدًاۙ ",
-            "16": "وَّاَكِيْدُ كَيْدًاۖ ",
-            "17": "فَمَهِّلِ الْكٰفِرِيْنَ اَمْهِلْهُمْ رُوَيْدًا ࣖ "
+  "86": {
+    "kemenag": {
+      "ayah": {
+        "1": {
+          "arabic": "وَالسَّمَاۤءِ وَالطَّارِقِۙ ",
+          "arabic_words": [
+            "وَالسَّمَاۤءِ",
+            "وَالطَّارِقِۙ"
+          ],
+          "ayah": 1,
+          "footnotes": null,
+          "id": 5932,
+          "juz": 30,
+          "kitabah": "وَالسَّمَاۤءِ وَالطَّارِقِۙ ",
+          "latin": "Was-samā'i waṭ-ṭāriq(i).",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": "الطّارق",
+            "id": 86,
+            "latin": "Aṭ-Ṭāriq",
+            "location": "Makkiyah",
+            "num_ayah": 17,
+            "page": 591,
+            "translation": "Yang Datang Pada Malam Hari",
+            "transliteration": "At-Tariq"
+          },
+          "surah_id": 86,
+          "translation": "Demi langit dan yang datang pada malam hari.",
+          "updated_at": null
         },
-        "translations": {
-            "id": {
-                "name": "Yang Datang Di Malam Hari",
-                "text": {
-                    "1": "Demi langit dan yang datang pada malam hari.",
-                    "2": "Dan tahukah kamu apakah yang datang pada malam hari itu?",
-                    "3": "(yaitu) bintang yang bersinar tajam,",
-                    "4": "setiap orang pasti ada penjaganya.",
-                    "5": "Maka hendaklah manusia memperhatikan dari apa dia diciptakan.",
-                    "6": "Dia diciptakan dari air (mani) yang terpancar,",
-                    "7": "yang keluar dari antara tulang punggung (sulbi) dan tulang dada.",
-                    "8": "Sungguh, Allah benar-benar kuasa untuk mengembalikannya (hidup setelah mati).",
-                    "9": "Pada hari ditampakkan segala rahasia,",
-                    "10": "maka manusia tidak lagi mempunyai suatu kekuatan dan tidak (pula) ada penolong.",
-                    "11": "Demi langit yang mengandung hujan,",
-                    "12": "dan bumi yang mempunyai tumbuh-tumbuhan,",
-                    "13": "sungguh, (Al-Qur'an) itu benar-benar firman pemisah (antara yang hak dan yang batil),",
-                    "14": "dan (Al-Qur'an) itu bukanlah sendagurauan.",
-                    "15": "Sungguh, mereka (orang kafir) merencanakan tipu daya yang jahat.",
-                    "16": "Dan Aku pun membuat rencana (tipu daya) yang jitu.",
-                    "17": "Karena itu berilah penangguhan kepada orang-orang kafir itu. Berilah mereka itu kesempatan untuk sementara waktu."
-                }
-            },
-            "en": {
-                "name": "ath-Thariq",
-                "text": {
-                    "1": "By the sky and at-Tariq.",
-                    "2": "But what will let you know what at-Tariq is?",
-                    "3": "The Piercing Star.",
-                    "4": "There is no soul without a Protector over it.",
-                    "5": "Let man consider what he was created from.",
-                    "6": "He was created from gushing liquid.",
-                    "7": "Issuing from between the backbone and the breastbones.",
-                    "8": "He is certainly able to return him.",
-                    "9": "On the Day when the secrets are disclosed.",
-                    "10": "He will have no strength, and no supporter.",
-                    "11": "By the sky that returns.",
-                    "12": "And the earth that cracks open.",
-                    "13": "It is a Decisive Word.",
-                    "14": "It is no joke.",
-                    "15": "They plot and scheme.",
-                    "16": "But I plot and scheme.",
-                    "17": "Therefore, give the blasphemers respite, a brief respite."
-                }
-            }
+        "10": {
+          "arabic": "فَمَا لَهٗ مِنْ قُوَّةٍ وَّلَا نَاصِرٍۗ ",
+          "arabic_words": [
+            "فَمَا",
+            "لَهٗ",
+            "مِنْ",
+            "قُوَّةٍ",
+            "وَّلَا",
+            "نَاصِرٍۗ"
+          ],
+          "ayah": 10,
+          "footnotes": null,
+          "id": 5941,
+          "juz": 30,
+          "kitabah": "فَمَا لَهٗ مِنْ قُوَّةٍ وَّلَا نَاصِرٍۗ ",
+          "latin": "Famā lahū min quwwatiw wa lā nāṣir(in).",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": "الطّارق",
+            "id": 86,
+            "latin": "Aṭ-Ṭāriq",
+            "location": "Makkiyah",
+            "num_ayah": 17,
+            "page": 591,
+            "translation": "Yang Datang Pada Malam Hari",
+            "transliteration": "At-Tariq"
+          },
+          "surah_id": 86,
+          "translation": "Maka, baginya (manusia) tidak ada lagi kekuatan dan tidak (pula) ada penolong.",
+          "updated_at": null
         },
-        "tafsir": {
-            "id": {
-                "text": {
-                    "1": "Dalam ayat-ayat ini dan pada beberapa ayat lain, Allah bersumpah dengan langit, matahari, bulan, dan malam karena terdapat padanya hal-hal, bentuk-bentuk, perjalanan-perjalanan, terbit dan tenggelamnya; maka keadaan yang ajaib dan luar biasa ini adalah bukti bagi orang yang berpikir dan memperhatikan bahwa ada penciptanya Yang Mahakuasa, tidak ada sekutu dalam penciptaannya.\n\nDalam ayat-ayat ini, Allah bersumpah dengan langit dan bintang yang terbit pada malam hari. Sinarnya memecahkan kegelapan, dan menjadi petunjuk jalan kepada manusia pada waktu gelap di bumi dan di laut. Dari bintang itu, manusia dapat mengetahui musim hujan dan hal-hal lain yang diperlukannya dalam kehidupan. Ada beberapa arti yang dikemukakan oleh para mufasir mengenai bintang tersebut. Pendapat yang terbaik adalah yang mengartikannya sebagai bintang yang bercahaya.",
-                    "2": "Dalam ayat-ayat ini dan pada beberapa ayat lain, Allah bersumpah dengan langit, matahari, bulan, dan malam karena terdapat padanya hal-hal, bentuk-bentuk, perjalanan-perjalanan, terbit dan tenggelamnya; maka keadaan yang ajaib dan luar biasa ini adalah bukti bagi orang yang berpikir dan memperhatikan bahwa ada penciptanya Yang Mahakuasa, tidak ada sekutu dalam penciptaannya.\n\nDalam ayat-ayat ini, Allah bersumpah dengan langit dan bintang yang terbit pada malam hari. Sinarnya memecahkan kegelapan, dan menjadi petunjuk jalan kepada manusia pada waktu gelap di bumi dan di laut. Dari bintang itu, manusia dapat mengetahui musim hujan dan hal-hal lain yang diperlukannya dalam kehidupan. Ada beberapa arti yang dikemukakan oleh para mufasir mengenai bintang tersebut. Pendapat yang terbaik adalah yang mengartikannya sebagai bintang yang bercahaya.",
-                    "3": "Dalam ayat-ayat ini dan pada beberapa ayat lain, Allah bersumpah dengan langit, matahari, bulan, dan malam karena terdapat padanya hal-hal, bentuk-bentuk, perjalanan-perjalanan, terbit dan tenggelamnya; maka keadaan yang ajaib dan luar biasa ini adalah bukti bagi orang yang berpikir dan memperhatikan bahwa ada penciptanya Yang Mahakuasa, tidak ada sekutu dalam penciptaannya.\n\nDalam ayat-ayat ini, Allah bersumpah dengan langit dan bintang yang terbit pada malam hari. Sinarnya memecahkan kegelapan, dan menjadi petunjuk jalan kepada manusia pada waktu gelap di bumi dan di laut. Dari bintang itu, manusia dapat mengetahui musim hujan dan hal-hal lain yang diperlukannya dalam kehidupan. Ada beberapa arti yang dikemukakan oleh para mufasir mengenai bintang tersebut. Pendapat yang terbaik adalah yang mengartikannya sebagai bintang yang bercahaya.",
-                    "4": "Dalam ayat ini, Allah menerangkan bahwa setiap orang ada penjaga dan pengatur keperluannya dalam seluruh perjalanan hidupnya hingga ajalnya tiba. Mengenai penjaga manusia ini, terdapat dua pengertian, yaitu:\n\n1.Penjaga dari malaikat yang memperhatikan dan menghitung perbuatan manusia, sebagaimana firman Allah:\n\nTidak ada suatu kata yang diucapkannya melainkan ada di sisinya malaikat pengawas yang selalu siap (mencatat). (Qaf/50: 18)\n\n1.Penjaga dari malaikat yang selalu mendampingi setiap saat dan memelihara kehidupan sehari-hari, sebagaimana firman Allah:\n\nBaginya (manusia) ada malaikat-malaikat yang selalu menjaganya bergiliran, dari depan dan belakangnya. Mereka menjaganya atas perintah Allah. (ar-Ra'd/13: 11)\n\nKata thariq, nama surah ke-86 ini, berasal dari akar kata tharaqa yang makna dasarnya adalah memukul dengan cukup keras untuk menimbulkan suara. Dengan mempertimbangkan akar kata yang dapat diartikan sebagai 'berdenyut/berdetak, 'memukul keras. Adapun tsaqib yang berasal dari kata tsaqaba memiliki arti melubangi atau menembus sesuatu yang padat. Al-Qur'an tampaknya mengarahkan kita pada sebuah kenyataan ilmiah penting, yakni menuju ke arah apa yang pada saat ini dikenal dengan bintang pulsar, yang diambil dari kata kerja bahasa Inggris to pulse, yang berarti bergetar, berdenyut dengan irama teratur. Dengan demikian, surah di atas berbunyi atau berarti sebuah bintang yang mengetuk di malam hari dan membuat lubang.\n\nMelalui penelitian oleh Jocelyn Bell Burnell, mahasiswa doktoral bersama pembimbingnya Antony Hewish di Universitas Cambridge pada tahun 1967, ditemukan adanya sinyal radio yang terpancar secara teratur dari luar angkasa. Namun demikian, pada saat itu belum diketahui benda langit mana yang menjadi sumber getaran tersebut. Jocelyn Bell (ketika itu belum menyandang nama Burnell, suaminya) menandai rekaman yang diperolehnya dengan LGM, kependekan dari Little Green Men, sebab sinyal tersebut seperti sebuah pesan datang dari sebuah pemancar yang disampaikan oleh makhluk cerdas (intellegent life). Tidak lama kemudian, pulsar ini diinterpretasikan berasal dari bintang neutron yang berotasi dan terisolasi. Massa bintang yang sedang menuju 'kematiannya ini sangat padat dimana digambarkan materi pulsar seukuran satu sendok teh memiliki berat 1 miliar ton, dan memiliki gravitasi yang demikian besar. Bintang-bintang ini, yang berubah menjadi pulsar melalui ledakan supernova, termasuk benda-benda langit yang paling terang dan bergerak paling cepat di ruang angkasa. Sejumlah pulsar berputar 600 kali per detik. Bila bintang ini terus menuju keruntuhannya, maka lahirlah apa yang dikenal sebagai black hole (lubang hitam).\n\nApabila teleskop radio ini dihubungkan dengan 'loud speaker maka akan terdengar seperti suara orang mengetuk pintu (ath-thariq), yang berasal dari bintang sedang membuat lubang, untuk kemudian menjadi lubang hitam.\n\nAkhirnya Allah mengingatkan bahwa setiap jiwa ada penjaganya. Bahwa apa yang difirmankan Allah sebelumnya, tentang bintang-bintang, adalah haqq, maka firman Allah bahwa setiap jiwa ada penjaganya adalah haqq. Ayat ini merupakan peringatan bagi manusia untuk selalu sadar bahwa Allah senantiasa mengamati.",
-                    "5": "Pada ayat ini, Allah mengingatkan manusia agar memperhatikan dari apakah ia diciptakan. Hal ini berarti bahwa Allah memerintahkan manusia untuk berpikir dan memperhatikan dengan sungguh-sungguh dari apa ia dijadikan. Dengan demikian, ia dapat mengetahui kekuasaan penciptanya dan mengetahui pula bahwa bila penciptanya dapat menciptakannya dari bahan yang tidak memiliki tanda-tanda kehidupan sedikit pun, maka tentulah Ia akan lebih mudah menghidupkannya kembali.",
-                    "6": "Dalam ayat-ayat ini, Allah menerangkan bahwa manusia dijadikan-Nya dari air yang terpancar, yang keluar dari antara tulang punggung (as-sulb) dan tulang dada laki-laki. Pernyataan Allah ini adalah sebagai jawaban atas pertanyaan pada ayat terdahulu.",
-                    "7": "Dalam ayat-ayat ini, Allah menerangkan bahwa manusia dijadikan-Nya dari air yang terpancar, yang keluar dari antara tulang punggung (as-sulb) dan tulang dada laki-laki. Pernyataan Allah ini adalah sebagai jawaban atas pertanyaan pada ayat terdahulu.",
-                    "8": "Dalam ayat ini, Allah menerangkan bahwa Ia benar-benar berkuasa untuk mengembalikan manusia hidup sesudah mati. Allah berfirman:\n\nKatakanlah (Muhammad), \"Yang akan menghidupkannya ialah (Allah) yang menciptakannya pertama kali. Dan Dia Maha Mengetahui tentang segala makhluk. (Yasin/36: 79)\n\nDan Dialah yang memulai penciptaan, kemudian mengulanginya kembali, dan itu lebih mudah bagi-Nya. Dia memiliki sifat yang Mahatinggi di langit dan di bumi. Dan Dialah Yang Mahaperkasa, Mahabijaksana. (ar-Rum/30: 27)",
-                    "9": "Dalam ayat-ayat ini diterangkan bahwa Allah akan membangkitkan manusia kembali pada hari yang ditampakkan segala rahasia, yaitu hari Kiamat. Ketika itu, tidak seorang pun dapat luput dari apa yang sudah ditentukan sebagai balasan atas perbuatannya, yaitu surga bagi yang beramal saleh dan neraka bagi yang durhaka dan melanggar perintah Allah.\n\nKetika di akhirat, semua manusia akan memperoleh balasan sesuai dengan perbuatan masing-masing. Jadi, setiap orang akan memperoleh sebagaimana amal yang telah dilakukan di dunia. Tidak ada satu kekuatan pun yang dapat mengubahnya dan tidak ada penolong yang dapat membantunya kecuali kekuasaan Allah semata, sebagaimana firman-Nya:\n\nDan tidak ada (lagi) baginya segolongan pun yang dapat menolongnya selain Allah; dan dia pun tidak akan dapat membela dirinya. (al-Kahf/18: 43)",
-                    "10": "Dalam ayat-ayat ini diterangkan bahwa Allah akan membangkitkan manusia kembali pada hari yang ditampakkan segala rahasia, yaitu hari Kiamat. Ketika itu, tidak seorang pun dapat luput dari apa yang sudah ditentukan sebagai balasan atas perbuatannya, yaitu surga bagi yang beramal saleh dan neraka bagi yang durhaka dan melanggar perintah Allah.\n\nKetika di akhirat, semua manusia akan memperoleh balasan sesuai dengan perbuatan masing-masing. Jadi, setiap orang akan memperoleh sebagaimana amal yang telah dilakukan di dunia. Tidak ada satu kekuatan pun yang dapat mengubahnya dan tidak ada penolong yang dapat membantunya kecuali kekuasaan Allah semata, sebagaimana firman-Nya:\n\nDan tidak ada (lagi) baginya segolongan pun yang dapat menolongnya selain Allah; dan dia pun tidak akan dapat membela dirinya. (al-Kahf/18: 43)",
-                    "11": "Dalam ayat ini, Allah bersumpah dengan langit yang mengandung hujan yang sangat diharapkan manusia, karena hujanlah yang menjadikan tanah tandus menjadi subur, yang membuat makhluk yang berada di bumi hidup dan yang menjadikan udara panas menjadi sejuk.",
-                    "12": "Allah bersumpah dengan bumi yang mempunyai tumbuh-tumbuhan dan buah-buahan yang sangat diperlukan untuk kehidupan manusia dan binatang ternak mereka.",
-                    "13": "Allah menegaskan bahwa sumpah-Nya dengan langit dan bumi itu menyatakan bahwa sesungguhnya Al-Qur'an yang dibawa oleh Nabi Muhammad benar-benar firman Allah yang memisahkan antara yang hak dan yang batil, dan sama sekali bukanlah senda gurau. Dengan demikian, sudah seharusnya Al-Qur'an menjadi petunjuk bagi seluruh manusia. Allah menjelaskan di dalam Al-Qur'an tentang yang hak dan batil karena keterbatasan kemampuan akal manusia untuk mengetahuinya.",
-                    "14": "Allah menegaskan bahwa sumpah-Nya dengan langit dan bumi itu menyatakan bahwa sesungguhnya Al-Qur'an yang dibawa oleh Nabi Muhammad benar-benar firman Allah yang memisahkan antara yang hak dan yang batil, dan sama sekali bukanlah senda gurau. Dengan demikian, sudah seharusnya Al-Qur'an menjadi petunjuk bagi seluruh manusia. Allah menjelaskan di dalam Al-Qur'an tentang yang hak dan batil karena keterbatasan kemampuan akal manusia untuk mengetahuinya.",
-                    "15": "Allah menerangkan bahwa orang kafir merencanakan tipu daya yang jahat dengan mengatakan tidak ada hari kebangkitan, sebagaimana diterangkan Allah dalam ayat-ayat berikut ini tentang apa-apa yang telah mereka katakan:\n\nDan tentu mereka akan mengatakan (pula), \"Hidup hanyalah di dunia ini, dan kita tidak akan dibangkitkan.\" (al-An'am/6: 29)\n\nDan dia membuat perumpamaan bagi Kami dan melupakan asal kejadiannya; dia berkata, \"Siapakah yang dapat menghidupkan tulang-belulang, yang telah hancur luluh?\" (Yasin/36: 78)\n\nTipu daya itu adakalanya berupa fitnah yang menyatakan bahwa Nabi Muhammad tukang sihir, penyair, atau gila. Pada puncaknya, mereka merencanakan untuk membunuh Nabi Muhammad, sebagaimana firman Allah:\n\nDan (ingatlah), ketika orang-orang kafir (Quraisy) memikirkan tipu daya terhadapmu (Muhammad) untuk menangkap dan memenjarakanmu atau membunuhmu, atau mengusirmu. Mereka membuat tipu daya dan Allah menggagalkan tipu daya itu. Allah adalah sebaik-baik pembalas tipu daya. (al-Anfal/8: 30)",
-                    "16": "Ayat ini menerangkan bahwa Allah menghadapi rencana jahat mereka itu dengan menolong Rasul-Nya dan mengangkat agama-Nya.",
-                    "17": "Allah menyuruh Nabi Muhammad agar meneruskan dakwahnya dan tidak mengharapkan agar orang kafir cepat-cepat mendapat siksa. Allah menangguhkan siksa-Nya agar dosa mereka bertambah banyak, sehingga bila Allah menurunkan azab-Nya nanti, tidak akan ada seorang pun lagi yang menaruh kasihan kepada mereka. Allah berfirman:\n\nKami biarkan mereka bersenang-senang sebentar, kemudian Kami paksa mereka (masuk) ke dalam azab yang keras. (Luqman/31: 24)"
-                }
-            }
+        "11": {
+          "arabic": "وَالسَّمَاۤءِ ذَاتِ الرَّجْعِۙ ",
+          "arabic_words": [
+            "وَالسَّمَاۤءِ",
+            "ذَاتِ",
+            "الرَّجْعِۙ"
+          ],
+          "ayah": 11,
+          "footnotes": "753) Raj‘ berarti ‘kembali berputar’. Hujan dinamakan raj‘ karena berasal dari uap yang naik dari bumi ke udara, kemudian turun ke bumi, kemudian menguap kembali ke atas, lalu turun kembali ke bumi, dan begituseterusnya.",
+          "id": 5942,
+          "juz": 30,
+          "kitabah": "وَالسَّمَاۤءِ ذَاتِ الرَّجْعِۙ ",
+          "latin": "Was-samā'i żātir-raj‘(i).",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": "الطّارق",
+            "id": 86,
+            "latin": "Aṭ-Ṭāriq",
+            "location": "Makkiyah",
+            "num_ayah": 17,
+            "page": 591,
+            "translation": "Yang Datang Pada Malam Hari",
+            "transliteration": "At-Tariq"
+          },
+          "surah_id": 86,
+          "translation": "Demi langit yang mengandung hujan753)",
+          "updated_at": null
         },
-        "tajweed": {
-            "1": [
-                {
-                    "class": "madd-wajib",
-                    "start": 9,
-                    "end": 11
-                }
-            ],
-            "2": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 4,
-                    "end": 7
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 9,
-                    "end": 10
-                }
-            ],
-            "3": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 5,
-                    "end": 6
-                }
-            ],
-            "4": [
-                {
-                    "class": "ikhfa",
-                    "start": 2,
-                    "end": 7
-                },
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 15,
-                    "end": 20
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 21,
-                    "end": 23
-                }
-            ],
-            "5": [
-                {
-                    "class": "ikhfa",
-                    "start": 6,
-                    "end": 10
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 18,
-                    "end": 22
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 26,
-                    "end": 28
-                }
-            ],
-            "6": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 9,
-                    "end": 14
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 15,
-                    "end": 17
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 17,
-                    "end": 22
-                }
-            ],
-            "7": [
-                {
-                    "class": "iqlab",
-                    "start": 12,
-                    "end": 14
-                },
-                {
-                    "class": "iqlab",
-                    "start": 15,
-                    "end": 17
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 42,
-                    "end": 42
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 42,
-                    "end": 47
-                }
-            ],
-            "8": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 16,
-                    "end": 17
-                }
-            ],
-            "9": [
-                {
-                    "class": "qalqalah",
-                    "start": 9,
-                    "end": 10
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 22,
-                    "end": 22
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 22,
-                    "end": 27
-                }
-            ],
-            "10": [
-                {
-                    "class": "ikhfa",
-                    "start": 13,
-                    "end": 18
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 21,
-                    "end": 26
-                }
-            ],
-            "11": [
-                {
-                    "class": "madd-wajib",
-                    "start": 9,
-                    "end": 11
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 25,
-                    "end": 26
-                }
-            ],
-            "12": [
-                {
-                    "class": "qalqalah",
-                    "start": 23,
-                    "end": 24
-                }
-            ],
-            "13": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 14,
-                    "end": 19
-                }
-            ],
-            "14": [],
-            "15": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                }
-            ],
-            "16": [],
-            "17": []
+        "12": {
+          "arabic": "وَالْاَرْضِ ذَاتِ الصَّدْعِۙ ",
+          "arabic_words": [
+            "وَالْاَرْضِ",
+            "ذَاتِ",
+            "الصَّدْعِۙ"
+          ],
+          "ayah": 12,
+          "footnotes": null,
+          "id": 5943,
+          "juz": 30,
+          "kitabah": "وَالْاَرْضِ ذَاتِ الصَّدْعِۙ ",
+          "latin": "Wal-arḍi żātiṣ-ṣad‘(i).",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": "الطّارق",
+            "id": 86,
+            "latin": "Aṭ-Ṭāriq",
+            "location": "Makkiyah",
+            "num_ayah": 17,
+            "page": 591,
+            "translation": "Yang Datang Pada Malam Hari",
+            "transliteration": "At-Tariq"
+          },
+          "surah_id": 86,
+          "translation": "dan bumi yang memiliki rekahan (tempat tumbuhnya pepohonan),",
+          "updated_at": null
+        },
+        "13": {
+          "arabic": "اِنَّهٗ لَقَوْلٌ فَصْلٌۙ ",
+          "arabic_words": [
+            "اِنَّهٗ",
+            "لَقَوْلٌ",
+            "فَصْلٌۙ"
+          ],
+          "ayah": 13,
+          "footnotes": null,
+          "id": 5944,
+          "juz": 30,
+          "kitabah": "اِنَّهٗ لَقَوْلٌ فَصْلٌۙ ",
+          "latin": "Innahū laqaulun faṣl(un).",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": "الطّارق",
+            "id": 86,
+            "latin": "Aṭ-Ṭāriq",
+            "location": "Makkiyah",
+            "num_ayah": 17,
+            "page": 591,
+            "translation": "Yang Datang Pada Malam Hari",
+            "transliteration": "At-Tariq"
+          },
+          "surah_id": 86,
+          "translation": "sesungguhnya (Al-Qur’an) itu benar-benar firman pemisah (antara yang hak dan yang batil)",
+          "updated_at": null
+        },
+        "14": {
+          "arabic": "وَّمَا هُوَ بِالْهَزْلِۗ ",
+          "arabic_words": [
+            "وَّمَا",
+            "هُوَ",
+            "بِالْهَزْلِۗ"
+          ],
+          "ayah": 14,
+          "footnotes": null,
+          "id": 5945,
+          "juz": 30,
+          "kitabah": "وَّمَا هُوَ بِالْهَزْلِۗ ",
+          "latin": "Wa mā huwa bil-hazl(i).",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": "الطّارق",
+            "id": 86,
+            "latin": "Aṭ-Ṭāriq",
+            "location": "Makkiyah",
+            "num_ayah": 17,
+            "page": 591,
+            "translation": "Yang Datang Pada Malam Hari",
+            "transliteration": "At-Tariq"
+          },
+          "surah_id": 86,
+          "translation": "dan ia (Al-Qur’an) sama sekali bukan perkataan senda gurau.",
+          "updated_at": null
+        },
+        "15": {
+          "arabic": "اِنَّهُمْ يَكِيْدُوْنَ كَيْدًاۙ ",
+          "arabic_words": [
+            "اِنَّهُمْ",
+            "يَكِيْدُوْنَ",
+            "كَيْدًاۙ"
+          ],
+          "ayah": 15,
+          "footnotes": null,
+          "id": 5946,
+          "juz": 30,
+          "kitabah": "اِنَّهُمْ يَكِيْدُوْنَ كَيْدًاۙ ",
+          "latin": "Innahum yakīdūna kaidā(n).",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": "الطّارق",
+            "id": 86,
+            "latin": "Aṭ-Ṭāriq",
+            "location": "Makkiyah",
+            "num_ayah": 17,
+            "page": 591,
+            "translation": "Yang Datang Pada Malam Hari",
+            "transliteration": "At-Tariq"
+          },
+          "surah_id": 86,
+          "translation": "Sesungguhnya mereka (orang kafir) melakukan tipu daya.",
+          "updated_at": null
+        },
+        "16": {
+          "arabic": "وَّاَكِيْدُ كَيْدًاۖ ",
+          "arabic_words": [
+            "وَّاَكِيْدُ",
+            "كَيْدًاۖ"
+          ],
+          "ayah": 16,
+          "footnotes": null,
+          "id": 5947,
+          "juz": 30,
+          "kitabah": "وَّاَكِيْدُ كَيْدًاۖ ",
+          "latin": "Wa akīdu kaidā(n).",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": "الطّارق",
+            "id": 86,
+            "latin": "Aṭ-Ṭāriq",
+            "location": "Makkiyah",
+            "num_ayah": 17,
+            "page": 591,
+            "translation": "Yang Datang Pada Malam Hari",
+            "transliteration": "At-Tariq"
+          },
+          "surah_id": 86,
+          "translation": "Aku pun membalasnya dengan tipu daya.",
+          "updated_at": null
+        },
+        "17": {
+          "arabic": "فَمَهِّلِ الْكٰفِرِيْنَ اَمْهِلْهُمْ رُوَيْدًا ࣖ ",
+          "arabic_words": [
+            "فَمَهِّلِ",
+            "الْكٰفِرِيْنَ",
+            "اَمْهِلْهُمْ",
+            "رُوَيْدًا ࣖ"
+          ],
+          "ayah": 17,
+          "footnotes": null,
+          "id": 5948,
+          "juz": 30,
+          "kitabah": "فَمَهِّلِ الْكٰفِرِيْنَ اَمْهِلْهُمْ رُوَيْدًا ࣖ ",
+          "latin": "Fa mahhilil-kāfirīna amhilhum ruwaidā(n).",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": "الطّارق",
+            "id": 86,
+            "latin": "Aṭ-Ṭāriq",
+            "location": "Makkiyah",
+            "num_ayah": 17,
+            "page": 591,
+            "translation": "Yang Datang Pada Malam Hari",
+            "transliteration": "At-Tariq"
+          },
+          "surah_id": 86,
+          "translation": "Maka, tangguhkanlah orang-orang kafir itu. Biarkanlah mereka sejenak (bersenang-senang).",
+          "updated_at": null
+        },
+        "2": {
+          "arabic": "وَمَآ اَدْرٰىكَ مَا الطَّارِقُۙ ",
+          "arabic_words": [
+            "وَمَآ",
+            "اَدْرٰىكَ",
+            "مَا",
+            "الطَّارِقُۙ"
+          ],
+          "ayah": 2,
+          "footnotes": null,
+          "id": 5933,
+          "juz": 30,
+          "kitabah": "وَمَآ اَدْرٰىكَ مَا الطَّارِقُۙ ",
+          "latin": "Wa mā adrāka maṭ-ṭāriq(u).",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": "الطّارق",
+            "id": 86,
+            "latin": "Aṭ-Ṭāriq",
+            "location": "Makkiyah",
+            "num_ayah": 17,
+            "page": 591,
+            "translation": "Yang Datang Pada Malam Hari",
+            "transliteration": "At-Tariq"
+          },
+          "surah_id": 86,
+          "translation": "Tahukah kamu apakah yang datang pada malam hari itu?",
+          "updated_at": null
+        },
+        "3": {
+          "arabic": "النَّجْمُ الثَّاقِبُۙ ",
+          "arabic_words": [
+            "النَّجْمُ",
+            "الثَّاقِبُۙ"
+          ],
+          "ayah": 3,
+          "footnotes": null,
+          "id": 5934,
+          "juz": 30,
+          "kitabah": "النَّجْمُ الثَّاقِبُۙ ",
+          "latin": "An-najmuṡ-ṡāqib(u).",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": "الطّارق",
+            "id": 86,
+            "latin": "Aṭ-Ṭāriq",
+            "location": "Makkiyah",
+            "num_ayah": 17,
+            "page": 591,
+            "translation": "Yang Datang Pada Malam Hari",
+            "transliteration": "At-Tariq"
+          },
+          "surah_id": 86,
+          "translation": "(Itulah) bintang yang bersinar tajam.",
+          "updated_at": null
+        },
+        "4": {
+          "arabic": "اِنْ كُلُّ نَفْسٍ لَّمَّا عَلَيْهَا حَافِظٌۗ ",
+          "arabic_words": [
+            "اِنْ",
+            "كُلُّ",
+            "نَفْسٍ",
+            "لَّمَّا",
+            "عَلَيْهَا",
+            "حَافِظٌۗ"
+          ],
+          "ayah": 4,
+          "footnotes": null,
+          "id": 5935,
+          "juz": 30,
+          "kitabah": "اِنْ كُلُّ نَفْسٍ لَّمَّا عَلَيْهَا حَافِظٌۗ ",
+          "latin": "In kullu nafsil lammā ‘alaihā ḥāfiẓ(un).",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": "الطّارق",
+            "id": 86,
+            "latin": "Aṭ-Ṭāriq",
+            "location": "Makkiyah",
+            "num_ayah": 17,
+            "page": 591,
+            "translation": "Yang Datang Pada Malam Hari",
+            "transliteration": "At-Tariq"
+          },
+          "surah_id": 86,
+          "translation": "Setiap orang pasti ada penjaganya.",
+          "updated_at": null
+        },
+        "5": {
+          "arabic": "فَلْيَنْظُرِ الْاِنْسَانُ مِمَّ خُلِقَ ",
+          "arabic_words": [
+            "فَلْيَنْظُرِ",
+            "الْاِنْسَانُ",
+            "مِمَّ",
+            "خُلِقَ"
+          ],
+          "ayah": 5,
+          "footnotes": null,
+          "id": 5936,
+          "juz": 30,
+          "kitabah": "فَلْيَنْظُرِ الْاِنْسَانُ مِمَّ خُلِقَ ",
+          "latin": "Falyanẓuril-insānu mimma khuliq(a).",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": "الطّارق",
+            "id": 86,
+            "latin": "Aṭ-Ṭāriq",
+            "location": "Makkiyah",
+            "num_ayah": 17,
+            "page": 591,
+            "translation": "Yang Datang Pada Malam Hari",
+            "transliteration": "At-Tariq"
+          },
+          "surah_id": 86,
+          "translation": " Hendaklah manusia memperhatikan dari apa dia diciptakan.",
+          "updated_at": null
+        },
+        "6": {
+          "arabic": "خُلِقَ مِنْ مَّاۤءٍ دَافِقٍۙ ",
+          "arabic_words": [
+            "خُلِقَ",
+            "مِنْ",
+            "مَّاۤءٍ",
+            "دَافِقٍۙ"
+          ],
+          "ayah": 6,
+          "footnotes": null,
+          "id": 5937,
+          "juz": 30,
+          "kitabah": "خُلِقَ مِنْ مَّاۤءٍ دَافِقٍۙ ",
+          "latin": "Khuliqa mim mā'in dāfiq(in).",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": "الطّارق",
+            "id": 86,
+            "latin": "Aṭ-Ṭāriq",
+            "location": "Makkiyah",
+            "num_ayah": 17,
+            "page": 591,
+            "translation": "Yang Datang Pada Malam Hari",
+            "transliteration": "At-Tariq"
+          },
+          "surah_id": 86,
+          "translation": "Dia diciptakan dari air (mani) yang memancar,",
+          "updated_at": null
+        },
+        "7": {
+          "arabic": "يَّخْرُجُ مِنْۢ بَيْنِ الصُّلْبِ وَالتَّرَاۤىِٕبِۗ ",
+          "arabic_words": [
+            "يَّخْرُجُ",
+            "مِنْۢ",
+            "بَيْنِ",
+            "الصُّلْبِ",
+            "وَالتَّرَاۤىِٕبِۗ"
+          ],
+          "ayah": 7,
+          "footnotes": null,
+          "id": 5938,
+          "juz": 30,
+          "kitabah": "يَّخْرُجُ مِنْۢ بَيْنِ الصُّلْبِ وَالتَّرَاۤىِٕبِۗ ",
+          "latin": "Yakhruju mim bainiṣ-ṣulbi wat-tarā'ib(i).",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": "الطّارق",
+            "id": 86,
+            "latin": "Aṭ-Ṭāriq",
+            "location": "Makkiyah",
+            "num_ayah": 17,
+            "page": 591,
+            "translation": "Yang Datang Pada Malam Hari",
+            "transliteration": "At-Tariq"
+          },
+          "surah_id": 86,
+          "translation": "yang keluar dari antara tulang sulbi (punggung) dan tulang dada.",
+          "updated_at": null
+        },
+        "8": {
+          "arabic": "اِنَّهٗ عَلٰى رَجْعِهٖ لَقَادِرٌۗ ",
+          "arabic_words": [
+            "اِنَّهٗ",
+            "عَلٰى",
+            "رَجْعِهٖ",
+            "لَقَادِرٌۗ"
+          ],
+          "ayah": 8,
+          "footnotes": null,
+          "id": 5939,
+          "juz": 30,
+          "kitabah": "اِنَّهٗ عَلٰى رَجْعِهٖ لَقَادِرٌۗ ",
+          "latin": "Innahū ‘alā raj‘ihī laqādir(un).",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": "الطّارق",
+            "id": 86,
+            "latin": "Aṭ-Ṭāriq",
+            "location": "Makkiyah",
+            "num_ayah": 17,
+            "page": 591,
+            "translation": "Yang Datang Pada Malam Hari",
+            "transliteration": "At-Tariq"
+          },
+          "surah_id": 86,
+          "translation": "Sesungguhnya Dia (Allah) benar-benar kuasa untuk mengembalikannya (hidup setelah mati)",
+          "updated_at": null
+        },
+        "9": {
+          "arabic": "يَوْمَ تُبْلَى السَّرَاۤىِٕرُۙ ",
+          "arabic_words": [
+            "يَوْمَ",
+            "تُبْلَى",
+            "السَّرَاۤىِٕرُۙ"
+          ],
+          "ayah": 9,
+          "footnotes": null,
+          "id": 5940,
+          "juz": 30,
+          "kitabah": "يَوْمَ تُبْلَى السَّرَاۤىِٕرُۙ ",
+          "latin": "Yauma tublas-sarā'ir(u).",
+          "manzil": 7,
+          "page": 591,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": "الطّارق",
+            "id": 86,
+            "latin": "Aṭ-Ṭāriq",
+            "location": "Makkiyah",
+            "num_ayah": 17,
+            "page": 591,
+            "translation": "Yang Datang Pada Malam Hari",
+            "transliteration": "At-Tariq"
+          },
+          "surah_id": 86,
+          "translation": "pada hari ditampakkan segala rahasia.",
+          "updated_at": null
         }
+      },
+      "surah": {
+        "arabic": "الطّارق",
+        "id": 86,
+        "latin": "Aṭ-Ṭāriq",
+        "location": "Makkiyah",
+        "num_ayah": 17,
+        "page": 591,
+        "translation": "Yang Datang Pada Malam Hari",
+        "transliteration": "At-Tariq"
+      }
+    },
+    "name": "الطّارق",
+    "name_latin": "At-Tariq",
+    "number": "86",
+    "number_of_ayah": "17",
+    "tafsir": {
+      "id": {
+        "text": {
+          "1": "Dalam ayat-ayat ini dan pada beberapa ayat lain, Allah bersumpah dengan langit, matahari, bulan, dan malam karena terdapat padanya hal-hal, bentuk-bentuk, perjalanan-perjalanan, terbit dan tenggelamnya; maka keadaan yang ajaib dan luar biasa ini adalah bukti bagi orang yang berpikir dan memperhatikan bahwa ada penciptanya Yang Mahakuasa, tidak ada sekutu dalam penciptaannya.\n\nDalam ayat-ayat ini, Allah bersumpah dengan langit dan bintang yang terbit pada malam hari. Sinarnya memecahkan kegelapan, dan menjadi petunjuk jalan kepada manusia pada waktu gelap di bumi dan di laut. Dari bintang itu, manusia dapat mengetahui musim hujan dan hal-hal lain yang diperlukannya dalam kehidupan. Ada beberapa arti yang dikemukakan oleh para mufasir mengenai bintang tersebut. Pendapat yang terbaik adalah yang mengartikannya sebagai bintang yang bercahaya.",
+          "10": "Dalam ayat-ayat ini diterangkan bahwa Allah akan membangkitkan manusia kembali pada hari yang ditampakkan segala rahasia, yaitu hari Kiamat. Ketika itu, tidak seorang pun dapat luput dari apa yang sudah ditentukan sebagai balasan atas perbuatannya, yaitu surga bagi yang beramal saleh dan neraka bagi yang durhaka dan melanggar perintah Allah.\n\nKetika di akhirat, semua manusia akan memperoleh balasan sesuai dengan perbuatan masing-masing. Jadi, setiap orang akan memperoleh sebagaimana amal yang telah dilakukan di dunia. Tidak ada satu kekuatan pun yang dapat mengubahnya dan tidak ada penolong yang dapat membantunya kecuali kekuasaan Allah semata, sebagaimana firman-Nya:\n\nDan tidak ada (lagi) baginya segolongan pun yang dapat menolongnya selain Allah; dan dia pun tidak akan dapat membela dirinya. (al-Kahf/18: 43)",
+          "11": "Dalam ayat ini, Allah bersumpah dengan langit yang mengandung hujan yang sangat diharapkan manusia, karena hujanlah yang menjadikan tanah tandus menjadi subur, yang membuat makhluk yang berada di bumi hidup dan yang menjadikan udara panas menjadi sejuk.",
+          "12": "Allah bersumpah dengan bumi yang mempunyai tumbuh-tumbuhan dan buah-buahan yang sangat diperlukan untuk kehidupan manusia dan binatang ternak mereka.",
+          "13": "Allah menegaskan bahwa sumpah-Nya dengan langit dan bumi itu menyatakan bahwa sesungguhnya Al-Qur'an yang dibawa oleh Nabi Muhammad benar-benar firman Allah yang memisahkan antara yang hak dan yang batil, dan sama sekali bukanlah senda gurau. Dengan demikian, sudah seharusnya Al-Qur'an menjadi petunjuk bagi seluruh manusia. Allah menjelaskan di dalam Al-Qur'an tentang yang hak dan batil karena keterbatasan kemampuan akal manusia untuk mengetahuinya.",
+          "14": "Allah menegaskan bahwa sumpah-Nya dengan langit dan bumi itu menyatakan bahwa sesungguhnya Al-Qur'an yang dibawa oleh Nabi Muhammad benar-benar firman Allah yang memisahkan antara yang hak dan yang batil, dan sama sekali bukanlah senda gurau. Dengan demikian, sudah seharusnya Al-Qur'an menjadi petunjuk bagi seluruh manusia. Allah menjelaskan di dalam Al-Qur'an tentang yang hak dan batil karena keterbatasan kemampuan akal manusia untuk mengetahuinya.",
+          "15": "Allah menerangkan bahwa orang kafir merencanakan tipu daya yang jahat dengan mengatakan tidak ada hari kebangkitan, sebagaimana diterangkan Allah dalam ayat-ayat berikut ini tentang apa-apa yang telah mereka katakan:\n\nDan tentu mereka akan mengatakan (pula), \"Hidup hanyalah di dunia ini, dan kita tidak akan dibangkitkan.\" (al-An'am/6: 29)\n\nDan dia membuat perumpamaan bagi Kami dan melupakan asal kejadiannya; dia berkata, \"Siapakah yang dapat menghidupkan tulang-belulang, yang telah hancur luluh?\" (Yasin/36: 78)\n\nTipu daya itu adakalanya berupa fitnah yang menyatakan bahwa Nabi Muhammad tukang sihir, penyair, atau gila. Pada puncaknya, mereka merencanakan untuk membunuh Nabi Muhammad, sebagaimana firman Allah:\n\nDan (ingatlah), ketika orang-orang kafir (Quraisy) memikirkan tipu daya terhadapmu (Muhammad) untuk menangkap dan memenjarakanmu atau membunuhmu, atau mengusirmu. Mereka membuat tipu daya dan Allah menggagalkan tipu daya itu. Allah adalah sebaik-baik pembalas tipu daya. (al-Anfal/8: 30)",
+          "16": "Ayat ini menerangkan bahwa Allah menghadapi rencana jahat mereka itu dengan menolong Rasul-Nya dan mengangkat agama-Nya.",
+          "17": "Allah menyuruh Nabi Muhammad agar meneruskan dakwahnya dan tidak mengharapkan agar orang kafir cepat-cepat mendapat siksa. Allah menangguhkan siksa-Nya agar dosa mereka bertambah banyak, sehingga bila Allah menurunkan azab-Nya nanti, tidak akan ada seorang pun lagi yang menaruh kasihan kepada mereka. Allah berfirman:\n\nKami biarkan mereka bersenang-senang sebentar, kemudian Kami paksa mereka (masuk) ke dalam azab yang keras. (Luqman/31: 24)",
+          "2": "Dalam ayat-ayat ini dan pada beberapa ayat lain, Allah bersumpah dengan langit, matahari, bulan, dan malam karena terdapat padanya hal-hal, bentuk-bentuk, perjalanan-perjalanan, terbit dan tenggelamnya; maka keadaan yang ajaib dan luar biasa ini adalah bukti bagi orang yang berpikir dan memperhatikan bahwa ada penciptanya Yang Mahakuasa, tidak ada sekutu dalam penciptaannya.\n\nDalam ayat-ayat ini, Allah bersumpah dengan langit dan bintang yang terbit pada malam hari. Sinarnya memecahkan kegelapan, dan menjadi petunjuk jalan kepada manusia pada waktu gelap di bumi dan di laut. Dari bintang itu, manusia dapat mengetahui musim hujan dan hal-hal lain yang diperlukannya dalam kehidupan. Ada beberapa arti yang dikemukakan oleh para mufasir mengenai bintang tersebut. Pendapat yang terbaik adalah yang mengartikannya sebagai bintang yang bercahaya.",
+          "3": "Dalam ayat-ayat ini dan pada beberapa ayat lain, Allah bersumpah dengan langit, matahari, bulan, dan malam karena terdapat padanya hal-hal, bentuk-bentuk, perjalanan-perjalanan, terbit dan tenggelamnya; maka keadaan yang ajaib dan luar biasa ini adalah bukti bagi orang yang berpikir dan memperhatikan bahwa ada penciptanya Yang Mahakuasa, tidak ada sekutu dalam penciptaannya.\n\nDalam ayat-ayat ini, Allah bersumpah dengan langit dan bintang yang terbit pada malam hari. Sinarnya memecahkan kegelapan, dan menjadi petunjuk jalan kepada manusia pada waktu gelap di bumi dan di laut. Dari bintang itu, manusia dapat mengetahui musim hujan dan hal-hal lain yang diperlukannya dalam kehidupan. Ada beberapa arti yang dikemukakan oleh para mufasir mengenai bintang tersebut. Pendapat yang terbaik adalah yang mengartikannya sebagai bintang yang bercahaya.",
+          "4": "Dalam ayat ini, Allah menerangkan bahwa setiap orang ada penjaga dan pengatur keperluannya dalam seluruh perjalanan hidupnya hingga ajalnya tiba. Mengenai penjaga manusia ini, terdapat dua pengertian, yaitu:\n\n1.Penjaga dari malaikat yang memperhatikan dan menghitung perbuatan manusia, sebagaimana firman Allah:\n\nTidak ada suatu kata yang diucapkannya melainkan ada di sisinya malaikat pengawas yang selalu siap (mencatat). (Qaf/50: 18)\n\n1.Penjaga dari malaikat yang selalu mendampingi setiap saat dan memelihara kehidupan sehari-hari, sebagaimana firman Allah:\n\nBaginya (manusia) ada malaikat-malaikat yang selalu menjaganya bergiliran, dari depan dan belakangnya. Mereka menjaganya atas perintah Allah. (ar-Ra'd/13: 11)\n\nKata thariq, nama surah ke-86 ini, berasal dari akar kata tharaqa yang makna dasarnya adalah memukul dengan cukup keras untuk menimbulkan suara. Dengan mempertimbangkan akar kata yang dapat diartikan sebagai 'berdenyut/berdetak, 'memukul keras. Adapun tsaqib yang berasal dari kata tsaqaba memiliki arti melubangi atau menembus sesuatu yang padat. Al-Qur'an tampaknya mengarahkan kita pada sebuah kenyataan ilmiah penting, yakni menuju ke arah apa yang pada saat ini dikenal dengan bintang pulsar, yang diambil dari kata kerja bahasa Inggris to pulse, yang berarti bergetar, berdenyut dengan irama teratur. Dengan demikian, surah di atas berbunyi atau berarti sebuah bintang yang mengetuk di malam hari dan membuat lubang.\n\nMelalui penelitian oleh Jocelyn Bell Burnell, mahasiswa doktoral bersama pembimbingnya Antony Hewish di Universitas Cambridge pada tahun 1967, ditemukan adanya sinyal radio yang terpancar secara teratur dari luar angkasa. Namun demikian, pada saat itu belum diketahui benda langit mana yang menjadi sumber getaran tersebut. Jocelyn Bell (ketika itu belum menyandang nama Burnell, suaminya) menandai rekaman yang diperolehnya dengan LGM, kependekan dari Little Green Men, sebab sinyal tersebut seperti sebuah pesan datang dari sebuah pemancar yang disampaikan oleh makhluk cerdas (intellegent life). Tidak lama kemudian, pulsar ini diinterpretasikan berasal dari bintang neutron yang berotasi dan terisolasi. Massa bintang yang sedang menuju 'kematiannya ini sangat padat dimana digambarkan materi pulsar seukuran satu sendok teh memiliki berat 1 miliar ton, dan memiliki gravitasi yang demikian besar. Bintang-bintang ini, yang berubah menjadi pulsar melalui ledakan supernova, termasuk benda-benda langit yang paling terang dan bergerak paling cepat di ruang angkasa. Sejumlah pulsar berputar 600 kali per detik. Bila bintang ini terus menuju keruntuhannya, maka lahirlah apa yang dikenal sebagai black hole (lubang hitam).\n\nApabila teleskop radio ini dihubungkan dengan 'loud speaker maka akan terdengar seperti suara orang mengetuk pintu (ath-thariq), yang berasal dari bintang sedang membuat lubang, untuk kemudian menjadi lubang hitam.\n\nAkhirnya Allah mengingatkan bahwa setiap jiwa ada penjaganya. Bahwa apa yang difirmankan Allah sebelumnya, tentang bintang-bintang, adalah haqq, maka firman Allah bahwa setiap jiwa ada penjaganya adalah haqq. Ayat ini merupakan peringatan bagi manusia untuk selalu sadar bahwa Allah senantiasa mengamati.",
+          "5": "Pada ayat ini, Allah mengingatkan manusia agar memperhatikan dari apakah ia diciptakan. Hal ini berarti bahwa Allah memerintahkan manusia untuk berpikir dan memperhatikan dengan sungguh-sungguh dari apa ia dijadikan. Dengan demikian, ia dapat mengetahui kekuasaan penciptanya dan mengetahui pula bahwa bila penciptanya dapat menciptakannya dari bahan yang tidak memiliki tanda-tanda kehidupan sedikit pun, maka tentulah Ia akan lebih mudah menghidupkannya kembali.",
+          "6": "Dalam ayat-ayat ini, Allah menerangkan bahwa manusia dijadikan-Nya dari air yang terpancar, yang keluar dari antara tulang punggung (as-sulb) dan tulang dada laki-laki. Pernyataan Allah ini adalah sebagai jawaban atas pertanyaan pada ayat terdahulu.",
+          "7": "Dalam ayat-ayat ini, Allah menerangkan bahwa manusia dijadikan-Nya dari air yang terpancar, yang keluar dari antara tulang punggung (as-sulb) dan tulang dada laki-laki. Pernyataan Allah ini adalah sebagai jawaban atas pertanyaan pada ayat terdahulu.",
+          "8": "Dalam ayat ini, Allah menerangkan bahwa Ia benar-benar berkuasa untuk mengembalikan manusia hidup sesudah mati. Allah berfirman:\n\nKatakanlah (Muhammad), \"Yang akan menghidupkannya ialah (Allah) yang menciptakannya pertama kali. Dan Dia Maha Mengetahui tentang segala makhluk. (Yasin/36: 79)\n\nDan Dialah yang memulai penciptaan, kemudian mengulanginya kembali, dan itu lebih mudah bagi-Nya. Dia memiliki sifat yang Mahatinggi di langit dan di bumi. Dan Dialah Yang Mahaperkasa, Mahabijaksana. (ar-Rum/30: 27)",
+          "9": "Dalam ayat-ayat ini diterangkan bahwa Allah akan membangkitkan manusia kembali pada hari yang ditampakkan segala rahasia, yaitu hari Kiamat. Ketika itu, tidak seorang pun dapat luput dari apa yang sudah ditentukan sebagai balasan atas perbuatannya, yaitu surga bagi yang beramal saleh dan neraka bagi yang durhaka dan melanggar perintah Allah.\n\nKetika di akhirat, semua manusia akan memperoleh balasan sesuai dengan perbuatan masing-masing. Jadi, setiap orang akan memperoleh sebagaimana amal yang telah dilakukan di dunia. Tidak ada satu kekuatan pun yang dapat mengubahnya dan tidak ada penolong yang dapat membantunya kecuali kekuasaan Allah semata, sebagaimana firman-Nya:\n\nDan tidak ada (lagi) baginya segolongan pun yang dapat menolongnya selain Allah; dan dia pun tidak akan dapat membela dirinya. (al-Kahf/18: 43)"
+        }
+      }
+    },
+    "tajweed": {
+      "1": [
+        {
+          "class": "madd-wajib",
+          "end": 11,
+          "start": 9
+        }
+      ],
+      "10": [
+        {
+          "class": "ikhfa",
+          "end": 18,
+          "start": 13
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 26,
+          "start": 21
+        }
+      ],
+      "11": [
+        {
+          "class": "madd-wajib",
+          "end": 11,
+          "start": 9
+        },
+        {
+          "class": "qalqalah",
+          "end": 26,
+          "start": 25
+        }
+      ],
+      "12": [
+        {
+          "class": "qalqalah",
+          "end": 24,
+          "start": 23
+        }
+      ],
+      "13": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        },
+        {
+          "class": "ikhfa",
+          "end": 19,
+          "start": 14
+        }
+      ],
+      "14": [],
+      "15": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        }
+      ],
+      "16": [],
+      "17": [],
+      "2": [
+        {
+          "class": "madd-jaiz",
+          "end": 7,
+          "start": 4
+        },
+        {
+          "class": "qalqalah",
+          "end": 10,
+          "start": 9
+        }
+      ],
+      "3": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        },
+        {
+          "class": "qalqalah",
+          "end": 6,
+          "start": 5
+        }
+      ],
+      "4": [
+        {
+          "class": "ikhfa",
+          "end": 7,
+          "start": 2
+        },
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 20,
+          "start": 15
+        },
+        {
+          "class": "ghunnah",
+          "end": 23,
+          "start": 21
+        }
+      ],
+      "5": [
+        {
+          "class": "ikhfa",
+          "end": 10,
+          "start": 6
+        },
+        {
+          "class": "ikhfa",
+          "end": 22,
+          "start": 18
+        },
+        {
+          "class": "ghunnah",
+          "end": 28,
+          "start": 26
+        }
+      ],
+      "6": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 14,
+          "start": 9
+        },
+        {
+          "class": "madd-wajib",
+          "end": 17,
+          "start": 15
+        },
+        {
+          "class": "ikhfa",
+          "end": 22,
+          "start": 17
+        }
+      ],
+      "7": [
+        {
+          "class": "iqlab",
+          "end": 14,
+          "start": 12
+        },
+        {
+          "class": "iqlab",
+          "end": 17,
+          "start": 15
+        },
+        {
+          "class": "madd-wajib",
+          "end": 42,
+          "start": 42
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 47,
+          "start": 42
+        }
+      ],
+      "8": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        },
+        {
+          "class": "qalqalah",
+          "end": 17,
+          "start": 16
+        }
+      ],
+      "9": [
+        {
+          "class": "qalqalah",
+          "end": 10,
+          "start": 9
+        },
+        {
+          "class": "madd-wajib",
+          "end": 22,
+          "start": 22
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 27,
+          "start": 22
+        }
+      ]
+    },
+    "tajweed_basic": {
+      "1": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "b9065e1ae199036de71750fc813e7c2d1271c7aac115fc9402edde50f13d1001",
+          "ayah": 1,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 86
+        },
+        "payload_sha256": "9820497fff3f08bb508d4bfa1072332cda4705a53c8d426c7fc26d23127c2dad",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "10": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 15,
+              "rule": "ikhfa",
+              "start": 13
+            },
+            {
+              "end": 27,
+              "rule": "idgham-bighunnah",
+              "start": 21
+            }
+          ],
+          "arabic_sha256": "e1bfcbb01e81f9a49d32e0bcbbf72e219e56dc73e88b6325355214882233c366",
+          "ayah": 10,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 86
+        },
+        "payload_sha256": "c18cc1a702f420c69ec2127933b10f9558c0d19d64c683a231dbc683b43befa0",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "11": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "aea378663524a0bee3615cb7c0b00b22150c6c57e7b3efe30a43efdc2be947d3",
+          "ayah": 11,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 86
+        },
+        "payload_sha256": "c9b7b0384fe94b2867e30ddca757fb40c6368c96f6b3665cc351b93e4ed41b5f",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "12": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "b0efb6ccf0b25d5380b44f1a3ef51aae383d1e1537bba35f84460d64c2f27824",
+          "ayah": 12,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 86
+        },
+        "payload_sha256": "3309c6405ae0abdfd5ae5348192ce0bb4094494aad9b30797d1fc30a8902b17e",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "13": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            },
+            {
+              "end": 16,
+              "rule": "ikhfa",
+              "start": 14
+            }
+          ],
+          "arabic_sha256": "955e3b0507b42050d2cc86a1078c3abaa22aeed1acef43e64194fc3789c91f06",
+          "ayah": 13,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 86
+        },
+        "payload_sha256": "8cfe3198f43a882b43954ff93b288785b4496c9f8d65a8a5fdad79de3353448d",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "14": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "d4fdf8edd4008303b69bd98d0f855ecb73b47c9484936b97192730ca8ce367e0",
+          "ayah": 14,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 86
+        },
+        "payload_sha256": "6c031ab9f10ca4f50aa3367d82659e7f149fd26058d24870ac2e755fee904dae",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "15": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            },
+            {
+              "end": 9,
+              "rule": "izhar-syafawi",
+              "start": 7
+            }
+          ],
+          "arabic_sha256": "d798da90af9219d84f239b720de05d8dba3f8a62b0a30450048e1035fe1c9393",
+          "ayah": 15,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 86
+        },
+        "payload_sha256": "b9df187ba1eaf9718b021f537a01577104a27f11b5fb2ecb0040165a176fd687",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "16": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "918bc3fb1d0c6d99b6de97c1d97216f9040042343c6c3aa1d6115e0074f4459a",
+          "ayah": 16,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 86
+        },
+        "payload_sha256": "1cdfb8d297f8ed20535a793e500a1fff55ea73dedf2a5291125e5a31ec9d5402",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "17": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 28,
+              "rule": "izhar-syafawi",
+              "start": 26
+            },
+            {
+              "end": 36,
+              "rule": "izhar-syafawi",
+              "start": 34
+            }
+          ],
+          "arabic_sha256": "9432659d8093d57dbda4d653418d7d3e2e9a95cd9c3cf09d1e8799d0e567d477",
+          "ayah": 17,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 86
+        },
+        "payload_sha256": "beda30c6df7761f58be426fcc33aa8e3ace8013a57d5af22da3a7f4da1e14a11",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "2": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "47777500e6e11b953b8d3848b0adff7f960978af5de8ac3ec4b6b9a4eb602002",
+          "ayah": 2,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 86
+        },
+        "payload_sha256": "c89d772dfe1660d38d08bfa16548d46bc9966174fa25ea0a65d6a9ee75305ae8",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "3": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            }
+          ],
+          "arabic_sha256": "cbfb86168a7da47d774c5fc9cca8f85a3f7974ff46d604cc4add8d04f5e6d48f",
+          "ayah": 3,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 86
+        },
+        "payload_sha256": "53bc9b92966e59b0bea82e84ccf50972c48835fe715ee3b544ac6f180e8b2012",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "4": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 4,
+              "rule": "ikhfa",
+              "start": 2
+            },
+            {
+              "end": 21,
+              "rule": "idgham-bilaghunnah",
+              "start": 15
+            },
+            {
+              "end": 24,
+              "rule": "ghunnah",
+              "start": 21
+            }
+          ],
+          "arabic_sha256": "a8c16b8b520541687b62ccad49d47ca43d2af661514bf317a136529b46d9c9ad",
+          "ayah": 4,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 86
+        },
+        "payload_sha256": "2d62e4ba98ba474cd1b141f7cc13a2295503ea206cf880e335cac79de686419f",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "5": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 8,
+              "rule": "ikhfa",
+              "start": 6
+            },
+            {
+              "end": 20,
+              "rule": "ikhfa",
+              "start": 18
+            },
+            {
+              "end": 31,
+              "rule": "ghunnah",
+              "start": 28
+            }
+          ],
+          "arabic_sha256": "f9e8e292e7f2cb9eef5faf76d392bd48c34d21591794a95fb57ec4382abef168",
+          "ayah": 5,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 86
+        },
+        "payload_sha256": "ee73ffb7dc49f79aa4986bed24ed72a4f45afedb426a4b99a5feb7a522bf5441",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "6": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 15,
+              "rule": "idgham-bighunnah",
+              "start": 9
+            },
+            {
+              "end": 19,
+              "rule": "ikhfa",
+              "start": 17
+            }
+          ],
+          "arabic_sha256": "494db3f69169cc577c268b6aea0a61fe80bb4c0bc9f8301535266b2a172a4a18",
+          "ayah": 6,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 86
+        },
+        "payload_sha256": "bff23ae0aa5906e25b807c93a23cb54d7ceb6e1bc25804329b8a813f5781ca6c",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "7": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 15,
+              "rule": "iqlab",
+              "start": 12
+            }
+          ],
+          "arabic_sha256": "e5fbde1fd6d22f27fec7667e4fba0880e4c271599263d30a23716ff033185845",
+          "ayah": 7,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 86
+        },
+        "payload_sha256": "6b83a6d9327307b84538478f5d6c727a8df11da4631156e1f6e8d96731cd1179",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "8": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            }
+          ],
+          "arabic_sha256": "2af76457ff9bc4086aaf3a433272a549d1799397de2d4fe57e8413c1c71a3104",
+          "ayah": 8,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 86
+        },
+        "payload_sha256": "8d060ed83c65cc054cfaa52da6340d0e554d5a8f9912db5a2b14dfde9946a577",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "9": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "6889f7d616c764b82d22cf23999a0286b1270a45ff79cecb2dec8bb2ba026dcf",
+          "ayah": 9,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 86
+        },
+        "payload_sha256": "aac12c3f26bb4c001892d21c137ee715e4cace07bfe068d22cf6484f4c88bc73",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      }
+    },
+    "text": {
+      "1": "وَالسَّمَاۤءِ وَالطَّارِقِۙ ",
+      "10": "فَمَا لَهٗ مِنْ قُوَّةٍ وَّلَا نَاصِرٍۗ ",
+      "11": "وَالسَّمَاۤءِ ذَاتِ الرَّجْعِۙ ",
+      "12": "وَالْاَرْضِ ذَاتِ الصَّدْعِۙ ",
+      "13": "اِنَّهٗ لَقَوْلٌ فَصْلٌۙ ",
+      "14": "وَّمَا هُوَ بِالْهَزْلِۗ ",
+      "15": "اِنَّهُمْ يَكِيْدُوْنَ كَيْدًاۙ ",
+      "16": "وَّاَكِيْدُ كَيْدًاۖ ",
+      "17": "فَمَهِّلِ الْكٰفِرِيْنَ اَمْهِلْهُمْ رُوَيْدًا ࣖ ",
+      "2": "وَمَآ اَدْرٰىكَ مَا الطَّارِقُۙ ",
+      "3": "النَّجْمُ الثَّاقِبُۙ ",
+      "4": "اِنْ كُلُّ نَفْسٍ لَّمَّا عَلَيْهَا حَافِظٌۗ ",
+      "5": "فَلْيَنْظُرِ الْاِنْسَانُ مِمَّ خُلِقَ ",
+      "6": "خُلِقَ مِنْ مَّاۤءٍ دَافِقٍۙ ",
+      "7": "يَّخْرُجُ مِنْۢ بَيْنِ الصُّلْبِ وَالتَّرَاۤىِٕبِۗ ",
+      "8": "اِنَّهٗ عَلٰى رَجْعِهٖ لَقَادِرٌۗ ",
+      "9": "يَوْمَ تُبْلَى السَّرَاۤىِٕرُۙ "
+    },
+    "translations": {
+      "en": {
+        "name": "ath-Thariq",
+        "text": {
+          "1": "By the sky and at-Tariq.",
+          "10": "He will have no strength, and no supporter.",
+          "11": "By the sky that returns.",
+          "12": "And the earth that cracks open.",
+          "13": "It is a Decisive Word.",
+          "14": "It is no joke.",
+          "15": "They plot and scheme.",
+          "16": "But I plot and scheme.",
+          "17": "Therefore, give the blasphemers respite, a brief respite.",
+          "2": "But what will let you know what at-Tariq is?",
+          "3": "The Piercing Star.",
+          "4": "There is no soul without a Protector over it.",
+          "5": "Let man consider what he was created from.",
+          "6": "He was created from gushing liquid.",
+          "7": "Issuing from between the backbone and the breastbones.",
+          "8": "He is certainly able to return him.",
+          "9": "On the Day when the secrets are disclosed."
+        }
+      },
+      "id": {
+        "name": "Yang Datang Pada Malam Hari",
+        "text": {
+          "1": "Demi langit dan yang datang pada malam hari.",
+          "10": "Maka, baginya (manusia) tidak ada lagi kekuatan dan tidak (pula) ada penolong.",
+          "11": "Demi langit yang mengandung hujan753)",
+          "12": "dan bumi yang memiliki rekahan (tempat tumbuhnya pepohonan),",
+          "13": "sesungguhnya (Al-Qur’an) itu benar-benar firman pemisah (antara yang hak dan yang batil)",
+          "14": "dan ia (Al-Qur’an) sama sekali bukan perkataan senda gurau.",
+          "15": "Sesungguhnya mereka (orang kafir) melakukan tipu daya.",
+          "16": "Aku pun membalasnya dengan tipu daya.",
+          "17": "Maka, tangguhkanlah orang-orang kafir itu. Biarkanlah mereka sejenak (bersenang-senang).",
+          "2": "Tahukah kamu apakah yang datang pada malam hari itu?",
+          "3": "(Itulah) bintang yang bersinar tajam.",
+          "4": "Setiap orang pasti ada penjaganya.",
+          "5": " Hendaklah manusia memperhatikan dari apa dia diciptakan.",
+          "6": "Dia diciptakan dari air (mani) yang memancar,",
+          "7": "yang keluar dari antara tulang sulbi (punggung) dan tulang dada.",
+          "8": "Sesungguhnya Dia (Allah) benar-benar kuasa untuk mengembalikannya (hidup setelah mati)",
+          "9": "pada hari ditampakkan segala rahasia."
+        }
+      }
     }
+  }
 }

@@ -1,163 +1,795 @@
 {
-    "101": {
-        "number": "101",
-        "name": "القارعة",
-        "name_latin": "Al-Qari'ah",
-        "number_of_ayah": "11",
-        "text": {
-            "1": "اَلْقَارِعَةُۙ",
-            "2": "مَا الْقَارِعَةُ ۚ",
-            "3": "وَمَآ اَدْرٰىكَ مَا الْقَارِعَةُ ۗ",
-            "4": "يَوْمَ يَكُوْنُ النَّاسُ كَالْفَرَاشِ الْمَبْثُوْثِۙ",
-            "5": "وَتَكُوْنُ الْجِبَالُ كَالْعِهْنِ الْمَنْفُوْشِۗ",
-            "6": "فَاَمَّا مَنْ ثَقُلَتْ مَوَازِينُهٗۙ",
-            "7": "فَهُوَ فِيْ عِيْشَةٍ رَّاضِيَةٍۗ",
-            "8": "وَاَمَّا مَنْ خَفَّتْ مَوَازِيْنُهٗۙ",
-            "9": "فَاُمُّهٗ هَاوِيَةٌ  ۗ",
-            "10": "وَمَآ اَدْرٰىكَ مَا هِيَهْۗ",
-            "11": "نَارٌ حَامِيَةٌ ࣖ"
+  "101": {
+    "kemenag": {
+      "ayah": {
+        "1": {
+          "arabic": "اَلْقَارِعَةُۙ",
+          "arabic_words": [
+            "اَلْقَارِعَةُۙ"
+          ],
+          "ayah": 1,
+          "footnotes": null,
+          "id": 6158,
+          "juz": 30,
+          "kitabah": "اَلْقَارِعَةُۙ",
+          "latin": "Al-qāri‘ah(tu).",
+          "manzil": 7,
+          "page": 600,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " القارعة",
+            "id": 101,
+            "latin": "Al-Qāri‘ah",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 600,
+            "translation": "Al-Qāri‘ah",
+            "transliteration": "Al-Qari‘ah"
+          },
+          "surah_id": 101,
+          "translation": "Al-Qāri‘ah (hari Kiamat yang menggetarkan).",
+          "updated_at": null
         },
-        "translations": {
-            "id": {
-                "name": "Hari Kiamat",
-                "text": {
-                    "1": "Hari Kiamat,",
-                    "2": "Apakah hari Kiamat itu?",
-                    "3": "Dan tahukah kamu apakah hari Kiamat itu?",
-                    "4": "Pada hari itu manusia seperti laron yang beterbangan,",
-                    "5": "dan gunung-gunung seperti bulu yang dihambur-hamburkan.",
-                    "6": "Maka adapun orang yang berat timbangan (kebaikan)nya,",
-                    "7": "maka dia berada dalam kehidupan yang memuaskan (senang).",
-                    "8": "Dan adapun orang yang ringan timbangan (kebaikan)nya,",
-                    "9": "maka tempat kembalinya adalah neraka Hawiyah.",
-                    "10": "Dan tahukah kamu apakah neraka Hawiyah itu?",
-                    "11": "(Yaitu) api yang sangat panas."
-                }
-            },
-            "en": {
-                "name": "al-Qari'ah",
-                "text": {
-                    "1": "The Shocker.",
-                    "2": "What is the Shocker?",
-                    "3": "What will explain to you what the Shocker is?",
-                    "4": "The Day when the people will be like scattered moths.",
-                    "5": "And the mountains will be like tufted wool.",
-                    "6": "As for he whose scales are heavy.",
-                    "7": "He will be in a pleasant life.",
-                    "8": "But as for he whose scales are light.",
-                    "9": "His home is the Abyss.",
-                    "10": "Do you know what it is?",
-                    "11": "A Raging Fire."
-                }
-            }
+        "10": {
+          "arabic": "وَمَآ اَدْرٰىكَ مَا هِيَهْۗ",
+          "arabic_words": [
+            "وَمَآ",
+            "اَدْرٰىكَ",
+            "مَا",
+            "هِيَهْۗ"
+          ],
+          "ayah": 10,
+          "footnotes": null,
+          "id": 6167,
+          "juz": 30,
+          "kitabah": "وَمَآ اَدْرٰىكَ مَا هِيَهْۗ",
+          "latin": "Wa mā adrāka mā hiyah.",
+          "manzil": 7,
+          "page": 600,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " القارعة",
+            "id": 101,
+            "latin": "Al-Qāri‘ah",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 600,
+            "translation": "Al-Qāri‘ah",
+            "transliteration": "Al-Qari‘ah"
+          },
+          "surah_id": 101,
+          "translation": "Tahukah kamu apakah (neraka Hawiyah) itu?",
+          "updated_at": null
         },
-        "tafsir": {
-            "id": {
-                "text": {
-                    "1": "Dalam ayat ini, Allah menyebutkan kata al-qari'ah, yaitu salah satu nama hari Kiamat, seperti al-haqqah, as-sakhkhah, ath-thammah, dan al-Gasyiyah. Hari Kiamat itu juga disebut al-qari'ah karena ia menggetarkan hati setiap orang akibat kedahsyatannya. Kata al-qari'ah juga digunakan untuk menyebut suatu bencana hebat. Allah berfirman:\n\nDan orang-orang kafir senantiasa ditimpa bencana disebabkan perbuatan mereka sendiri. (ar-Ra'd/13: 31)\n\nMaksudnya mereka ditimpa malapetaka hebat yang mengetuk hati mereka dan menyakiti tubuh mereka, sehingga mereka mengeluh karenanya.",
-                    "2": "Dalam ayat ini Allah mengulang kata al-qari'ah dalam bentuk pertanyaan untuk meminta perhatian agar manusia memahami karena dahsyatnya kejadian hari Kiamat dan huru-hara yang membuat hati kecut, sehingga sulit menggambarkannya dengan tepat dan sulit mengetahui dengan sebenarnya.",
-                    "3": "Allah mengulangi kata al-qari'ah itu adalah untuk menggambarkan kedahsyatan hari Kiamat itu, seakan-akan tidak ada sesuatu pun yang dapat dijadikan contoh untuk al-qari'ah itu. Bagaimana pun mengkhayalkannya, al-qari'ah lebih hebat dari itu.",
-                    "4": "Karena sangat sulit mengetahui hakikat al-qari'ah, maka dalam ayat ini Allah menjelaskan waktu kedatangannya. Ketika itu, keadaan manusia bagaikan laron yang beterbangan di sekeliling lampu pada malam hari. Penyerupaan ini adalah untuk menggambarkan keadaan manusia yang kebingungan dan tidak menentu arah tujuannya.\n\nManusia pada hari yang dahsyat itu bertebaran di mana-mana, bingung, dan tidak tahu ke mana akan dituju, apa yang akan dikerjakan, dan untuk apa mereka dikumpulkan di sana. Kondisi ini tidak ubahnya seperti anai-anai yang tidak berketentuan arahnya. Dalam ayat lain, Allah berfirman:\n\nSeakan-akan mereka belalang yang beterbangan. (al-Qamar/54 : 7)",
-                    "5": "Dalam ayat ini, Allah mengungkapkan bahwa gunung-gunung yang telah hancur itu beterbangan dari tempatnya seperti bulu halus yang diterbangkan angin. Lalu bagaimanakah keadaan manusia yang mempunyai tubuh yang lemah itu bila mengalami al-qari'ah itu.\n\nBanyak terdapat dalam Al-Qur'an ayat-ayat tentang keadaan gunung-gunung pada hari Kiamat, di antaranya Allah berfirman:\n\nDan engkau akan melihat gunung-gunung, yang engkau kira tetap di tempatnya, padahal ia berjalan (seperti) awan berjalan. (an-Naml/27 : 88)\n\nDan menjadilah gunung-gunung itu seperti onggokan pasir yang dicurahkan. (al-Muzzammil/73: 14)\n\nDan gunung-gunung pun dijalankan sehingga menjadi fatamorgana. (an- Naba'/78: 20)\n\nSemua keterangan tersebut untuk menjelaskan bahwa gunung-gunung yang besar dan kuat seharusnya tetap tidak dapat digerakkan, tetapi al-Qari'ah dapat menghancurkannya, apalagi manusia makhluk yang lemah.",
-                    "6": "Dalam ayat-ayat ini, Allah menjelaskan tentang ganjaran bagi orang-orang yang banyak melakukan amal kebajikan, yaitu ketika amal mereka ditimbang dan timbangannya berat karena banyak mengerjakan amal-amal saleh. Ganjaran bagi orang-orang ini adalah kesenangan abadi di surga. Mereka hidup di dalamnya penuh dengan kebahagiaan, kenikmatan, dan kepuasan. Kita wajib mempercayai adanya mizan (neraca/timbangan) yang tersebut pada ayat ini dan dalam firman-Nya:\n\nDan Kami akan memasang timbangan yang tepat pada hari Kiamat. (al-Anbiya'/21: 47)",
-                    "7": "Dalam ayat-ayat ini, Allah menjelaskan tentang ganjaran bagi orang-orang yang banyak melakukan amal kebajikan, yaitu ketika amal mereka ditimbang dan timbangannya berat karena banyak mengerjakan amal-amal saleh. Ganjaran bagi orang-orang ini adalah kesenangan abadi di surga. Mereka hidup di dalamnya penuh dengan kebahagiaan, kenikmatan, dan kepuasan. Kita wajib mempercayai adanya mizan (neraca/timbangan) yang tersebut pada ayat ini dan dalam firman-Nya:\n\nDan Kami akan memasang timbangan yang tepat pada hari Kiamat. (al-Anbiya'/21: 47)",
-                    "8": "Allah juga menjelaskan nasib orang-orang jahat yaitu bila amal orang-orang jahat itu ditimbang dan timbangannya itu ringan karena banyak mengerjakan kejahatan dan sedikit mengerjakan kebajikan di dunia maka mereka akan ditempatkan dalam neraka Hawiyah tempat penyiksaan orang-orang jahat, tempat hidup sengsara; suatu tempat yang mereka dijerumuskan ke dalamnya.",
-                    "9": "Allah juga menjelaskan nasib orang-orang jahat yaitu bila amal orang-orang jahat itu ditimbang dan timbangannya itu ringan karena banyak mengerjakan kejahatan dan sedikit mengerjakan kebajikan di dunia maka mereka akan ditempatkan dalam neraka Hawiyah tempat penyiksaan orang-orang jahat, tempat hidup sengsara; suatu tempat yang mereka dijerumuskan ke dalamnya.",
-                    "10": "Dalam ayat ini, Allah menjelaskan arti kata hawiyah dalam bentuk pertanyaan, yaitu: apakah neraka Hawiyah itu dan dari apa ia dijadikan? Neraka Hawiyah adalah api yang menyala-nyala yang sangat panas di mana orang-orang yang berdosa dijerumuskan ke dalamnya untuk menerima balasan atas kejahatan dan kemungkaran yang mereka lakukan. Ayat ini menggambarkan jika semua api di seluruh dunia dikumpulkan dan dipersatukan, tidak akan dapat menyamai panasnya api neraka Hawiyah.",
-                    "11": "Dalam ayat ini, Allah menjelaskan arti kata hawiyah dalam bentuk pertanyaan, yaitu: apakah neraka Hawiyah itu dan dari apa ia dijadikan? Neraka Hawiyah adalah api yang menyala-nyala yang sangat panas di mana orang-orang yang berdosa dijerumuskan ke dalamnya untuk menerima balasan atas kejahatan dan kemungkaran yang mereka lakukan. Ayat ini menggambarkan jika semua api di seluruh dunia dikumpulkan dan dipersatukan, tidak akan dapat menyamai panasnya api neraka Hawiyah."
-                }
-            }
+        "11": {
+          "arabic": "نَارٌ حَامِيَةٌ ࣖ",
+          "arabic_words": [
+            "نَارٌ",
+            "حَامِيَةٌ ࣖ"
+          ],
+          "ayah": 11,
+          "footnotes": null,
+          "id": 6168,
+          "juz": 30,
+          "kitabah": "نَارٌ حَامِيَةٌ ࣖ",
+          "latin": "Nārun ḥāmiyah(tun).",
+          "manzil": 7,
+          "page": 600,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " القارعة",
+            "id": 101,
+            "latin": "Al-Qāri‘ah",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 600,
+            "translation": "Al-Qāri‘ah",
+            "transliteration": "Al-Qari‘ah"
+          },
+          "surah_id": 101,
+          "translation": "(Ia adalah) api yang sangat panas.",
+          "updated_at": null
         },
-        "tajweed": {
-            "1": [],
-            "2": [],
-            "3": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 4,
-                    "end": 7
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 9,
-                    "end": 10
-                }
-            ],
-            "4": [
-                {
-                    "class": "ghunnah",
-                    "start": 18,
-                    "end": 20
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 43,
-                    "end": 44
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 47,
-                    "end": 49
-                }
-            ],
-            "5": [
-                {
-                    "class": "ikhfa",
-                    "start": 39,
-                    "end": 43
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 43,
-                    "end": 45
-                }
-            ],
-            "6": [
-                {
-                    "class": "ghunnah",
-                    "start": 4,
-                    "end": 6
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 11,
-                    "end": 16
-                }
-            ],
-            "7": [
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 18,
-                    "end": 23
-                }
-            ],
-            "8": [
-                {
-                    "class": "ghunnah",
-                    "start": 4,
-                    "end": 6
-                }
-            ],
-            "9": [
-                {
-                    "class": "ghunnah",
-                    "start": 4,
-                    "end": 6
-                }
-            ],
-            "10": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 4,
-                    "end": 7
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 9,
-                    "end": 10
-                }
-            ],
-            "11": []
+        "2": {
+          "arabic": "مَا الْقَارِعَةُ ۚ",
+          "arabic_words": [
+            "مَا",
+            "الْقَارِعَةُ ۚ"
+          ],
+          "ayah": 2,
+          "footnotes": null,
+          "id": 6159,
+          "juz": 30,
+          "kitabah": "مَا الْقَارِعَةُ ۚ",
+          "latin": "Mal-qāri‘ah(tu).",
+          "manzil": 7,
+          "page": 600,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " القارعة",
+            "id": 101,
+            "latin": "Al-Qāri‘ah",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 600,
+            "translation": "Al-Qāri‘ah",
+            "transliteration": "Al-Qari‘ah"
+          },
+          "surah_id": 101,
+          "translation": "Apakah al-Qāri‘ah itu?",
+          "updated_at": null
+        },
+        "3": {
+          "arabic": "وَمَآ اَدْرٰىكَ مَا الْقَارِعَةُ ۗ",
+          "arabic_words": [
+            "وَمَآ",
+            "اَدْرٰىكَ",
+            "مَا",
+            "الْقَارِعَةُ ۗ"
+          ],
+          "ayah": 3,
+          "footnotes": null,
+          "id": 6160,
+          "juz": 30,
+          "kitabah": "وَمَآ اَدْرٰىكَ مَا الْقَارِعَةُ ۗ",
+          "latin": "Wa mā adrāka mal-qāri‘ah(tu).",
+          "manzil": 7,
+          "page": 600,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " القارعة",
+            "id": 101,
+            "latin": "Al-Qāri‘ah",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 600,
+            "translation": "Al-Qāri‘ah",
+            "transliteration": "Al-Qari‘ah"
+          },
+          "surah_id": 101,
+          "translation": "Tahukah kamu apakah al-Qāri‘ah itu?",
+          "updated_at": null
+        },
+        "4": {
+          "arabic": "يَوْمَ يَكُوْنُ النَّاسُ كَالْفَرَاشِ الْمَبْثُوْثِۙ",
+          "arabic_words": [
+            "يَوْمَ",
+            "يَكُوْنُ",
+            "النَّاسُ",
+            "كَالْفَرَاشِ",
+            "الْمَبْثُوْثِۙ"
+          ],
+          "ayah": 4,
+          "footnotes": null,
+          "id": 6161,
+          "juz": 30,
+          "kitabah": "يَوْمَ يَكُوْنُ النَّاسُ كَالْفَرَاشِ الْمَبْثُوْثِۙ",
+          "latin": "Yauma yakūnun-nāsu kal-farāsyil-mabṡūṡ(i).",
+          "manzil": 7,
+          "page": 600,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " القارعة",
+            "id": 101,
+            "latin": "Al-Qāri‘ah",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 600,
+            "translation": "Al-Qāri‘ah",
+            "transliteration": "Al-Qari‘ah"
+          },
+          "surah_id": 101,
+          "translation": "Pada hari itu manusia seperti laron yang beterbangan",
+          "updated_at": null
+        },
+        "5": {
+          "arabic": "وَتَكُوْنُ الْجِبَالُ كَالْعِهْنِ الْمَنْفُوْشِۗ",
+          "arabic_words": [
+            "وَتَكُوْنُ",
+            "الْجِبَالُ",
+            "كَالْعِهْنِ",
+            "الْمَنْفُوْشِۗ"
+          ],
+          "ayah": 5,
+          "footnotes": null,
+          "id": 6162,
+          "juz": 30,
+          "kitabah": "وَتَكُوْنُ الْجِبَالُ كَالْعِهْنِ الْمَنْفُوْشِۗ",
+          "latin": "Wa takūnul-jibālu kal-‘ihnil-manfūsy(i).",
+          "manzil": 7,
+          "page": 600,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " القارعة",
+            "id": 101,
+            "latin": "Al-Qāri‘ah",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 600,
+            "translation": "Al-Qāri‘ah",
+            "transliteration": "Al-Qari‘ah"
+          },
+          "surah_id": 101,
+          "translation": "dan gunung-gunung seperti bulu yang berhamburan.",
+          "updated_at": null
+        },
+        "6": {
+          "arabic": "فَاَمَّا مَنْ ثَقُلَتْ مَوَازِيْنُهٗۙ ",
+          "arabic_words": [
+            "فَاَمَّا",
+            "مَنْ",
+            "ثَقُلَتْ",
+            "مَوَازِينُهٗۙ"
+          ],
+          "ayah": 6,
+          "footnotes": null,
+          "id": 6163,
+          "juz": 30,
+          "kitabah": "فَاَمَّا مَنْ ثَقُلَتْ مَوَازِيْنُهٗۙ ",
+          "latin": "Fa ammā man ṡaqulat mawāzīnuh(ū).",
+          "manzil": 7,
+          "page": 600,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " القارعة",
+            "id": 101,
+            "latin": "Al-Qāri‘ah",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 600,
+            "translation": "Al-Qāri‘ah",
+            "transliteration": "Al-Qari‘ah"
+          },
+          "surah_id": 101,
+          "translation": "Siapa yang berat timbangan (kebaikan)-nya,",
+          "updated_at": null
+        },
+        "7": {
+          "arabic": "فَهُوَ فِيْ عِيْشَةٍ رَّاضِيَةٍۗ",
+          "arabic_words": [
+            "فَهُوَ",
+            "فِيْ",
+            "عِيْشَةٍ",
+            "رَّاضِيَةٍۗ"
+          ],
+          "ayah": 7,
+          "footnotes": null,
+          "id": 6164,
+          "juz": 30,
+          "kitabah": "فَهُوَ فِيْ عِيْشَةٍ رَّاضِيَةٍۗ",
+          "latin": "Fa huwa fī ‘īsyatir rāḍiyah(tin).",
+          "manzil": 7,
+          "page": 600,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " القارعة",
+            "id": 101,
+            "latin": "Al-Qāri‘ah",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 600,
+            "translation": "Al-Qāri‘ah",
+            "transliteration": "Al-Qari‘ah"
+          },
+          "surah_id": 101,
+          "translation": "dia berada dalam kehidupan yang menyenangkan.",
+          "updated_at": null
+        },
+        "8": {
+          "arabic": "وَاَمَّا مَنْ خَفَّتْ مَوَازِيْنُهٗۙ",
+          "arabic_words": [
+            "وَاَمَّا",
+            "مَنْ",
+            "خَفَّتْ",
+            "مَوَازِيْنُهٗۙ"
+          ],
+          "ayah": 8,
+          "footnotes": null,
+          "id": 6165,
+          "juz": 30,
+          "kitabah": "وَاَمَّا مَنْ خَفَّتْ مَوَازِيْنُهٗۙ",
+          "latin": "Wa ammā man khaffat mawāzīnuh(ū).",
+          "manzil": 7,
+          "page": 600,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " القارعة",
+            "id": 101,
+            "latin": "Al-Qāri‘ah",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 600,
+            "translation": "Al-Qāri‘ah",
+            "transliteration": "Al-Qari‘ah"
+          },
+          "surah_id": 101,
+          "translation": "Adapun orang yang ringan timbangan (kebaikan)-nya,",
+          "updated_at": null
+        },
+        "9": {
+          "arabic": "فَاُمُّهٗ هَاوِيَةٌ  ۗ",
+          "arabic_words": [
+            "فَاُمُّهٗ",
+            "هَاوِيَةٌ ۗ"
+          ],
+          "ayah": 9,
+          "footnotes": null,
+          "id": 6166,
+          "juz": 30,
+          "kitabah": "فَاُمُّهٗ هَاوِيَةٌ  ۗ",
+          "latin": "Fa ummuhū hāwiyah(tun).",
+          "manzil": 7,
+          "page": 600,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " القارعة",
+            "id": 101,
+            "latin": "Al-Qāri‘ah",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 600,
+            "translation": "Al-Qāri‘ah",
+            "transliteration": "Al-Qari‘ah"
+          },
+          "surah_id": 101,
+          "translation": "tempat kembalinya adalah (neraka) Hawiyah.",
+          "updated_at": null
         }
+      },
+      "surah": {
+        "arabic": " القارعة",
+        "id": 101,
+        "latin": "Al-Qāri‘ah",
+        "location": "Makkiyah",
+        "num_ayah": 11,
+        "page": 600,
+        "translation": "Al-Qāri‘ah",
+        "transliteration": "Al-Qari‘ah"
+      }
+    },
+    "name": " القارعة",
+    "name_latin": "Al-Qari‘ah",
+    "number": "101",
+    "number_of_ayah": "11",
+    "tafsir": {
+      "id": {
+        "text": {
+          "1": "Dalam ayat ini, Allah menyebutkan kata al-qari'ah, yaitu salah satu nama hari Kiamat, seperti al-haqqah, as-sakhkhah, ath-thammah, dan al-Gasyiyah. Hari Kiamat itu juga disebut al-qari'ah karena ia menggetarkan hati setiap orang akibat kedahsyatannya. Kata al-qari'ah juga digunakan untuk menyebut suatu bencana hebat. Allah berfirman:\n\nDan orang-orang kafir senantiasa ditimpa bencana disebabkan perbuatan mereka sendiri. (ar-Ra'd/13: 31)\n\nMaksudnya mereka ditimpa malapetaka hebat yang mengetuk hati mereka dan menyakiti tubuh mereka, sehingga mereka mengeluh karenanya.",
+          "10": "Dalam ayat ini, Allah menjelaskan arti kata hawiyah dalam bentuk pertanyaan, yaitu: apakah neraka Hawiyah itu dan dari apa ia dijadikan? Neraka Hawiyah adalah api yang menyala-nyala yang sangat panas di mana orang-orang yang berdosa dijerumuskan ke dalamnya untuk menerima balasan atas kejahatan dan kemungkaran yang mereka lakukan. Ayat ini menggambarkan jika semua api di seluruh dunia dikumpulkan dan dipersatukan, tidak akan dapat menyamai panasnya api neraka Hawiyah.",
+          "11": "Dalam ayat ini, Allah menjelaskan arti kata hawiyah dalam bentuk pertanyaan, yaitu: apakah neraka Hawiyah itu dan dari apa ia dijadikan? Neraka Hawiyah adalah api yang menyala-nyala yang sangat panas di mana orang-orang yang berdosa dijerumuskan ke dalamnya untuk menerima balasan atas kejahatan dan kemungkaran yang mereka lakukan. Ayat ini menggambarkan jika semua api di seluruh dunia dikumpulkan dan dipersatukan, tidak akan dapat menyamai panasnya api neraka Hawiyah.",
+          "2": "Dalam ayat ini Allah mengulang kata al-qari'ah dalam bentuk pertanyaan untuk meminta perhatian agar manusia memahami karena dahsyatnya kejadian hari Kiamat dan huru-hara yang membuat hati kecut, sehingga sulit menggambarkannya dengan tepat dan sulit mengetahui dengan sebenarnya.",
+          "3": "Allah mengulangi kata al-qari'ah itu adalah untuk menggambarkan kedahsyatan hari Kiamat itu, seakan-akan tidak ada sesuatu pun yang dapat dijadikan contoh untuk al-qari'ah itu. Bagaimana pun mengkhayalkannya, al-qari'ah lebih hebat dari itu.",
+          "4": "Karena sangat sulit mengetahui hakikat al-qari'ah, maka dalam ayat ini Allah menjelaskan waktu kedatangannya. Ketika itu, keadaan manusia bagaikan laron yang beterbangan di sekeliling lampu pada malam hari. Penyerupaan ini adalah untuk menggambarkan keadaan manusia yang kebingungan dan tidak menentu arah tujuannya.\n\nManusia pada hari yang dahsyat itu bertebaran di mana-mana, bingung, dan tidak tahu ke mana akan dituju, apa yang akan dikerjakan, dan untuk apa mereka dikumpulkan di sana. Kondisi ini tidak ubahnya seperti anai-anai yang tidak berketentuan arahnya. Dalam ayat lain, Allah berfirman:\n\nSeakan-akan mereka belalang yang beterbangan. (al-Qamar/54 : 7)",
+          "5": "Dalam ayat ini, Allah mengungkapkan bahwa gunung-gunung yang telah hancur itu beterbangan dari tempatnya seperti bulu halus yang diterbangkan angin. Lalu bagaimanakah keadaan manusia yang mempunyai tubuh yang lemah itu bila mengalami al-qari'ah itu.\n\nBanyak terdapat dalam Al-Qur'an ayat-ayat tentang keadaan gunung-gunung pada hari Kiamat, di antaranya Allah berfirman:\n\nDan engkau akan melihat gunung-gunung, yang engkau kira tetap di tempatnya, padahal ia berjalan (seperti) awan berjalan. (an-Naml/27 : 88)\n\nDan menjadilah gunung-gunung itu seperti onggokan pasir yang dicurahkan. (al-Muzzammil/73: 14)\n\nDan gunung-gunung pun dijalankan sehingga menjadi fatamorgana. (an- Naba'/78: 20)\n\nSemua keterangan tersebut untuk menjelaskan bahwa gunung-gunung yang besar dan kuat seharusnya tetap tidak dapat digerakkan, tetapi al-Qari'ah dapat menghancurkannya, apalagi manusia makhluk yang lemah.",
+          "6": "Dalam ayat-ayat ini, Allah menjelaskan tentang ganjaran bagi orang-orang yang banyak melakukan amal kebajikan, yaitu ketika amal mereka ditimbang dan timbangannya berat karena banyak mengerjakan amal-amal saleh. Ganjaran bagi orang-orang ini adalah kesenangan abadi di surga. Mereka hidup di dalamnya penuh dengan kebahagiaan, kenikmatan, dan kepuasan. Kita wajib mempercayai adanya mizan (neraca/timbangan) yang tersebut pada ayat ini dan dalam firman-Nya:\n\nDan Kami akan memasang timbangan yang tepat pada hari Kiamat. (al-Anbiya'/21: 47)",
+          "7": "Dalam ayat-ayat ini, Allah menjelaskan tentang ganjaran bagi orang-orang yang banyak melakukan amal kebajikan, yaitu ketika amal mereka ditimbang dan timbangannya berat karena banyak mengerjakan amal-amal saleh. Ganjaran bagi orang-orang ini adalah kesenangan abadi di surga. Mereka hidup di dalamnya penuh dengan kebahagiaan, kenikmatan, dan kepuasan. Kita wajib mempercayai adanya mizan (neraca/timbangan) yang tersebut pada ayat ini dan dalam firman-Nya:\n\nDan Kami akan memasang timbangan yang tepat pada hari Kiamat. (al-Anbiya'/21: 47)",
+          "8": "Allah juga menjelaskan nasib orang-orang jahat yaitu bila amal orang-orang jahat itu ditimbang dan timbangannya itu ringan karena banyak mengerjakan kejahatan dan sedikit mengerjakan kebajikan di dunia maka mereka akan ditempatkan dalam neraka Hawiyah tempat penyiksaan orang-orang jahat, tempat hidup sengsara; suatu tempat yang mereka dijerumuskan ke dalamnya.",
+          "9": "Allah juga menjelaskan nasib orang-orang jahat yaitu bila amal orang-orang jahat itu ditimbang dan timbangannya itu ringan karena banyak mengerjakan kejahatan dan sedikit mengerjakan kebajikan di dunia maka mereka akan ditempatkan dalam neraka Hawiyah tempat penyiksaan orang-orang jahat, tempat hidup sengsara; suatu tempat yang mereka dijerumuskan ke dalamnya."
+        }
+      }
+    },
+    "tajweed": {
+      "1": [],
+      "10": [
+        {
+          "class": "madd-jaiz",
+          "end": 7,
+          "start": 4
+        },
+        {
+          "class": "qalqalah",
+          "end": 10,
+          "start": 9
+        }
+      ],
+      "11": [],
+      "2": [],
+      "3": [
+        {
+          "class": "madd-jaiz",
+          "end": 7,
+          "start": 4
+        },
+        {
+          "class": "qalqalah",
+          "end": 10,
+          "start": 9
+        }
+      ],
+      "4": [
+        {
+          "class": "ghunnah",
+          "end": 20,
+          "start": 18
+        },
+        {
+          "class": "qalqalah",
+          "end": 44,
+          "start": 43
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 49,
+          "start": 47
+        }
+      ],
+      "5": [
+        {
+          "class": "ikhfa",
+          "end": 43,
+          "start": 39
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 45,
+          "start": 43
+        }
+      ],
+      "6": [
+        {
+          "class": "ghunnah",
+          "end": 6,
+          "start": 4
+        },
+        {
+          "class": "ikhfa",
+          "end": 16,
+          "start": 11
+        }
+      ],
+      "7": [
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 23,
+          "start": 18
+        }
+      ],
+      "8": [
+        {
+          "class": "ghunnah",
+          "end": 6,
+          "start": 4
+        }
+      ],
+      "9": [
+        {
+          "class": "ghunnah",
+          "end": 6,
+          "start": 4
+        }
+      ]
+    },
+    "tajweed_basic": {
+      "1": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "ce05f2bcab38054dd0daadc68628baedabc0dac7e03062824035a3910b857ff1",
+          "ayah": 1,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 101
+        },
+        "payload_sha256": "523e22626c79349ce5953bdddf390023774b141752d9c08afb029f31848beb89",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "10": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "39ccdaf0282b52246f82fa1c505b86230da8170a36aeb87994307565162d9ac7",
+          "ayah": 10,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 101
+        },
+        "payload_sha256": "684af735f6fdf3bc36b13ccbabe3352d514fee3a28108756f6c6eb0d66e34f27",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "11": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "izhar-halqi",
+              "start": 3
+            }
+          ],
+          "arabic_sha256": "7769d54430934823db2e1c5cb33c782185a7bb9e43673178c9aa62880feebb05",
+          "ayah": 11,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 101
+        },
+        "payload_sha256": "b12ca217cd685c74dc104e372886cad8f74809d00f045044bcd20b4fd32ea70e",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "2": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "dfbbbdd0408007dae62f53312f1897dd977c39e9e99c6d27d5c0176a2d38a5b4",
+          "ayah": 2,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 101
+        },
+        "payload_sha256": "8495b0c5b3d39b901571ca2414f8a7860612d93d0f217ebd0850a155bc6b17f0",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "3": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "41316d5945c3621e3ead157a6bf1bbead5e0d80a9da227818b1ca03eb46d292d",
+          "ayah": 3,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 101
+        },
+        "payload_sha256": "1c15d823bef053a7293ecf80517ce6d4a6709b761624d98320c65068feedd84c",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "4": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 21,
+              "rule": "ghunnah",
+              "start": 18
+            }
+          ],
+          "arabic_sha256": "8530e922d752d6c91c1379c58ec6769aa8368b0c67e8f9361a249a8e989eac08",
+          "ayah": 4,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 101
+        },
+        "payload_sha256": "31fba72f509f9dde477390d53aabcf01d9e25d8bad45fcfb7ca36599c5ea1c45",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "5": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 41,
+              "rule": "ikhfa",
+              "start": 39
+            }
+          ],
+          "arabic_sha256": "113eee212310aa1843a3e8c746472cc3160edaefb616af007a78c1abed428d91",
+          "ayah": 5,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 101
+        },
+        "payload_sha256": "3ef069abe95c69e4e79bc237bf0c9ad49b4e4376fc44f2cef1295d6c729e8f74",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "6": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 7,
+              "rule": "ghunnah",
+              "start": 4
+            },
+            {
+              "end": 13,
+              "rule": "ikhfa",
+              "start": 11
+            }
+          ],
+          "arabic_sha256": "3bceba1c459c59ddb641ec271e584398345d48739c967597ce28702bd4e7f79c",
+          "ayah": 6,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 101
+        },
+        "payload_sha256": "df8072d9f91aefcecc6dc391aa755f0b2b99c063e63e6d6e548d7b88bada695d",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "7": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 24,
+              "rule": "idgham-bilaghunnah",
+              "start": 18
+            }
+          ],
+          "arabic_sha256": "b648e2dac7f3cdc3777c75b9b54765ce056d183cfa95d8ae14a94c2d71c32890",
+          "ayah": 7,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 101
+        },
+        "payload_sha256": "6969699f037f8e605a0c4b019cc23063955e139dbdda399de148f5e6c4da764d",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "8": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 7,
+              "rule": "ghunnah",
+              "start": 4
+            },
+            {
+              "end": 13,
+              "rule": "izhar-halqi",
+              "start": 11
+            }
+          ],
+          "arabic_sha256": "bd0ac79a53a3ad50dd7ec3c30e7ba46e3f259605be326f14c2f2a106c2656a90",
+          "ayah": 8,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 101
+        },
+        "payload_sha256": "498f230a6ca431c5d6faade052f3e13369dd0e1b6e8787a08a1d0372c8dbcd12",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "9": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 7,
+              "rule": "ghunnah",
+              "start": 4
+            }
+          ],
+          "arabic_sha256": "850fe54ffcd603283320c726d3de65d9cec04942baa286fe84d61cb7af6d6cc3",
+          "ayah": 9,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 101
+        },
+        "payload_sha256": "03029e46e413f88ebe43dc6a6b98aa3cb651ef8414cd3db465709670270e2bc3",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      }
+    },
+    "text": {
+      "1": "اَلْقَارِعَةُۙ",
+      "10": "وَمَآ اَدْرٰىكَ مَا هِيَهْۗ",
+      "11": "نَارٌ حَامِيَةٌ ࣖ",
+      "2": "مَا الْقَارِعَةُ ۚ",
+      "3": "وَمَآ اَدْرٰىكَ مَا الْقَارِعَةُ ۗ",
+      "4": "يَوْمَ يَكُوْنُ النَّاسُ كَالْفَرَاشِ الْمَبْثُوْثِۙ",
+      "5": "وَتَكُوْنُ الْجِبَالُ كَالْعِهْنِ الْمَنْفُوْشِۗ",
+      "6": "فَاَمَّا مَنْ ثَقُلَتْ مَوَازِيْنُهٗۙ ",
+      "7": "فَهُوَ فِيْ عِيْشَةٍ رَّاضِيَةٍۗ",
+      "8": "وَاَمَّا مَنْ خَفَّتْ مَوَازِيْنُهٗۙ",
+      "9": "فَاُمُّهٗ هَاوِيَةٌ  ۗ"
+    },
+    "translations": {
+      "en": {
+        "name": "al-Qari'ah",
+        "text": {
+          "1": "The Shocker.",
+          "10": "Do you know what it is?",
+          "11": "A Raging Fire.",
+          "2": "What is the Shocker?",
+          "3": "What will explain to you what the Shocker is?",
+          "4": "The Day when the people will be like scattered moths.",
+          "5": "And the mountains will be like tufted wool.",
+          "6": "As for he whose scales are heavy.",
+          "7": "He will be in a pleasant life.",
+          "8": "But as for he whose scales are light.",
+          "9": "His home is the Abyss."
+        }
+      },
+      "id": {
+        "name": "Al-Qāri‘ah",
+        "text": {
+          "1": "Al-Qāri‘ah (hari Kiamat yang menggetarkan).",
+          "10": "Tahukah kamu apakah (neraka Hawiyah) itu?",
+          "11": "(Ia adalah) api yang sangat panas.",
+          "2": "Apakah al-Qāri‘ah itu?",
+          "3": "Tahukah kamu apakah al-Qāri‘ah itu?",
+          "4": "Pada hari itu manusia seperti laron yang beterbangan",
+          "5": "dan gunung-gunung seperti bulu yang berhamburan.",
+          "6": "Siapa yang berat timbangan (kebaikan)-nya,",
+          "7": "dia berada dalam kehidupan yang menyenangkan.",
+          "8": "Adapun orang yang ringan timbangan (kebaikan)-nya,",
+          "9": "tempat kembalinya adalah (neraka) Hawiyah."
+        }
+      }
     }
+  }
 }

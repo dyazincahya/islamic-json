@@ -1,68 +1,264 @@
 {
-    "110": {
-        "number": "110",
-        "name": "النصر",
-        "name_latin": "An-Nasr",
-        "number_of_ayah": "3",
-        "text": {
-            "1": "اِذَا جَاۤءَ نَصْرُ اللّٰهِ وَالْفَتْحُۙ",
-            "2": "وَرَاَيْتَ النَّاسَ يَدْخُلُوْنَ فِيْ دِيْنِ اللّٰهِ اَفْوَاجًاۙ",
-            "3": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُۗ اِنَّهٗ كَانَ تَوَّابًا ࣖ"
+  "110": {
+    "kemenag": {
+      "ayah": {
+        "1": {
+          "arabic": "اِذَا جَاۤءَ نَصْرُ اللّٰهِ وَالْفَتْحُۙ",
+          "arabic_words": [
+            "اِذَا",
+            "جَاۤءَ",
+            "نَصْرُ",
+            "اللّٰهِ",
+            "وَالْفَتْحُۙ"
+          ],
+          "ayah": 1,
+          "footnotes": null,
+          "id": 6214,
+          "juz": 30,
+          "kitabah": "اِذَا جَاۤءَ نَصْرُ اللّٰهِ وَالْفَتْحُۙ",
+          "latin": "Iżā jā'a naṣrullāhi wal-fatḥ(u).",
+          "manzil": 7,
+          "page": 603,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": "النّصر",
+            "id": 110,
+            "latin": "An-Naṣr",
+            "location": "Madaniyah",
+            "num_ayah": 3,
+            "page": 603,
+            "translation": "Pertolongan",
+            "transliteration": "An-Nasr"
+          },
+          "surah_id": 110,
+          "translation": "Apabila telah datang pertolongan Allah dan kemenangan",
+          "updated_at": null
         },
-        "translations": {
-            "id": {
-                "name": "Pertolongan",
-                "text": {
-                    "1": "Apabila telah datang pertolongan Allah dan kemenangan,",
-                    "2": "dan engkau melihat manusia berbondong-bondong masuk agama Allah,",
-                    "3": "maka bertasbihlah dalam dengan Tuhanmu dan mohonlah ampunan kepada-Nya. Sungguh, Dia Maha Penerima tobat."
-                }
-            },
-            "en": {
-                "name": "an-Nashr",
-                "text": {
-                    "1": "When there comes God's victory, and conquest.",
-                    "2": "And you see the people entering God's religion in multitudes.",
-                    "3": "Then celebrate the praise of your Lord, and seek His forgiveness. He is the Accepter of Repentance."
-                }
-            }
+        "2": {
+          "arabic": "وَرَاَيْتَ النَّاسَ يَدْخُلُوْنَ فِيْ دِيْنِ اللّٰهِ اَفْوَاجًاۙ",
+          "arabic_words": [
+            "وَرَاَيْتَ",
+            "النَّاسَ",
+            "يَدْخُلُوْنَ",
+            "فِيْ",
+            "دِيْنِ",
+            "اللّٰهِ",
+            "اَفْوَاجًاۙ"
+          ],
+          "ayah": 2,
+          "footnotes": null,
+          "id": 6215,
+          "juz": 30,
+          "kitabah": "وَرَاَيْتَ النَّاسَ يَدْخُلُوْنَ فِيْ دِيْنِ اللّٰهِ اَفْوَاجًاۙ",
+          "latin": "Wa ra'aitan-nāsa yadkhulūna fī dīnillāhi afwājā(n).",
+          "manzil": 7,
+          "page": 603,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": "النّصر",
+            "id": 110,
+            "latin": "An-Naṣr",
+            "location": "Madaniyah",
+            "num_ayah": 3,
+            "page": 603,
+            "translation": "Pertolongan",
+            "transliteration": "An-Nasr"
+          },
+          "surah_id": 110,
+          "translation": "dan engkau melihat manusia berbondong-bondong masuk agama Allah,",
+          "updated_at": null
         },
-        "tafsir": {
-            "id": {
-                "text": {
-                    "1": "Dalam ayat-ayat ini, Allah memerintahkan apa yang harus dilakukan Nabi Muhammad pada saat pembebasan Mekah, yaitu apabila ia telah melihat pertolongan Allah terhadap agama-Nya telah tiba, dengan kekalahan orang-orang musyrik dan kemenangan di pihak Nabi, dan melihat pula orang-orang masuk agama Allah beramai-ramai dan berduyun-duyun, bukan perseorangan sebagaimana halnya pada permulaan dakwah.\n\nOrang-orang Arab berkata, \"Manakala Muhammad menang atas penduduk Mekah yang mana Allah telah selamatkan mereka dari pasukan bergajah, maka kalian tidak berdaya melawannya.\" Akhirnya mereka masuk Islam berduyun-duyun, berkelompok-kelompok dan satu kelompok 40 orang.",
-                    "2": "Dalam ayat-ayat ini, Allah memerintahkan apa yang harus dilakukan Nabi Muhammad pada saat pembebasan Mekah, yaitu apabila ia telah melihat pertolongan Allah terhadap agama-Nya telah tiba, dengan kekalahan orang-orang musyrik dan kemenangan di pihak Nabi, dan melihat pula orang-orang masuk agama Allah beramai-ramai dan berduyun-duyun, bukan perseorangan sebagaimana halnya pada permulaan dakwah.\n\nOrang-orang Arab berkata, \"Manakala Muhammad menang atas penduduk Mekah yang mana Allah telah selamatkan mereka dari pasukan bergajah, maka kalian tidak berdaya melawannya.\" Akhirnya mereka masuk Islam berduyun-duyun, berkelompok-kelompok dan satu kelompok 40 orang.",
-                    "3": "Bila yang demikian itu telah terjadi, Nabi diperintahkan untuk mengagungkan dan mensucikan Tuhannya dari hal-hal yang tidak layak bagi-Nya, seperti menganggap terlambat datangnya pertolongan dan mengira bahwa Tuhan tidak menepati janji-Nya menolong Nabi atas orang-orang kafir.\n\nMenyucikan Allah hendaknya dengan memuji-Nya atas nikmat-nikmat yang dianugerahkan-Nya dan mensyukuri segala kebaikan-kebaikan yang telah dilimpahkan-Nya dan menyanjung-Nya dengan sepantasnya. Bila Allah Yang Mahakuasa dan Mahabijaksana memberi kesempatan kepada orang-orang kafir, bukanlah berarti Dia telah menyia-nyiakan pahala orang-orang yang beramal baik.\n\nKemudian Nabi Muhammad dianjurkan untuk meminta ampun kepada Allah untuk dirinya dan sahabat-sahabatnya yang telah memperlihatkan kesedihan dan keputusasaan karena merasa pertolongan Allah terlambat datangnya. Bertobat dari keluh-kesah adalah dengan mempercayai penuh akan janji-janji Allah dan membersihkan jiwa dari pemikiran yang bukan-bukan bila menghadapi kesulitan. Hal ini walaupun berat untuk jiwa manusia biasa, tetapi ringan untuk Nabi Muhammad sebagai insan kamil (manusia sempurna). Oleh sebab itu, Allah menyuruh Nabi saw memohon ampunan-Nya.\n\nKeadaan ini terjadi pula pada para sahabat yang memiliki jiwa yang sempurna dan menerima tobat mereka, karena Allah selalu menerima tobat hamba-hamba-Nya. Allah mendidik hamba-hamba-Nya melalui bermacam-macam cobaan dan bila merasa tidak sanggup menghadapinya harus memohon bantuan-Nya serta yakin akan datangnya bantuan itu. Bila ia selalu melakukan yang demikian niscaya menjadi kuat dan sempurnalah jiwanya.\n\nMaksudnya, bila pertolongan telah tiba dan telah mencapai kemenangan serta manusia berbondong-bondong masuk Islam, hilanglah ketakutan dan hendaklah Nabi saw bertasbih menyucikan Tuhannya dan mensyukuri-Nya serta membersihkan jiwa dari pemikiran-pemikiran yang terjadi pada masa kesulitan. Dengan demikian, keluh-kesah dan rasa kecewa tidak lagi akan mempengaruhi jiwa orang-orang yang ikhlas selagi mereka memiliki keikhlasan dan berada dalam persesuaian kata dan cinta sama cinta.\n\nDengan turunnya Surah an-Nasr ini, Nabi memahami bahwa tugas risalahnya telah selesai dan selanjutnya ia hanya menunggu panggilan pulang ke rahmatullah. \n\nIbnu 'AbbAs berkata: \"Ketika turun ayat Idha jaa nasrullahi wal fath, Rasulullah saw memanggil Fatimah, lalu berkata: \"Kematian diriku sudah dekat.\" Fatimah pun menangis. Rasulullah saw berkata, \"Jangan menangis, karea kamu adalah anggota pertama dari keluargaku yang akan menyusulku.\" Fatimah pun tertawa bahagia (mendengarnya). Para istri Nabi saw yang melihat hal itu berkata, \"Wahai Fatimah, kami melihatmu menangis lalu tertawa.\" Fatimah berkata, \"Rasulullah saw memberitahuku bahwa kematian dirinya telah dekat, maka aku menangis. Namun, beliau mengatakan, \"Jangan menangis, karena kamu adalah anggota pertama dari keluargaku yang akan menyusulku.\" Maka aku pun tertawa bahagia. (Riwayat al- Darimi)\n\nIbnu 'Umar berkata, \"Surah ini turun di Mina ketika Nabi mengerjakan Haji Wada', sesudah itu turun firman Allah:\n\nPada hari ini telah Aku sempurnakan agamamu untukmu, dan telah Aku cukupkan nikmat-Ku bagimu, dan telah Aku ridai Islam sebagai agamamu. (al-Ma'idah/5: 3)\n\nNabi hidup hanya delapan puluh hari setelah turun ayat ini. Kemudian setelah itu, turun ayat Kalalah, dan Nabi hidup sesudahnya lima puluh hari. Setelah itu turun ayat:\n\nSungguh, telah datang kepadamu seorang rasul dari kaummu sendiri. (at-Taubah/9:128)\n\nMaka Nabi saw hidup sesudahnya tiga puluh lima hari. Kemudian turun firman Allah:\n\nDan takutlah pada hari (ketika) kamu semua dikembalikan kepada Allah. (al Baqarah/2: 281)\n\nMaka Nabi saw hidup sesudahnya hanya dua puluh satu hari saja."
-                }
-            }
-        },
-        "tajweed": {
-            "1": [
-                {
-                    "class": "madd-wajib",
-                    "start": 8,
-                    "end": 10
-                }
-            ],
-            "2": [
-                {
-                    "class": "ghunnah",
-                    "start": 13,
-                    "end": 15
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 22,
-                    "end": 23
-                }
-            ],
-            "3": [
-                {
-                    "class": "ghunnah",
-                    "start": 46,
-                    "end": 48
-                }
-            ]
+        "3": {
+          "arabic": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُۗ اِنَّهٗ كَانَ تَوَّابًا ࣖ",
+          "arabic_words": [
+            "فَسَبِّحْ",
+            "بِحَمْدِ",
+            "رَبِّكَ",
+            "وَاسْتَغْفِرْهُۗ",
+            "اِنَّهٗ",
+            "كَانَ",
+            "تَوَّابًا ࣖ"
+          ],
+          "ayah": 3,
+          "footnotes": null,
+          "id": 6216,
+          "juz": 30,
+          "kitabah": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُۗ اِنَّهٗ كَانَ تَوَّابًا ࣖ",
+          "latin": "Fasabbiḥ biḥamdi rabbika wastagfirh(u), innahū kāna tawwābā(n).",
+          "manzil": 7,
+          "page": 603,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": "النّصر",
+            "id": 110,
+            "latin": "An-Naṣr",
+            "location": "Madaniyah",
+            "num_ayah": 3,
+            "page": 603,
+            "translation": "Pertolongan",
+            "transliteration": "An-Nasr"
+          },
+          "surah_id": 110,
+          "translation": "bertasbihlah dengan memuji Tuhanmu dan mohonlah ampun kepada-Nya. Sesungguhnya Dia Maha Penerima tobat.",
+          "updated_at": null
         }
+      },
+      "surah": {
+        "arabic": "النّصر",
+        "id": 110,
+        "latin": "An-Naṣr",
+        "location": "Madaniyah",
+        "num_ayah": 3,
+        "page": 603,
+        "translation": "Pertolongan",
+        "transliteration": "An-Nasr"
+      }
+    },
+    "name": "النّصر",
+    "name_latin": "An-Nasr",
+    "number": "110",
+    "number_of_ayah": "3",
+    "tafsir": {
+      "id": {
+        "text": {
+          "1": "Dalam ayat-ayat ini, Allah memerintahkan apa yang harus dilakukan Nabi Muhammad pada saat pembebasan Mekah, yaitu apabila ia telah melihat pertolongan Allah terhadap agama-Nya telah tiba, dengan kekalahan orang-orang musyrik dan kemenangan di pihak Nabi, dan melihat pula orang-orang masuk agama Allah beramai-ramai dan berduyun-duyun, bukan perseorangan sebagaimana halnya pada permulaan dakwah.\n\nOrang-orang Arab berkata, \"Manakala Muhammad menang atas penduduk Mekah yang mana Allah telah selamatkan mereka dari pasukan bergajah, maka kalian tidak berdaya melawannya.\" Akhirnya mereka masuk Islam berduyun-duyun, berkelompok-kelompok dan satu kelompok 40 orang.",
+          "2": "Dalam ayat-ayat ini, Allah memerintahkan apa yang harus dilakukan Nabi Muhammad pada saat pembebasan Mekah, yaitu apabila ia telah melihat pertolongan Allah terhadap agama-Nya telah tiba, dengan kekalahan orang-orang musyrik dan kemenangan di pihak Nabi, dan melihat pula orang-orang masuk agama Allah beramai-ramai dan berduyun-duyun, bukan perseorangan sebagaimana halnya pada permulaan dakwah.\n\nOrang-orang Arab berkata, \"Manakala Muhammad menang atas penduduk Mekah yang mana Allah telah selamatkan mereka dari pasukan bergajah, maka kalian tidak berdaya melawannya.\" Akhirnya mereka masuk Islam berduyun-duyun, berkelompok-kelompok dan satu kelompok 40 orang.",
+          "3": "Bila yang demikian itu telah terjadi, Nabi diperintahkan untuk mengagungkan dan mensucikan Tuhannya dari hal-hal yang tidak layak bagi-Nya, seperti menganggap terlambat datangnya pertolongan dan mengira bahwa Tuhan tidak menepati janji-Nya menolong Nabi atas orang-orang kafir.\n\nMenyucikan Allah hendaknya dengan memuji-Nya atas nikmat-nikmat yang dianugerahkan-Nya dan mensyukuri segala kebaikan-kebaikan yang telah dilimpahkan-Nya dan menyanjung-Nya dengan sepantasnya. Bila Allah Yang Mahakuasa dan Mahabijaksana memberi kesempatan kepada orang-orang kafir, bukanlah berarti Dia telah menyia-nyiakan pahala orang-orang yang beramal baik.\n\nKemudian Nabi Muhammad dianjurkan untuk meminta ampun kepada Allah untuk dirinya dan sahabat-sahabatnya yang telah memperlihatkan kesedihan dan keputusasaan karena merasa pertolongan Allah terlambat datangnya. Bertobat dari keluh-kesah adalah dengan mempercayai penuh akan janji-janji Allah dan membersihkan jiwa dari pemikiran yang bukan-bukan bila menghadapi kesulitan. Hal ini walaupun berat untuk jiwa manusia biasa, tetapi ringan untuk Nabi Muhammad sebagai insan kamil (manusia sempurna). Oleh sebab itu, Allah menyuruh Nabi saw memohon ampunan-Nya.\n\nKeadaan ini terjadi pula pada para sahabat yang memiliki jiwa yang sempurna dan menerima tobat mereka, karena Allah selalu menerima tobat hamba-hamba-Nya. Allah mendidik hamba-hamba-Nya melalui bermacam-macam cobaan dan bila merasa tidak sanggup menghadapinya harus memohon bantuan-Nya serta yakin akan datangnya bantuan itu. Bila ia selalu melakukan yang demikian niscaya menjadi kuat dan sempurnalah jiwanya.\n\nMaksudnya, bila pertolongan telah tiba dan telah mencapai kemenangan serta manusia berbondong-bondong masuk Islam, hilanglah ketakutan dan hendaklah Nabi saw bertasbih menyucikan Tuhannya dan mensyukuri-Nya serta membersihkan jiwa dari pemikiran-pemikiran yang terjadi pada masa kesulitan. Dengan demikian, keluh-kesah dan rasa kecewa tidak lagi akan mempengaruhi jiwa orang-orang yang ikhlas selagi mereka memiliki keikhlasan dan berada dalam persesuaian kata dan cinta sama cinta.\n\nDengan turunnya Surah an-Nasr ini, Nabi memahami bahwa tugas risalahnya telah selesai dan selanjutnya ia hanya menunggu panggilan pulang ke rahmatullah. \n\nIbnu 'AbbAs berkata: \"Ketika turun ayat Idha jaa nasrullahi wal fath, Rasulullah saw memanggil Fatimah, lalu berkata: \"Kematian diriku sudah dekat.\" Fatimah pun menangis. Rasulullah saw berkata, \"Jangan menangis, karea kamu adalah anggota pertama dari keluargaku yang akan menyusulku.\" Fatimah pun tertawa bahagia (mendengarnya). Para istri Nabi saw yang melihat hal itu berkata, \"Wahai Fatimah, kami melihatmu menangis lalu tertawa.\" Fatimah berkata, \"Rasulullah saw memberitahuku bahwa kematian dirinya telah dekat, maka aku menangis. Namun, beliau mengatakan, \"Jangan menangis, karena kamu adalah anggota pertama dari keluargaku yang akan menyusulku.\" Maka aku pun tertawa bahagia. (Riwayat al- Darimi)\n\nIbnu 'Umar berkata, \"Surah ini turun di Mina ketika Nabi mengerjakan Haji Wada', sesudah itu turun firman Allah:\n\nPada hari ini telah Aku sempurnakan agamamu untukmu, dan telah Aku cukupkan nikmat-Ku bagimu, dan telah Aku ridai Islam sebagai agamamu. (al-Ma'idah/5: 3)\n\nNabi hidup hanya delapan puluh hari setelah turun ayat ini. Kemudian setelah itu, turun ayat Kalalah, dan Nabi hidup sesudahnya lima puluh hari. Setelah itu turun ayat:\n\nSungguh, telah datang kepadamu seorang rasul dari kaummu sendiri. (at-Taubah/9:128)\n\nMaka Nabi saw hidup sesudahnya tiga puluh lima hari. Kemudian turun firman Allah:\n\nDan takutlah pada hari (ketika) kamu semua dikembalikan kepada Allah. (al Baqarah/2: 281)\n\nMaka Nabi saw hidup sesudahnya hanya dua puluh satu hari saja."
+        }
+      }
+    },
+    "tajweed": {
+      "1": [
+        {
+          "class": "madd-wajib",
+          "end": 10,
+          "start": 8
+        }
+      ],
+      "2": [
+        {
+          "class": "ghunnah",
+          "end": 15,
+          "start": 13
+        },
+        {
+          "class": "qalqalah",
+          "end": 23,
+          "start": 22
+        }
+      ],
+      "3": [
+        {
+          "class": "ghunnah",
+          "end": 48,
+          "start": 46
+        }
+      ]
+    },
+    "tajweed_basic": {
+      "1": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "b8dc6b7a917473c483cc4c56f174196abf90a62fc16460811d6b54836735d2cb",
+          "ayah": 1,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 110
+        },
+        "payload_sha256": "6b686007e65748e8bc8aa180b7d7c3f16ed383749da30f20c56430df999b5449",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "2": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 16,
+              "rule": "ghunnah",
+              "start": 13
+            }
+          ],
+          "arabic_sha256": "ff158996a52ec4d114497b998db803405808e3b5830331cb25ebb690663f020f",
+          "ayah": 2,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 110
+        },
+        "payload_sha256": "d5f8f4524d132846763d19b36f72855061ceb67ffe2da449f23035ab33321de9",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "3": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 16,
+              "rule": "izhar-syafawi",
+              "start": 14
+            },
+            {
+              "end": 49,
+              "rule": "ghunnah",
+              "start": 46
+            }
+          ],
+          "arabic_sha256": "eadcd6bab31bef545639733f09fb41e7fbe1f2c0baecf61b802850544c84b95c",
+          "ayah": 3,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 110
+        },
+        "payload_sha256": "b605d8eb47625f24f9076fa7fede2d8b9ff19fdcb29c2b082fae16b1ea9637fb",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      }
+    },
+    "text": {
+      "1": "اِذَا جَاۤءَ نَصْرُ اللّٰهِ وَالْفَتْحُۙ",
+      "2": "وَرَاَيْتَ النَّاسَ يَدْخُلُوْنَ فِيْ دِيْنِ اللّٰهِ اَفْوَاجًاۙ",
+      "3": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُۗ اِنَّهٗ كَانَ تَوَّابًا ࣖ"
+    },
+    "translations": {
+      "en": {
+        "name": "an-Nashr",
+        "text": {
+          "1": "When there comes God's victory, and conquest.",
+          "2": "And you see the people entering God's religion in multitudes.",
+          "3": "Then celebrate the praise of your Lord, and seek His forgiveness. He is the Accepter of Repentance."
+        }
+      },
+      "id": {
+        "name": "Pertolongan",
+        "text": {
+          "1": "Apabila telah datang pertolongan Allah dan kemenangan",
+          "2": "dan engkau melihat manusia berbondong-bondong masuk agama Allah,",
+          "3": "bertasbihlah dengan memuji Tuhanmu dan mohonlah ampun kepada-Nya. Sesungguhnya Dia Maha Penerima tobat."
+        }
+      }
     }
+  }
 }

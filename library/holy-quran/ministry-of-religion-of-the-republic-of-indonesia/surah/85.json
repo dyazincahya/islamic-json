@@ -1,392 +1,1708 @@
 {
-    "85": {
-        "number": "85",
-        "name": "البروج",
-        "name_latin": "Al-Buruj",
-        "number_of_ayah": "22",
-        "text": {
-            "1": "وَالسَّمَاۤءِ ذَاتِ الْبُرُوْجِۙ ",
-            "2": "وَالْيَوْمِ الْمَوْعُوْدِۙ ",
-            "3": "وَشَاهِدٍ وَّمَشْهُوْدٍۗ ",
-            "4": "قُتِلَ اَصْحٰبُ الْاُخْدُوْدِۙ ",
-            "5": "النَّارِ ذَاتِ الْوَقُوْدِۙ ",
-            "6": "اِذْ هُمْ عَلَيْهَا قُعُوْدٌۙ ",
-            "7": "وَّهُمْ عَلٰى مَا يَفْعَلُوْنَ بِالْمُؤْمِنِيْنَ شُهُوْدٌ  ۗ ",
-            "8": "وَمَا نَقَمُوْا مِنْهُمْ اِلَّآ اَنْ يُّؤْمِنُوْا بِاللّٰهِ الْعَزِيْزِ الْحَمِيْدِۙ ",
-            "9": "الَّذِيْ لَهٗ مُلْكُ السَّمٰوٰتِ وَالْاَرْضِ ۗوَاللّٰهُ عَلٰى كُلِّ شَيْءٍ شَهِيْدٌ  ۗ ",
-            "10": "اِنَّ الَّذِيْنَ فَتَنُوا الْمُؤْمِنِيْنَ وَالْمُؤْمِنٰتِ ثُمَّ لَمْ يَتُوْبُوْا فَلَهُمْ عَذَابُ جَهَنَّمَ وَلَهُمْ عَذَابُ الْحَرِيْقِۗ ",
-            "11": "اِنَّ الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ لَهُمْ جَنّٰتٌ تَجْرِيْ مِنْ تَحْتِهَا الْاَنْهٰرُ ەۗ ذٰلِكَ الْفَوْزُ الْكَبِيْرُۗ",
-            "12": "اِنَّ بَطْشَ رَبِّكَ لَشَدِيْدٌ ۗ ",
-            "13": "اِنَّهٗ هُوَ يُبْدِئُ وَيُعِيْدُۚ ",
-            "14": "وَهُوَ الْغَفُوْرُ الْوَدُوْدُۙ ",
-            "15": "ذُو الْعَرْشِ الْمَجِيْدُۙ ",
-            "16": "فَعَّالٌ لِّمَا يُرِيْدُۗ ",
-            "17": "هَلْ اَتٰىكَ حَدِيْثُ الْجُنُوْدِۙ ",
-            "18": "فِرْعَوْنَ وَثَمُوْدَۗ ",
-            "19": "بَلِ الَّذِيْنَ كَفَرُوْا فِيْ تَكْذِيْبٍۙ ",
-            "20": "وَّاللّٰهُ مِنْ وَّرَاۤىِٕهِمْ مُّحِيْطٌۚ ",
-            "21": "بَلْ هُوَ قُرْاٰنٌ مَّجِيْدٌۙ ",
-            "22": "فِيْ لَوْحٍ مَّحْفُوْظٍ ࣖ "
+  "85": {
+    "kemenag": {
+      "ayah": {
+        "1": {
+          "arabic": "وَالسَّمَاۤءِ ذَاتِ الْبُرُوْجِۙ ",
+          "arabic_words": [
+            "وَالسَّمَاۤءِ",
+            "ذَاتِ",
+            "الْبُرُوْجِۙ"
+          ],
+          "ayah": 1,
+          "footnotes": null,
+          "id": 5910,
+          "juz": 30,
+          "kitabah": "وَالسَّمَاۤءِ ذَاتِ الْبُرُوْجِۙ ",
+          "latin": "Was-samā'i żātil-burūj(i).",
+          "manzil": 7,
+          "page": 590,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": " البروج",
+            "id": 85,
+            "latin": "Al-Burūj",
+            "location": "Makkiyah",
+            "num_ayah": 22,
+            "page": 590,
+            "translation": "Gugusan Bintang",
+            "transliteration": "Al-Buruj"
+          },
+          "surah_id": 85,
+          "translation": "Demi langit yang mempunyai gugusan bintang,",
+          "updated_at": null
         },
-        "translations": {
-            "id": {
-                "name": "Gugusan Bintang",
-                "text": {
-                    "1": "Demi langit yang mempunyai gugusan bintang,",
-                    "2": "dan demi hari yang dijanjikan.",
-                    "3": "Demi yang menyaksikan dan yang disaksikan.",
-                    "4": "Binasalah orang-orang yang membuat parit (yaitu para pembesar Najran di Yaman),",
-                    "5": "yang berapi (yang mempunyai) kayu bakar,",
-                    "6": "ketika mereka duduk di sekitarnya, ",
-                    "7": "sedang mereka menyaksikan apa yang mereka perbuat terhadap orang-orang mukmin.",
-                    "8": "Dan mereka menyiksa orang-orang mukmin itu hanya karena (orang-orang mukmin itu) beriman kepada Allah Yang Mahaperkasa, Maha Terpuji,",
-                    "9": "yang memiliki kerajaan langit dan bumi. Dan Allah Maha Menyaksikan segala sesuatu.",
-                    "10": "Sungguh, orang-orang yang mendatangkan cobaan (bencana, membunuh, menyiksa) kepada orang-orang mukmin laki-laki dan perempuan lalu mereka tidak bertobat, maka mereka akan mendapat azab Jahanam dan mereka akan mendapat azab (neraka) yang membakar.",
-                    "11": "Sungguh, orang-orang yang beriman dan mengerjakan kebajikan, mereka akan mendapat surga yang mengalir di bawahnya sungai-sungai, itulah kemenangan yang agung.",
-                    "12": "Sungguh, azab Tuhanmu sangat keras.",
-                    "13": "Sungguh, Dialah yang memulai pen-ciptaan (makhluk) dan yang menghidupkannya (kembali).",
-                    "14": "Dan Dialah Yang Maha Pengampun, Maha Pengasih,",
-                    "15": "yang memiliki ‘Arsy, lagi Mahamulia, ",
-                    "16": "Mahakuasa berbuat apa yang Dia kehendaki. ",
-                    "17": "Sudahkah sampai kepadamu berita tentang bala tentara (penentang),",
-                    "18": "(yaitu) Fir‘aun dan Samud?",
-                    "19": "Memang orang-orang kafir (selalu) mendustakan,",
-                    "20": "padahal Allah mengepung dari belakang mereka (sehingga tidak dapat lolos).",
-                    "21": "Bahkan (yang didustakan itu) ialah Al-Qur'an yang mulia,",
-                    "22": "yang (tersimpan) dalam (tempat) yang terjaga (Lauh Mahfuzh)."
-                }
-            },
-            "en": {
-                "name": "al-Buruj",
-                "text": {
-                    "1": "By the sky with the constellations.",
-                    "2": "And by the Promised Day.",
-                    "3": "And by the witness and the witnessed.",
-                    "4": "Destroyed were the People of the Trench.",
-                    "5": "The fire supplied with fuel.",
-                    "6": "While they sat around it.",
-                    "7": "And were witnessing what they did to the believers.",
-                    "8": "They begrudged them only because they believed in God the Almighty, the Praiseworthy.",
-                    "9": "To Whom belongs the sovereignty of the heavens and the earth. God is witness over everything.",
-                    "10": "Those who tempt the believers, men and women, then do not repent; for them is the punishment of Hell; for them is the punishment of Burning.",
-                    "11": "Those who believe and do righteous deeds will have Gardens beneath which rivers flow. That is the great triumph.",
-                    "12": "The onslaught of your Lord is severe.",
-                    "13": "It is He who begins and repeats.",
-                    "14": "And He is the Forgiving, the Loving.",
-                    "15": "Possessor of the Glorious Throne.",
-                    "16": "Doer of whatever He wills.",
-                    "17": "Has there come to you the story of the legions?",
-                    "18": "Of Pharaoh and Thamood?",
-                    "19": "In fact, those who disbelieve are in denial.",
-                    "20": "And God encloses them from beyond.",
-                    "21": "In fact, it is a Glorious Quran.",
-                    "22": "In a Preserved Tablet."
-                }
-            }
+        "10": {
+          "arabic": "اِنَّ الَّذِيْنَ فَتَنُوا الْمُؤْمِنِيْنَ وَالْمُؤْمِنٰتِ ثُمَّ لَمْ يَتُوْبُوْا فَلَهُمْ عَذَابُ جَهَنَّمَ وَلَهُمْ عَذَابُ الْحَرِيْقِۗ ",
+          "arabic_words": [
+            "اِنَّ",
+            "الَّذِيْنَ",
+            "فَتَنُوا",
+            "الْمُؤْمِنِيْنَ",
+            "وَالْمُؤْمِنٰتِ",
+            "ثُمَّ",
+            "لَمْ",
+            "يَتُوْبُوْا",
+            "فَلَهُمْ",
+            "عَذَابُ",
+            "جَهَنَّمَ",
+            "وَلَهُمْ",
+            "عَذَابُ",
+            "الْحَرِيْقِۗ"
+          ],
+          "ayah": 10,
+          "footnotes": null,
+          "id": 5919,
+          "juz": 30,
+          "kitabah": "اِنَّ الَّذِيْنَ فَتَنُوا الْمُؤْمِنِيْنَ وَالْمُؤْمِنٰتِ ثُمَّ لَمْ يَتُوْبُوْا فَلَهُمْ عَذَابُ جَهَنَّمَ وَلَهُمْ عَذَابُ الْحَرِيْقِۗ ",
+          "latin": "Innal-lażīna fatanul-mu'minīna wal-mu'mināti ṡumma lam yatūbū fa lahum ‘ażābu jahannama wa lahum ‘ażābul-ḥarīq(i).",
+          "manzil": 7,
+          "page": 590,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": " البروج",
+            "id": 85,
+            "latin": "Al-Burūj",
+            "location": "Makkiyah",
+            "num_ayah": 22,
+            "page": 590,
+            "translation": "Gugusan Bintang",
+            "transliteration": "Al-Buruj"
+          },
+          "surah_id": 85,
+          "translation": "Sesungguhnya, orang-orang yang menimpakan cobaan (siksa) terhadap mukmin laki-laki dan perempuan, lalu mereka tidak bertobat, mereka akan mendapat azab Jahanam dan mereka akan mendapat azab (neraka) yang membakar.",
+          "updated_at": null
         },
-        "tafsir": {
-            "id": {
-                "text": {
-                    "1": "Dalam ayat ini, Allah bersumpah dengan langit yang mempunyai gugusan bintang-bintang yang luar biasa besarnya dan tak terhitung jumlah bintang di dalamnya. Sebagian sangat jauh jaraknya dari bumi sehingga cahayanya dalam perhitungan biasa baru sampai kepada kita setelah ribuan tahun lamanya, bahkan ada pula yang setelah miliaran tahun.\n\nAllah bersumpah dengan gugusan bintang karena mempunyai keajaiban yang luar biasa dan mengandung hikmah yang besar dan banyak serta sangat berguna bagi manusia dalam kehidupannya.\n\nBerbagai keajaiban dan hikmah itu menunjukkan kepada kita tentang kebesaran penciptanya yang Mahakuasa dan Mahatinggi ilmu-Nya serta Mahabijaksana.",
-                    "2": "Dalam ayat kedua, Allah bersumpah dengan hari yang dijanjikan-Nya, yaitu hari Kiamat, serta hari kepastian dan pembalasan. Ketika itu, hanya kekuasaan dan hukum Allah-lah yang berlaku.",
-                    "3": "Dalam ayat yang ketiga, Allah bersumpah dengan alam semesta ini yang dapat memalingkan perhatian. Ringkasnya, Allah bersumpah dengan alam semesta agar dapat memalingkan manusia memikirkan kebesaran dan keagungan-Nya, agar mereka dapat mengambil manfaat dari apa yang dapat mereka lihat itu dan agar mereka mencurahkan perhatiannya untuk dapat memperoleh hakikat dan rahasia alam yang masih tersembunyi.",
-                    "4": "Dalam ayat-ayat ini diterangkan bahwa Allah telah membinasakan Najran, sebuah kota di Yaman, karena penduduknya telah menyiksa dan membunuh para pengikut Nabi Isa (orang-orang Nasrani) yang meninggalkan agama pembesar-pembesar negeri itu, yaitu agama Yahudi dan memeluk agama yang dibawa oleh Nabi Isa dengan memasukkan mereka ke dalam parit-parit yang telah mereka gali dan diberi api yang menyala-nyala. Orang-orang kafir negeri itu duduk di sekitar parit-parit itu menyaksikan siksaan yang tidak berperikemanusia-an itu.\n\nSiksaan itu sebenarnya tidak patut mereka lakukan sebab orang-orang itu tidak mempunyai kesalahan yang besar. Mereka menyiksa hanya karena orang-orang mukmin itu beriman kepada Allah Yang Mahaperkasa lagi Maha Terpuji, yang mempunyai kerajaan langit dan bumi serta berkuasa atas semua yang ada pada keduanya. Sungguh tidak ada jalan bagi orang yang zalim itu untuk lari dari kekuasaan-Nya.\n\nBagi orang-orang mukmin siksaan dan pembunuhan ini hanyalah merupakan cobaan dan ujian yang akan membawa mereka kepada kebahagiaan abadi apabila mereka tetap sabar dengan tetap beriman kepada Allah.",
-                    "5": "Dalam ayat-ayat ini diterangkan bahwa Allah telah membinasakan Najran, sebuah kota di Yaman, karena penduduknya telah menyiksa dan membunuh para pengikut Nabi Isa (orang-orang Nasrani) yang meninggalkan agama pembesar-pembesar negeri itu, yaitu agama Yahudi dan memeluk agama yang dibawa oleh Nabi Isa dengan memasukkan mereka ke dalam parit-parit yang telah mereka gali dan diberi api yang menyala-nyala. Orang-orang kafir negeri itu duduk di sekitar parit-parit itu menyaksikan siksaan yang tidak berperikemanusia-an itu.\n\nSiksaan itu sebenarnya tidak patut mereka lakukan sebab orang-orang itu tidak mempunyai kesalahan yang besar. Mereka menyiksa hanya karena orang-orang mukmin itu beriman kepada Allah Yang Mahaperkasa lagi Maha Terpuji, yang mempunyai kerajaan langit dan bumi serta berkuasa atas semua yang ada pada keduanya. Sungguh tidak ada jalan bagi orang yang zalim itu untuk lari dari kekuasaan-Nya.\n\nBagi orang-orang mukmin siksaan dan pembunuhan ini hanyalah merupakan cobaan dan ujian yang akan membawa mereka kepada kebahagiaan abadi apabila mereka tetap sabar dengan tetap beriman kepada Allah.",
-                    "6": "Dalam ayat-ayat ini diterangkan bahwa Allah telah membinasakan Najran, sebuah kota di Yaman, karena penduduknya telah menyiksa dan membunuh para pengikut Nabi Isa (orang-orang Nasrani) yang meninggalkan agama pembesar-pembesar negeri itu, yaitu agama Yahudi dan memeluk agama yang dibawa oleh Nabi Isa dengan memasukkan mereka ke dalam parit-parit yang telah mereka gali dan diberi api yang menyala-nyala. Orang-orang kafir negeri itu duduk di sekitar parit-parit itu menyaksikan siksaan yang tidak berperikemanusia-an itu.\n\nSiksaan itu sebenarnya tidak patut mereka lakukan sebab orang-orang itu tidak mempunyai kesalahan yang besar. Mereka menyiksa hanya karena orang-orang mukmin itu beriman kepada Allah Yang Mahaperkasa lagi Maha Terpuji, yang mempunyai kerajaan langit dan bumi serta berkuasa atas semua yang ada pada keduanya. Sungguh tidak ada jalan bagi orang yang zalim itu untuk lari dari kekuasaan-Nya.\n\nBagi orang-orang mukmin siksaan dan pembunuhan ini hanyalah merupakan cobaan dan ujian yang akan membawa mereka kepada kebahagiaan abadi apabila mereka tetap sabar dengan tetap beriman kepada Allah.",
-                    "7": "Dalam ayat-ayat ini diterangkan bahwa Allah telah membinasakan Najran, sebuah kota di Yaman, karena penduduknya telah menyiksa dan membunuh para pengikut Nabi Isa (orang-orang Nasrani) yang meninggalkan agama pembesar-pembesar negeri itu, yaitu agama Yahudi dan memeluk agama yang dibawa oleh Nabi Isa dengan memasukkan mereka ke dalam parit-parit yang telah mereka gali dan diberi api yang menyala-nyala. Orang-orang kafir negeri itu duduk di sekitar parit-parit itu menyaksikan siksaan yang tidak berperikemanusia-an itu.\n\nSiksaan itu sebenarnya tidak patut mereka lakukan sebab orang-orang itu tidak mempunyai kesalahan yang besar. Mereka menyiksa hanya karena orang-orang mukmin itu beriman kepada Allah Yang Mahaperkasa lagi Maha Terpuji, yang mempunyai kerajaan langit dan bumi serta berkuasa atas semua yang ada pada keduanya. Sungguh tidak ada jalan bagi orang yang zalim itu untuk lari dari kekuasaan-Nya.\n\nBagi orang-orang mukmin siksaan dan pembunuhan ini hanyalah merupakan cobaan dan ujian yang akan membawa mereka kepada kebahagiaan abadi apabila mereka tetap sabar dengan tetap beriman kepada Allah.",
-                    "8": "Dalam ayat-ayat ini diterangkan bahwa Allah telah membinasakan Najran, sebuah kota di Yaman, karena penduduknya telah menyiksa dan membunuh para pengikut Nabi Isa (orang-orang Nasrani) yang meninggalkan agama pembesar-pembesar negeri itu, yaitu agama Yahudi dan memeluk agama yang dibawa oleh Nabi Isa dengan memasukkan mereka ke dalam parit-parit yang telah mereka gali dan diberi api yang menyala-nyala. Orang-orang kafir negeri itu duduk di sekitar parit-parit itu menyaksikan siksaan yang tidak berperikemanusia-an itu.\n\nSiksaan itu sebenarnya tidak patut mereka lakukan sebab orang-orang itu tidak mempunyai kesalahan yang besar. Mereka menyiksa hanya karena orang-orang mukmin itu beriman kepada Allah Yang Mahaperkasa lagi Maha Terpuji, yang mempunyai kerajaan langit dan bumi serta berkuasa atas semua yang ada pada keduanya. Sungguh tidak ada jalan bagi orang yang zalim itu untuk lari dari kekuasaan-Nya.\n\nBagi orang-orang mukmin siksaan dan pembunuhan ini hanyalah merupakan cobaan dan ujian yang akan membawa mereka kepada kebahagiaan abadi apabila mereka tetap sabar dengan tetap beriman kepada Allah.",
-                    "9": "Pada akhir ayat ini, Allah menerangkan bahwa Ia telah menyaksikan segala sesuatunya dan dengan demikian akan memberikan balasan yang setimpal atas kekejaman yang telah dilakukan oleh orang-orang kafir itu.",
-                    "10": "Dalam ayat ini, Allah menerangkan bahwa bagi orang-orang kafir yang menganiaya dan menyiksa orang-orang mukmin dan mereka tidak mau meninggalkan agamanya, tetap dalam kekufuran, tidak bertobat sebelum mereka meninggal, telah disediakan api neraka untuk mengazab mereka di akhirat nanti.",
-                    "11": "Dalam ayat ini, Allah menerangkan bahwa orang-orang yang beriman mengakui bahwa Tuhan Maha Esa. Oleh karena itu, mereka mengerjakan pekerjaan yang sesuai dengan perintah Allah dan menjauhkan diri dari semua larangan-Nya. Semua itu mereka lakukan untuk mengharapkan keridaan-Nya. Di akhirat Allah akan memberi mereka kebun-kebun yang mengalir di bawahnya anak sungai, sehingga mereka hidup bahagia abadi di dalam surga, sebagai ganjaran atas keimanan dan kepatuhan mereka.",
-                    "12": "Dalam ayat ini dijelaskan bahwa siksa yang akan ditimpakan kepada orang-orang kafir yang menganiaya, menyiksa, dan membunuh orang-orang mukmin karena tidak mau meninggalkan agama mereka, sangatlah keras. Perlu diingat bahwa Allah-lah yang telah menciptakan mereka, dan Dia pula yang menghidupkan mereka kembali.\n\nMereka akhirnya akan kembali kepada Allah. Apabila Ia belum menyiksa mereka di dunia ini, bukanlah berarti mereka tidak akan mendapat siksaan sama sekali. Akan tetapi, siksaan itu diundurkan waktunya sampai mereka kembali kepada-Nya, yaitu pada hari Kiamat.",
-                    "13": "Dalam ayat ini dijelaskan bahwa siksa yang akan ditimpakan kepada orang-orang kafir yang menganiaya, menyiksa, dan membunuh orang-orang mukmin karena tidak mau meninggalkan agama mereka, sangatlah keras. Perlu diingat bahwa Allah-lah yang telah menciptakan mereka, dan Dia pula yang menghidupkan mereka kembali.\n\nMereka akhirnya akan kembali kepada Allah. Apabila Ia belum menyiksa mereka di dunia ini, bukanlah berarti mereka tidak akan mendapat siksaan sama sekali. Akan tetapi, siksaan itu diundurkan waktunya sampai mereka kembali kepada-Nya, yaitu pada hari Kiamat.",
-                    "14": "Dalam ayat ini diterangkan bahwa Allah Maha Pengampun bagi orang-orang yang kembali kepada-Nya dengan bertobat, Maha Pengasih bagi mereka yang sungguh-sungguh dan dengan ikhlas mencintai-Nya. Allah juga mempunyai kekuasaan yang mesti berlaku, perintah-Nya tidak dapat dibantah, dan Ia berbuat apa yang Ia kehendaki. Apabila Allah menghendaki kebinasaan bagi mereka yang ingkar dan durhaka, tidak ada suatu kekuasaan pun yang dapat menghalangi-Nya.",
-                    "15": "Dalam ayat ini diterangkan bahwa Allah Maha Pengampun bagi orang-orang yang kembali kepada-Nya dengan bertobat, Maha Pengasih bagi mereka yang sungguh-sungguh dan dengan ikhlas mencintai-Nya. Allah juga mempunyai kekuasaan yang mesti berlaku, perintah-Nya tidak dapat dibantah, dan Ia berbuat apa yang Ia kehendaki. Apabila Allah menghendaki kebinasaan bagi mereka yang ingkar dan durhaka, tidak ada suatu kekuasaan pun yang dapat menghalangi-Nya.",
-                    "16": "Dalam ayat ini diterangkan bahwa Allah Maha Pengampun bagi orang-orang yang kembali kepada-Nya dengan bertobat, Maha Pengasih bagi mereka yang sungguh-sungguh dan dengan ikhlas mencintai-Nya. Allah juga mempunyai kekuasaan yang mesti berlaku, perintah-Nya tidak dapat dibantah, dan Ia berbuat apa yang Ia kehendaki. Apabila Allah menghendaki kebinasaan bagi mereka yang ingkar dan durhaka, tidak ada suatu kekuasaan pun yang dapat menghalangi-Nya.",
-                    "17": "Dalam ayat-ayat ini, Allah menerangkan dalam bentuk pertanyaan kepada Nabi Muhammad bahwa apakah telah sampai kepadanya tentang kisah Fir'aun dan kaumnya yang telah mendustakan kenabian Nabi Musa, kisah tentang kesombongan Fir'aun, dan kekufuran kaumnya, serta akibat dari perbuatan mereka, yaitu ditenggelamkan ke dalam laut.\n\nDemikian pula dengan kaum Samud yang telah mendustakan Nabi Saleh sebagai utusan Allah. Mereka telah menyembelih unta yang menjadi tanda kenabiannya. Sebagai akibatnya, Allah menurunkan siksaan-Nya kepada mereka dengan menghancurkan negeri mereka serta memusnahkan semua yang ada.\n\nRingkasnya, orang-orang kafir itu sejak dahulu tidak berubah. Mereka selalu mengingkari kebenaran agama yang dibawa oleh para nabi utusan Allah. Mereka tentu akan menerima balasannya sebagaimana kaum-kaum sebelum mereka, bila mereka tidak bertobat dan kembali kepada jalan yang diridai Allah.",
-                    "18": "Dalam ayat-ayat ini, Allah menerangkan dalam bentuk pertanyaan kepada Nabi Muhammad bahwa apakah telah sampai kepadanya tentang kisah Fir'aun dan kaumnya yang telah mendustakan kenabian Nabi Musa, kisah tentang kesombongan Fir'aun, dan kekufuran kaumnya, serta akibat dari perbuatan mereka, yaitu ditenggelamkan ke dalam laut.\n\nDemikian pula dengan kaum Samud yang telah mendustakan Nabi Saleh sebagai utusan Allah. Mereka telah menyembelih unta yang menjadi tanda kenabiannya. Sebagai akibatnya, Allah menurunkan siksaan-Nya kepada mereka dengan menghancurkan negeri mereka serta memusnahkan semua yang ada.\n\nRingkasnya, orang-orang kafir itu sejak dahulu tidak berubah. Mereka selalu mengingkari kebenaran agama yang dibawa oleh para nabi utusan Allah. Mereka tentu akan menerima balasannya sebagaimana kaum-kaum sebelum mereka, bila mereka tidak bertobat dan kembali kepada jalan yang diridai Allah.",
-                    "19": "Dalam ayat-ayat ini, Allah menerangkan dalam bentuk pertanyaan kepada Nabi Muhammad bahwa apakah telah sampai kepadanya tentang kisah Fir'aun dan kaumnya yang telah mendustakan kenabian Nabi Musa, kisah tentang kesombongan Fir'aun, dan kekufuran kaumnya, serta akibat dari perbuatan mereka, yaitu ditenggelamkan ke dalam laut.\n\nDemikian pula dengan kaum Samud yang telah mendustakan Nabi Saleh sebagai utusan Allah. Mereka telah menyembelih unta yang menjadi tanda kenabiannya. Sebagai akibatnya, Allah menurunkan siksaan-Nya kepada mereka dengan menghancurkan negeri mereka serta memusnahkan semua yang ada.\n\nRingkasnya, orang-orang kafir itu sejak dahulu tidak berubah. Mereka selalu mengingkari kebenaran agama yang dibawa oleh para nabi utusan Allah. Mereka tentu akan menerima balasannya sebagaimana kaum-kaum sebelum mereka, bila mereka tidak bertobat dan kembali kepada jalan yang diridai Allah.",
-                    "20": "Dalam ayat ini, Allah menjelaskan bahwa mereka tidak akan lepas dari kekuasaan-Nya, dan tidak akan dapat lari dari jangkauan-Nya.",
-                    "21": "Dalam ayat ini, Allah menerangkan bahwa Al-Qur'an itu adalah kitab Allah yang mulia, tersimpan dalam Lauh Mahfudh. Tidak ada yang dapat menandingi isi dan susunan kata-katanya, terpelihara dari pemalsuan dan perubahan. Ini sebagai jawaban kepada orang-orang kafir yang mendustakan Al-Qur'an dengan mengatakan bahwa ia adalah cerita-cerita orang dahulu kala.",
-                    "22": "Dalam ayat ini, Allah menerangkan bahwa Al-Qur'an itu adalah kitab Allah yang mulia, tersimpan dalam Lauh Mahfudh. Tidak ada yang dapat menandingi isi dan susunan kata-katanya, terpelihara dari pemalsuan dan perubahan. Ini sebagai jawaban kepada orang-orang kafir yang mendustakan Al-Qur'an dengan mengatakan bahwa ia adalah cerita-cerita orang dahulu kala."
-                }
-            }
+        "11": {
+          "arabic": "اِنَّ الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ لَهُمْ جَنّٰتٌ تَجْرِيْ مِنْ تَحْتِهَا الْاَنْهٰرُ ەۗ ذٰلِكَ الْفَوْزُ الْكَبِيْرُۗ",
+          "arabic_words": [
+            "اِنَّ",
+            "الَّذِيْنَ",
+            "اٰمَنُوْا",
+            "وَعَمِلُوا",
+            "الصّٰلِحٰتِ",
+            "لَهُمْ",
+            "جَنّٰتٌ",
+            "تَجْرِيْ",
+            "مِنْ",
+            "تَحْتِهَا",
+            "الْاَنْهٰرُ",
+            "ەۗ",
+            "ذٰلِكَ",
+            "الْفَوْزُ",
+            "الْكَبِيْرُۗ"
+          ],
+          "ayah": 11,
+          "footnotes": null,
+          "id": 5920,
+          "juz": 30,
+          "kitabah": "اِنَّ الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ لَهُمْ جَنّٰتٌ تَجْرِيْ مِنْ تَحْتِهَا الْاَنْهٰرُ ەۗ ذٰلِكَ الْفَوْزُ الْكَبِيْرُۗ",
+          "latin": "Innal-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti lahum jannātun tajrī min taḥtihal-anhār(u), żālikal-fauzul-kabīr(u).",
+          "manzil": 7,
+          "page": 590,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": " البروج",
+            "id": 85,
+            "latin": "Al-Burūj",
+            "location": "Makkiyah",
+            "num_ayah": 22,
+            "page": 590,
+            "translation": "Gugusan Bintang",
+            "transliteration": "Al-Buruj"
+          },
+          "surah_id": 85,
+          "translation": "Sesungguhnya, orang-orang yang beriman dan mengerjakan kebajikan, mereka akan mendapat surga yang mengalir di bawahnya sungai-sungai. Itulah kemenangan yang besar.",
+          "updated_at": null
         },
-        "tajweed": {
-            "1": [
-                {
-                    "class": "madd-wajib",
-                    "start": 9,
-                    "end": 11
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 27,
-                    "end": 29
-                }
-            ],
-            "2": [
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 21,
-                    "end": 23
-                }
-            ],
-            "3": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 7,
-                    "end": 12
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 19,
-                    "end": 21
-                }
-            ],
-            "4": [
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 25,
-                    "end": 27
-                }
-            ],
-            "5": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 22,
-                    "end": 24
-                }
-            ],
-            "6": [
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 24,
-                    "end": 26
-                }
-            ],
-            "7": [
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 53,
-                    "end": 55
-                }
-            ],
-            "8": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 30,
-                    "end": 33
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 35,
-                    "end": 40
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 80,
-                    "end": 82
-                }
-            ],
-            "9": [
-                {
-                    "class": "ikhfa",
-                    "start": 72,
-                    "end": 77
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 79,
-                    "end": 81
-                }
-            ],
-            "10": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 60,
-                    "end": 62
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 102,
-                    "end": 104
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 132,
-                    "end": 134
-                }
-            ],
-            "11": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 59,
-                    "end": 61
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 62,
-                    "end": 67
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 67,
-                    "end": 68
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 76,
-                    "end": 81
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 128,
-                    "end": 130
-                }
-            ],
-            "12": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 8,
-                    "end": 9
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 27,
-                    "end": 29
-                }
-            ],
-            "13": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 15,
-                    "end": 16
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 28,
-                    "end": 30
-                }
-            ],
-            "14": [
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 26,
-                    "end": 28
-                }
-            ],
-            "15": [
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 21,
-                    "end": 23
-                }
-            ],
-            "16": [
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 6,
-                    "end": 11
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 20,
-                    "end": 22
-                }
-            ],
-            "17": [
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 29,
-                    "end": 31
-                }
-            ],
-            "18": [
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 17,
-                    "end": 19
-                }
-            ],
-            "19": [
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 37,
-                    "end": 39
-                }
-            ],
-            "20": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 13,
-                    "end": 18
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 21,
-                    "end": 24
-                },
-                {
-                    "class": "idgham-mimi",
-                    "start": 28,
-                    "end": 33
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 36,
-                    "end": 38
-                }
-            ],
-            "21": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 16,
-                    "end": 21
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 24,
-                    "end": 26
-                }
-            ],
-            "22": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 9,
-                    "end": 14
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 19,
-                    "end": 21
-                }
-            ]
+        "12": {
+          "arabic": "اِنَّ بَطْشَ رَبِّكَ لَشَدِيْدٌ ۗ ",
+          "arabic_words": [
+            "اِنَّ",
+            "بَطْشَ",
+            "رَبِّكَ",
+            "لَشَدِيْدٌ ۗ"
+          ],
+          "ayah": 12,
+          "footnotes": null,
+          "id": 5921,
+          "juz": 30,
+          "kitabah": "اِنَّ بَطْشَ رَبِّكَ لَشَدِيْدٌ ۗ ",
+          "latin": "Inna baṭsya rabbika lasyadīd(un).",
+          "manzil": 7,
+          "page": 590,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": " البروج",
+            "id": 85,
+            "latin": "Al-Burūj",
+            "location": "Makkiyah",
+            "num_ayah": 22,
+            "page": 590,
+            "translation": "Gugusan Bintang",
+            "transliteration": "Al-Buruj"
+          },
+          "surah_id": 85,
+          "translation": "Sesungguhnya azab Tuhanmu sangat keras.",
+          "updated_at": null
+        },
+        "13": {
+          "arabic": "اِنَّهٗ هُوَ يُبْدِئُ وَيُعِيْدُۚ ",
+          "arabic_words": [
+            "اِنَّهٗ",
+            "هُوَ",
+            "يُبْدِئُ",
+            "وَيُعِيْدُۚ"
+          ],
+          "ayah": 13,
+          "footnotes": null,
+          "id": 5922,
+          "juz": 30,
+          "kitabah": "اِنَّهٗ هُوَ يُبْدِئُ وَيُعِيْدُۚ ",
+          "latin": "Innahū huwa yubdi'u wa yu‘īd(u).",
+          "manzil": 7,
+          "page": 590,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": " البروج",
+            "id": 85,
+            "latin": "Al-Burūj",
+            "location": "Makkiyah",
+            "num_ayah": 22,
+            "page": 590,
+            "translation": "Gugusan Bintang",
+            "transliteration": "Al-Buruj"
+          },
+          "surah_id": 85,
+          "translation": "Sesungguhnya Dialah yang memulai (penciptaan makhluk) dan yang mengembalikan (hidup setelah mati).",
+          "updated_at": null
+        },
+        "14": {
+          "arabic": "وَهُوَ الْغَفُوْرُ الْوَدُوْدُۙ ",
+          "arabic_words": [
+            "وَهُوَ",
+            "الْغَفُوْرُ",
+            "الْوَدُوْدُۙ"
+          ],
+          "ayah": 14,
+          "footnotes": null,
+          "id": 5923,
+          "juz": 30,
+          "kitabah": "وَهُوَ الْغَفُوْرُ الْوَدُوْدُۙ ",
+          "latin": "Wa huwal-gafūrul-wadūd(u).",
+          "manzil": 7,
+          "page": 590,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": " البروج",
+            "id": 85,
+            "latin": "Al-Burūj",
+            "location": "Makkiyah",
+            "num_ayah": 22,
+            "page": 590,
+            "translation": "Gugusan Bintang",
+            "transliteration": "Al-Buruj"
+          },
+          "surah_id": 85,
+          "translation": "Dialah Yang Maha Pengampun lagi Maha Pengasih,",
+          "updated_at": null
+        },
+        "15": {
+          "arabic": "ذُو الْعَرْشِ الْمَجِيْدُۙ ",
+          "arabic_words": [
+            "ذُو",
+            "الْعَرْشِ",
+            "الْمَجِيْدُۙ"
+          ],
+          "ayah": 15,
+          "footnotes": null,
+          "id": 5924,
+          "juz": 30,
+          "kitabah": "ذُو الْعَرْشِ الْمَجِيْدُۙ ",
+          "latin": "Żul-‘arsyil-majīd(i).",
+          "manzil": 7,
+          "page": 590,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": " البروج",
+            "id": 85,
+            "latin": "Al-Burūj",
+            "location": "Makkiyah",
+            "num_ayah": 22,
+            "page": 590,
+            "translation": "Gugusan Bintang",
+            "transliteration": "Al-Buruj"
+          },
+          "surah_id": 85,
+          "translation": "Pemilik ʻArasy lagi Maha Mulia, ",
+          "updated_at": null
+        },
+        "16": {
+          "arabic": "فَعَّالٌ لِّمَا يُرِيْدُۗ ",
+          "arabic_words": [
+            "فَعَّالٌ",
+            "لِّمَا",
+            "يُرِيْدُۗ"
+          ],
+          "ayah": 16,
+          "footnotes": null,
+          "id": 5925,
+          "juz": 30,
+          "kitabah": "فَعَّالٌ لِّمَا يُرِيْدُۗ ",
+          "latin": "Fa‘‘ālul limā yurīd(u).",
+          "manzil": 7,
+          "page": 590,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": " البروج",
+            "id": 85,
+            "latin": "Al-Burūj",
+            "location": "Makkiyah",
+            "num_ayah": 22,
+            "page": 590,
+            "translation": "Gugusan Bintang",
+            "transliteration": "Al-Buruj"
+          },
+          "surah_id": 85,
+          "translation": "Maha Kuasa berbuat apa saja yang Dia kehendaki.",
+          "updated_at": null
+        },
+        "17": {
+          "arabic": "هَلْ اَتٰىكَ حَدِيْثُ الْجُنُوْدِۙ ",
+          "arabic_words": [
+            "هَلْ",
+            "اَتٰىكَ",
+            "حَدِيْثُ",
+            "الْجُنُوْدِۙ"
+          ],
+          "ayah": 17,
+          "footnotes": null,
+          "id": 5926,
+          "juz": 30,
+          "kitabah": "هَلْ اَتٰىكَ حَدِيْثُ الْجُنُوْدِۙ ",
+          "latin": "Hal atāka ḥadīṡul-junūd(i).",
+          "manzil": 7,
+          "page": 590,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": " البروج",
+            "id": 85,
+            "latin": "Al-Burūj",
+            "location": "Makkiyah",
+            "num_ayah": 22,
+            "page": 590,
+            "translation": "Gugusan Bintang",
+            "transliteration": "Al-Buruj"
+          },
+          "surah_id": 85,
+          "translation": "Sudahkah sampai kepadamu berita tentang bala tentara,",
+          "updated_at": null
+        },
+        "18": {
+          "arabic": "فِرْعَوْنَ وَثَمُوْدَۗ ",
+          "arabic_words": [
+            "فِرْعَوْنَ",
+            "وَثَمُوْدَۗ"
+          ],
+          "ayah": 18,
+          "footnotes": null,
+          "id": 5927,
+          "juz": 30,
+          "kitabah": "فِرْعَوْنَ وَثَمُوْدَۗ ",
+          "latin": "Fir‘auna wa ṡamūd(a).",
+          "manzil": 7,
+          "page": 590,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": " البروج",
+            "id": 85,
+            "latin": "Al-Burūj",
+            "location": "Makkiyah",
+            "num_ayah": 22,
+            "page": 590,
+            "translation": "Gugusan Bintang",
+            "transliteration": "Al-Buruj"
+          },
+          "surah_id": 85,
+          "translation": "(yaitu bala tentara) Fir‘aun dan Samud?",
+          "updated_at": null
+        },
+        "19": {
+          "arabic": "بَلِ الَّذِيْنَ كَفَرُوْا فِيْ تَكْذِيْبٍۙ ",
+          "arabic_words": [
+            "بَلِ",
+            "الَّذِيْنَ",
+            "كَفَرُوْا",
+            "فِيْ",
+            "تَكْذِيْبٍۙ"
+          ],
+          "ayah": 19,
+          "footnotes": null,
+          "id": 5928,
+          "juz": 30,
+          "kitabah": "بَلِ الَّذِيْنَ كَفَرُوْا فِيْ تَكْذِيْبٍۙ ",
+          "latin": "Balil-lażīna kafarū fī takżīb(in).",
+          "manzil": 7,
+          "page": 590,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": " البروج",
+            "id": 85,
+            "latin": "Al-Burūj",
+            "location": "Makkiyah",
+            "num_ayah": 22,
+            "page": 590,
+            "translation": "Gugusan Bintang",
+            "transliteration": "Al-Buruj"
+          },
+          "surah_id": 85,
+          "translation": "Memang orang-orang kafir (selalu) mendustakan,",
+          "updated_at": null
+        },
+        "2": {
+          "arabic": "وَالْيَوْمِ الْمَوْعُوْدِۙ ",
+          "arabic_words": [
+            "وَالْيَوْمِ",
+            "الْمَوْعُوْدِۙ"
+          ],
+          "ayah": 2,
+          "footnotes": null,
+          "id": 5911,
+          "juz": 30,
+          "kitabah": "وَالْيَوْمِ الْمَوْعُوْدِۙ ",
+          "latin": "Wal-yaumil-mau‘ūd(i).",
+          "manzil": 7,
+          "page": 590,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": " البروج",
+            "id": 85,
+            "latin": "Al-Burūj",
+            "location": "Makkiyah",
+            "num_ayah": 22,
+            "page": 590,
+            "translation": "Gugusan Bintang",
+            "transliteration": "Al-Buruj"
+          },
+          "surah_id": 85,
+          "translation": "demi hari yang dijanjikan,",
+          "updated_at": null
+        },
+        "20": {
+          "arabic": "وَّاللّٰهُ مِنْ وَّرَاۤىِٕهِمْ مُّحِيْطٌۚ ",
+          "arabic_words": [
+            "وَّاللّٰهُ",
+            "مِنْ",
+            "وَّرَاۤىِٕهِمْ",
+            "مُّحِيْطٌۚ"
+          ],
+          "ayah": 20,
+          "footnotes": null,
+          "id": 5929,
+          "juz": 30,
+          "kitabah": "وَّاللّٰهُ مِنْ وَّرَاۤىِٕهِمْ مُّحِيْطٌۚ ",
+          "latin": "Wallāhu miw warā'ihim muḥīṭ(un).",
+          "manzil": 7,
+          "page": 590,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": " البروج",
+            "id": 85,
+            "latin": "Al-Burūj",
+            "location": "Makkiyah",
+            "num_ayah": 22,
+            "page": 590,
+            "translation": "Gugusan Bintang",
+            "transliteration": "Al-Buruj"
+          },
+          "surah_id": 85,
+          "translation": "padahal Allah mengepung dari belakang mereka.",
+          "updated_at": null
+        },
+        "21": {
+          "arabic": "بَلْ هُوَ قُرْاٰنٌ مَّجِيْدٌۙ ",
+          "arabic_words": [
+            "بَلْ",
+            "هُوَ",
+            "قُرْاٰنٌ",
+            "مَّجِيْدٌۙ"
+          ],
+          "ayah": 21,
+          "footnotes": null,
+          "id": 5930,
+          "juz": 30,
+          "kitabah": "بَلْ هُوَ قُرْاٰنٌ مَّجِيْدٌۙ ",
+          "latin": "Bal huwa qur'ānum majīd(un).",
+          "manzil": 7,
+          "page": 590,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": " البروج",
+            "id": 85,
+            "latin": "Al-Burūj",
+            "location": "Makkiyah",
+            "num_ayah": 22,
+            "page": 590,
+            "translation": "Gugusan Bintang",
+            "transliteration": "Al-Buruj"
+          },
+          "surah_id": 85,
+          "translation": "Bahkan, (yang didustakan itu) Al-Qur’an yang mulia",
+          "updated_at": null
+        },
+        "22": {
+          "arabic": "فِيْ لَوْحٍ مَّحْفُوْظٍ ࣖ ",
+          "arabic_words": [
+            "فِيْ",
+            "لَوْحٍ",
+            "مَّحْفُوْظٍ ࣖ"
+          ],
+          "ayah": 22,
+          "footnotes": null,
+          "id": 5931,
+          "juz": 30,
+          "kitabah": "فِيْ لَوْحٍ مَّحْفُوْظٍ ࣖ ",
+          "latin": "Fī lauḥim maḥfūẓ(in).",
+          "manzil": 7,
+          "page": 590,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": " البروج",
+            "id": 85,
+            "latin": "Al-Burūj",
+            "location": "Makkiyah",
+            "num_ayah": 22,
+            "page": 590,
+            "translation": "Gugusan Bintang",
+            "transliteration": "Al-Buruj"
+          },
+          "surah_id": 85,
+          "translation": "yang (tersimpan) dalam (tempat) yang terjaga (Lauhulmahfuz).",
+          "updated_at": null
+        },
+        "3": {
+          "arabic": "وَشَاهِدٍ وَّمَشْهُوْدٍۗ ",
+          "arabic_words": [
+            "وَشَاهِدٍ",
+            "وَّمَشْهُوْدٍۗ"
+          ],
+          "ayah": 3,
+          "footnotes": null,
+          "id": 5912,
+          "juz": 30,
+          "kitabah": "وَشَاهِدٍ وَّمَشْهُوْدٍۗ ",
+          "latin": "Wa syāhidiw wa masyhūd(in).",
+          "manzil": 7,
+          "page": 590,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": " البروج",
+            "id": 85,
+            "latin": "Al-Burūj",
+            "location": "Makkiyah",
+            "num_ayah": 22,
+            "page": 590,
+            "translation": "Gugusan Bintang",
+            "transliteration": "Al-Buruj"
+          },
+          "surah_id": 85,
+          "translation": "demi yang menyaksikan dan yang disaksikan,",
+          "updated_at": null
+        },
+        "4": {
+          "arabic": "قُتِلَ اَصْحٰبُ الْاُخْدُوْدِۙ ",
+          "arabic_words": [
+            "قُتِلَ",
+            "اَصْحٰبُ",
+            "الْاُخْدُوْدِۙ"
+          ],
+          "ayah": 4,
+          "footnotes": null,
+          "id": 5913,
+          "juz": 30,
+          "kitabah": "قُتِلَ اَصْحٰبُ الْاُخْدُوْدِۙ ",
+          "latin": "Qutila aṣḥābul-ukhdūd(i).",
+          "manzil": 7,
+          "page": 590,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": " البروج",
+            "id": 85,
+            "latin": "Al-Burūj",
+            "location": "Makkiyah",
+            "num_ayah": 22,
+            "page": 590,
+            "translation": "Gugusan Bintang",
+            "transliteration": "Al-Buruj"
+          },
+          "surah_id": 85,
+          "translation": "binasalah orang-orang yang membuat parit (tempat menyiksa orang mukmin)",
+          "updated_at": null
+        },
+        "5": {
+          "arabic": "النَّارِ ذَاتِ الْوَقُوْدِۙ ",
+          "arabic_words": [
+            "النَّارِ",
+            "ذَاتِ",
+            "الْوَقُوْدِۙ"
+          ],
+          "ayah": 5,
+          "footnotes": null,
+          "id": 5914,
+          "juz": 30,
+          "kitabah": "النَّارِ ذَاتِ الْوَقُوْدِۙ ",
+          "latin": "An-nāri żātil-waqūd(i).",
+          "manzil": 7,
+          "page": 590,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": " البروج",
+            "id": 85,
+            "latin": "Al-Burūj",
+            "location": "Makkiyah",
+            "num_ayah": 22,
+            "page": 590,
+            "translation": "Gugusan Bintang",
+            "transliteration": "Al-Buruj"
+          },
+          "surah_id": 85,
+          "translation": "(yang dikobarkan) api penuh kayu bakar.",
+          "updated_at": null
+        },
+        "6": {
+          "arabic": "اِذْ هُمْ عَلَيْهَا قُعُوْدٌۙ ",
+          "arabic_words": [
+            "اِذْ",
+            "هُمْ",
+            "عَلَيْهَا",
+            "قُعُوْدٌۙ"
+          ],
+          "ayah": 6,
+          "footnotes": null,
+          "id": 5915,
+          "juz": 30,
+          "kitabah": "اِذْ هُمْ عَلَيْهَا قُعُوْدٌۙ ",
+          "latin": "Iż hum ‘alaihā qu‘ūd(un).",
+          "manzil": 7,
+          "page": 590,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": " البروج",
+            "id": 85,
+            "latin": "Al-Burūj",
+            "location": "Makkiyah",
+            "num_ayah": 22,
+            "page": 590,
+            "translation": "Gugusan Bintang",
+            "transliteration": "Al-Buruj"
+          },
+          "surah_id": 85,
+          "translation": "Ketika (itu) mereka (hanya) duduk di sekitarnya. ",
+          "updated_at": null
+        },
+        "7": {
+          "arabic": "وَّهُمْ عَلٰى مَا يَفْعَلُوْنَ بِالْمُؤْمِنِيْنَ شُهُوْدٌ  ۗ ",
+          "arabic_words": [
+            "وَّهُمْ",
+            "عَلٰى",
+            "مَا",
+            "يَفْعَلُوْنَ",
+            "بِالْمُؤْمِنِيْنَ",
+            "شُهُوْدٌ ۗ"
+          ],
+          "ayah": 7,
+          "footnotes": null,
+          "id": 5916,
+          "juz": 30,
+          "kitabah": "وَّهُمْ عَلٰى مَا يَفْعَلُوْنَ بِالْمُؤْمِنِيْنَ شُهُوْدٌ  ۗ ",
+          "latin": "Wa hum ‘alā mā yaf‘alūna bil-mu'minīna syuhūd(un).",
+          "manzil": 7,
+          "page": 590,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": " البروج",
+            "id": 85,
+            "latin": "Al-Burūj",
+            "location": "Makkiyah",
+            "num_ayah": 22,
+            "page": 590,
+            "translation": "Gugusan Bintang",
+            "transliteration": "Al-Buruj"
+          },
+          "surah_id": 85,
+          "translation": "Mereka menyaksikan apa yang mereka perbuat terhadap orang-orang mukmin.",
+          "updated_at": null
+        },
+        "8": {
+          "arabic": "وَمَا نَقَمُوْا مِنْهُمْ اِلَّآ اَنْ يُّؤْمِنُوْا بِاللّٰهِ الْعَزِيْزِ الْحَمِيْدِۙ ",
+          "arabic_words": [
+            "وَمَا",
+            "نَقَمُوْا",
+            "مِنْهُمْ",
+            "اِلَّآ",
+            "اَنْ",
+            "يُّؤْمِنُوْا",
+            "بِاللّٰهِ",
+            "الْعَزِيْزِ",
+            "الْحَمِيْدِۙ"
+          ],
+          "ayah": 8,
+          "footnotes": null,
+          "id": 5917,
+          "juz": 30,
+          "kitabah": "وَمَا نَقَمُوْا مِنْهُمْ اِلَّآ اَنْ يُّؤْمِنُوْا بِاللّٰهِ الْعَزِيْزِ الْحَمِيْدِۙ ",
+          "latin": "Wa mā naqamū minhum illā ay yu'minū billāhil-‘azīzil-ḥamīd(i).",
+          "manzil": 7,
+          "page": 590,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": " البروج",
+            "id": 85,
+            "latin": "Al-Burūj",
+            "location": "Makkiyah",
+            "num_ayah": 22,
+            "page": 590,
+            "translation": "Gugusan Bintang",
+            "transliteration": "Al-Buruj"
+          },
+          "surah_id": 85,
+          "translation": "Tidaklah mereka menyiksa (membakar) orang-orang mukmin itu, kecuali karena mereka beriman kepada Allah Yang Maha Perkasa lagi Maha Terpuji,",
+          "updated_at": null
+        },
+        "9": {
+          "arabic": "الَّذِيْ لَهٗ مُلْكُ السَّمٰوٰتِ وَالْاَرْضِ ۗوَاللّٰهُ عَلٰى كُلِّ شَيْءٍ شَهِيْدٌ  ۗ ",
+          "arabic_words": [
+            "الَّذِيْ",
+            "لَهٗ",
+            "مُلْكُ",
+            "السَّمٰوٰتِ",
+            "وَالْاَرْضِ ۗ",
+            "وَاللّٰهُ",
+            "عَلٰى",
+            "كُلِّ",
+            "شَيْءٍ",
+            "شَهِيْدٌ ۗ"
+          ],
+          "ayah": 9,
+          "footnotes": null,
+          "id": 5918,
+          "juz": 30,
+          "kitabah": "الَّذِيْ لَهٗ مُلْكُ السَّمٰوٰتِ وَالْاَرْضِ ۗوَاللّٰهُ عَلٰى كُلِّ شَيْءٍ شَهِيْدٌ  ۗ ",
+          "latin": "Allażī lahū mulkus-samāwāti wal-arḍ(i), wallāhu ‘alā kulli syai'in syahīd(un).",
+          "manzil": 7,
+          "page": 590,
+          "quarter_hizb": 59.75,
+          "surah": {
+            "arabic": " البروج",
+            "id": 85,
+            "latin": "Al-Burūj",
+            "location": "Makkiyah",
+            "num_ayah": 22,
+            "page": 590,
+            "translation": "Gugusan Bintang",
+            "transliteration": "Al-Buruj"
+          },
+          "surah_id": 85,
+          "translation": "yang memiliki kerajaan langit dan bumi. Allah Maha Menyaksikan segala sesuatu.",
+          "updated_at": null
         }
+      },
+      "surah": {
+        "arabic": " البروج",
+        "id": 85,
+        "latin": "Al-Burūj",
+        "location": "Makkiyah",
+        "num_ayah": 22,
+        "page": 590,
+        "translation": "Gugusan Bintang",
+        "transliteration": "Al-Buruj"
+      }
+    },
+    "name": " البروج",
+    "name_latin": "Al-Buruj",
+    "number": "85",
+    "number_of_ayah": "22",
+    "tafsir": {
+      "id": {
+        "text": {
+          "1": "Dalam ayat ini, Allah bersumpah dengan langit yang mempunyai gugusan bintang-bintang yang luar biasa besarnya dan tak terhitung jumlah bintang di dalamnya. Sebagian sangat jauh jaraknya dari bumi sehingga cahayanya dalam perhitungan biasa baru sampai kepada kita setelah ribuan tahun lamanya, bahkan ada pula yang setelah miliaran tahun.\n\nAllah bersumpah dengan gugusan bintang karena mempunyai keajaiban yang luar biasa dan mengandung hikmah yang besar dan banyak serta sangat berguna bagi manusia dalam kehidupannya.\n\nBerbagai keajaiban dan hikmah itu menunjukkan kepada kita tentang kebesaran penciptanya yang Mahakuasa dan Mahatinggi ilmu-Nya serta Mahabijaksana.",
+          "10": "Dalam ayat ini, Allah menerangkan bahwa bagi orang-orang kafir yang menganiaya dan menyiksa orang-orang mukmin dan mereka tidak mau meninggalkan agamanya, tetap dalam kekufuran, tidak bertobat sebelum mereka meninggal, telah disediakan api neraka untuk mengazab mereka di akhirat nanti.",
+          "11": "Dalam ayat ini, Allah menerangkan bahwa orang-orang yang beriman mengakui bahwa Tuhan Maha Esa. Oleh karena itu, mereka mengerjakan pekerjaan yang sesuai dengan perintah Allah dan menjauhkan diri dari semua larangan-Nya. Semua itu mereka lakukan untuk mengharapkan keridaan-Nya. Di akhirat Allah akan memberi mereka kebun-kebun yang mengalir di bawahnya anak sungai, sehingga mereka hidup bahagia abadi di dalam surga, sebagai ganjaran atas keimanan dan kepatuhan mereka.",
+          "12": "Dalam ayat ini dijelaskan bahwa siksa yang akan ditimpakan kepada orang-orang kafir yang menganiaya, menyiksa, dan membunuh orang-orang mukmin karena tidak mau meninggalkan agama mereka, sangatlah keras. Perlu diingat bahwa Allah-lah yang telah menciptakan mereka, dan Dia pula yang menghidupkan mereka kembali.\n\nMereka akhirnya akan kembali kepada Allah. Apabila Ia belum menyiksa mereka di dunia ini, bukanlah berarti mereka tidak akan mendapat siksaan sama sekali. Akan tetapi, siksaan itu diundurkan waktunya sampai mereka kembali kepada-Nya, yaitu pada hari Kiamat.",
+          "13": "Dalam ayat ini dijelaskan bahwa siksa yang akan ditimpakan kepada orang-orang kafir yang menganiaya, menyiksa, dan membunuh orang-orang mukmin karena tidak mau meninggalkan agama mereka, sangatlah keras. Perlu diingat bahwa Allah-lah yang telah menciptakan mereka, dan Dia pula yang menghidupkan mereka kembali.\n\nMereka akhirnya akan kembali kepada Allah. Apabila Ia belum menyiksa mereka di dunia ini, bukanlah berarti mereka tidak akan mendapat siksaan sama sekali. Akan tetapi, siksaan itu diundurkan waktunya sampai mereka kembali kepada-Nya, yaitu pada hari Kiamat.",
+          "14": "Dalam ayat ini diterangkan bahwa Allah Maha Pengampun bagi orang-orang yang kembali kepada-Nya dengan bertobat, Maha Pengasih bagi mereka yang sungguh-sungguh dan dengan ikhlas mencintai-Nya. Allah juga mempunyai kekuasaan yang mesti berlaku, perintah-Nya tidak dapat dibantah, dan Ia berbuat apa yang Ia kehendaki. Apabila Allah menghendaki kebinasaan bagi mereka yang ingkar dan durhaka, tidak ada suatu kekuasaan pun yang dapat menghalangi-Nya.",
+          "15": "Dalam ayat ini diterangkan bahwa Allah Maha Pengampun bagi orang-orang yang kembali kepada-Nya dengan bertobat, Maha Pengasih bagi mereka yang sungguh-sungguh dan dengan ikhlas mencintai-Nya. Allah juga mempunyai kekuasaan yang mesti berlaku, perintah-Nya tidak dapat dibantah, dan Ia berbuat apa yang Ia kehendaki. Apabila Allah menghendaki kebinasaan bagi mereka yang ingkar dan durhaka, tidak ada suatu kekuasaan pun yang dapat menghalangi-Nya.",
+          "16": "Dalam ayat ini diterangkan bahwa Allah Maha Pengampun bagi orang-orang yang kembali kepada-Nya dengan bertobat, Maha Pengasih bagi mereka yang sungguh-sungguh dan dengan ikhlas mencintai-Nya. Allah juga mempunyai kekuasaan yang mesti berlaku, perintah-Nya tidak dapat dibantah, dan Ia berbuat apa yang Ia kehendaki. Apabila Allah menghendaki kebinasaan bagi mereka yang ingkar dan durhaka, tidak ada suatu kekuasaan pun yang dapat menghalangi-Nya.",
+          "17": "Dalam ayat-ayat ini, Allah menerangkan dalam bentuk pertanyaan kepada Nabi Muhammad bahwa apakah telah sampai kepadanya tentang kisah Fir'aun dan kaumnya yang telah mendustakan kenabian Nabi Musa, kisah tentang kesombongan Fir'aun, dan kekufuran kaumnya, serta akibat dari perbuatan mereka, yaitu ditenggelamkan ke dalam laut.\n\nDemikian pula dengan kaum Samud yang telah mendustakan Nabi Saleh sebagai utusan Allah. Mereka telah menyembelih unta yang menjadi tanda kenabiannya. Sebagai akibatnya, Allah menurunkan siksaan-Nya kepada mereka dengan menghancurkan negeri mereka serta memusnahkan semua yang ada.\n\nRingkasnya, orang-orang kafir itu sejak dahulu tidak berubah. Mereka selalu mengingkari kebenaran agama yang dibawa oleh para nabi utusan Allah. Mereka tentu akan menerima balasannya sebagaimana kaum-kaum sebelum mereka, bila mereka tidak bertobat dan kembali kepada jalan yang diridai Allah.",
+          "18": "Dalam ayat-ayat ini, Allah menerangkan dalam bentuk pertanyaan kepada Nabi Muhammad bahwa apakah telah sampai kepadanya tentang kisah Fir'aun dan kaumnya yang telah mendustakan kenabian Nabi Musa, kisah tentang kesombongan Fir'aun, dan kekufuran kaumnya, serta akibat dari perbuatan mereka, yaitu ditenggelamkan ke dalam laut.\n\nDemikian pula dengan kaum Samud yang telah mendustakan Nabi Saleh sebagai utusan Allah. Mereka telah menyembelih unta yang menjadi tanda kenabiannya. Sebagai akibatnya, Allah menurunkan siksaan-Nya kepada mereka dengan menghancurkan negeri mereka serta memusnahkan semua yang ada.\n\nRingkasnya, orang-orang kafir itu sejak dahulu tidak berubah. Mereka selalu mengingkari kebenaran agama yang dibawa oleh para nabi utusan Allah. Mereka tentu akan menerima balasannya sebagaimana kaum-kaum sebelum mereka, bila mereka tidak bertobat dan kembali kepada jalan yang diridai Allah.",
+          "19": "Dalam ayat-ayat ini, Allah menerangkan dalam bentuk pertanyaan kepada Nabi Muhammad bahwa apakah telah sampai kepadanya tentang kisah Fir'aun dan kaumnya yang telah mendustakan kenabian Nabi Musa, kisah tentang kesombongan Fir'aun, dan kekufuran kaumnya, serta akibat dari perbuatan mereka, yaitu ditenggelamkan ke dalam laut.\n\nDemikian pula dengan kaum Samud yang telah mendustakan Nabi Saleh sebagai utusan Allah. Mereka telah menyembelih unta yang menjadi tanda kenabiannya. Sebagai akibatnya, Allah menurunkan siksaan-Nya kepada mereka dengan menghancurkan negeri mereka serta memusnahkan semua yang ada.\n\nRingkasnya, orang-orang kafir itu sejak dahulu tidak berubah. Mereka selalu mengingkari kebenaran agama yang dibawa oleh para nabi utusan Allah. Mereka tentu akan menerima balasannya sebagaimana kaum-kaum sebelum mereka, bila mereka tidak bertobat dan kembali kepada jalan yang diridai Allah.",
+          "2": "Dalam ayat kedua, Allah bersumpah dengan hari yang dijanjikan-Nya, yaitu hari Kiamat, serta hari kepastian dan pembalasan. Ketika itu, hanya kekuasaan dan hukum Allah-lah yang berlaku.",
+          "20": "Dalam ayat ini, Allah menjelaskan bahwa mereka tidak akan lepas dari kekuasaan-Nya, dan tidak akan dapat lari dari jangkauan-Nya.",
+          "21": "Dalam ayat ini, Allah menerangkan bahwa Al-Qur'an itu adalah kitab Allah yang mulia, tersimpan dalam Lauh Mahfudh. Tidak ada yang dapat menandingi isi dan susunan kata-katanya, terpelihara dari pemalsuan dan perubahan. Ini sebagai jawaban kepada orang-orang kafir yang mendustakan Al-Qur'an dengan mengatakan bahwa ia adalah cerita-cerita orang dahulu kala.",
+          "22": "Dalam ayat ini, Allah menerangkan bahwa Al-Qur'an itu adalah kitab Allah yang mulia, tersimpan dalam Lauh Mahfudh. Tidak ada yang dapat menandingi isi dan susunan kata-katanya, terpelihara dari pemalsuan dan perubahan. Ini sebagai jawaban kepada orang-orang kafir yang mendustakan Al-Qur'an dengan mengatakan bahwa ia adalah cerita-cerita orang dahulu kala.",
+          "3": "Dalam ayat yang ketiga, Allah bersumpah dengan alam semesta ini yang dapat memalingkan perhatian. Ringkasnya, Allah bersumpah dengan alam semesta agar dapat memalingkan manusia memikirkan kebesaran dan keagungan-Nya, agar mereka dapat mengambil manfaat dari apa yang dapat mereka lihat itu dan agar mereka mencurahkan perhatiannya untuk dapat memperoleh hakikat dan rahasia alam yang masih tersembunyi.",
+          "4": "Dalam ayat-ayat ini diterangkan bahwa Allah telah membinasakan Najran, sebuah kota di Yaman, karena penduduknya telah menyiksa dan membunuh para pengikut Nabi Isa (orang-orang Nasrani) yang meninggalkan agama pembesar-pembesar negeri itu, yaitu agama Yahudi dan memeluk agama yang dibawa oleh Nabi Isa dengan memasukkan mereka ke dalam parit-parit yang telah mereka gali dan diberi api yang menyala-nyala. Orang-orang kafir negeri itu duduk di sekitar parit-parit itu menyaksikan siksaan yang tidak berperikemanusia-an itu.\n\nSiksaan itu sebenarnya tidak patut mereka lakukan sebab orang-orang itu tidak mempunyai kesalahan yang besar. Mereka menyiksa hanya karena orang-orang mukmin itu beriman kepada Allah Yang Mahaperkasa lagi Maha Terpuji, yang mempunyai kerajaan langit dan bumi serta berkuasa atas semua yang ada pada keduanya. Sungguh tidak ada jalan bagi orang yang zalim itu untuk lari dari kekuasaan-Nya.\n\nBagi orang-orang mukmin siksaan dan pembunuhan ini hanyalah merupakan cobaan dan ujian yang akan membawa mereka kepada kebahagiaan abadi apabila mereka tetap sabar dengan tetap beriman kepada Allah.",
+          "5": "Dalam ayat-ayat ini diterangkan bahwa Allah telah membinasakan Najran, sebuah kota di Yaman, karena penduduknya telah menyiksa dan membunuh para pengikut Nabi Isa (orang-orang Nasrani) yang meninggalkan agama pembesar-pembesar negeri itu, yaitu agama Yahudi dan memeluk agama yang dibawa oleh Nabi Isa dengan memasukkan mereka ke dalam parit-parit yang telah mereka gali dan diberi api yang menyala-nyala. Orang-orang kafir negeri itu duduk di sekitar parit-parit itu menyaksikan siksaan yang tidak berperikemanusia-an itu.\n\nSiksaan itu sebenarnya tidak patut mereka lakukan sebab orang-orang itu tidak mempunyai kesalahan yang besar. Mereka menyiksa hanya karena orang-orang mukmin itu beriman kepada Allah Yang Mahaperkasa lagi Maha Terpuji, yang mempunyai kerajaan langit dan bumi serta berkuasa atas semua yang ada pada keduanya. Sungguh tidak ada jalan bagi orang yang zalim itu untuk lari dari kekuasaan-Nya.\n\nBagi orang-orang mukmin siksaan dan pembunuhan ini hanyalah merupakan cobaan dan ujian yang akan membawa mereka kepada kebahagiaan abadi apabila mereka tetap sabar dengan tetap beriman kepada Allah.",
+          "6": "Dalam ayat-ayat ini diterangkan bahwa Allah telah membinasakan Najran, sebuah kota di Yaman, karena penduduknya telah menyiksa dan membunuh para pengikut Nabi Isa (orang-orang Nasrani) yang meninggalkan agama pembesar-pembesar negeri itu, yaitu agama Yahudi dan memeluk agama yang dibawa oleh Nabi Isa dengan memasukkan mereka ke dalam parit-parit yang telah mereka gali dan diberi api yang menyala-nyala. Orang-orang kafir negeri itu duduk di sekitar parit-parit itu menyaksikan siksaan yang tidak berperikemanusia-an itu.\n\nSiksaan itu sebenarnya tidak patut mereka lakukan sebab orang-orang itu tidak mempunyai kesalahan yang besar. Mereka menyiksa hanya karena orang-orang mukmin itu beriman kepada Allah Yang Mahaperkasa lagi Maha Terpuji, yang mempunyai kerajaan langit dan bumi serta berkuasa atas semua yang ada pada keduanya. Sungguh tidak ada jalan bagi orang yang zalim itu untuk lari dari kekuasaan-Nya.\n\nBagi orang-orang mukmin siksaan dan pembunuhan ini hanyalah merupakan cobaan dan ujian yang akan membawa mereka kepada kebahagiaan abadi apabila mereka tetap sabar dengan tetap beriman kepada Allah.",
+          "7": "Dalam ayat-ayat ini diterangkan bahwa Allah telah membinasakan Najran, sebuah kota di Yaman, karena penduduknya telah menyiksa dan membunuh para pengikut Nabi Isa (orang-orang Nasrani) yang meninggalkan agama pembesar-pembesar negeri itu, yaitu agama Yahudi dan memeluk agama yang dibawa oleh Nabi Isa dengan memasukkan mereka ke dalam parit-parit yang telah mereka gali dan diberi api yang menyala-nyala. Orang-orang kafir negeri itu duduk di sekitar parit-parit itu menyaksikan siksaan yang tidak berperikemanusia-an itu.\n\nSiksaan itu sebenarnya tidak patut mereka lakukan sebab orang-orang itu tidak mempunyai kesalahan yang besar. Mereka menyiksa hanya karena orang-orang mukmin itu beriman kepada Allah Yang Mahaperkasa lagi Maha Terpuji, yang mempunyai kerajaan langit dan bumi serta berkuasa atas semua yang ada pada keduanya. Sungguh tidak ada jalan bagi orang yang zalim itu untuk lari dari kekuasaan-Nya.\n\nBagi orang-orang mukmin siksaan dan pembunuhan ini hanyalah merupakan cobaan dan ujian yang akan membawa mereka kepada kebahagiaan abadi apabila mereka tetap sabar dengan tetap beriman kepada Allah.",
+          "8": "Dalam ayat-ayat ini diterangkan bahwa Allah telah membinasakan Najran, sebuah kota di Yaman, karena penduduknya telah menyiksa dan membunuh para pengikut Nabi Isa (orang-orang Nasrani) yang meninggalkan agama pembesar-pembesar negeri itu, yaitu agama Yahudi dan memeluk agama yang dibawa oleh Nabi Isa dengan memasukkan mereka ke dalam parit-parit yang telah mereka gali dan diberi api yang menyala-nyala. Orang-orang kafir negeri itu duduk di sekitar parit-parit itu menyaksikan siksaan yang tidak berperikemanusia-an itu.\n\nSiksaan itu sebenarnya tidak patut mereka lakukan sebab orang-orang itu tidak mempunyai kesalahan yang besar. Mereka menyiksa hanya karena orang-orang mukmin itu beriman kepada Allah Yang Mahaperkasa lagi Maha Terpuji, yang mempunyai kerajaan langit dan bumi serta berkuasa atas semua yang ada pada keduanya. Sungguh tidak ada jalan bagi orang yang zalim itu untuk lari dari kekuasaan-Nya.\n\nBagi orang-orang mukmin siksaan dan pembunuhan ini hanyalah merupakan cobaan dan ujian yang akan membawa mereka kepada kebahagiaan abadi apabila mereka tetap sabar dengan tetap beriman kepada Allah.",
+          "9": "Pada akhir ayat ini, Allah menerangkan bahwa Ia telah menyaksikan segala sesuatunya dan dengan demikian akan memberikan balasan yang setimpal atas kekejaman yang telah dilakukan oleh orang-orang kafir itu."
+        }
+      }
+    },
+    "tajweed": {
+      "1": [
+        {
+          "class": "madd-wajib",
+          "end": 11,
+          "start": 9
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 29,
+          "start": 27
+        }
+      ],
+      "10": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        },
+        {
+          "class": "ghunnah",
+          "end": 62,
+          "start": 60
+        },
+        {
+          "class": "ghunnah",
+          "end": 104,
+          "start": 102
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 134,
+          "start": 132
+        }
+      ],
+      "11": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        },
+        {
+          "class": "ghunnah",
+          "end": 61,
+          "start": 59
+        },
+        {
+          "class": "ikhfa",
+          "end": 67,
+          "start": 62
+        },
+        {
+          "class": "qalqalah",
+          "end": 68,
+          "start": 67
+        },
+        {
+          "class": "ikhfa",
+          "end": 81,
+          "start": 76
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 130,
+          "start": 128
+        }
+      ],
+      "12": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        },
+        {
+          "class": "qalqalah",
+          "end": 9,
+          "start": 8
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 29,
+          "start": 27
+        }
+      ],
+      "13": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        },
+        {
+          "class": "qalqalah",
+          "end": 16,
+          "start": 15
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 30,
+          "start": 28
+        }
+      ],
+      "14": [
+        {
+          "class": "madd-arid-lissukun",
+          "end": 28,
+          "start": 26
+        }
+      ],
+      "15": [
+        {
+          "class": "madd-arid-lissukun",
+          "end": 23,
+          "start": 21
+        }
+      ],
+      "16": [
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 11,
+          "start": 6
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 22,
+          "start": 20
+        }
+      ],
+      "17": [
+        {
+          "class": "madd-arid-lissukun",
+          "end": 31,
+          "start": 29
+        }
+      ],
+      "18": [
+        {
+          "class": "madd-arid-lissukun",
+          "end": 19,
+          "start": 17
+        }
+      ],
+      "19": [
+        {
+          "class": "madd-arid-lissukun",
+          "end": 39,
+          "start": 37
+        }
+      ],
+      "2": [
+        {
+          "class": "madd-arid-lissukun",
+          "end": 23,
+          "start": 21
+        }
+      ],
+      "20": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 18,
+          "start": 13
+        },
+        {
+          "class": "madd-wajib",
+          "end": 24,
+          "start": 21
+        },
+        {
+          "class": "idgham-mimi",
+          "end": 33,
+          "start": 28
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 38,
+          "start": 36
+        }
+      ],
+      "21": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 21,
+          "start": 16
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 26,
+          "start": 24
+        }
+      ],
+      "22": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 14,
+          "start": 9
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 21,
+          "start": 19
+        }
+      ],
+      "3": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 12,
+          "start": 7
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 21,
+          "start": 19
+        }
+      ],
+      "4": [
+        {
+          "class": "madd-arid-lissukun",
+          "end": 27,
+          "start": 25
+        }
+      ],
+      "5": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 24,
+          "start": 22
+        }
+      ],
+      "6": [
+        {
+          "class": "madd-arid-lissukun",
+          "end": 26,
+          "start": 24
+        }
+      ],
+      "7": [
+        {
+          "class": "madd-arid-lissukun",
+          "end": 55,
+          "start": 53
+        }
+      ],
+      "8": [
+        {
+          "class": "madd-jaiz",
+          "end": 33,
+          "start": 30
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 40,
+          "start": 35
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 82,
+          "start": 80
+        }
+      ],
+      "9": [
+        {
+          "class": "ikhfa",
+          "end": 77,
+          "start": 72
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 81,
+          "start": 79
+        }
+      ]
+    },
+    "tajweed_basic": {
+      "1": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "ff5e5b87fd2991f1aced53d329e703fa39e9a57ef962adda624cb78aaa9f79e4",
+          "ayah": 1,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 85
+        },
+        "payload_sha256": "cab115f3e66f47a7d2e22f2de7d501c57715f1003bb750b7ee9014accebd29c0",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "10": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            },
+            {
+              "end": 63,
+              "rule": "ghunnah",
+              "start": 60
+            },
+            {
+              "end": 68,
+              "rule": "izhar-syafawi",
+              "start": 66
+            },
+            {
+              "end": 89,
+              "rule": "izhar-syafawi",
+              "start": 87
+            },
+            {
+              "end": 105,
+              "rule": "ghunnah",
+              "start": 102
+            },
+            {
+              "end": 116,
+              "rule": "izhar-syafawi",
+              "start": 114
+            }
+          ],
+          "arabic_sha256": "6ddbe86b2a567d1cd029c60ba13228a579e62a060d2930dc41715361be1cfb43",
+          "ayah": 10,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 85
+        },
+        "payload_sha256": "8b93d81879524a669d1fbee5c28a8d581578a78d6fc14abf05aa9b18536ee61a",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "11": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            },
+            {
+              "end": 56,
+              "rule": "izhar-syafawi",
+              "start": 54
+            },
+            {
+              "end": 64,
+              "rule": "ikhfa",
+              "start": 62
+            },
+            {
+              "end": 78,
+              "rule": "ikhfa",
+              "start": 76
+            }
+          ],
+          "arabic_sha256": "c251d45c03e68afb4c7a15bfb76c35d0ef5e8565c93295aa83b93afcb2dea420",
+          "ayah": 11,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 85
+        },
+        "payload_sha256": "01eb517428114a81a5e07dce4a6306add0248b50f3983c03a894ccd0b341f7f6",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "12": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            }
+          ],
+          "arabic_sha256": "136f0ac41653ba8148c45f475c4aac36ae535ebbf71ccc5bc84d702c18bd9352",
+          "ayah": 12,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 85
+        },
+        "payload_sha256": "174dd85d72f3e8b0cdde9204bdca446444f04d995ae382f7efd6fa70f8d3e9be",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "13": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            }
+          ],
+          "arabic_sha256": "f81134587d90d8c2c341976981d345e9a7ac82d8a4c66ed52974a1d399e74c79",
+          "ayah": 13,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 85
+        },
+        "payload_sha256": "343c463aeed60aec1a35a00eb420cdef7a10078b9e57eb656a4834455434a805",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "14": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "125e835054f1fd40622d4bbb49ef741ba03eabf3af2b9e3c2acb8fad13ddaa55",
+          "ayah": 14,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 85
+        },
+        "payload_sha256": "f47a2e059fba0d00153409d422f5c71ce77d7712c625116e1ab2aa76a06e4e98",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "15": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "04313128e87836668610e7e93eb5ca8ac830a49d51fa1f2ebc46fb5f323a4ea1",
+          "ayah": 15,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 85
+        },
+        "payload_sha256": "d5a6a490b701d32fd65b83ab6d8a902d8ab1f178368ac0dcb0f91d3eabc224b4",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "16": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 12,
+              "rule": "idgham-bilaghunnah",
+              "start": 6
+            }
+          ],
+          "arabic_sha256": "dfa1a5c2ff01f84339b93cc7781871f1df607d0ebb28a12521e6f2e1c1f5d235",
+          "ayah": 16,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 85
+        },
+        "payload_sha256": "d3c8845df917040b363bf76130fefa0d7211e5bc2c2adbb6d23d833891bae771",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "17": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "b172b4e3c16a70f3e5f1aaffa8204a3915752848285b0845795036e88b7afd8f",
+          "ayah": 17,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 85
+        },
+        "payload_sha256": "d11301170481b352882f51a7ae825c1727cbc4870e550ae4ac10773bb437231e",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "18": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "859b52156a7d040a21403080c3a766e1b4a7481fe49d61005f521f8a8dceed0e",
+          "ayah": 18,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 85
+        },
+        "payload_sha256": "a28b05e47cc25e2c32f0fab6a843726b5fdc927b15f97e86249b50b6fa1887d6",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "19": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "6a93b697f5804cc36889971e858e936712aeb8b60b1f60d8a0840e6f6326a9a1",
+          "ayah": 19,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 85
+        },
+        "payload_sha256": "c5ec42a268279e1f84a3579c9289d5ba75e8dd4319025cb06deed7e8c7272725",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "2": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "c93040a61f3e612436054220b3b687c55de2b08a0af72c96c9d05d1a4c73305c",
+          "ayah": 2,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 85
+        },
+        "payload_sha256": "8b8735002525a58bf104961d1c4217aa31adefcc7c86b32f4f20474b6bdb0e0c",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "20": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 19,
+              "rule": "idgham-bighunnah",
+              "start": 13
+            },
+            {
+              "end": 34,
+              "rule": "idgham-mimi",
+              "start": 28
+            }
+          ],
+          "arabic_sha256": "a91c4cc5278f7bb2ac2ea672c4b246f162af33816877d86fd8fb9e001bd0eab0",
+          "ayah": 20,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 85
+        },
+        "payload_sha256": "a9dfb3674f66780bb9284f9e3a6151eb4ea97d8a132143a56fa0a5d11cc90be5",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "21": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 22,
+              "rule": "idgham-bighunnah",
+              "start": 16
+            }
+          ],
+          "arabic_sha256": "00bccf1a1abaca5c30cf79003937f2c2ac01623968db7bf3fb0e7ac9baa5a2cb",
+          "ayah": 21,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 85
+        },
+        "payload_sha256": "3257cd2236a57577aec9511098ee4b9fd511af81043728f71d307c60a98fc513",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "22": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 15,
+              "rule": "idgham-bighunnah",
+              "start": 9
+            }
+          ],
+          "arabic_sha256": "de8f8b12d050c226c4c16a036b68e9870158660d01fac1757e1f99c4128574a1",
+          "ayah": 22,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 85
+        },
+        "payload_sha256": "533ff8755e328e428631dd376eea13461b0f141966d7f46f2666822a92cf0f72",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "3": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 13,
+              "rule": "idgham-bighunnah",
+              "start": 7
+            }
+          ],
+          "arabic_sha256": "0cc488678a8529a1d9d427d19f2ea178923ceefef1dc1c706051240eb7557183",
+          "ayah": 3,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 85
+        },
+        "payload_sha256": "8f0bc465aa64f64e67b71069c84443e36ae7e9809c1545472894e2d25d2ff070",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "4": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "cfd046e5e8ac3cb595e307227bce4ed5d2de16d41f0e4d084adb414daf235ccd",
+          "ayah": 4,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 85
+        },
+        "payload_sha256": "7d670428d577654e8ac3b5c9a986cb8fe7e62a8bc73d79844cdeb4b314e409b9",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "5": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            }
+          ],
+          "arabic_sha256": "013cf3950c39387e960253af3b11e0064dd3ce5e91eec657e3e161ad9a95e2ad",
+          "ayah": 5,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 85
+        },
+        "payload_sha256": "65990b7f0ea3d7ec03004e5344ef659fc82c34d10bc946c60971d92d1b6434ec",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "6": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 9,
+              "rule": "izhar-syafawi",
+              "start": 7
+            }
+          ],
+          "arabic_sha256": "6f4caaff4777674f688198980047736fd94b3eae61f2fa85f51e5ded61956dd8",
+          "ayah": 6,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 85
+        },
+        "payload_sha256": "4c5ce69f287be5fa0c7706ab169594eb0a7d4082fe419c6e0a2eb6829c5fe375",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "7": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 7,
+              "rule": "izhar-syafawi",
+              "start": 5
+            }
+          ],
+          "arabic_sha256": "d25790541e623b30322932b6f62fbc9d8b82a4e9e55f138bfd3b282bbeeb233e",
+          "ayah": 7,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 85
+        },
+        "payload_sha256": "2ac6e240ebfce07e2980a4b5b419a881e26490e74ebdd6fe21671d6b1f85879f",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "8": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 20,
+              "rule": "izhar-halqi",
+              "start": 18
+            },
+            {
+              "end": 41,
+              "rule": "idgham-bighunnah",
+              "start": 35
+            }
+          ],
+          "arabic_sha256": "0d2de5e610f160e66f2657d3ccde90ec121008f55bfa09825538fc7ae5a0cd5c",
+          "ayah": 8,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 85
+        },
+        "payload_sha256": "17582cb429f1ab713145dd33e1012def82b3db9ffedc7d34a4ab318651ae4454",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "9": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 74,
+              "rule": "ikhfa",
+              "start": 72
+            }
+          ],
+          "arabic_sha256": "56b1069dc226c0193fb8c644a80c631b40fc1d4e28066b4e9b4dd1bef483e310",
+          "ayah": 9,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 85
+        },
+        "payload_sha256": "919380665cd82f99ca43bf880b44774a5fe4440ca6f381bf20ea52a20bf72b3d",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      }
+    },
+    "text": {
+      "1": "وَالسَّمَاۤءِ ذَاتِ الْبُرُوْجِۙ ",
+      "10": "اِنَّ الَّذِيْنَ فَتَنُوا الْمُؤْمِنِيْنَ وَالْمُؤْمِنٰتِ ثُمَّ لَمْ يَتُوْبُوْا فَلَهُمْ عَذَابُ جَهَنَّمَ وَلَهُمْ عَذَابُ الْحَرِيْقِۗ ",
+      "11": "اِنَّ الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ لَهُمْ جَنّٰتٌ تَجْرِيْ مِنْ تَحْتِهَا الْاَنْهٰرُ ەۗ ذٰلِكَ الْفَوْزُ الْكَبِيْرُۗ",
+      "12": "اِنَّ بَطْشَ رَبِّكَ لَشَدِيْدٌ ۗ ",
+      "13": "اِنَّهٗ هُوَ يُبْدِئُ وَيُعِيْدُۚ ",
+      "14": "وَهُوَ الْغَفُوْرُ الْوَدُوْدُۙ ",
+      "15": "ذُو الْعَرْشِ الْمَجِيْدُۙ ",
+      "16": "فَعَّالٌ لِّمَا يُرِيْدُۗ ",
+      "17": "هَلْ اَتٰىكَ حَدِيْثُ الْجُنُوْدِۙ ",
+      "18": "فِرْعَوْنَ وَثَمُوْدَۗ ",
+      "19": "بَلِ الَّذِيْنَ كَفَرُوْا فِيْ تَكْذِيْبٍۙ ",
+      "2": "وَالْيَوْمِ الْمَوْعُوْدِۙ ",
+      "20": "وَّاللّٰهُ مِنْ وَّرَاۤىِٕهِمْ مُّحِيْطٌۚ ",
+      "21": "بَلْ هُوَ قُرْاٰنٌ مَّجِيْدٌۙ ",
+      "22": "فِيْ لَوْحٍ مَّحْفُوْظٍ ࣖ ",
+      "3": "وَشَاهِدٍ وَّمَشْهُوْدٍۗ ",
+      "4": "قُتِلَ اَصْحٰبُ الْاُخْدُوْدِۙ ",
+      "5": "النَّارِ ذَاتِ الْوَقُوْدِۙ ",
+      "6": "اِذْ هُمْ عَلَيْهَا قُعُوْدٌۙ ",
+      "7": "وَّهُمْ عَلٰى مَا يَفْعَلُوْنَ بِالْمُؤْمِنِيْنَ شُهُوْدٌ  ۗ ",
+      "8": "وَمَا نَقَمُوْا مِنْهُمْ اِلَّآ اَنْ يُّؤْمِنُوْا بِاللّٰهِ الْعَزِيْزِ الْحَمِيْدِۙ ",
+      "9": "الَّذِيْ لَهٗ مُلْكُ السَّمٰوٰتِ وَالْاَرْضِ ۗوَاللّٰهُ عَلٰى كُلِّ شَيْءٍ شَهِيْدٌ  ۗ "
+    },
+    "translations": {
+      "en": {
+        "name": "al-Buruj",
+        "text": {
+          "1": "By the sky with the constellations.",
+          "10": "Those who tempt the believers, men and women, then do not repent; for them is the punishment of Hell; for them is the punishment of Burning.",
+          "11": "Those who believe and do righteous deeds will have Gardens beneath which rivers flow. That is the great triumph.",
+          "12": "The onslaught of your Lord is severe.",
+          "13": "It is He who begins and repeats.",
+          "14": "And He is the Forgiving, the Loving.",
+          "15": "Possessor of the Glorious Throne.",
+          "16": "Doer of whatever He wills.",
+          "17": "Has there come to you the story of the legions?",
+          "18": "Of Pharaoh and Thamood?",
+          "19": "In fact, those who disbelieve are in denial.",
+          "2": "And by the Promised Day.",
+          "20": "And God encloses them from beyond.",
+          "21": "In fact, it is a Glorious Quran.",
+          "22": "In a Preserved Tablet.",
+          "3": "And by the witness and the witnessed.",
+          "4": "Destroyed were the People of the Trench.",
+          "5": "The fire supplied with fuel.",
+          "6": "While they sat around it.",
+          "7": "And were witnessing what they did to the believers.",
+          "8": "They begrudged them only because they believed in God the Almighty, the Praiseworthy.",
+          "9": "To Whom belongs the sovereignty of the heavens and the earth. God is witness over everything."
+        }
+      },
+      "id": {
+        "name": "Gugusan Bintang",
+        "text": {
+          "1": "Demi langit yang mempunyai gugusan bintang,",
+          "10": "Sesungguhnya, orang-orang yang menimpakan cobaan (siksa) terhadap mukmin laki-laki dan perempuan, lalu mereka tidak bertobat, mereka akan mendapat azab Jahanam dan mereka akan mendapat azab (neraka) yang membakar.",
+          "11": "Sesungguhnya, orang-orang yang beriman dan mengerjakan kebajikan, mereka akan mendapat surga yang mengalir di bawahnya sungai-sungai. Itulah kemenangan yang besar.",
+          "12": "Sesungguhnya azab Tuhanmu sangat keras.",
+          "13": "Sesungguhnya Dialah yang memulai (penciptaan makhluk) dan yang mengembalikan (hidup setelah mati).",
+          "14": "Dialah Yang Maha Pengampun lagi Maha Pengasih,",
+          "15": "Pemilik ʻArasy lagi Maha Mulia, ",
+          "16": "Maha Kuasa berbuat apa saja yang Dia kehendaki.",
+          "17": "Sudahkah sampai kepadamu berita tentang bala tentara,",
+          "18": "(yaitu bala tentara) Fir‘aun dan Samud?",
+          "19": "Memang orang-orang kafir (selalu) mendustakan,",
+          "2": "demi hari yang dijanjikan,",
+          "20": "padahal Allah mengepung dari belakang mereka.",
+          "21": "Bahkan, (yang didustakan itu) Al-Qur’an yang mulia",
+          "22": "yang (tersimpan) dalam (tempat) yang terjaga (Lauhulmahfuz).",
+          "3": "demi yang menyaksikan dan yang disaksikan,",
+          "4": "binasalah orang-orang yang membuat parit (tempat menyiksa orang mukmin)",
+          "5": "(yang dikobarkan) api penuh kayu bakar.",
+          "6": "Ketika (itu) mereka (hanya) duduk di sekitarnya. ",
+          "7": "Mereka menyaksikan apa yang mereka perbuat terhadap orang-orang mukmin.",
+          "8": "Tidaklah mereka menyiksa (membakar) orang-orang mukmin itu, kecuali karena mereka beriman kepada Allah Yang Maha Perkasa lagi Maha Terpuji,",
+          "9": "yang memiliki kerajaan langit dan bumi. Allah Maha Menyaksikan segala sesuatu."
+        }
+      }
     }
+  }
 }

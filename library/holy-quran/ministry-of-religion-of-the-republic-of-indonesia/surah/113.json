@@ -1,84 +1,392 @@
 {
-    "113": {
-        "number": "113",
-        "name": "الفلق",
-        "name_latin": "Al-Falaq",
-        "number_of_ayah": "5",
-        "text": {
-            "1": "قُلْ اَعُوْذُ بِرَبِّ الْفَلَقِۙ",
-            "2": "مِنْ شَرِّ مَا خَلَقَۙ",
-            "3": "وَمِنْ شَرِّ غَاسِقٍ اِذَا وَقَبَۙ",
-            "4": "وَمِنْ شَرِّ النَّفّٰثٰتِ فِى الْعُقَدِۙ",
-            "5": "وَمِنْ شَرِّ حَاسِدٍ اِذَا حَسَدَ ࣖ"
+  "113": {
+    "kemenag": {
+      "ayah": {
+        "1": {
+          "arabic": "قُلْ اَعُوْذُ بِرَبِّ الْفَلَقِۙ",
+          "arabic_words": [
+            "قُلْ",
+            "اَعُوْذُ",
+            "بِرَبِّ",
+            "الْفَلَقِۙ"
+          ],
+          "ayah": 1,
+          "footnotes": null,
+          "id": 6226,
+          "juz": 30,
+          "kitabah": "قُلْ اَعُوْذُ بِرَبِّ الْفَلَقِۙ",
+          "latin": "Qul a‘ūżu birabbil-falaq(i).",
+          "manzil": 7,
+          "page": 604,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " الفلق",
+            "id": 113,
+            "latin": "Al-Falaq",
+            "location": "Madaniyah",
+            "num_ayah": 5,
+            "page": 604,
+            "translation": "Fajar",
+            "transliteration": "Al-Falaq"
+          },
+          "surah_id": 113,
+          "translation": "Katakanlah (Nabi Muhammad), “Aku berlindung kepada Tuhan yang (menjaga) fajar (subuh) ",
+          "updated_at": null
         },
-        "translations": {
-            "id": {
-                "name": "Subuh",
-                "text": {
-                    "1": "Katakanlah, “Aku berlindung kepada Tuhan yang menguasai subuh (fajar),",
-                    "2": "dari kejahatan (makhluk yang) Dia ciptakan,",
-                    "3": "dan dari kejahatan malam apabila telah gelap gulita,",
-                    "4": "dan dari kejahatan (perempuan-perempuan) penyihir yang meniup pada buhul-buhul (talinya),",
-                    "5": "dan dari kejahatan orang yang dengki apabila dia dengki.”"
-                }
-            },
-            "en": {
-                "name": "al-Falaq",
-                "text": {
-                    "1": "Say, \"I take refuge with the Lord of Daybreak.",
-                    "2": "From the evil of what He created.",
-                    "3": "And from the evil of the darkness as it gathers.",
-                    "4": "And from the evil of those who practice sorcery.",
-                    "5": "And from the evil of an envious when he envies.\""
-                }
-            }
+        "2": {
+          "arabic": "مِنْ شَرِّ مَا خَلَقَۙ",
+          "arabic_words": [
+            "مِنْ",
+            "شَرِّ",
+            "مَا",
+            "خَلَقَۙ"
+          ],
+          "ayah": 2,
+          "footnotes": null,
+          "id": 6227,
+          "juz": 30,
+          "kitabah": "مِنْ شَرِّ مَا خَلَقَۙ",
+          "latin": "Min syarri mā khalaq(a).",
+          "manzil": 7,
+          "page": 604,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " الفلق",
+            "id": 113,
+            "latin": "Al-Falaq",
+            "location": "Madaniyah",
+            "num_ayah": 5,
+            "page": 604,
+            "translation": "Fajar",
+            "transliteration": "Al-Falaq"
+          },
+          "surah_id": 113,
+          "translation": "dari kejahatan (makhluk yang) Dia ciptakan,",
+          "updated_at": null
         },
-        "tafsir": {
-            "id": {
-                "text": {
-                    "1": "Dalam ayat-ayat berikut ini, Allah memerintahkan kepada Nabi Muhammad dan seluruh kaum Muslimin supaya selalu berlindung kepada Tuhan Pencipta semua makhluk agar terpelihara dari segala macam kejahatan atau akibat kejahatan yang ditimbulkan oleh makhluk-makhluk yang telah diciptakan-Nya.",
-                    "2": "Dalam ayat-ayat berikut ini, Allah memerintahkan kepada Nabi Muhammad dan seluruh kaum Muslimin supaya selalu berlindung kepada Tuhan Pencipta semua makhluk agar terpelihara dari segala macam kejahatan atau akibat kejahatan yang ditimbulkan oleh makhluk-makhluk yang telah diciptakan-Nya.",
-                    "3": "Kemudian Allah menerangkan bahwa sebagian makhluk-Nya sering menimbulkan kejahatan pada waktu malam bila segala sesuatu telah diliputi oleh kegelapan. Sementara itu, keadaan malam yang gelap gulita menimbulkan rasa takut dan gelisah, seakan-akan ada sesuatu yang tersembunyi dalam kegelapan malam itu yang akan menyakiti manusia.",
-                    "4": "Dalam ayat ini, Allah memerintahkan agar manusia berlindung kepada-Nya dari kejahatan tukang sihir yang meniupkan mantra-mantra dengan maksud memutuskan tali kasih sayang dan mengoyak-ngoyak ikatan persaudaraan, seperti ikatan nikah dan lain-lain.\n\nPerbuatan sihir itu dapat mengubah kasih sayang antara dua teman yang akrab menjadi permusuhan. Penghasut membawa berita yang tampaknya benar dan sulit dibantah, sebagaimana dilakukan oleh tukang sihir dalam usahanya memisahkan suami istri. Jumhur ulama berdasarkan hadis sahih yang menerangkan bahwa Rasulullah saw disihir oleh Labid al-A'sam. Hal ini tidak mempengaruhi wahyu yang diturunkan Allah kepadanya, namun hanya jasmani dan perasaan yang tidak berhubungan dengan syariat. \n\nSyekh Muhammad 'Abduh berkata, \"Berkenaan dengan keterangan tersebut di atas, telah diriwayatkan hadis tentang Nabi saw yang disihir oleh Labid bin al-A'sam, yang sangat mengesankan pada pribadi Nabi, sehingga seakan-akan beliau mengerjakan sesuatu padahal beliau tidak mengerjakannya, atau mengambil sesuatu padahal beliau tidak mengambilnya. Lalu Allah memberitahukan kepadanya tentang tukang sihir itu. Kemudian dikeluarkan sihir itu dalam hatinya, lalu Nabi saw menjadi sehat kembali, dan turunlah surah ini.\n\nNabi saw kena sihir sehingga menyentuh akal yang berhubungan langsung dengan jiwa beliau, karena itu orang-orang musyrik berkata, sebagaimana firman Allah:\n\nKamu hanyalah mengikuti seorang laki-laki yang kena sihir. (al-Isra'/17: 47)\n\nDi sisi lain, yang wajib kita yakini bahwa Al-Qur'an adalah mutawatir dan menyangkal bahwa Nabi saw kena sihir, karena yang menyatakan demikian itu adalah orang-orang musyrik. Al-Qur'an mencela ucapan mereka itu.\n\nHadis tersebut seandainya termasuk di antara hadis-hadis sahih, tetapi tergolong hadis Ahad yang tidak cukup untuk dijadikan dasar dalam akidah. Sedangkan kemaksuman nabi-nabi adalah merupakan akidah yang telah dipegangi dengan yakin. Terhindarnya Nabi saw dari sihir bukanlah berarti mematikan sihir secara keseluruhan. Mungkin seseorang yang kena sihir menjadi gila akan tetapi mustahil terjadi pada Nabi saw karena Allah menjaga dan melindunginya.\n\nMenurut 'Atha', Al-hasan, dan Jabir, Surah al-Falaq ini adalah surah Makkiyyah yang diturunkan sebelum hijrah, sedangkan yang mereka tuduhkan bahwa Nabi saw kena sihir di Medinah. Oleh karena itu, sangat lemah untuk berpegang pada hadis tersebut dan untuk menyatakannya sebagai hadis sahih. Umat Islam harus berpegang pada nas Al-Qur'an, tidak perlu berpegang kepada hadis ahad tersebut.",
-                    "5": "Dalam ayat ini, Allah memerintahkan kaum Muslimin untuk berlindung kepada-Nya dari kejahatan orang-orang yang dengki bila ia melaksanakan kedengkiannya dengan usaha yang sungguh-sungguh dan berbagai cara untuk menghilangkan nikmat orang yang dijadikan objek kedengkiannya dan dengan mengadakan jebakan untuk menjerumuskan orang yang didengkinya jatuh ke dalam kemudaratan. Tipu muslihat yang dijalankannya itu sangat licik sehingga sulit diketahui. Tidak ada jalan untuk menghindarinya kecuali dengan memohon bantuan kepada Allah Maha Pencipta karena Dia-lah yang dapat menolak tipu dayanya, menghindari kejahatannya, atau menggagalkan usahanya. Hasad haram hukumnya, dan merupakan dosa yang pertama kali ketika iblis dengki kepada Nabi Adam, dan Qabil dengki kepada Habil."
-                }
-            }
+        "3": {
+          "arabic": "وَمِنْ شَرِّ غَاسِقٍ اِذَا وَقَبَۙ",
+          "arabic_words": [
+            "وَمِنْ",
+            "شَرِّ",
+            "غَاسِقٍ",
+            "اِذَا",
+            "وَقَبَۙ"
+          ],
+          "ayah": 3,
+          "footnotes": null,
+          "id": 6228,
+          "juz": 30,
+          "kitabah": "وَمِنْ شَرِّ غَاسِقٍ اِذَا وَقَبَۙ",
+          "latin": "Wa min syarri gāsiqin iżā waqab(a).",
+          "manzil": 7,
+          "page": 604,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " الفلق",
+            "id": 113,
+            "latin": "Al-Falaq",
+            "location": "Madaniyah",
+            "num_ayah": 5,
+            "page": 604,
+            "translation": "Fajar",
+            "transliteration": "Al-Falaq"
+          },
+          "surah_id": 113,
+          "translation": "dari kejahatan malam apabila telah gelap gulita,",
+          "updated_at": null
         },
-        "tajweed": {
-            "1": [],
-            "2": [
-                {
-                    "class": "ikhfa",
-                    "start": 2,
-                    "end": 7
-                }
-            ],
-            "3": [
-                {
-                    "class": "ikhfa",
-                    "start": 4,
-                    "end": 9
-                }
-            ],
-            "4": [
-                {
-                    "class": "ikhfa",
-                    "start": 4,
-                    "end": 9
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 15,
-                    "end": 17
-                }
-            ],
-            "5": [
-                {
-                    "class": "ikhfa",
-                    "start": 4,
-                    "end": 9
-                }
-            ]
+        "4": {
+          "arabic": "وَمِنْ شَرِّ النَّفّٰثٰتِ فِى الْعُقَدِۙ",
+          "arabic_words": [
+            "وَمِنْ",
+            "شَرِّ",
+            "النَّفّٰثٰتِ",
+            "فِى",
+            "الْعُقَدِۙ"
+          ],
+          "ayah": 4,
+          "footnotes": null,
+          "id": 6229,
+          "juz": 30,
+          "kitabah": "وَمِنْ شَرِّ النَّفّٰثٰتِ فِى الْعُقَدِۙ",
+          "latin": "Wa min syarrin-naffāṡāti fil-‘uqad(i).",
+          "manzil": 7,
+          "page": 604,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " الفلق",
+            "id": 113,
+            "latin": "Al-Falaq",
+            "location": "Madaniyah",
+            "num_ayah": 5,
+            "page": 604,
+            "translation": "Fajar",
+            "transliteration": "Al-Falaq"
+          },
+          "surah_id": 113,
+          "translation": "dari kejahatan perempuan-perempuan (penyihir) yang meniup pada buhul-buhul (talinya),",
+          "updated_at": null
+        },
+        "5": {
+          "arabic": "وَمِنْ شَرِّ حَاسِدٍ اِذَا حَسَدَ ࣖ",
+          "arabic_words": [
+            "وَمِنْ",
+            "شَرِّ",
+            "حَاسِدٍ",
+            "اِذَا",
+            "حَسَدَ ࣖ"
+          ],
+          "ayah": 5,
+          "footnotes": null,
+          "id": 6230,
+          "juz": 30,
+          "kitabah": "وَمِنْ شَرِّ حَاسِدٍ اِذَا حَسَدَ ࣖ",
+          "latin": "Wa min syarri ḥāsidin iżā ḥasad(a).",
+          "manzil": 7,
+          "page": 604,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " الفلق",
+            "id": 113,
+            "latin": "Al-Falaq",
+            "location": "Madaniyah",
+            "num_ayah": 5,
+            "page": 604,
+            "translation": "Fajar",
+            "transliteration": "Al-Falaq"
+          },
+          "surah_id": 113,
+          "translation": "dan dari kejahatan orang yang dengki apabila dia dengki.”",
+          "updated_at": null
         }
+      },
+      "surah": {
+        "arabic": " الفلق",
+        "id": 113,
+        "latin": "Al-Falaq",
+        "location": "Madaniyah",
+        "num_ayah": 5,
+        "page": 604,
+        "translation": "Fajar",
+        "transliteration": "Al-Falaq"
+      }
+    },
+    "name": " الفلق",
+    "name_latin": "Al-Falaq",
+    "number": "113",
+    "number_of_ayah": "5",
+    "tafsir": {
+      "id": {
+        "text": {
+          "1": "Dalam ayat-ayat berikut ini, Allah memerintahkan kepada Nabi Muhammad dan seluruh kaum Muslimin supaya selalu berlindung kepada Tuhan Pencipta semua makhluk agar terpelihara dari segala macam kejahatan atau akibat kejahatan yang ditimbulkan oleh makhluk-makhluk yang telah diciptakan-Nya.",
+          "2": "Dalam ayat-ayat berikut ini, Allah memerintahkan kepada Nabi Muhammad dan seluruh kaum Muslimin supaya selalu berlindung kepada Tuhan Pencipta semua makhluk agar terpelihara dari segala macam kejahatan atau akibat kejahatan yang ditimbulkan oleh makhluk-makhluk yang telah diciptakan-Nya.",
+          "3": "Kemudian Allah menerangkan bahwa sebagian makhluk-Nya sering menimbulkan kejahatan pada waktu malam bila segala sesuatu telah diliputi oleh kegelapan. Sementara itu, keadaan malam yang gelap gulita menimbulkan rasa takut dan gelisah, seakan-akan ada sesuatu yang tersembunyi dalam kegelapan malam itu yang akan menyakiti manusia.",
+          "4": "Dalam ayat ini, Allah memerintahkan agar manusia berlindung kepada-Nya dari kejahatan tukang sihir yang meniupkan mantra-mantra dengan maksud memutuskan tali kasih sayang dan mengoyak-ngoyak ikatan persaudaraan, seperti ikatan nikah dan lain-lain.\n\nPerbuatan sihir itu dapat mengubah kasih sayang antara dua teman yang akrab menjadi permusuhan. Penghasut membawa berita yang tampaknya benar dan sulit dibantah, sebagaimana dilakukan oleh tukang sihir dalam usahanya memisahkan suami istri. Jumhur ulama berdasarkan hadis sahih yang menerangkan bahwa Rasulullah saw disihir oleh Labid al-A'sam. Hal ini tidak mempengaruhi wahyu yang diturunkan Allah kepadanya, namun hanya jasmani dan perasaan yang tidak berhubungan dengan syariat. \n\nSyekh Muhammad 'Abduh berkata, \"Berkenaan dengan keterangan tersebut di atas, telah diriwayatkan hadis tentang Nabi saw yang disihir oleh Labid bin al-A'sam, yang sangat mengesankan pada pribadi Nabi, sehingga seakan-akan beliau mengerjakan sesuatu padahal beliau tidak mengerjakannya, atau mengambil sesuatu padahal beliau tidak mengambilnya. Lalu Allah memberitahukan kepadanya tentang tukang sihir itu. Kemudian dikeluarkan sihir itu dalam hatinya, lalu Nabi saw menjadi sehat kembali, dan turunlah surah ini.\n\nNabi saw kena sihir sehingga menyentuh akal yang berhubungan langsung dengan jiwa beliau, karena itu orang-orang musyrik berkata, sebagaimana firman Allah:\n\nKamu hanyalah mengikuti seorang laki-laki yang kena sihir. (al-Isra'/17: 47)\n\nDi sisi lain, yang wajib kita yakini bahwa Al-Qur'an adalah mutawatir dan menyangkal bahwa Nabi saw kena sihir, karena yang menyatakan demikian itu adalah orang-orang musyrik. Al-Qur'an mencela ucapan mereka itu.\n\nHadis tersebut seandainya termasuk di antara hadis-hadis sahih, tetapi tergolong hadis Ahad yang tidak cukup untuk dijadikan dasar dalam akidah. Sedangkan kemaksuman nabi-nabi adalah merupakan akidah yang telah dipegangi dengan yakin. Terhindarnya Nabi saw dari sihir bukanlah berarti mematikan sihir secara keseluruhan. Mungkin seseorang yang kena sihir menjadi gila akan tetapi mustahil terjadi pada Nabi saw karena Allah menjaga dan melindunginya.\n\nMenurut 'Atha', Al-hasan, dan Jabir, Surah al-Falaq ini adalah surah Makkiyyah yang diturunkan sebelum hijrah, sedangkan yang mereka tuduhkan bahwa Nabi saw kena sihir di Medinah. Oleh karena itu, sangat lemah untuk berpegang pada hadis tersebut dan untuk menyatakannya sebagai hadis sahih. Umat Islam harus berpegang pada nas Al-Qur'an, tidak perlu berpegang kepada hadis ahad tersebut.",
+          "5": "Dalam ayat ini, Allah memerintahkan kaum Muslimin untuk berlindung kepada-Nya dari kejahatan orang-orang yang dengki bila ia melaksanakan kedengkiannya dengan usaha yang sungguh-sungguh dan berbagai cara untuk menghilangkan nikmat orang yang dijadikan objek kedengkiannya dan dengan mengadakan jebakan untuk menjerumuskan orang yang didengkinya jatuh ke dalam kemudaratan. Tipu muslihat yang dijalankannya itu sangat licik sehingga sulit diketahui. Tidak ada jalan untuk menghindarinya kecuali dengan memohon bantuan kepada Allah Maha Pencipta karena Dia-lah yang dapat menolak tipu dayanya, menghindari kejahatannya, atau menggagalkan usahanya. Hasad haram hukumnya, dan merupakan dosa yang pertama kali ketika iblis dengki kepada Nabi Adam, dan Qabil dengki kepada Habil."
+        }
+      }
+    },
+    "tajweed": {
+      "1": [],
+      "2": [
+        {
+          "class": "ikhfa",
+          "end": 7,
+          "start": 2
+        }
+      ],
+      "3": [
+        {
+          "class": "ikhfa",
+          "end": 9,
+          "start": 4
+        }
+      ],
+      "4": [
+        {
+          "class": "ikhfa",
+          "end": 9,
+          "start": 4
+        },
+        {
+          "class": "ghunnah",
+          "end": 17,
+          "start": 15
+        }
+      ],
+      "5": [
+        {
+          "class": "ikhfa",
+          "end": 9,
+          "start": 4
+        }
+      ]
+    },
+    "tajweed_basic": {
+      "1": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "2d3ce052183ea484e2e8fdccc2d0431c8398dcd95aa9a88e92531e273b347b77",
+          "ayah": 1,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 113
+        },
+        "payload_sha256": "b5caf491af10aacf6c5ed8dc5c4d1b75ef94525a13758997966909f260f3a176",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "2": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 4,
+              "rule": "ikhfa",
+              "start": 2
+            }
+          ],
+          "arabic_sha256": "090bd340585c5cd8386185d0af23c69fd488aef385d6708a8318158ddd9cc1cd",
+          "ayah": 2,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 113
+        },
+        "payload_sha256": "fec7b090c078568e4bc0e44c8b610933a1304ea0fdf2bbfdf26419ebc6fd414a",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "3": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 6,
+              "rule": "ikhfa",
+              "start": 4
+            }
+          ],
+          "arabic_sha256": "d2836b5a48b36b84c6cbe88d254870992ad5db078ea816a657408ab18dfa6a9f",
+          "ayah": 3,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 113
+        },
+        "payload_sha256": "0bd00d6808978d5b397dd93c867a9696ad0b5872ca3ba356a43f62549c567687",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "4": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 6,
+              "rule": "ikhfa",
+              "start": 4
+            },
+            {
+              "end": 18,
+              "rule": "ghunnah",
+              "start": 15
+            }
+          ],
+          "arabic_sha256": "4e70c3e9628c19f65342d1756ca546a9c0e7cdb38307a616e572d309389a8ce9",
+          "ayah": 4,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 113
+        },
+        "payload_sha256": "6e60ea74ef9c61a82ffc9c379d329d4b73d78daeaa9f67ec815d648e8162bd2c",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "5": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 6,
+              "rule": "ikhfa",
+              "start": 4
+            }
+          ],
+          "arabic_sha256": "54f8ad5c67791a73010d2a7804b8399c195a9929acef82c60d21aa5724a6ecfd",
+          "ayah": 5,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 113
+        },
+        "payload_sha256": "1176e40b9e94e3f40f35b90f12889be30c985770dc852eea9157da466856bdbb",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      }
+    },
+    "text": {
+      "1": "قُلْ اَعُوْذُ بِرَبِّ الْفَلَقِۙ",
+      "2": "مِنْ شَرِّ مَا خَلَقَۙ",
+      "3": "وَمِنْ شَرِّ غَاسِقٍ اِذَا وَقَبَۙ",
+      "4": "وَمِنْ شَرِّ النَّفّٰثٰتِ فِى الْعُقَدِۙ",
+      "5": "وَمِنْ شَرِّ حَاسِدٍ اِذَا حَسَدَ ࣖ"
+    },
+    "translations": {
+      "en": {
+        "name": "al-Falaq",
+        "text": {
+          "1": "Say, \"I take refuge with the Lord of Daybreak.",
+          "2": "From the evil of what He created.",
+          "3": "And from the evil of the darkness as it gathers.",
+          "4": "And from the evil of those who practice sorcery.",
+          "5": "And from the evil of an envious when he envies.\""
+        }
+      },
+      "id": {
+        "name": "Fajar",
+        "text": {
+          "1": "Katakanlah (Nabi Muhammad), “Aku berlindung kepada Tuhan yang (menjaga) fajar (subuh) ",
+          "2": "dari kejahatan (makhluk yang) Dia ciptakan,",
+          "3": "dari kejahatan malam apabila telah gelap gulita,",
+          "4": "dari kejahatan perempuan-perempuan (penyihir) yang meniup pada buhul-buhul (talinya),",
+          "5": "dan dari kejahatan orang yang dengki apabila dia dengki.”"
+        }
+      }
     }
+  }
 }

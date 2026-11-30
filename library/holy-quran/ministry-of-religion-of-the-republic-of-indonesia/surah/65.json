@@ -1,741 +1,1773 @@
 {
-    "65": {
-        "number": "65",
-        "name": "الطلاق",
-        "name_latin": "At-Talaq",
-        "number_of_ayah": "12",
-        "text": {
-            "1": "يٰٓاَيُّهَا النَّبِيُّ اِذَا طَلَّقْتُمُ النِّسَاۤءَ فَطَلِّقُوْهُنَّ لِعِدَّتِهِنَّ وَاَحْصُوا الْعِدَّةَۚ وَاتَّقُوا اللّٰهَ رَبَّكُمْۚ  لَا تُخْرِجُوْهُنَّ مِنْۢ بُيُوْتِهِنَّ وَلَا يَخْرُجْنَ اِلَّآ اَنْ يَّأْتِيْنَ بِفَاحِشَةٍ مُّبَيِّنَةٍۗ وَتِلْكَ حُدُوْدُ اللّٰهِ ۗوَمَنْ يَّتَعَدَّ حُدُوْدَ اللّٰهِ فَقَدْ ظَلَمَ نَفْسَهٗ ۗ لَا تَدْرِيْ لَعَلَّ اللّٰهَ يُحْدِثُ بَعْدَ ذٰلِكَ اَمْرًا",
-            "2": "فَاِذَا بَلَغْنَ اَجَلَهُنَّ فَاَمْسِكُوْهُنَّ بِمَعْرُوْفٍ اَوْ فَارِقُوْهُنَّ بِمَعْرُوْفٍ وَّاَشْهِدُوْا ذَوَيْ عَدْلٍ مِّنْكُمْ وَاَقِيْمُوا الشَّهَادَةَ لِلّٰهِ ۗذٰلِكُمْ يُوْعَظُ بِهٖ مَنْ كَانَ يُؤْمِنُ بِاللّٰهِ وَالْيَوْمِ الْاٰخِرِ ەۗ وَمَنْ يَّتَّقِ اللّٰهَ يَجْعَلْ لَّهٗ مَخْرَجًا ۙ",
-            "3": "وَّيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُۗ وَمَنْ يَّتَوَكَّلْ عَلَى اللّٰهِ فَهُوَ حَسْبُهٗ ۗاِنَّ اللّٰهَ بَالِغُ اَمْرِهٖۗ قَدْ جَعَلَ اللّٰهُ لِكُلِّ شَيْءٍ قَدْرًا ",
-            "4": "وَالّٰۤـِٔيْ يَىِٕسْنَ مِنَ الْمَحِيْضِ مِنْ نِّسَاۤىِٕكُمْ اِنِ ارْتَبْتُمْ فَعِدَّتُهُنَّ ثَلٰثَةُ اَشْهُرٍۙ وَّالّٰۤـِٔيْ لَمْ يَحِضْنَۗ وَاُولَاتُ الْاَحْمَالِ اَجَلُهُنَّ اَنْ يَّضَعْنَ حَمْلَهُنَّۗ وَمَنْ يَّتَّقِ اللّٰهَ يَجْعَلْ لَّهٗ مِنْ اَمْرِهٖ يُسْرًا ",
-            "5": "ذٰلِكَ اَمْرُ اللّٰهِ اَنْزَلَهٗٓ اِلَيْكُمْۗ وَمَنْ يَّتَّقِ اللّٰهَ يُكَفِّرْ عَنْهُ سَيِّاٰتِهٖ وَيُعْظِمْ لَهٗٓ اَجْرًا ",
-            "6": "اَسْكِنُوْهُنَّ مِنْ حَيْثُ سَكَنْتُمْ مِّنْ وُّجْدِكُمْ وَلَا تُضَاۤرُّوْهُنَّ لِتُضَيِّقُوْا عَلَيْهِنَّۗ وَاِنْ كُنَّ اُولَاتِ حَمْلٍ فَاَنْفِقُوْا عَلَيْهِنَّ حَتّٰى يَضَعْنَ حَمْلَهُنَّۚ فَاِنْ اَرْضَعْنَ لَكُمْ فَاٰتُوْهُنَّ اُجُوْرَهُنَّۚ وَأْتَمِرُوْا بَيْنَكُمْ بِمَعْرُوْفٍۚ وَاِنْ تَعَاسَرْتُمْ فَسَتُرْضِعُ لَهٗٓ اُخْرٰىۗ ",
-            "7": "لِيُنْفِقْ ذُوْ سَعَةٍ مِّنْ سَعَتِهٖۗ وَمَنْ قُدِرَ عَلَيْهِ رِزْقُهٗ فَلْيُنْفِقْ مِمَّآ اٰتٰىهُ اللّٰهُ ۗ لَا يُكَلِّفُ اللّٰهُ نَفْسًا اِلَّا مَآ اٰتٰىهَاۗ سَيَجْعَلُ اللّٰهُ بَعْدَ عُسْرٍ يُّسْرًا ࣖ ",
-            "8": "وَكَاَيِّنْ مِّنْ قَرْيَةٍ عَتَتْ عَنْ اَمْرِ رَبِّهَا وَرُسُلِهٖ فَحَاسَبْنٰهَا حِسَابًا شَدِيْدًاۙ وَّعَذَّبْنٰهَا عَذَابًا نُّكْرًا ",
-            "9": "فَذَاقَتْ وَبَالَ اَمْرِهَا وَكَانَ عَاقِبَةُ اَمْرِهَا خُسْرًا ",
-            "10": "اَعَدَّ اللّٰهُ لَهُمْ عَذَابًا شَدِيْدًا ۖفَاتَّقُوا اللّٰهَ يٰٓاُولِى الْاَلْبَابِۛ الَّذِيْنَ اٰمَنُوْا ۛ قَدْ اَنْزَلَ اللّٰهُ اِلَيْكُمْ ذِكْرًاۙ ",
-            "11": "رَّسُوْلًا يَّتْلُوْا عَلَيْكُمْ اٰيٰتِ اللّٰهِ مُبَيِّنٰتٍ لِّيُخْرِجَ الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ مِنَ الظُّلُمٰتِ اِلَى النُّوْرِۗ وَمَنْ يُّؤْمِنْۢ بِاللّٰهِ وَيَعْمَلْ صَالِحًا يُّدْخِلْهُ جَنّٰتٍ تَجْرِيْ مِنْ تَحْتِهَا الْاَنْهٰرُ خٰلِدِيْنَ فِيْهَآ اَبَدًاۗ قَدْ اَحْسَنَ اللّٰهُ لَهٗ رِزْقًا ",
-            "12": "اَللّٰهُ الَّذِيْ خَلَقَ سَبْعَ سَمٰوٰتٍ وَّمِنَ الْاَرْضِ مِثْلَهُنَّۗ يَتَنَزَّلُ الْاَمْرُ بَيْنَهُنَّ لِتَعْلَمُوْٓا اَنَّ اللّٰهَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ ەۙ وَّاَنَّ اللّٰهَ قَدْ اَحَاطَ بِكُلِّ شَيْءٍ عِلْمًا ࣖ"
+  "65": {
+    "kemenag": {
+      "ayah": {
+        "1": {
+          "arabic": "يٰٓاَيُّهَا النَّبِيُّ اِذَا طَلَّقْتُمُ النِّسَاۤءَ فَطَلِّقُوْهُنَّ لِعِدَّتِهِنَّ وَاَحْصُوا الْعِدَّةَۚ وَاتَّقُوا اللّٰهَ رَبَّكُمْۚ  لَا تُخْرِجُوْهُنَّ مِنْۢ بُيُوْتِهِنَّ وَلَا يَخْرُجْنَ اِلَّآ اَنْ يَّأْتِيْنَ بِفَاحِشَةٍ مُّبَيِّنَةٍۗ وَتِلْكَ حُدُوْدُ اللّٰهِ ۗوَمَنْ يَّتَعَدَّ حُدُوْدَ اللّٰهِ فَقَدْ ظَلَمَ نَفْسَهٗ ۗ لَا تَدْرِيْ لَعَلَّ اللّٰهَ يُحْدِثُ بَعْدَ ذٰلِكَ اَمْرًا",
+          "arabic_words": null,
+          "ayah": 1,
+          "footnotes": null,
+          "id": 5218,
+          "juz": 28,
+          "kitabah": "يٰٓاَيُّهَا النَّبِيُّ اِذَا طَلَّقْتُمُ النِّسَاۤءَ فَطَلِّقُوْهُنَّ لِعِدَّتِهِنَّ وَاَحْصُوا الْعِدَّةَۚ وَاتَّقُوا اللّٰهَ رَبَّكُمْۚ  لَا تُخْرِجُوْهُنَّ مِنْۢ بُيُوْتِهِنَّ وَلَا يَخْرُجْنَ اِلَّآ اَنْ يَّأْتِيْنَ بِفَاحِشَةٍ مُّبَيِّنَةٍۗ وَتِلْكَ حُدُوْدُ اللّٰهِ ۗوَمَنْ يَّتَعَدَّ حُدُوْدَ اللّٰهِ فَقَدْ ظَلَمَ نَفْسَهٗ ۗ لَا تَدْرِيْ لَعَلَّ اللّٰهَ يُحْدِثُ بَعْدَ ذٰلِكَ اَمْرًا",
+          "latin": "Yā ayyuhan-nabiyyu iżā ṭallaqtumun-nisā'a fa ṭalliqūhunna li‘iddatihinna wa aḥṣul-‘iddah(ta), wattaqullāha rabbakum, lā tukhrijūhunna mim buyūtihinna wa lā yakhrujna illā ay ya'tīna bifāḥisyatim mubayyinah(tin), wa tilka ḥudūdullāh(i), wa may yata‘adda ḥudūdallāhi faqad ẓalama nafsah(ū), lā tadrī la‘allallāha yuḥdiṡu ba‘da żālika amrā(n).",
+          "manzil": 7,
+          "page": 558,
+          "quarter_hizb": 56.5,
+          "surah": {
+            "arabic": "الطّلاق",
+            "id": 65,
+            "latin": "Aṭ-Ṭalāq",
+            "location": "Madaniyah",
+            "num_ayah": 12,
+            "page": 558,
+            "translation": "Talak",
+            "transliteration": "At-Talaq"
+          },
+          "surah_id": 65,
+          "translation": "Wahai Nabi, apabila kamu menceraikan istri-istrimu, hendaklah kamu ceraikan mereka pada waktu mereka dapat (menghadapi) idahnya (yang wajar), dan hitunglah waktu idah itu, serta bertakwalah kepada Allah Tuhanmu. Janganlah kamu keluarkan mereka dari rumahnya dan janganlah (diizinkan) keluar kecuali jika mereka mengerjakan perbuatan keji yang jelas. Itulah hukum-hukum Allah. Siapa melanggar hukum-hukum Allah, maka sungguh, dia telah berbuat zalim terhadap dirinya sendiri. Kamu tidak mengetahui boleh jadi setelah itu Allah mengadakan suatu ketentuan yang baru. ",
+          "updated_at": null
         },
-        "translations": {
-            "id": {
-                "name": "Talak",
-                "text": {
-                    "1": "Wahai Nabi! Apabila kamu menceraikan istri-istrimu maka hendaklah kamu ceraikan mereka pada waktu mereka dapat (menghadapi) idahnya (yang wajar), dan hitunglah waktu idah itu, serta bertakwalah kepada Allah Tuhanmu. Janganlah kamu keluarkan mereka dari rumahnya dan janganlah (diizinkan) keluar kecuali jika mereka mengerjakan perbuatan keji yang jelas. Itulah hukum-hukum Allah, dan barangsiapa melanggar hukum-hukum Allah, maka sungguh, dia telah berbuat zalim terhadap dirinya sendiri. Kamu tidak mengetahui barangkali setelah itu Allah mengadakan suatu ketentuan yang baru. ",
-                    "2": "Maka apabila mereka telah mendekati akhir idahnya, maka rujuklah (kembali kepada) mereka dengan baik atau lepaskanlah mereka dengan baik dan persaksikanlah dengan dua orang saksi yang adil di antara kamu dan hendaklah kamu tegakkan kesaksian itu karena Allah. Demikianlah pengajaran itu diberikan bagi orang yang beriman kepada Allah dan hari akhirat. Barangsiapa bertakwa kepada Allah niscaya Dia akan membukakan jalan keluar baginya, ",
-                    "3": "dan Dia memberinya rezeki dari arah yang tidak disangka-sangkanya. Dan barangsiapa bertawakal kepada Allah, niscaya Allah akan mencukupkan (keperluan)nya. Sesungguhnya Allah melaksanakan urusan-Nya. Sungguh, Allah telah mengadakan ketentuan bagi setiap sesuatu. ",
-                    "4": "Perempuan-perempuan yang tidak haid lagi (menopause) di antara istri-istrimu jika kamu ragu-ragu (tentang masa idahnya) maka idahnya adalah tiga bulan; dan begitu (pula) perempuan-perempuan yang tidak haid. Sedangkan perempuan-perempuan yang hamil, waktu idah mereka itu ialah sampai mereka melahirkan kandungannya. Dan barangsiapa bertakwa kepada Allah, niscaya Dia menjadikan kemudahan baginya dalam urusannya. ",
-                    "5": "Itulah perintah Allah yang diturunkan-Nya kepada kamu; barangsiapa bertakwa kepada Allah, niscaya Allah akan menghapus kesalahan-kesalahannya dan akan melipatgandakan pahala baginya. ",
-                    "6": "Tempatkanlah mereka (para istri) di mana kamu bertempat tinggal menurut kemampuanmu dan janganlah kamu menyusahkan mereka untuk menyempitkan (hati) mereka. Dan jika mereka (istri-istri yang sudah ditalak) itu sedang hamil, maka berikanlah kepada mereka nafkahnya sampai mereka melahirkan, kemudian jika mereka menyusukan (anak-anak)mu maka berikanlah imbalannya kepada mereka; dan musyawarahkanlah di antara kamu (segala sesuatu) dengan baik; dan jika kamu menemui kesulitan, maka perempuan lain boleh menyusukan (anak itu) untuknya. ",
-                    "7": "Hendaklah orang yang mempunyai keluasan memberi nafkah menurut kemampuannya, dan orang yang terbatas rezekinya, hendaklah memberi nafkah dari harta yang diberikan Allah kepadanya. Allah tidak membebani kepada seseorang melainkan (sesuai) dengan apa yang diberikan Allah kepadanya. Allah kelak akan memberikan kelapangan setelah kesempitan. ",
-                    "8": "Dan betapa banyak (penduduk) negeri yang mendurhakai perintah Tuhan mereka dan rasul-rasul-Nya, maka Kami buat perhitungan terhadap penduduk negeri itu dengan perhitungan yang ketat, dan Kami azab mereka dengan azab yang mengerikan (di akhirat),",
-                    "9": "sehingga mereka merasakan akibat yang buruk dari perbuatannya, dan akibat perbuatan mereka, itu adalah kerugian yang besar. ",
-                    "10": "Allah menyediakan azab yang keras bagi mereka, maka bertakwalah kepada Allah wahai orang-orang yang mempunyai akal! (Yaitu) orang-orang yang beriman. Sungguh, Allah telah menurunkan peringatan kepadamu, ",
-                    "11": "(dengan mengutus) seorang Rasul yang membacakan ayat-ayat Allah kepadamu yang menerangkan (bermacam-macam hukum), agar Dia mengeluarkan orang-orang yang beriman dan mengerjakan kebajikan, dari kegelapan kepada cahaya. Dan barangsiapa beriman kepada Allah dan mengerjakan kebajikan, niscaya Dia akan memasukkannya ke dalam surga-surga yang mengalir di bawahnya sungai-sungai; mereka kekal di dalamnya selama-lamanya. Sungguh, Allah memberikan rezeki yang baik kepadanya. ",
-                    "12": "Allah yang menciptakan tujuh langit dan dari (penciptaan) bumi juga serupa. Perintah Allah berlaku padanya, agar kamu mengetahui bahwa Allah Mahakuasa atas segala sesuatu, dan ilmu Allah benar-benar meliputi segala sesuatu. "
-                }
-            },
-            "en": {
-                "name": "ath-Thalaq",
-                "text": {
-                    "1": "O Prophet! If any of you divorce women, divorce them during their period of purity, and calculate their term. And be pious before God, your Lord. And do not evict them from their homes, nor shall they leave, unless they have committed a proven adultery. These are the limits of God-whoever oversteps God's limits has wronged his own soul. You never know; God may afterwards bring about a new situation.",
-                    "2": "Once they have reached their term, either retain them honorably, or separate from them honorably. And call to witness two just people from among you, and give upright testimony for God. By that is exhorted whoever believes in God and the Last Day. And whoever fears God-He will make a way out for him.",
-                    "3": "And will provide for him from where he never expected. Whoever relies on God-He will suffice him. God will accomplish His purpose. God has set a measure to all things.",
-                    "4": "As for those of your women who have reached menopause, if you have any doubts, their term shall be three months-and also for those who have not yet menstruated. As for those who are pregnant, their term shall be until they have delivered. Whoever fears God-He will make things easy for him.",
-                    "5": "This is the ordinance of God, which He sent down to you. Whoever fears God-He will remit his sins, and will amplify his reward.",
-                    "6": "Allow them to reside where you reside, according to your means, and do not harass them in order to make things difficult for them. If they are pregnant, spend on them until they give birth. And if they nurse your infant, give them their payment. And conduct your relation in amity. But if you disagree, then let another woman nurse him.",
-                    "7": "The wealthy shall spend according to his means; and he whose resources are restricted shall spend according to what God has given him. God never burdens a soul beyond what He has given it. God will bring ease after hardship.",
-                    "8": "How many a town defied the command of its Lord and His messengers? So We held it strictly accountable, and We punished it with a dreadful punishment.",
-                    "9": "It tasted the result of its decisions, and the outcome of its decisions was perdition.",
-                    "10": "God has prepared for them a severe retribution. So beware of God, O you who possess intellect and have faith. God has sent down to you a Reminder.",
-                    "11": "A messenger who recites to you God's Verses, clear and distinct, that he may bring those who believe and work righteousness from darkness into light. Whoever believes in God and acts with integrity, He will admit him into gardens beneath which rivers flow, therein to abide forever. God has given him an excellent provision.",
-                    "12": "God is He Who created seven heavens, and their like of earth. The command descends through them, so that you may know that God is Capable of everything, and that God Encompasses everything in knowledge."
-                }
-            }
+        "10": {
+          "arabic": "اَعَدَّ اللّٰهُ لَهُمْ عَذَابًا شَدِيْدًا فَاتَّقُوا اللّٰهَ يٰٓاُولِى الْاَلْبَابِۛ الَّذِيْنَ اٰمَنُوْا ۛ قَدْ اَنْزَلَ اللّٰهُ اِلَيْكُمْ ذِكْرًاۙ ",
+          "arabic_words": null,
+          "ayah": 10,
+          "footnotes": null,
+          "id": 5227,
+          "juz": 28,
+          "kitabah": "اَعَدَّ اللّٰهُ لَهُمْ عَذَابًا شَدِيْدًا فَاتَّقُوا اللّٰهَ يٰٓاُولِى الْاَلْبَابِۛ الَّذِيْنَ اٰمَنُوْا ۛ قَدْ اَنْزَلَ اللّٰهُ اِلَيْكُمْ ذِكْرًاۙ ",
+          "latin": "A‘addallāhu lahum ‘ażāban syadīdan fattaqullāha yā ulil-albāb(i) - allażīna āmanū - qad anzalallāhu ilaikum żikrā(n).",
+          "manzil": 7,
+          "page": 559,
+          "quarter_hizb": 56.5,
+          "surah": {
+            "arabic": "الطّلاق",
+            "id": 65,
+            "latin": "Aṭ-Ṭalāq",
+            "location": "Madaniyah",
+            "num_ayah": 12,
+            "page": 558,
+            "translation": "Talak",
+            "transliteration": "At-Talaq"
+          },
+          "surah_id": 65,
+          "translation": "Allah telah menyediakan azab yang sangat pedih bagi mereka. Maka, bertakwalah kepada Allah, wahai ululalbab (orang-orang yang berakal sehat, berhati bersih, dan cerdas,) (yaitu) orang-orang yang beriman. Sungguh, Allah telah menurunkan peringatan kepadamu ",
+          "updated_at": null
         },
-        "tafsir": {
-            "id": {
-                "text": {
-                    "1": "Dalam ayat ini, khithab (seruan) Allah ditujukan kepada Nabi Muhammad, tetapi pada hakikatnya dimaksudkan juga kepada umatnya yang beriman. Allah menyerukan kepada orang-orang mukmin apabila mereka ingin menceraikan (menalak) istri-istri mereka, agar melakukannya ketika istrinya langsung bisa menjalani idahnya, yaitu pada waktu istri-istri itu suci dari haid dan belum dicampuri, sebagaimana dijelaskan dalam satu hadis Nabi saw yang berasal dari Ibnu 'Umar: \n\n'Abdullah bin 'Umar telah menalak istrinya dalam keadaan haid. Lalu 'Umar bin Khaththab menanyakan hal itu kepada Nabi saw, lalu beliau memerintahkan 'Abdullah bin 'Umar merujuk istrinya, menahan istrinya (tinggal bersama) sampai masa suci. Lalu menunggu masa haidnya lagi sampai suci, maka setelah itu jika ia menginginkan tinggal bersama istrinya (maka lakukanlah), dan jika ia ingin menalak istrinya (maka lakukanlah) sebelum menggaulinya. Demikianlah masa idah yang diperintahkan Allah ketika perempuan ditalak. (Riwayat al-Bukhari dan Muslim)\n\nSeorang suami yang akan menalak istrinya, agar meneliti dan memperhitungkan betul kapan idah istrinya mulai dan kapan berakhir, agar istri langsung bisa menjalani idahnya sehingga tidak menunggu terlalu lama. Suami juga diminta melaksanakan hukum-hukum dan memenuhi hak-hak istri yang harus dipenuhi selama masa idah. Hendaklah suami itu takut kepada Allah dan jangan menyalahi apa yang telah diperintahkan-Nya mengenai talak, yaitu menjatuhkan talak pada masa yang direstui-Nya dan memenuhi hak istri yang di talak. Antara lain, janganlah sang suami mengeluarkan istri yang ditalaknya dari rumah yang ditempatinya sebelum ditalak dengan alasan marah dan sebagainya, karena menempatkan istri itu pada tempat yang layak adalah hak istri yang telah diwajibkan Allah selama ia masih dalam idah. \n\nSang suami juga dilarang untuk mengeluarkan istri yang sedang menjalani idah dari rumah yang ditempatinya. Apalagi membiarkan keluar sekehendaknya, karena yang demikian merupakan pelanggaran agama, kecuali apabila istri terang-terangan mengerjakan perbuatan keji, seperti melakukan perbuatan zina dan sebagainya. Jika sang istri berkelakuan tidak sopan terhadap mertua, maka bolehlah ia dikeluarkan dari tempat tinggalnya. Demikianlah batas-batas dan ketentuan-ketentuan yang telah digariskan Allah mengenai talak, idah, dan sebagainya.\n\nOleh karena itu, barang siapa melanggar hukum-hukum Allah itu, berarti ia berbuat zalim kepada dirinya sendiri. Andaikata Allah menakdirkan satu perubahan, lalu hati suami berbalik menjadi cinta lagi kepada istrinya yang telah ditalaknya dan merasa menyesal atas perbuatannya kemudian ia ingin rujuk kembali, maka baginya sudah tertutup jalan, bila keinginannya itu dilaksanakan sesudah habis masa idahnya karena ia telah menyia-nyiakan kesempatan yang diberikan kepadanya. Istri yang dimaksud di sini ialah istri yang sudah atau masih haid dan sudah dicampuri sesudah akad nikah. Ada pun istri yang masih kecil atau sudah ayisah (tidak haid lagi) atau belum dicampuri sesudah akad nikah, apabila ditalak, mempunyai hukum idah tersendiri. Berbeda dengan hukum yang berlaku seperti tersebut di atas.",
-                    "2": "Dalam ayat-ayat ini, Allah menerangkan bahwa apabila masa idah istri hampir habis dan suami masih ingin berkumpul kembali, ia boleh rujuk kepada istrinya dan tinggal bersama secara baik sebagai suami-istri, melaksanakan kewajibannya, memberi belanja, pakaian, tempat tinggal, dan lainnya. Akan tetapi, kalau suami tetap tidak akan rujuk kepada istri, maka ia boleh melepaskannya secara baik pula tanpa ada ketegangan terjadi, menyempurnakan maharnya, memberi mut'ah sebagai imbalan dan terima kasih atas kebaikan istrinya selama ia hidup bersama dan lain-lain yang menghibur hatinya. Apabila suami memilih rujuk, maka hendaknya hal itu disaksikan oleh dua orang saksi laki-laki yang adil, untuk memantapkan rumah tangganya kembali.\n\nSelanjutnya Allah menyerukan agar kesaksian itu diberikan secara jujur karena Allah semata-mata tanpa mengharapkan bayaran dan tanpa memihak, sebagaimana firman Allah:\n\nJadilah kamu penegak keadilan, menjadi saksi karena Allah, walaupun terhadap dirimu sendiri. (an-Nisa'/4: 135)\n\nDemikian seruan mengenai rujuk dan talak untuk menjadi pelajaran bagi orang yang beriman kepada Allah di hari akhirat. Orang yang bertakwa kepada Allah, dan patuh menaati peraturan-peraturan yang telah ditetapkan-Nya, antara lain mengenai rujuk dan talak tersebut di atas, niscaya Ia akan menunjukkan baginya jalan keluar dari kesulitan yang dihadapinya.\n\nBagi orang-orang yang bertakwa kepada Allah, tidak saja diberi dan dimudahkan jalan keluar dari kesulitan yang dihadapinya, tetapi juga diberi rezeki oleh Allah dari arah yang tidak disangka-sangka, yang belum pernah terlintas dalam pikirannya. Selanjutnya Allah menyerukan agar mereka bertawakal kepada-Nya, karena Allah-lah yang mencukupkan keperluannya mensukseskan urusannya. \n\nBertawakal kepada Allah artinya berserah diri kepada-Nya, menyerahkan sepenuhnya kepada-Nya keberhasilan usaha. Setelah ia berusaha dan memantapkan satu ikhtiar, barulah ia bertawakal. Bukanlah tawakal namanya apabila seorang menyerahkan keadaannya kepada Allah tanpa usaha dan ikhtiar. Berusaha dan berikhtiar dahulu baru bertawakal menyerahkan diri kepada Allah. \n\nPernah terjadi seorang Arab Badui berkunjung kepada Nabi di Medinah dengan mengendarai unta. Setelah orang Arab itu sampai ke tempat yang dituju, ia turun dari untanya lalu masuk menemui Nabi saw. Nabi bertanya, \"Apakah unta sudah ditambatkan?\" Orang Badui itu menjawab, \"Tidak! Saya melepaskan begitu saja, dan saya bertawakal kepada Allah.\" Nabi saw bersabda, \"Tambatkan dulu untamu, baru bertawakal.\"\n\nAllah akan melaksanakan dan menyempurnakan urusan orang yang bertawakal kepada-Nya sesuai dengan kodrat iradat-Nya, pada waktu yang telah ditetapkan, sebagaimana dijelaskan dalam firman-Nya:\n\nDan segala sesuatu ada ukuran di sisi-Nya. (ar-Ra'd/13: 8)",
-                    "3": "Dalam ayat-ayat ini, Allah menerangkan bahwa apabila masa idah istri hampir habis dan suami masih ingin berkumpul kembali, ia boleh rujuk kepada istrinya dan tinggal bersama secara baik sebagai suami-istri, melaksanakan kewajibannya, memberi belanja, pakaian, tempat tinggal, dan lainnya. Akan tetapi, kalau suami tetap tidak akan rujuk kepada istri, maka ia boleh melepaskannya secara baik pula tanpa ada ketegangan terjadi, menyempurnakan maharnya, memberi mut'ah sebagai imbalan dan terima kasih atas kebaikan istrinya selama ia hidup bersama dan lain-lain yang menghibur hatinya. Apabila suami memilih rujuk, maka hendaknya hal itu disaksikan oleh dua orang saksi laki-laki yang adil, untuk memantapkan rumah tangganya kembali.\n\nSelanjutnya Allah menyerukan agar kesaksian itu diberikan secara jujur karena Allah semata-mata tanpa mengharapkan bayaran dan tanpa memihak, sebagaimana firman Allah:\n\nJadilah kamu penegak keadilan, menjadi saksi karena Allah, walaupun terhadap dirimu sendiri. (an-Nisa'/4: 135)\n\nDemikian seruan mengenai rujuk dan talak untuk menjadi pelajaran bagi orang yang beriman kepada Allah di hari akhirat. Orang yang bertakwa kepada Allah, dan patuh menaati peraturan-peraturan yang telah ditetapkan-Nya, antara lain mengenai rujuk dan talak tersebut di atas, niscaya Ia akan menunjukkan baginya jalan keluar dari kesulitan yang dihadapinya.\n\nBagi orang-orang yang bertakwa kepada Allah, tidak saja diberi dan dimudahkan jalan keluar dari kesulitan yang dihadapinya, tetapi juga diberi rezeki oleh Allah dari arah yang tidak disangka-sangka, yang belum pernah terlintas dalam pikirannya. Selanjutnya Allah menyerukan agar mereka bertawakal kepada-Nya, karena Allah-lah yang mencukupkan keperluannya mensukseskan urusannya. \n\nBertawakal kepada Allah artinya berserah diri kepada-Nya, menyerahkan sepenuhnya kepada-Nya keberhasilan usaha. Setelah ia berusaha dan memantapkan satu ikhtiar, barulah ia bertawakal. Bukanlah tawakal namanya apabila seorang menyerahkan keadaannya kepada Allah tanpa usaha dan ikhtiar. Berusaha dan berikhtiar dahulu baru bertawakal menyerahkan diri kepada Allah. \n\nPernah terjadi seorang Arab Badui berkunjung kepada Nabi di Medinah dengan mengendarai unta. Setelah orang Arab itu sampai ke tempat yang dituju, ia turun dari untanya lalu masuk menemui Nabi saw. Nabi bertanya, \"Apakah unta sudah ditambatkan?\" Orang Badui itu menjawab, \"Tidak! Saya melepaskan begitu saja, dan saya bertawakal kepada Allah.\" Nabi saw bersabda, \"Tambatkan dulu untamu, baru bertawakal.\"\n\nAllah akan melaksanakan dan menyempurnakan urusan orang yang bertawakal kepada-Nya sesuai dengan kodrat iradat-Nya, pada waktu yang telah ditetapkan, sebagaimana dijelaskan dalam firman-Nya:\n\nDan segala sesuatu ada ukuran di sisi-Nya. (ar-Ra'd/13: 8)",
-                    "4": "Ayat ini menjelaskan bahwa idah perempuan-perempuan yang ya'is (tidak haid lagi), adalah tiga bulan. Begitu juga perempuan muda yang belum pernah haid. Adapun bagi perempuan-perempuan yang hamil, maka idahnya sampai melahirkan kandungannya. Begitu juga perempuan-perempuan hamil yang meninggal suaminya, idahnya sampai melahirkan kandungannya, sebagaimana yang diriwayatkan Imam Malik, Imam Syafi'i, Abdur Razaq, Ibnu Abi Syaibah, dan Ibnu Mundhir dari Ibnu 'Umar. Ketika ditanya tentang perempuan hamil yang meninggal suaminya, Ibnu 'Umar menjawab, \"Apabila perempuan itu melahirkan kandungannya, maka ia menjadi halal (untuk dinikahi).\" Mengenai hal ini ada ulama yang berpendapat yang didasarkan pada masa terlama dari dua waktu, yaitu kalau hamil tua dan segera melahirkan maka idahnya 4 bulan 10 hari. Sedang kalau hamil muda, idahnya sampai perempuan itu melahirkan. Orang yang bertakwa kepada Allah, melaksanakan perintah-Nya dan menjauhi larangan-Nya, maka ia akan dimudahkan urusannya, dilepaskan dari kesulitan yang dialaminya.\n\nDua ayat di atas (ayat 1 dan 4), dan 2 (dua) ayat lain yang berada di antaranya (ayat 2 dan 3), mengatur mengenai tata cara perceraian. Di antaranya hal yang mengatur masa idah. Masa tersebut dengan jelas disebutkan sebagai 3 (tiga) bulan bagi wanita yang (sedang) tidak haid dan mereka yang sudah memasuki masa menopause, dan sampai saat melahirkan bagi mereka yang sedang mengandung.\n\nPada dasarnya, waktu tiga bulan, apabila tidak lagi terjadi persetubuhan, maka akan dapat ditentukan kondisi wanita, apakah dalam keadaan hamil atau tidak. Karena mulai pada bulan pertama kehamilan, haid akan berhenti. Tentunya, berhentinya haid ini dapat disebabkan oleh banyak hal. Dapat karena hamil, atau sedang memulai proses menopause, atau karena adanya penyakit. Bagi seorang wanita, mereka akan mengetahui terjadinya kehamilan dari adanya beberapa ciri lain, karena kehamilan tidak saja ditandai oleh terlambatnya haid atau makin \"gendutnya\" perut. Masih ada tanda-tanda lainnya. Memang tidak mudah mengetahui apakah seseorang benar-benar hamil atau tidak.",
-                    "5": "Dalam ayat ini, Allah menjelaskan bahwa hukum-hukum yang telah disyariatkan mengenai talak, tempat tinggal, dan idah perempuan yang tertera pada ayat-ayat yang lalu adalah ketentuan Allah yang mesti diamalkan dan dilaksanakan.\n\nPada akhir ayat ini, sekali lagi Allah menjelaskan bahwa bagi orang yang bertakwa kepada-Nya dengan mengerjakan perintah-Nya dan menjauhi larangan-Nya, niscaya Dia akan menghapus dan mengampuni dosanya sebagaimana yang telah dijanjikan-Nya. Dalam ayat lain Allah berfirman:\n\nPerbuatan-perbuatan baik itu menghapus kesalahan-kesalahan. (Hud/11: 114)\n\nSelain dari itu, Allah juga melipatgandakan pahala amal mereka, sebagaimana yang Ia janjikan dalam firman-Nya:\n\nBarang siapa berbuat kebaikan mendapat balasan sepuluh kali lipat amalnya. Dan barang siapa berbuat kejahatan dibalas seimbang dengan kejahatannya. Mereka sedikit pun tidak dirugikan (dizalimi). (al-An'am/6: 160)",
-                    "6": "Dalam ayat ini, Allah menjelaskan bahwa menjadi kewajiban bagi suami memberi tempat tinggal yang layak, sesuai dengan kemampuannya kepada istri yang tengah menjalani idah. Jangan sekali-kali ia berbuat yang menyempitkan dan menyusahkan hati sang istri dengan menempatkannya pada tempat yang tidak layak atau membiarkan orang lain tinggal bersamanya, sehingga ia merasa harus meninggalkan tempat itu dan menuntut tempat lain yang disenangi.\n\nJika istri yang di talak ba'in sedang hamil, maka ia wajib diberi nafkah secukupnya sampai melahirkan. Apabila ia melahirkan, maka habislah masa idahnya. Namun demikian, karena ia menyusukan anak-anak dari suami yang menceraikannya, maka ia wajib diberi nafkah oleh sang suami sebesar yang umum berlaku. Sebaiknya seorang ayah dan ibu merundingkan dengan cara yang baik tentang kemaslahatan anak-anaknya, baik mengenai kesehatan, pendidikan, maupun hal lainnya. Di sejumlah negara muslim, hak-hak perempuan yang dicerai telah diatur secara khusus dalam undang-undang.\n\nApabila di antara kedua belah pihak tidak terdapat kata sepakat, maka pihak ayah boleh saja memilih perempuan lain yang dapat menerima dan memahami kemampuannya untuk menyusukan anak-anaknya. Sekalipun demikian, kalau anak itu tidak mau menyusu kepada perempuan lain, tetapi hanya ke ibunya, maka sang bapak wajib memberi nafkah yang sama besarnya seperti nafkah yang diberikan kepada orang lain.",
-                    "7": "Dalam ayat ini, Allah menjelaskan bahwa kewajiban ayah memberikan upah kepada perempuan yang menyusukan anaknya menurut kemampuannya. Jika kemampuan ayah itu hanya dapat memberi makan karena rezekinya sedikit, maka hanya itulah yang menjadi kewajibannya. Allah tidak akan memikulkan beban kepada seseorang melainkan sesuai dengan kemampuannya, sebagaimana firman-Nya:\n\nAllah tidak membebani seseorang melainkan sesuai dengan kesanggupannya. (al-Baqarah/2: 286)\n\nDalam ayat lain juga dijelaskan:\n\nSeseorang tidak dibebani lebih dari kesanggupannya. (al-Baqarah/2: 233)\n\nTidak ada yang kekal di dunia. Pada suatu waktu, Allah akan mem-berikan kelapangan sesudah kesempitan, kekayaan sesudah kemiskinan, kesenangan sesudah penderitaan. Allah berfirman:\n\nSesungguhnya beserta kesulitan itu ada kemudahan. (asy-Syarh/94: 6)",
-                    "8": "Dalam ayat ini, Allah menerangkan bahwa tidak sedikit daerah yang penduduknya menyalahi perintah-Nya, mendustakan rasul-rasul yang telah diutus kepada mereka. Mereka akan dihisab dengan perhitungan yang sangat teliti, sehingga terbongkar segala kejahatan yang telah diperbuatnya di dunia. Mereka lalu diazab dengan siksaan yang mengerikan.",
-                    "9": "Dalam ayat ini, Allah menerangkan bahwa orang-orang yang diazab di hari Kiamat dengan azab yang mengerikan adalah seperti orang-orang yang memetik hasil tanaman mereka, mendapatkan hasil usaha mereka sesuai dengan tanaman dan usaha mereka. Jika baik yang ditanam, baik pula yang akan dipetik, sebaliknya jika buruk yang ditanam, buruk pula yang akan dipetik, dan tidak mungkin terjadi sebaliknya. Sejalan dengan uraian ini, dalam ayat lain dijelaskan:\n\nBarang siapa mengerjakan kebajikan maka (pahalanya) untuk dirinya sendiri dan barang siapa berbuat jahat maka (dosanya) menjadi tanggungan dirinya sendiri. Dan Tuhanmu sama sekali tidak menzalimi hamba-hamba-(Nya). (Fussilat/41: 46)\n\nAkibat perbuatan buruk yang mereka kerjakan, mereka memperoleh kerugian yang sangat besar.",
-                    "10": "Dalam ayat ini, Allah menerangkan bahwa bagi orang-orang yang senantiasa memperlihatkan keingkaran dan pembangkangan terhadap ajaran-ajaran para rasul yang berasal dari Allah, telah disediakan azab yang pedih di hari kemudian. Orang-orang yang berakal dan beriman mestinya bertakwa kepada Allah, karena Ia telah lama menurunkan peringatan yaitu Al-Qur'an, yang memperingatkan segala sesuatunya, untuk menjadi pegangan dengan mengamalkan serta mematuhi isinya.",
-                    "11": "Dalam ayat ini, Allah menerangkan bahwa Dia telah mengutus seorang rasul untuk membacakan dan mengajarkan ayat-ayat kitab suci Al-Qur'an yang diturunkan kepadanya, yang mengandung bermacam-macam petunjuk dan hukum. Ayat-ayatnya sangat jelas dan mudah dipahami oleh orang yang mau memikirkan dan mempergunakan akalnya, agar orang-orang beriman dan mengerjakan amal saleh memperoleh petunjuk, dan keluar dari kegelapan menuju cahaya yang terang benderang. Orang-orang yang beriman kepada Allah mengakui kebesaran kekuasaan-Nya. Mereka itu akan dimasukkan ke dalam surga yang mengalir di bawahnya sungai-sungai, mereka kekal di dalamnya untuk selama-lamanya, tidak akan mati dan tidak akan dikeluarkan. Di dalam surga, mereka memperoleh beraneka macam kenikmatan yang besar, kelapangan rezeki berupa makanan dan minuman yang tidak pernah dilihat mata, didengar telinga, dan terlintas di dalam hati manusia.",
-                    "12": "Dalam ayat ini, Allah menerangkan bahwa Dialah yang menciptakan tujuh petala langit dan yang menciptakan tujuh lapis bumi. Dalam sebuah hadis yang diriwayatkan oleh Ibnu Mas'ud , Nabi saw bersabda: \n\nWahai Abu dzarr, tidaklah ada (perbandingan) tujuh petala langit dengan kursi melainkan seperti lingkaran kecil di hamparan tanah yang luas. Sedangkan (perbandingan) 'Arsy dengan kursi di hamparan tanah yang luas dengan lingkaran kecil. (Riwayat Ibn hibban dan Abu Nu'aim)\n\nPerintah, qadha', dan qadar Allah berlaku di antara bumi dan langit. Dialah yang mengatur semuanya sesuai dengan ilmu-Nya yang Mahaluas, menerapkan kebijaksanaan-Nya yang adil dan membawa maslahat. Semuanya itu bertujuan agar manusia mengetahui sejauh mana kekuasaan Allah. Tidak ada sesuatu yang dapat menghalangi kehendak-Nya. Dia kuasa di atas segala sesuatu. Hal ini juga bertujuan agar manusia mengetahui bahwa ilmu Allah meliputi segala sesuatunya. Tidak ada sesuatu di langit dan di bumi walau bagaimanapun kecilnya, kecuali diketahui Allah. Tidak ada yang tersembunyi bagi-Nya, sebagaimana dijelaskan dalam firman-Nya:\n\nBagi Allah tidak ada sesuatu pun yang tersembunyi di bumi dan di langit. (Ali 'Imran/3: 5)\n\nDijelaskan juga dalam firman-Nya yang lain:\n\nDan tidak ada sesuatu pun yang tersembunyi bagi Allah, baik yang ada di bumi maupun yang ada di langit. (Ibrahim/14: 38)"
-                }
-            }
+        "11": {
+          "arabic": "رَّسُوْلًا يَّتْلُوْا عَلَيْكُمْ اٰيٰتِ اللّٰهِ مُبَيِّنٰتٍ لِّيُخْرِجَ الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ مِنَ الظُّلُمٰتِ اِلَى النُّوْرِۗ وَمَنْ يُّؤْمِنْۢ بِاللّٰهِ وَيَعْمَلْ صَالِحًا يُّدْخِلْهُ جَنّٰتٍ تَجْرِيْ مِنْ تَحْتِهَا الْاَنْهٰرُ خٰلِدِيْنَ فِيْهَآ اَبَدًاۗ قَدْ اَحْسَنَ اللّٰهُ لَهٗ رِزْقًا ",
+          "arabic_words": null,
+          "ayah": 11,
+          "footnotes": null,
+          "id": 5228,
+          "juz": 28,
+          "kitabah": "رَّسُوْلًا يَّتْلُوْا عَلَيْكُمْ اٰيٰتِ اللّٰهِ مُبَيِّنٰتٍ لِّيُخْرِجَ الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ مِنَ الظُّلُمٰتِ اِلَى النُّوْرِۗ وَمَنْ يُّؤْمِنْۢ بِاللّٰهِ وَيَعْمَلْ صَالِحًا يُّدْخِلْهُ جَنّٰتٍ تَجْرِيْ مِنْ تَحْتِهَا الْاَنْهٰرُ خٰلِدِيْنَ فِيْهَآ اَبَدًاۗ قَدْ اَحْسَنَ اللّٰهُ لَهٗ رِزْقًا ",
+          "latin": "Rasūlay yatlū ‘alaikum āyātillāhi mubayyinātil liyukhrijal-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti minaẓ-ẓulumāti ilan-nūr(i), wa may yu'mim billāhi wa ya‘mal ṣāliḥay yudkhilhu jannātin tajrī min taḥtihal-anhāru khālidīna fīhā abadā(n), qad aḥsanallāhu lahū rizqā(n).",
+          "manzil": 7,
+          "page": 559,
+          "quarter_hizb": 56.5,
+          "surah": {
+            "arabic": "الطّلاق",
+            "id": 65,
+            "latin": "Aṭ-Ṭalāq",
+            "location": "Madaniyah",
+            "num_ayah": 12,
+            "page": 558,
+            "translation": "Talak",
+            "transliteration": "At-Talaq"
+          },
+          "surah_id": 65,
+          "translation": "(berupa) seorang Rasul yang membacakan ayat-ayat Allah kepadamu yang menerangkan (bermacam-macam hukum) agar dia mengeluarkan orang-orang yang beriman dan mengerjakan kebajikan dari kegelapan kepada cahaya. Siapa yang beriman kepada Allah dan mengerjakan kebajikan, niscaya akan Dia masukkan ke dalam surga-surga yang mengalir di bawahnya sungai-sungai. Mereka kekal di dalamnya selama-lamanya. Sungguh, Allah telah menganugerahkan rezeki yang baik kepadanya. ",
+          "updated_at": null
         },
-        "tajweed": {
-            "1": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 0,
-                    "end": 3
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 14,
-                    "end": 16
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 34,
-                    "end": 35
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 43,
-                    "end": 45
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 48,
-                    "end": 50
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 66,
-                    "end": 68
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 81,
-                    "end": 83
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 155,
-                    "end": 157
-                },
-                {
-                    "class": "iqlab",
-                    "start": 161,
-                    "end": 163
-                },
-                {
-                    "class": "iqlab",
-                    "start": 164,
-                    "end": 166
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 175,
-                    "end": 177
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 191,
-                    "end": 192
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 201,
-                    "end": 204
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 206,
-                    "end": 211
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 230,
-                    "end": 235
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 243,
-                    "end": 245
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 246,
-                    "end": 248
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 278,
-                    "end": 283
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 313,
-                    "end": 314
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 340,
-                    "end": 341
-                }
-            ],
-            "2": [
-                {
-                    "class": "ghunnah",
-                    "start": 25,
-                    "end": 27
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 43,
-                    "end": 45
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 76,
-                    "end": 78
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 90,
-                    "end": 95
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 117,
-                    "end": 118
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 119,
-                    "end": 124
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 125,
-                    "end": 129
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 192,
-                    "end": 197
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 249,
-                    "end": 254
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 271,
-                    "end": 272
-                }
-            ],
-            "3": [
-                {
-                    "class": "qalqalah",
-                    "start": 9,
-                    "end": 10
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 46,
-                    "end": 51
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 95,
-                    "end": 97
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 127,
-                    "end": 128
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 157,
-                    "end": 162
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 162,
-                    "end": 163
-                }
-            ],
-            "4": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 42,
-                    "end": 47
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 50,
-                    "end": 53
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 70,
-                    "end": 71
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 88,
-                    "end": 90
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 107,
-                    "end": 109
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 110,
-                    "end": 112
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 172,
-                    "end": 174
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 178,
-                    "end": 183
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 199,
-                    "end": 201
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 208,
-                    "end": 213
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 230,
-                    "end": 231
-                }
-            ],
-            "5": [
-                {
-                    "class": "ikhfa",
-                    "start": 24,
-                    "end": 28
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 30,
-                    "end": 34
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 50,
-                    "end": 55
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 112,
-                    "end": 116
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 118,
-                    "end": 119
-                }
-            ],
-            "6": [
-                {
-                    "class": "ghunnah",
-                    "start": 12,
-                    "end": 14
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 32,
-                    "end": 36
-                },
-                {
-                    "class": "idgham-mimi",
-                    "start": 36,
-                    "end": 41
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 42,
-                    "end": 47
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 48,
-                    "end": 49
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 76,
-                    "end": 78
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 103,
-                    "end": 105
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 112,
-                    "end": 117
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 117,
-                    "end": 119
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 134,
-                    "end": 139
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 141,
-                    "end": 145
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 159,
-                    "end": 161
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 187,
-                    "end": 189
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 227,
-                    "end": 229
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 241,
-                    "end": 243
-                },
-                {
-                    "class": "ikhfa-syafawi",
-                    "start": 268,
-                    "end": 273
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 281,
-                    "end": 283
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 284,
-                    "end": 286
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 289,
-                    "end": 294
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 321,
-                    "end": 325
-                }
-            ],
-            "7": [
-                {
-                    "class": "ikhfa",
-                    "start": 4,
-                    "end": 8
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 8,
-                    "end": 9
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 20,
-                    "end": 25
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 26,
-                    "end": 31
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 43,
-                    "end": 48
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 77,
-                    "end": 81
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 81,
-                    "end": 82
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 84,
-                    "end": 86
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 89,
-                    "end": 92
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 149,
-                    "end": 152
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 166,
-                    "end": 167
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 192,
-                    "end": 197
-                }
-            ],
-            "8": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 9,
-                    "end": 14
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 15,
-                    "end": 20
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 73,
-                    "end": 74
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 86,
-                    "end": 88
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 89,
-                    "end": 91
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 96,
-                    "end": 98
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 100,
-                    "end": 102
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 109,
-                    "end": 110
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 122,
-                    "end": 124
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 125,
-                    "end": 127
-                }
-            ],
-            "9": [],
-            "10": [
-                {
-                    "class": "ikhfa",
-                    "start": 28,
-                    "end": 30
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 31,
-                    "end": 33
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 62,
-                    "end": 65
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 111,
-                    "end": 112
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 116,
-                    "end": 120
-                }
-            ],
-            "11": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 7,
-                    "end": 9
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 10,
-                    "end": 12
-                },
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 57,
-                    "end": 62
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 141,
-                    "end": 143
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 154,
-                    "end": 159
-                },
-                {
-                    "class": "iqlab",
-                    "start": 164,
-                    "end": 166
-                },
-                {
-                    "class": "iqlab",
-                    "start": 167,
-                    "end": 169
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 194,
-                    "end": 196
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 197,
-                    "end": 199
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 201,
-                    "end": 202
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 212,
-                    "end": 214
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 215,
-                    "end": 220
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 220,
-                    "end": 221
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 229,
-                    "end": 234
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 271,
-                    "end": 274
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 278,
-                    "end": 280
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 282,
-                    "end": 284
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 285,
-                    "end": 286
-                }
-            ],
-            "12": [
-                {
-                    "class": "qalqalah",
-                    "start": 27,
-                    "end": 28
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 38,
-                    "end": 43
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 67,
-                    "end": 69
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 102,
-                    "end": 104
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 116,
-                    "end": 119
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 123,
-                    "end": 125
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 151,
-                    "end": 156
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 160,
-                    "end": 162
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 165,
-                    "end": 167
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 171,
-                    "end": 173
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 185,
-                    "end": 186
-                }
-            ]
+        "12": {
+          "arabic": "اَللّٰهُ الَّذِيْ خَلَقَ سَبْعَ سَمٰوٰتٍ وَّمِنَ الْاَرْضِ مِثْلَهُنَّۗ يَتَنَزَّلُ الْاَمْرُ بَيْنَهُنَّ لِتَعْلَمُوْٓا اَنَّ اللّٰهَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ ەۙ وَّاَنَّ اللّٰهَ قَدْ اَحَاطَ بِكُلِّ شَيْءٍ عِلْمًا ࣖ",
+          "arabic_words": null,
+          "ayah": 12,
+          "footnotes": null,
+          "id": 5229,
+          "juz": 28,
+          "kitabah": "اَللّٰهُ الَّذِيْ خَلَقَ سَبْعَ سَمٰوٰتٍ وَّمِنَ الْاَرْضِ مِثْلَهُنَّۗ يَتَنَزَّلُ الْاَمْرُ بَيْنَهُنَّ لِتَعْلَمُوْٓا اَنَّ اللّٰهَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ ەۙ وَّاَنَّ اللّٰهَ قَدْ اَحَاطَ بِكُلِّ شَيْءٍ عِلْمًا ࣖ",
+          "latin": "Allāhul-lażī khalaqa sab‘a samāwātiw wa minal-arḍi miṡlahunn(a), yatanazzalul-amru bainahunna lita‘lamū annallāha ‘alā kulli syai'in qadīr(un), wa annallāha qad aḥāṭa bikulli syai'in ‘ilmā(n).",
+          "manzil": 7,
+          "page": 559,
+          "quarter_hizb": 56.5,
+          "surah": {
+            "arabic": "الطّلاق",
+            "id": 65,
+            "latin": "Aṭ-Ṭalāq",
+            "location": "Madaniyah",
+            "num_ayah": 12,
+            "page": 558,
+            "translation": "Talak",
+            "transliteration": "At-Talaq"
+          },
+          "surah_id": 65,
+          "translation": "Allahlah yang menciptakan tujuh langit dan (menciptakan pula) bumi seperti itu. Perintah-Nya berlaku padanya agar kamu mengetahui bahwa Allah Maha Kuasa atas segala sesuatu dan ilmu Allah benar-benar meliputi segala sesuatu.",
+          "updated_at": null
+        },
+        "2": {
+          "arabic": "فَاِذَا بَلَغْنَ اَجَلَهُنَّ فَاَمْسِكُوْهُنَّ بِمَعْرُوْفٍ اَوْ فَارِقُوْهُنَّ بِمَعْرُوْفٍ وَّاَشْهِدُوْا ذَوَيْ عَدْلٍ مِّنْكُمْ وَاَقِيْمُوا الشَّهَادَةَ لِلّٰهِ ۗذٰلِكُمْ يُوْعَظُ بِهٖ مَنْ كَانَ يُؤْمِنُ بِاللّٰهِ وَالْيَوْمِ الْاٰخِرِ ەۗ وَمَنْ يَّتَّقِ اللّٰهَ يَجْعَلْ لَّهٗ مَخْرَجًا ۙ",
+          "arabic_words": null,
+          "ayah": 2,
+          "footnotes": null,
+          "id": 5219,
+          "juz": 28,
+          "kitabah": "فَاِذَا بَلَغْنَ اَجَلَهُنَّ فَاَمْسِكُوْهُنَّ بِمَعْرُوْفٍ اَوْ فَارِقُوْهُنَّ بِمَعْرُوْفٍ وَّاَشْهِدُوْا ذَوَيْ عَدْلٍ مِّنْكُمْ وَاَقِيْمُوا الشَّهَادَةَ لِلّٰهِ ۗذٰلِكُمْ يُوْعَظُ بِهٖ مَنْ كَانَ يُؤْمِنُ بِاللّٰهِ وَالْيَوْمِ الْاٰخِرِ ەۗ وَمَنْ يَّتَّقِ اللّٰهَ يَجْعَلْ لَّهٗ مَخْرَجًا ۙ",
+          "latin": "Fa iżā balagna ajalahunna fa amsikūhunna bima‘rūfin au fāriqūhunna bima‘rūfiw wa asyhidū żawai ‘adlim minkum wa aqīmusy-syahādata lillāh(i), żālikum yū‘aẓu bihī man kāna yu'minu billāhi wal-yaumil-ākhir(i), wa may yattaqillāha yaj‘al lahū makhrajā(n).",
+          "manzil": 7,
+          "page": 558,
+          "quarter_hizb": 56.5,
+          "surah": {
+            "arabic": "الطّلاق",
+            "id": 65,
+            "latin": "Aṭ-Ṭalāq",
+            "location": "Madaniyah",
+            "num_ayah": 12,
+            "page": 558,
+            "translation": "Talak",
+            "transliteration": "At-Talaq"
+          },
+          "surah_id": 65,
+          "translation": "Apabila mereka telah mendekati akhir idahnya, rujuklah dengan mereka secara baik atau lepaskanlah mereka secara baik dan persaksikanlah dengan dua orang saksi yang adil dari kamu dan hendaklah kamu tegakkan kesaksian itu karena Allah. Yang demikian itu dinasihatkan kepada orang-orang di antara kamu yang beriman kepada Allah dan hari akhir. Siapa yang bertakwa kepada Allah, niscaya Dia akan membukakan jalan keluar baginya ",
+          "updated_at": null
+        },
+        "3": {
+          "arabic": "وَّيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُۗ وَمَنْ يَّتَوَكَّلْ عَلَى اللّٰهِ فَهُوَ حَسْبُهٗ ۗاِنَّ اللّٰهَ بَالِغُ اَمْرِهٖۗ قَدْ جَعَلَ اللّٰهُ لِكُلِّ شَيْءٍ قَدْرًا ",
+          "arabic_words": null,
+          "ayah": 3,
+          "footnotes": null,
+          "id": 5220,
+          "juz": 28,
+          "kitabah": "وَّيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُۗ وَمَنْ يَّتَوَكَّلْ عَلَى اللّٰهِ فَهُوَ حَسْبُهٗ ۗاِنَّ اللّٰهَ بَالِغُ اَمْرِهٖۗ قَدْ جَعَلَ اللّٰهُ لِكُلِّ شَيْءٍ قَدْرًا ",
+          "latin": "Wa yarzuqhu min ḥaiṡu lā yaḥtasib(u), wa may yatawakkal ‘alallāhi fa huwa ḥasbuh(ū), innallāha bāligu amrih(ī), qad ja‘alallāhu likulli syai'in qadrā(n).",
+          "manzil": 7,
+          "page": 558,
+          "quarter_hizb": 56.5,
+          "surah": {
+            "arabic": "الطّلاق",
+            "id": 65,
+            "latin": "Aṭ-Ṭalāq",
+            "location": "Madaniyah",
+            "num_ayah": 12,
+            "page": 558,
+            "translation": "Talak",
+            "transliteration": "At-Talaq"
+          },
+          "surah_id": 65,
+          "translation": "dan menganugerahkan kepadanya rezeki dari arah yang tidak dia duga. Siapa yang bertawakal kepada Allah, niscaya Allah akan mencukupkan (keperluan)-nya. Sesungguhnya Allahlah yang menuntaskan urusan-Nya. Sungguh, Allah telah membuat ketentuan bagi setiap sesuatu.",
+          "updated_at": null
+        },
+        "4": {
+          "arabic": "وَالّٰۤـِٔيْ يَىِٕسْنَ مِنَ الْمَحِيْضِ مِنْ نِّسَاۤىِٕكُمْ اِنِ ارْتَبْتُمْ فَعِدَّتُهُنَّ ثَلٰثَةُ اَشْهُرٍۙ وَّالّٰۤـِٔيْ لَمْ يَحِضْنَۗ وَاُولٰتُ الْاَحْمَالِ اَجَلُهُنَّ اَنْ يَّضَعْنَ حَمْلَهُنَّۗ وَمَنْ يَّتَّقِ اللّٰهَ يَجْعَلْ لَّهٗ مِنْ اَمْرِهٖ يُسْرًا ",
+          "arabic_words": null,
+          "ayah": 4,
+          "footnotes": null,
+          "id": 5221,
+          "juz": 28,
+          "kitabah": "وَالّٰۤـِٔيْ يَىِٕسْنَ مِنَ الْمَحِيْضِ مِنْ نِّسَاۤىِٕكُمْ اِنِ ارْتَبْتُمْ فَعِدَّتُهُنَّ ثَلٰثَةُ اَشْهُرٍۙ وَّالّٰۤـِٔيْ لَمْ يَحِضْنَۗ وَاُولٰتُ الْاَحْمَالِ اَجَلُهُنَّ اَنْ يَّضَعْنَ حَمْلَهُنَّۗ وَمَنْ يَّتَّقِ اللّٰهَ يَجْعَلْ لَّهٗ مِنْ اَمْرِهٖ يُسْرًا ",
+          "latin": "Wal-lā'ī ya'isna minal-maḥīḍi min nisā'ikum inirtabtum fa ‘iddatuhunna ṡalāṡatu asyhur(in), wal-lā'ī lam yaḥiḍn(a), wa ulātul-aḥmāli ajaluhunna ay yaḍa‘na ḥamlahunn(a), wa may yattaqillāha yaj‘al lahū min amrihī yusrā(n).",
+          "manzil": 7,
+          "page": 558,
+          "quarter_hizb": 56.5,
+          "surah": {
+            "arabic": "الطّلاق",
+            "id": 65,
+            "latin": "Aṭ-Ṭalāq",
+            "location": "Madaniyah",
+            "num_ayah": 12,
+            "page": 558,
+            "translation": "Talak",
+            "transliteration": "At-Talaq"
+          },
+          "surah_id": 65,
+          "translation": "Perempuan-perempuan yang tidak mungkin haid lagi (menopause) di antara istri-istrimu jika kamu ragu-ragu (tentang masa idahnya) maka idahnya adalah tiga bulan. Begitu (pula) perempuan-perempuan yang tidak haid (belum dewasa). Adapun perempuan-perempuan yang hamil, waktu idah mereka adalah sampai mereka melahirkan kandungannya. Siapa yang bertakwa kepada Allah, niscaya Dia menjadikan kemudahan baginya dalam urusannya. ",
+          "updated_at": null
+        },
+        "5": {
+          "arabic": "ذٰلِكَ اَمْرُ اللّٰهِ اَنْزَلَهٗٓ اِلَيْكُمْۗ وَمَنْ يَّتَّقِ اللّٰهَ يُكَفِّرْ عَنْهُ سَيِّاٰتِهٖ وَيُعْظِمْ لَهٗٓ اَجْرًا ",
+          "arabic_words": null,
+          "ayah": 5,
+          "footnotes": null,
+          "id": 5222,
+          "juz": 28,
+          "kitabah": "ذٰلِكَ اَمْرُ اللّٰهِ اَنْزَلَهٗٓ اِلَيْكُمْۗ وَمَنْ يَّتَّقِ اللّٰهَ يُكَفِّرْ عَنْهُ سَيِّاٰتِهٖ وَيُعْظِمْ لَهٗٓ اَجْرًا ",
+          "latin": "Żālika amrullāhi anzalahū ilaikum, wa may yattaqillāha yukaffir ‘anhu sayyi'ātihī wa yu‘ẓim lahū ajrā(n).",
+          "manzil": 7,
+          "page": 558,
+          "quarter_hizb": 56.5,
+          "surah": {
+            "arabic": "الطّلاق",
+            "id": 65,
+            "latin": "Aṭ-Ṭalāq",
+            "location": "Madaniyah",
+            "num_ayah": 12,
+            "page": 558,
+            "translation": "Talak",
+            "transliteration": "At-Talaq"
+          },
+          "surah_id": 65,
+          "translation": "(Ketentuan idah) itu merupakan perintah Allah yang diturunkan-Nya kepada kamu. Siapa yang bertakwa kepada Allah, niscaya Allah akan menghapus kesalahan-kesalahannya dan akan memperbesar pahala baginya. ",
+          "updated_at": null
+        },
+        "6": {
+          "arabic": "اَسْكِنُوْهُنَّ مِنْ حَيْثُ سَكَنْتُمْ مِّنْ وُّجْدِكُمْ وَلَا تُضَاۤرُّوْهُنَّ لِتُضَيِّقُوْا عَلَيْهِنَّۗ وَاِنْ كُنَّ اُولٰتِ حَمْلٍ فَاَنْفِقُوْا عَلَيْهِنَّ حَتّٰى يَضَعْنَ حَمْلَهُنَّۚ فَاِنْ اَرْضَعْنَ لَكُمْ فَاٰتُوْهُنَّ اُجُوْرَهُنَّۚ وَأْتَمِرُوْا بَيْنَكُمْ بِمَعْرُوْفٍۚ وَاِنْ تَعَاسَرْتُمْ فَسَتُرْضِعُ لَهٗٓ اُخْرٰىۗ ",
+          "arabic_words": null,
+          "ayah": 6,
+          "footnotes": null,
+          "id": 5223,
+          "juz": 28,
+          "kitabah": "اَسْكِنُوْهُنَّ مِنْ حَيْثُ سَكَنْتُمْ مِّنْ وُّجْدِكُمْ وَلَا تُضَاۤرُّوْهُنَّ لِتُضَيِّقُوْا عَلَيْهِنَّۗ وَاِنْ كُنَّ اُولٰتِ حَمْلٍ فَاَنْفِقُوْا عَلَيْهِنَّ حَتّٰى يَضَعْنَ حَمْلَهُنَّۚ فَاِنْ اَرْضَعْنَ لَكُمْ فَاٰتُوْهُنَّ اُجُوْرَهُنَّۚ وَأْتَمِرُوْا بَيْنَكُمْ بِمَعْرُوْفٍۚ وَاِنْ تَعَاسَرْتُمْ فَسَتُرْضِعُ لَهٗٓ اُخْرٰىۗ ",
+          "latin": "Askinūhunna min ḥaiṡu sakantum miw wujdikum wa lā tuḍārrūhunna lituḍayyiqū ‘alaihinn(a), wa in kunna ulāti ḥamlin fa anfiqū ‘alaihinna ḥattā yaḍa‘na ḥamlahunn(a), fa in arḍa‘na lakum fa ātūhunna ujūrahunn(a), wa'tamirū bainakum bima‘rūf(in), wa in ta‘āsartum fasaturḍi‘u lahū ukhrā.",
+          "manzil": 7,
+          "page": 559,
+          "quarter_hizb": 56.5,
+          "surah": {
+            "arabic": "الطّلاق",
+            "id": 65,
+            "latin": "Aṭ-Ṭalāq",
+            "location": "Madaniyah",
+            "num_ayah": 12,
+            "page": 558,
+            "translation": "Talak",
+            "transliteration": "At-Talaq"
+          },
+          "surah_id": 65,
+          "translation": "Tempatkanlah mereka (para istri yang dicerai) di mana kamu bertempat tinggal menurut kemampuanmu dan janganlah kamu menyusahkan mereka untuk menyempitkan (hati) mereka. Jika mereka (para istri yang dicerai) itu sedang hamil, maka berikanlah kepada mereka nafkahnya sampai mereka melahirkan, kemudian jika mereka menyusukan (anak-anak)-mu maka berikanlah imbalannya kepada mereka; dan musyawarahkanlah di antara kamu (segala sesuatu) dengan baik; dan jika kamu sama-sama menemui kesulitan (dalam hal penyusuan), maka perempuan lain boleh menyusukan (anak itu) untuknya.",
+          "updated_at": null
+        },
+        "7": {
+          "arabic": "لِيُنْفِقْ ذُوْ سَعَةٍ مِّنْ سَعَتِهٖۗ وَمَنْ قُدِرَ عَلَيْهِ رِزْقُهٗ فَلْيُنْفِقْ مِمَّآ اٰتٰىهُ اللّٰهُ ۗ لَا يُكَلِّفُ اللّٰهُ نَفْسًا اِلَّا مَآ اٰتٰىهَاۗ سَيَجْعَلُ اللّٰهُ بَعْدَ عُسْرٍ يُّسْرًا ࣖ ",
+          "arabic_words": null,
+          "ayah": 7,
+          "footnotes": null,
+          "id": 5224,
+          "juz": 28,
+          "kitabah": "لِيُنْفِقْ ذُوْ سَعَةٍ مِّنْ سَعَتِهٖۗ وَمَنْ قُدِرَ عَلَيْهِ رِزْقُهٗ فَلْيُنْفِقْ مِمَّآ اٰتٰىهُ اللّٰهُ ۗ لَا يُكَلِّفُ اللّٰهُ نَفْسًا اِلَّا مَآ اٰتٰىهَاۗ سَيَجْعَلُ اللّٰهُ بَعْدَ عُسْرٍ يُّسْرًا ࣖ ",
+          "latin": "Liyunfiq żū sa‘atim min sa‘atih(ī), wa man qudira ‘alaihi rizquhū falyunfiq mimmā ātāhullāh(u), lā yukallifullāhu nafsan illā mā ātāhā, sayaj‘alullāhu ba‘da ‘usriy yusrā(n).",
+          "manzil": 7,
+          "page": 559,
+          "quarter_hizb": 56.5,
+          "surah": {
+            "arabic": "الطّلاق",
+            "id": 65,
+            "latin": "Aṭ-Ṭalāq",
+            "location": "Madaniyah",
+            "num_ayah": 12,
+            "page": 558,
+            "translation": "Talak",
+            "transliteration": "At-Talaq"
+          },
+          "surah_id": 65,
+          "translation": "Hendaklah orang yang lapang (rezekinya) memberi nafkah menurut kemampuannya, dan orang yang disempitkan rezekinya, hendaklah memberi nafkah dari apa (harta) yang dianugerahkan Allah kepadanya. Allah tidak membebani kepada seseorang melainkan (sesuai) dengan apa yang dianugerahkan Allah kepadanya. Allah kelak akan menganugerahkan kelapangan setelah kesempitan. ",
+          "updated_at": null
+        },
+        "8": {
+          "arabic": "وَكَاَيِّنْ مِّنْ قَرْيَةٍ عَتَتْ عَنْ اَمْرِ رَبِّهَا وَرُسُلِهٖ فَحَاسَبْنٰهَا حِسَابًا شَدِيْدًاۙ وَّعَذَّبْنٰهَا عَذَابًا نُّكْرًا ",
+          "arabic_words": null,
+          "ayah": 8,
+          "footnotes": null,
+          "id": 5225,
+          "juz": 28,
+          "kitabah": "وَكَاَيِّنْ مِّنْ قَرْيَةٍ عَتَتْ عَنْ اَمْرِ رَبِّهَا وَرُسُلِهٖ فَحَاسَبْنٰهَا حِسَابًا شَدِيْدًاۙ وَّعَذَّبْنٰهَا عَذَابًا نُّكْرًا ",
+          "latin": "Wa ka'ayyim min qaryatin ‘atat ‘an amri rabbihā wa rusulihī fa ḥāsabnāhā ḥisāban syadīdā(n), wa ‘ażżabnāhā ‘ażāban nukrā(n).",
+          "manzil": 7,
+          "page": 559,
+          "quarter_hizb": 56.5,
+          "surah": {
+            "arabic": "الطّلاق",
+            "id": 65,
+            "latin": "Aṭ-Ṭalāq",
+            "location": "Madaniyah",
+            "num_ayah": 12,
+            "page": 558,
+            "translation": "Talak",
+            "transliteration": "At-Talaq"
+          },
+          "surah_id": 65,
+          "translation": "Betapa banyak (penduduk) negeri yang mendurhakai perintah Tuhan mereka dan rasul-rasul-Nya, maka Kami buat perhitungan terhadap penduduk negeri itu dengan perhitungan yang ketat, dan Kami azab mereka dengan azab yang mengerikan.",
+          "updated_at": null
+        },
+        "9": {
+          "arabic": "فَذَاقَتْ وَبَالَ اَمْرِهَا وَكَانَ عَاقِبَةُ اَمْرِهَا خُسْرًا ",
+          "arabic_words": null,
+          "ayah": 9,
+          "footnotes": null,
+          "id": 5226,
+          "juz": 28,
+          "kitabah": "فَذَاقَتْ وَبَالَ اَمْرِهَا وَكَانَ عَاقِبَةُ اَمْرِهَا خُسْرًا ",
+          "latin": "Fa żāqat wabāla amrihā wa kāna ‘āqibatu amrihā khusrā(n).",
+          "manzil": 7,
+          "page": 559,
+          "quarter_hizb": 56.5,
+          "surah": {
+            "arabic": "الطّلاق",
+            "id": 65,
+            "latin": "Aṭ-Ṭalāq",
+            "location": "Madaniyah",
+            "num_ayah": 12,
+            "page": 558,
+            "translation": "Talak",
+            "transliteration": "At-Talaq"
+          },
+          "surah_id": 65,
+          "translation": "Maka, mereka telah merasakan akibat buruk dari perbuatannya, dan akibat perbuatan mereka itu adalah kerugian yang besar. ",
+          "updated_at": null
         }
+      },
+      "surah": {
+        "arabic": "الطّلاق",
+        "id": 65,
+        "latin": "Aṭ-Ṭalāq",
+        "location": "Madaniyah",
+        "num_ayah": 12,
+        "page": 558,
+        "translation": "Talak",
+        "transliteration": "At-Talaq"
+      }
+    },
+    "name": "الطّلاق",
+    "name_latin": "At-Talaq",
+    "number": "65",
+    "number_of_ayah": "12",
+    "tafsir": {
+      "id": {
+        "text": {
+          "1": "Dalam ayat ini, khithab (seruan) Allah ditujukan kepada Nabi Muhammad, tetapi pada hakikatnya dimaksudkan juga kepada umatnya yang beriman. Allah menyerukan kepada orang-orang mukmin apabila mereka ingin menceraikan (menalak) istri-istri mereka, agar melakukannya ketika istrinya langsung bisa menjalani idahnya, yaitu pada waktu istri-istri itu suci dari haid dan belum dicampuri, sebagaimana dijelaskan dalam satu hadis Nabi saw yang berasal dari Ibnu 'Umar: \n\n'Abdullah bin 'Umar telah menalak istrinya dalam keadaan haid. Lalu 'Umar bin Khaththab menanyakan hal itu kepada Nabi saw, lalu beliau memerintahkan 'Abdullah bin 'Umar merujuk istrinya, menahan istrinya (tinggal bersama) sampai masa suci. Lalu menunggu masa haidnya lagi sampai suci, maka setelah itu jika ia menginginkan tinggal bersama istrinya (maka lakukanlah), dan jika ia ingin menalak istrinya (maka lakukanlah) sebelum menggaulinya. Demikianlah masa idah yang diperintahkan Allah ketika perempuan ditalak. (Riwayat al-Bukhari dan Muslim)\n\nSeorang suami yang akan menalak istrinya, agar meneliti dan memperhitungkan betul kapan idah istrinya mulai dan kapan berakhir, agar istri langsung bisa menjalani idahnya sehingga tidak menunggu terlalu lama. Suami juga diminta melaksanakan hukum-hukum dan memenuhi hak-hak istri yang harus dipenuhi selama masa idah. Hendaklah suami itu takut kepada Allah dan jangan menyalahi apa yang telah diperintahkan-Nya mengenai talak, yaitu menjatuhkan talak pada masa yang direstui-Nya dan memenuhi hak istri yang di talak. Antara lain, janganlah sang suami mengeluarkan istri yang ditalaknya dari rumah yang ditempatinya sebelum ditalak dengan alasan marah dan sebagainya, karena menempatkan istri itu pada tempat yang layak adalah hak istri yang telah diwajibkan Allah selama ia masih dalam idah. \n\nSang suami juga dilarang untuk mengeluarkan istri yang sedang menjalani idah dari rumah yang ditempatinya. Apalagi membiarkan keluar sekehendaknya, karena yang demikian merupakan pelanggaran agama, kecuali apabila istri terang-terangan mengerjakan perbuatan keji, seperti melakukan perbuatan zina dan sebagainya. Jika sang istri berkelakuan tidak sopan terhadap mertua, maka bolehlah ia dikeluarkan dari tempat tinggalnya. Demikianlah batas-batas dan ketentuan-ketentuan yang telah digariskan Allah mengenai talak, idah, dan sebagainya.\n\nOleh karena itu, barang siapa melanggar hukum-hukum Allah itu, berarti ia berbuat zalim kepada dirinya sendiri. Andaikata Allah menakdirkan satu perubahan, lalu hati suami berbalik menjadi cinta lagi kepada istrinya yang telah ditalaknya dan merasa menyesal atas perbuatannya kemudian ia ingin rujuk kembali, maka baginya sudah tertutup jalan, bila keinginannya itu dilaksanakan sesudah habis masa idahnya karena ia telah menyia-nyiakan kesempatan yang diberikan kepadanya. Istri yang dimaksud di sini ialah istri yang sudah atau masih haid dan sudah dicampuri sesudah akad nikah. Ada pun istri yang masih kecil atau sudah ayisah (tidak haid lagi) atau belum dicampuri sesudah akad nikah, apabila ditalak, mempunyai hukum idah tersendiri. Berbeda dengan hukum yang berlaku seperti tersebut di atas.",
+          "10": "Dalam ayat ini, Allah menerangkan bahwa bagi orang-orang yang senantiasa memperlihatkan keingkaran dan pembangkangan terhadap ajaran-ajaran para rasul yang berasal dari Allah, telah disediakan azab yang pedih di hari kemudian. Orang-orang yang berakal dan beriman mestinya bertakwa kepada Allah, karena Ia telah lama menurunkan peringatan yaitu Al-Qur'an, yang memperingatkan segala sesuatunya, untuk menjadi pegangan dengan mengamalkan serta mematuhi isinya.",
+          "11": "Dalam ayat ini, Allah menerangkan bahwa Dia telah mengutus seorang rasul untuk membacakan dan mengajarkan ayat-ayat kitab suci Al-Qur'an yang diturunkan kepadanya, yang mengandung bermacam-macam petunjuk dan hukum. Ayat-ayatnya sangat jelas dan mudah dipahami oleh orang yang mau memikirkan dan mempergunakan akalnya, agar orang-orang beriman dan mengerjakan amal saleh memperoleh petunjuk, dan keluar dari kegelapan menuju cahaya yang terang benderang. Orang-orang yang beriman kepada Allah mengakui kebesaran kekuasaan-Nya. Mereka itu akan dimasukkan ke dalam surga yang mengalir di bawahnya sungai-sungai, mereka kekal di dalamnya untuk selama-lamanya, tidak akan mati dan tidak akan dikeluarkan. Di dalam surga, mereka memperoleh beraneka macam kenikmatan yang besar, kelapangan rezeki berupa makanan dan minuman yang tidak pernah dilihat mata, didengar telinga, dan terlintas di dalam hati manusia.",
+          "12": "Dalam ayat ini, Allah menerangkan bahwa Dialah yang menciptakan tujuh petala langit dan yang menciptakan tujuh lapis bumi. Dalam sebuah hadis yang diriwayatkan oleh Ibnu Mas'ud , Nabi saw bersabda: \n\nWahai Abu dzarr, tidaklah ada (perbandingan) tujuh petala langit dengan kursi melainkan seperti lingkaran kecil di hamparan tanah yang luas. Sedangkan (perbandingan) 'Arsy dengan kursi di hamparan tanah yang luas dengan lingkaran kecil. (Riwayat Ibn hibban dan Abu Nu'aim)\n\nPerintah, qadha', dan qadar Allah berlaku di antara bumi dan langit. Dialah yang mengatur semuanya sesuai dengan ilmu-Nya yang Mahaluas, menerapkan kebijaksanaan-Nya yang adil dan membawa maslahat. Semuanya itu bertujuan agar manusia mengetahui sejauh mana kekuasaan Allah. Tidak ada sesuatu yang dapat menghalangi kehendak-Nya. Dia kuasa di atas segala sesuatu. Hal ini juga bertujuan agar manusia mengetahui bahwa ilmu Allah meliputi segala sesuatunya. Tidak ada sesuatu di langit dan di bumi walau bagaimanapun kecilnya, kecuali diketahui Allah. Tidak ada yang tersembunyi bagi-Nya, sebagaimana dijelaskan dalam firman-Nya:\n\nBagi Allah tidak ada sesuatu pun yang tersembunyi di bumi dan di langit. (Ali 'Imran/3: 5)\n\nDijelaskan juga dalam firman-Nya yang lain:\n\nDan tidak ada sesuatu pun yang tersembunyi bagi Allah, baik yang ada di bumi maupun yang ada di langit. (Ibrahim/14: 38)",
+          "2": "Dalam ayat-ayat ini, Allah menerangkan bahwa apabila masa idah istri hampir habis dan suami masih ingin berkumpul kembali, ia boleh rujuk kepada istrinya dan tinggal bersama secara baik sebagai suami-istri, melaksanakan kewajibannya, memberi belanja, pakaian, tempat tinggal, dan lainnya. Akan tetapi, kalau suami tetap tidak akan rujuk kepada istri, maka ia boleh melepaskannya secara baik pula tanpa ada ketegangan terjadi, menyempurnakan maharnya, memberi mut'ah sebagai imbalan dan terima kasih atas kebaikan istrinya selama ia hidup bersama dan lain-lain yang menghibur hatinya. Apabila suami memilih rujuk, maka hendaknya hal itu disaksikan oleh dua orang saksi laki-laki yang adil, untuk memantapkan rumah tangganya kembali.\n\nSelanjutnya Allah menyerukan agar kesaksian itu diberikan secara jujur karena Allah semata-mata tanpa mengharapkan bayaran dan tanpa memihak, sebagaimana firman Allah:\n\nJadilah kamu penegak keadilan, menjadi saksi karena Allah, walaupun terhadap dirimu sendiri. (an-Nisa'/4: 135)\n\nDemikian seruan mengenai rujuk dan talak untuk menjadi pelajaran bagi orang yang beriman kepada Allah di hari akhirat. Orang yang bertakwa kepada Allah, dan patuh menaati peraturan-peraturan yang telah ditetapkan-Nya, antara lain mengenai rujuk dan talak tersebut di atas, niscaya Ia akan menunjukkan baginya jalan keluar dari kesulitan yang dihadapinya.\n\nBagi orang-orang yang bertakwa kepada Allah, tidak saja diberi dan dimudahkan jalan keluar dari kesulitan yang dihadapinya, tetapi juga diberi rezeki oleh Allah dari arah yang tidak disangka-sangka, yang belum pernah terlintas dalam pikirannya. Selanjutnya Allah menyerukan agar mereka bertawakal kepada-Nya, karena Allah-lah yang mencukupkan keperluannya mensukseskan urusannya. \n\nBertawakal kepada Allah artinya berserah diri kepada-Nya, menyerahkan sepenuhnya kepada-Nya keberhasilan usaha. Setelah ia berusaha dan memantapkan satu ikhtiar, barulah ia bertawakal. Bukanlah tawakal namanya apabila seorang menyerahkan keadaannya kepada Allah tanpa usaha dan ikhtiar. Berusaha dan berikhtiar dahulu baru bertawakal menyerahkan diri kepada Allah. \n\nPernah terjadi seorang Arab Badui berkunjung kepada Nabi di Medinah dengan mengendarai unta. Setelah orang Arab itu sampai ke tempat yang dituju, ia turun dari untanya lalu masuk menemui Nabi saw. Nabi bertanya, \"Apakah unta sudah ditambatkan?\" Orang Badui itu menjawab, \"Tidak! Saya melepaskan begitu saja, dan saya bertawakal kepada Allah.\" Nabi saw bersabda, \"Tambatkan dulu untamu, baru bertawakal.\"\n\nAllah akan melaksanakan dan menyempurnakan urusan orang yang bertawakal kepada-Nya sesuai dengan kodrat iradat-Nya, pada waktu yang telah ditetapkan, sebagaimana dijelaskan dalam firman-Nya:\n\nDan segala sesuatu ada ukuran di sisi-Nya. (ar-Ra'd/13: 8)",
+          "3": "Dalam ayat-ayat ini, Allah menerangkan bahwa apabila masa idah istri hampir habis dan suami masih ingin berkumpul kembali, ia boleh rujuk kepada istrinya dan tinggal bersama secara baik sebagai suami-istri, melaksanakan kewajibannya, memberi belanja, pakaian, tempat tinggal, dan lainnya. Akan tetapi, kalau suami tetap tidak akan rujuk kepada istri, maka ia boleh melepaskannya secara baik pula tanpa ada ketegangan terjadi, menyempurnakan maharnya, memberi mut'ah sebagai imbalan dan terima kasih atas kebaikan istrinya selama ia hidup bersama dan lain-lain yang menghibur hatinya. Apabila suami memilih rujuk, maka hendaknya hal itu disaksikan oleh dua orang saksi laki-laki yang adil, untuk memantapkan rumah tangganya kembali.\n\nSelanjutnya Allah menyerukan agar kesaksian itu diberikan secara jujur karena Allah semata-mata tanpa mengharapkan bayaran dan tanpa memihak, sebagaimana firman Allah:\n\nJadilah kamu penegak keadilan, menjadi saksi karena Allah, walaupun terhadap dirimu sendiri. (an-Nisa'/4: 135)\n\nDemikian seruan mengenai rujuk dan talak untuk menjadi pelajaran bagi orang yang beriman kepada Allah di hari akhirat. Orang yang bertakwa kepada Allah, dan patuh menaati peraturan-peraturan yang telah ditetapkan-Nya, antara lain mengenai rujuk dan talak tersebut di atas, niscaya Ia akan menunjukkan baginya jalan keluar dari kesulitan yang dihadapinya.\n\nBagi orang-orang yang bertakwa kepada Allah, tidak saja diberi dan dimudahkan jalan keluar dari kesulitan yang dihadapinya, tetapi juga diberi rezeki oleh Allah dari arah yang tidak disangka-sangka, yang belum pernah terlintas dalam pikirannya. Selanjutnya Allah menyerukan agar mereka bertawakal kepada-Nya, karena Allah-lah yang mencukupkan keperluannya mensukseskan urusannya. \n\nBertawakal kepada Allah artinya berserah diri kepada-Nya, menyerahkan sepenuhnya kepada-Nya keberhasilan usaha. Setelah ia berusaha dan memantapkan satu ikhtiar, barulah ia bertawakal. Bukanlah tawakal namanya apabila seorang menyerahkan keadaannya kepada Allah tanpa usaha dan ikhtiar. Berusaha dan berikhtiar dahulu baru bertawakal menyerahkan diri kepada Allah. \n\nPernah terjadi seorang Arab Badui berkunjung kepada Nabi di Medinah dengan mengendarai unta. Setelah orang Arab itu sampai ke tempat yang dituju, ia turun dari untanya lalu masuk menemui Nabi saw. Nabi bertanya, \"Apakah unta sudah ditambatkan?\" Orang Badui itu menjawab, \"Tidak! Saya melepaskan begitu saja, dan saya bertawakal kepada Allah.\" Nabi saw bersabda, \"Tambatkan dulu untamu, baru bertawakal.\"\n\nAllah akan melaksanakan dan menyempurnakan urusan orang yang bertawakal kepada-Nya sesuai dengan kodrat iradat-Nya, pada waktu yang telah ditetapkan, sebagaimana dijelaskan dalam firman-Nya:\n\nDan segala sesuatu ada ukuran di sisi-Nya. (ar-Ra'd/13: 8)",
+          "4": "Ayat ini menjelaskan bahwa idah perempuan-perempuan yang ya'is (tidak haid lagi), adalah tiga bulan. Begitu juga perempuan muda yang belum pernah haid. Adapun bagi perempuan-perempuan yang hamil, maka idahnya sampai melahirkan kandungannya. Begitu juga perempuan-perempuan hamil yang meninggal suaminya, idahnya sampai melahirkan kandungannya, sebagaimana yang diriwayatkan Imam Malik, Imam Syafi'i, Abdur Razaq, Ibnu Abi Syaibah, dan Ibnu Mundhir dari Ibnu 'Umar. Ketika ditanya tentang perempuan hamil yang meninggal suaminya, Ibnu 'Umar menjawab, \"Apabila perempuan itu melahirkan kandungannya, maka ia menjadi halal (untuk dinikahi).\" Mengenai hal ini ada ulama yang berpendapat yang didasarkan pada masa terlama dari dua waktu, yaitu kalau hamil tua dan segera melahirkan maka idahnya 4 bulan 10 hari. Sedang kalau hamil muda, idahnya sampai perempuan itu melahirkan. Orang yang bertakwa kepada Allah, melaksanakan perintah-Nya dan menjauhi larangan-Nya, maka ia akan dimudahkan urusannya, dilepaskan dari kesulitan yang dialaminya.\n\nDua ayat di atas (ayat 1 dan 4), dan 2 (dua) ayat lain yang berada di antaranya (ayat 2 dan 3), mengatur mengenai tata cara perceraian. Di antaranya hal yang mengatur masa idah. Masa tersebut dengan jelas disebutkan sebagai 3 (tiga) bulan bagi wanita yang (sedang) tidak haid dan mereka yang sudah memasuki masa menopause, dan sampai saat melahirkan bagi mereka yang sedang mengandung.\n\nPada dasarnya, waktu tiga bulan, apabila tidak lagi terjadi persetubuhan, maka akan dapat ditentukan kondisi wanita, apakah dalam keadaan hamil atau tidak. Karena mulai pada bulan pertama kehamilan, haid akan berhenti. Tentunya, berhentinya haid ini dapat disebabkan oleh banyak hal. Dapat karena hamil, atau sedang memulai proses menopause, atau karena adanya penyakit. Bagi seorang wanita, mereka akan mengetahui terjadinya kehamilan dari adanya beberapa ciri lain, karena kehamilan tidak saja ditandai oleh terlambatnya haid atau makin \"gendutnya\" perut. Masih ada tanda-tanda lainnya. Memang tidak mudah mengetahui apakah seseorang benar-benar hamil atau tidak.",
+          "5": "Dalam ayat ini, Allah menjelaskan bahwa hukum-hukum yang telah disyariatkan mengenai talak, tempat tinggal, dan idah perempuan yang tertera pada ayat-ayat yang lalu adalah ketentuan Allah yang mesti diamalkan dan dilaksanakan.\n\nPada akhir ayat ini, sekali lagi Allah menjelaskan bahwa bagi orang yang bertakwa kepada-Nya dengan mengerjakan perintah-Nya dan menjauhi larangan-Nya, niscaya Dia akan menghapus dan mengampuni dosanya sebagaimana yang telah dijanjikan-Nya. Dalam ayat lain Allah berfirman:\n\nPerbuatan-perbuatan baik itu menghapus kesalahan-kesalahan. (Hud/11: 114)\n\nSelain dari itu, Allah juga melipatgandakan pahala amal mereka, sebagaimana yang Ia janjikan dalam firman-Nya:\n\nBarang siapa berbuat kebaikan mendapat balasan sepuluh kali lipat amalnya. Dan barang siapa berbuat kejahatan dibalas seimbang dengan kejahatannya. Mereka sedikit pun tidak dirugikan (dizalimi). (al-An'am/6: 160)",
+          "6": "Dalam ayat ini, Allah menjelaskan bahwa menjadi kewajiban bagi suami memberi tempat tinggal yang layak, sesuai dengan kemampuannya kepada istri yang tengah menjalani idah. Jangan sekali-kali ia berbuat yang menyempitkan dan menyusahkan hati sang istri dengan menempatkannya pada tempat yang tidak layak atau membiarkan orang lain tinggal bersamanya, sehingga ia merasa harus meninggalkan tempat itu dan menuntut tempat lain yang disenangi.\n\nJika istri yang di talak ba'in sedang hamil, maka ia wajib diberi nafkah secukupnya sampai melahirkan. Apabila ia melahirkan, maka habislah masa idahnya. Namun demikian, karena ia menyusukan anak-anak dari suami yang menceraikannya, maka ia wajib diberi nafkah oleh sang suami sebesar yang umum berlaku. Sebaiknya seorang ayah dan ibu merundingkan dengan cara yang baik tentang kemaslahatan anak-anaknya, baik mengenai kesehatan, pendidikan, maupun hal lainnya. Di sejumlah negara muslim, hak-hak perempuan yang dicerai telah diatur secara khusus dalam undang-undang.\n\nApabila di antara kedua belah pihak tidak terdapat kata sepakat, maka pihak ayah boleh saja memilih perempuan lain yang dapat menerima dan memahami kemampuannya untuk menyusukan anak-anaknya. Sekalipun demikian, kalau anak itu tidak mau menyusu kepada perempuan lain, tetapi hanya ke ibunya, maka sang bapak wajib memberi nafkah yang sama besarnya seperti nafkah yang diberikan kepada orang lain.",
+          "7": "Dalam ayat ini, Allah menjelaskan bahwa kewajiban ayah memberikan upah kepada perempuan yang menyusukan anaknya menurut kemampuannya. Jika kemampuan ayah itu hanya dapat memberi makan karena rezekinya sedikit, maka hanya itulah yang menjadi kewajibannya. Allah tidak akan memikulkan beban kepada seseorang melainkan sesuai dengan kemampuannya, sebagaimana firman-Nya:\n\nAllah tidak membebani seseorang melainkan sesuai dengan kesanggupannya. (al-Baqarah/2: 286)\n\nDalam ayat lain juga dijelaskan:\n\nSeseorang tidak dibebani lebih dari kesanggupannya. (al-Baqarah/2: 233)\n\nTidak ada yang kekal di dunia. Pada suatu waktu, Allah akan mem-berikan kelapangan sesudah kesempitan, kekayaan sesudah kemiskinan, kesenangan sesudah penderitaan. Allah berfirman:\n\nSesungguhnya beserta kesulitan itu ada kemudahan. (asy-Syarh/94: 6)",
+          "8": "Dalam ayat ini, Allah menerangkan bahwa tidak sedikit daerah yang penduduknya menyalahi perintah-Nya, mendustakan rasul-rasul yang telah diutus kepada mereka. Mereka akan dihisab dengan perhitungan yang sangat teliti, sehingga terbongkar segala kejahatan yang telah diperbuatnya di dunia. Mereka lalu diazab dengan siksaan yang mengerikan.",
+          "9": "Dalam ayat ini, Allah menerangkan bahwa orang-orang yang diazab di hari Kiamat dengan azab yang mengerikan adalah seperti orang-orang yang memetik hasil tanaman mereka, mendapatkan hasil usaha mereka sesuai dengan tanaman dan usaha mereka. Jika baik yang ditanam, baik pula yang akan dipetik, sebaliknya jika buruk yang ditanam, buruk pula yang akan dipetik, dan tidak mungkin terjadi sebaliknya. Sejalan dengan uraian ini, dalam ayat lain dijelaskan:\n\nBarang siapa mengerjakan kebajikan maka (pahalanya) untuk dirinya sendiri dan barang siapa berbuat jahat maka (dosanya) menjadi tanggungan dirinya sendiri. Dan Tuhanmu sama sekali tidak menzalimi hamba-hamba-(Nya). (Fussilat/41: 46)\n\nAkibat perbuatan buruk yang mereka kerjakan, mereka memperoleh kerugian yang sangat besar."
+        }
+      }
+    },
+    "tajweed": {
+      "1": [
+        {
+          "class": "madd-jaiz",
+          "end": 3,
+          "start": 0
+        },
+        {
+          "class": "ghunnah",
+          "end": 16,
+          "start": 14
+        },
+        {
+          "class": "qalqalah",
+          "end": 35,
+          "start": 34
+        },
+        {
+          "class": "ghunnah",
+          "end": 45,
+          "start": 43
+        },
+        {
+          "class": "madd-wajib",
+          "end": 50,
+          "start": 48
+        },
+        {
+          "class": "ghunnah",
+          "end": 68,
+          "start": 66
+        },
+        {
+          "class": "ghunnah",
+          "end": 83,
+          "start": 81
+        },
+        {
+          "class": "ghunnah",
+          "end": 157,
+          "start": 155
+        },
+        {
+          "class": "iqlab",
+          "end": 163,
+          "start": 161
+        },
+        {
+          "class": "iqlab",
+          "end": 166,
+          "start": 164
+        },
+        {
+          "class": "ghunnah",
+          "end": 177,
+          "start": 175
+        },
+        {
+          "class": "qalqalah",
+          "end": 192,
+          "start": 191
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 204,
+          "start": 201
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 211,
+          "start": 206
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 235,
+          "start": 230
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 245,
+          "start": 243
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 248,
+          "start": 246
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 283,
+          "start": 278
+        },
+        {
+          "class": "qalqalah",
+          "end": 314,
+          "start": 313
+        },
+        {
+          "class": "qalqalah",
+          "end": 341,
+          "start": 340
+        }
+      ],
+      "10": [
+        {
+          "class": "ikhfa",
+          "end": 30,
+          "start": 28
+        },
+        {
+          "class": "ikhfa",
+          "end": 33,
+          "start": 31
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 65,
+          "start": 62
+        },
+        {
+          "class": "qalqalah",
+          "end": 112,
+          "start": 111
+        },
+        {
+          "class": "ikhfa",
+          "end": 120,
+          "start": 116
+        }
+      ],
+      "11": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 9,
+          "start": 7
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 12,
+          "start": 10
+        },
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 62,
+          "start": 57
+        },
+        {
+          "class": "ghunnah",
+          "end": 143,
+          "start": 141
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 159,
+          "start": 154
+        },
+        {
+          "class": "iqlab",
+          "end": 166,
+          "start": 164
+        },
+        {
+          "class": "iqlab",
+          "end": 169,
+          "start": 167
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 196,
+          "start": 194
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 199,
+          "start": 197
+        },
+        {
+          "class": "qalqalah",
+          "end": 202,
+          "start": 201
+        },
+        {
+          "class": "ghunnah",
+          "end": 214,
+          "start": 212
+        },
+        {
+          "class": "ikhfa",
+          "end": 220,
+          "start": 215
+        },
+        {
+          "class": "qalqalah",
+          "end": 221,
+          "start": 220
+        },
+        {
+          "class": "ikhfa",
+          "end": 234,
+          "start": 229
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 274,
+          "start": 271
+        },
+        {
+          "class": "ikhfa",
+          "end": 280,
+          "start": 278
+        },
+        {
+          "class": "ikhfa",
+          "end": 284,
+          "start": 282
+        },
+        {
+          "class": "qalqalah",
+          "end": 286,
+          "start": 285
+        }
+      ],
+      "12": [
+        {
+          "class": "qalqalah",
+          "end": 28,
+          "start": 27
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 43,
+          "start": 38
+        },
+        {
+          "class": "ghunnah",
+          "end": 69,
+          "start": 67
+        },
+        {
+          "class": "ghunnah",
+          "end": 104,
+          "start": 102
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 119,
+          "start": 116
+        },
+        {
+          "class": "ghunnah",
+          "end": 125,
+          "start": 123
+        },
+        {
+          "class": "ikhfa",
+          "end": 156,
+          "start": 151
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 162,
+          "start": 160
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 167,
+          "start": 165
+        },
+        {
+          "class": "ghunnah",
+          "end": 173,
+          "start": 171
+        },
+        {
+          "class": "qalqalah",
+          "end": 186,
+          "start": 185
+        }
+      ],
+      "2": [
+        {
+          "class": "ghunnah",
+          "end": 27,
+          "start": 25
+        },
+        {
+          "class": "ghunnah",
+          "end": 45,
+          "start": 43
+        },
+        {
+          "class": "ghunnah",
+          "end": 78,
+          "start": 76
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 95,
+          "start": 90
+        },
+        {
+          "class": "qalqalah",
+          "end": 118,
+          "start": 117
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 124,
+          "start": 119
+        },
+        {
+          "class": "ikhfa",
+          "end": 129,
+          "start": 125
+        },
+        {
+          "class": "ikhfa",
+          "end": 197,
+          "start": 192
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 254,
+          "start": 249
+        },
+        {
+          "class": "qalqalah",
+          "end": 272,
+          "start": 271
+        }
+      ],
+      "3": [
+        {
+          "class": "qalqalah",
+          "end": 10,
+          "start": 9
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 51,
+          "start": 46
+        },
+        {
+          "class": "ghunnah",
+          "end": 97,
+          "start": 95
+        },
+        {
+          "class": "qalqalah",
+          "end": 128,
+          "start": 127
+        },
+        {
+          "class": "ikhfa",
+          "end": 162,
+          "start": 157
+        },
+        {
+          "class": "qalqalah",
+          "end": 163,
+          "start": 162
+        }
+      ],
+      "4": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 47,
+          "start": 42
+        },
+        {
+          "class": "madd-wajib",
+          "end": 53,
+          "start": 50
+        },
+        {
+          "class": "qalqalah",
+          "end": 71,
+          "start": 70
+        },
+        {
+          "class": "ghunnah",
+          "end": 90,
+          "start": 88
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 109,
+          "start": 107
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 112,
+          "start": 110
+        },
+        {
+          "class": "ghunnah",
+          "end": 174,
+          "start": 172
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 183,
+          "start": 178
+        },
+        {
+          "class": "ghunnah",
+          "end": 201,
+          "start": 199
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 213,
+          "start": 208
+        },
+        {
+          "class": "qalqalah",
+          "end": 231,
+          "start": 230
+        }
+      ],
+      "5": [
+        {
+          "class": "ikhfa",
+          "end": 28,
+          "start": 24
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 34,
+          "start": 30
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 55,
+          "start": 50
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 116,
+          "start": 112
+        },
+        {
+          "class": "qalqalah",
+          "end": 119,
+          "start": 118
+        }
+      ],
+      "6": [
+        {
+          "class": "ghunnah",
+          "end": 14,
+          "start": 12
+        },
+        {
+          "class": "ikhfa",
+          "end": 36,
+          "start": 32
+        },
+        {
+          "class": "idgham-mimi",
+          "end": 41,
+          "start": 36
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 47,
+          "start": 42
+        },
+        {
+          "class": "qalqalah",
+          "end": 49,
+          "start": 48
+        },
+        {
+          "class": "ghunnah",
+          "end": 78,
+          "start": 76
+        },
+        {
+          "class": "ghunnah",
+          "end": 105,
+          "start": 103
+        },
+        {
+          "class": "ikhfa",
+          "end": 117,
+          "start": 112
+        },
+        {
+          "class": "ghunnah",
+          "end": 119,
+          "start": 117
+        },
+        {
+          "class": "ikhfa",
+          "end": 139,
+          "start": 134
+        },
+        {
+          "class": "ikhfa",
+          "end": 145,
+          "start": 141
+        },
+        {
+          "class": "ghunnah",
+          "end": 161,
+          "start": 159
+        },
+        {
+          "class": "ghunnah",
+          "end": 189,
+          "start": 187
+        },
+        {
+          "class": "ghunnah",
+          "end": 229,
+          "start": 227
+        },
+        {
+          "class": "ghunnah",
+          "end": 243,
+          "start": 241
+        },
+        {
+          "class": "ikhfa-syafawi",
+          "end": 273,
+          "start": 268
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 283,
+          "start": 281
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 286,
+          "start": 284
+        },
+        {
+          "class": "ikhfa",
+          "end": 294,
+          "start": 289
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 325,
+          "start": 321
+        }
+      ],
+      "7": [
+        {
+          "class": "ikhfa",
+          "end": 8,
+          "start": 4
+        },
+        {
+          "class": "qalqalah",
+          "end": 9,
+          "start": 8
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 25,
+          "start": 20
+        },
+        {
+          "class": "ikhfa",
+          "end": 31,
+          "start": 26
+        },
+        {
+          "class": "ikhfa",
+          "end": 48,
+          "start": 43
+        },
+        {
+          "class": "ikhfa",
+          "end": 81,
+          "start": 77
+        },
+        {
+          "class": "qalqalah",
+          "end": 82,
+          "start": 81
+        },
+        {
+          "class": "ghunnah",
+          "end": 86,
+          "start": 84
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 92,
+          "start": 89
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 152,
+          "start": 149
+        },
+        {
+          "class": "qalqalah",
+          "end": 167,
+          "start": 166
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 197,
+          "start": 192
+        }
+      ],
+      "8": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 14,
+          "start": 9
+        },
+        {
+          "class": "ikhfa",
+          "end": 20,
+          "start": 15
+        },
+        {
+          "class": "qalqalah",
+          "end": 74,
+          "start": 73
+        },
+        {
+          "class": "ikhfa",
+          "end": 88,
+          "start": 86
+        },
+        {
+          "class": "ikhfa",
+          "end": 91,
+          "start": 89
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 98,
+          "start": 96
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 102,
+          "start": 100
+        },
+        {
+          "class": "qalqalah",
+          "end": 110,
+          "start": 109
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 124,
+          "start": 122
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 127,
+          "start": 125
+        }
+      ],
+      "9": []
+    },
+    "tajweed_basic": {
+      "1": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 17,
+              "rule": "ghunnah",
+              "start": 14
+            },
+            {
+              "end": 46,
+              "rule": "ghunnah",
+              "start": 43
+            },
+            {
+              "end": 69,
+              "rule": "ghunnah",
+              "start": 66
+            },
+            {
+              "end": 84,
+              "rule": "ghunnah",
+              "start": 81
+            },
+            {
+              "end": 158,
+              "rule": "ghunnah",
+              "start": 155
+            },
+            {
+              "end": 164,
+              "rule": "iqlab",
+              "start": 161
+            },
+            {
+              "end": 178,
+              "rule": "ghunnah",
+              "start": 175
+            },
+            {
+              "end": 212,
+              "rule": "idgham-bighunnah",
+              "start": 206
+            },
+            {
+              "end": 236,
+              "rule": "idgham-bighunnah",
+              "start": 230
+            },
+            {
+              "end": 284,
+              "rule": "idgham-bighunnah",
+              "start": 278
+            }
+          ],
+          "arabic_sha256": "0846317085bad3e7844d5f4c032cdc3a47f680f10b535c14a40f588fd9622731",
+          "ayah": 1,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 65
+        },
+        "payload_sha256": "2290cff62bf57c3d236515bcfb2e79ca57f9072a867ab4f6ec80e353503d61ba",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "10": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 22,
+              "rule": "izhar-syafawi",
+              "start": 20
+            },
+            {
+              "end": 117,
+              "rule": "ikhfa",
+              "start": 115
+            },
+            {
+              "end": 140,
+              "rule": "izhar-syafawi",
+              "start": 138
+            }
+          ],
+          "arabic_sha256": "e665a11b568d5ddd1b8978f286c70c04406fc90ed95db1d1e65283da143b9346",
+          "ayah": 10,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 65
+        },
+        "payload_sha256": "4559ea528cb68696d688e48255312b2460b0e9ce631f137924e1b8ec4cc02922",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "11": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 63,
+              "rule": "idgham-bilaghunnah",
+              "start": 57
+            },
+            {
+              "end": 144,
+              "rule": "ghunnah",
+              "start": 141
+            },
+            {
+              "end": 160,
+              "rule": "idgham-bighunnah",
+              "start": 154
+            },
+            {
+              "end": 167,
+              "rule": "iqlab",
+              "start": 164
+            },
+            {
+              "end": 217,
+              "rule": "ikhfa",
+              "start": 215
+            },
+            {
+              "end": 231,
+              "rule": "ikhfa",
+              "start": 229
+            }
+          ],
+          "arabic_sha256": "449177886004d8a64fce8eac6a14de99455f68a1e3d2780052a448118e861c19",
+          "ayah": 11,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 65
+        },
+        "payload_sha256": "d726bd6cea1df2e8999ace129ac977c13a77016d86b27e4a765bd407119c11cb",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "12": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 44,
+              "rule": "idgham-bighunnah",
+              "start": 38
+            },
+            {
+              "end": 91,
+              "rule": "izhar-syafawi",
+              "start": 89
+            },
+            {
+              "end": 105,
+              "rule": "ghunnah",
+              "start": 102
+            },
+            {
+              "end": 126,
+              "rule": "ghunnah",
+              "start": 123
+            },
+            {
+              "end": 153,
+              "rule": "ikhfa",
+              "start": 151
+            },
+            {
+              "end": 174,
+              "rule": "ghunnah",
+              "start": 171
+            },
+            {
+              "end": 210,
+              "rule": "izhar-halqi",
+              "start": 208
+            }
+          ],
+          "arabic_sha256": "7ab4183c75432c3cb6e97f60ac33638627b890372d7469867fe9cbc6e0d71e0e",
+          "ayah": 12,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 65
+        },
+        "payload_sha256": "c94fa5e4d95f7495ea5cd4bbcd425f8e2ce89b354a9c94928069c6d66dee23f7",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "2": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 28,
+              "rule": "ghunnah",
+              "start": 25
+            },
+            {
+              "end": 35,
+              "rule": "izhar-syafawi",
+              "start": 33
+            },
+            {
+              "end": 46,
+              "rule": "ghunnah",
+              "start": 43
+            },
+            {
+              "end": 79,
+              "rule": "ghunnah",
+              "start": 76
+            },
+            {
+              "end": 96,
+              "rule": "idgham-bighunnah",
+              "start": 90
+            },
+            {
+              "end": 125,
+              "rule": "idgham-bighunnah",
+              "start": 119
+            },
+            {
+              "end": 127,
+              "rule": "ikhfa",
+              "start": 125
+            },
+            {
+              "end": 131,
+              "rule": "izhar-syafawi",
+              "start": 129
+            },
+            {
+              "end": 175,
+              "rule": "izhar-syafawi",
+              "start": 173
+            },
+            {
+              "end": 194,
+              "rule": "ikhfa",
+              "start": 192
+            },
+            {
+              "end": 255,
+              "rule": "idgham-bighunnah",
+              "start": 249
+            }
+          ],
+          "arabic_sha256": "fbc5b1758ecc78f0b68b29dde074aa78a11281fd017ca0b9dd5893470fc09638",
+          "ayah": 2,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 65
+        },
+        "payload_sha256": "1806c835fc30b6a19bb50505d004a9e65d3cf47418c4667c087d757da26c93cd",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "3": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 18,
+              "rule": "izhar-halqi",
+              "start": 16
+            },
+            {
+              "end": 52,
+              "rule": "idgham-bighunnah",
+              "start": 46
+            },
+            {
+              "end": 98,
+              "rule": "ghunnah",
+              "start": 95
+            },
+            {
+              "end": 119,
+              "rule": "izhar-syafawi",
+              "start": 117
+            },
+            {
+              "end": 159,
+              "rule": "ikhfa",
+              "start": 157
+            }
+          ],
+          "arabic_sha256": "f35ce9fb43a06ffbcb01bb8671683e43efa815f6c2e8f2275289211d1b597801",
+          "ayah": 3,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 65
+        },
+        "payload_sha256": "2953c916b31ae4f461d834dea8872bc4a2372e30964085186ee1e48e226d47b6",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "4": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 48,
+              "rule": "idgham-bighunnah",
+              "start": 42
+            },
+            {
+              "end": 76,
+              "rule": "izhar-syafawi",
+              "start": 74
+            },
+            {
+              "end": 91,
+              "rule": "ghunnah",
+              "start": 88
+            },
+            {
+              "end": 129,
+              "rule": "izhar-syafawi",
+              "start": 127
+            },
+            {
+              "end": 174,
+              "rule": "ghunnah",
+              "start": 171
+            },
+            {
+              "end": 183,
+              "rule": "idgham-bighunnah",
+              "start": 177
+            },
+            {
+              "end": 194,
+              "rule": "izhar-syafawi",
+              "start": 192
+            },
+            {
+              "end": 213,
+              "rule": "idgham-bighunnah",
+              "start": 207
+            },
+            {
+              "end": 251,
+              "rule": "izhar-syafawi",
+              "start": 249
+            }
+          ],
+          "arabic_sha256": "73ed0d45a7afb6fd1ba9c5ba106ca16e64f441c8470d88c6e2945d90003d1511",
+          "ayah": 4,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 65
+        },
+        "payload_sha256": "d8fc55f332f1943ff941fa97481a315f125c5810c0941d9478bc691833101e20",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "5": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 11,
+              "rule": "izhar-syafawi",
+              "start": 9
+            },
+            {
+              "end": 26,
+              "rule": "ikhfa",
+              "start": 24
+            },
+            {
+              "end": 56,
+              "rule": "idgham-bighunnah",
+              "start": 50
+            },
+            {
+              "end": 84,
+              "rule": "izhar-halqi",
+              "start": 82
+            },
+            {
+              "end": 109,
+              "rule": "izhar-syafawi",
+              "start": 107
+            }
+          ],
+          "arabic_sha256": "606b8db10454221c02e2657d7a0ae270c895645fb2d16a568b5f017342a7f658",
+          "ayah": 5,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 65
+        },
+        "payload_sha256": "d85d25240efe4acefc2139508efcb6e165f1529cd1d39abbea9fdf38136f0d89",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "6": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 15,
+              "rule": "ghunnah",
+              "start": 12
+            },
+            {
+              "end": 20,
+              "rule": "izhar-halqi",
+              "start": 18
+            },
+            {
+              "end": 34,
+              "rule": "ikhfa",
+              "start": 32
+            },
+            {
+              "end": 42,
+              "rule": "idgham-mimi",
+              "start": 36
+            },
+            {
+              "end": 48,
+              "rule": "idgham-bighunnah",
+              "start": 42
+            },
+            {
+              "end": 56,
+              "rule": "izhar-syafawi",
+              "start": 54
+            },
+            {
+              "end": 79,
+              "rule": "ghunnah",
+              "start": 76
+            },
+            {
+              "end": 114,
+              "rule": "ikhfa",
+              "start": 112
+            },
+            {
+              "end": 120,
+              "rule": "ghunnah",
+              "start": 117
+            },
+            {
+              "end": 135,
+              "rule": "ikhfa",
+              "start": 133
+            },
+            {
+              "end": 142,
+              "rule": "ikhfa",
+              "start": 140
+            },
+            {
+              "end": 161,
+              "rule": "ghunnah",
+              "start": 158
+            },
+            {
+              "end": 182,
+              "rule": "izhar-syafawi",
+              "start": 180
+            },
+            {
+              "end": 215,
+              "rule": "izhar-syafawi",
+              "start": 213
+            },
+            {
+              "end": 229,
+              "rule": "ghunnah",
+              "start": 226
+            },
+            {
+              "end": 269,
+              "rule": "ikhfa-syafawi",
+              "start": 267
+            },
+            {
+              "end": 290,
+              "rule": "ikhfa",
+              "start": 288
+            },
+            {
+              "end": 304,
+              "rule": "izhar-syafawi",
+              "start": 302
+            }
+          ],
+          "arabic_sha256": "afa0229fcae946cf897422ad00bc9ef799b3b284be3785af5e8e55887ddefee3",
+          "ayah": 6,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 65
+        },
+        "payload_sha256": "92edeeff1cde6536d90c35e65d3a1e50417e00bdcbd535696b6c0a13de0dfd37",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "7": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 6,
+              "rule": "ikhfa",
+              "start": 4
+            },
+            {
+              "end": 26,
+              "rule": "idgham-bighunnah",
+              "start": 20
+            },
+            {
+              "end": 28,
+              "rule": "ikhfa",
+              "start": 26
+            },
+            {
+              "end": 45,
+              "rule": "ikhfa",
+              "start": 43
+            },
+            {
+              "end": 79,
+              "rule": "ikhfa",
+              "start": 77
+            },
+            {
+              "end": 89,
+              "rule": "ghunnah",
+              "start": 86
+            },
+            {
+              "end": 198,
+              "rule": "idgham-bighunnah",
+              "start": 192
+            }
+          ],
+          "arabic_sha256": "65dbfaa4742fe8d7f4f30131e7cc714d564d7667d04d4c5f3fa432c15f77acbd",
+          "ayah": 7,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 65
+        },
+        "payload_sha256": "8d4d7cb97813a9830da5788823a8fd3845a27f8363ee8b3cc15f6640669580d3",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "8": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 15,
+              "rule": "idgham-bighunnah",
+              "start": 9
+            },
+            {
+              "end": 17,
+              "rule": "ikhfa",
+              "start": 15
+            },
+            {
+              "end": 26,
+              "rule": "izhar-halqi",
+              "start": 24
+            },
+            {
+              "end": 43,
+              "rule": "izhar-syafawi",
+              "start": 41
+            },
+            {
+              "end": 129,
+              "rule": "ghunnah",
+              "start": 126
+            }
+          ],
+          "arabic_sha256": "74efbee3d5712cdcfcea59af86736a518cc2d20b5afdaa83634401fa2631f966",
+          "ayah": 8,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 65
+        },
+        "payload_sha256": "32937138a5383f99d2018a33fbc11c87b3fc617cf39d12c08ae7d3ecdb61e0f2",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "9": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 22,
+              "rule": "izhar-syafawi",
+              "start": 20
+            },
+            {
+              "end": 50,
+              "rule": "izhar-syafawi",
+              "start": 48
+            }
+          ],
+          "arabic_sha256": "a241fee9c60893331c65a37a5c3093ad690dc0c84b4ce2e09d6e4a8dbbf5bee1",
+          "ayah": 9,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 65
+        },
+        "payload_sha256": "2b0eeadf02aa27de8e09596951c479e80087bcc116ddff2362f04899f6c6be88",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      }
+    },
+    "text": {
+      "1": "يٰٓاَيُّهَا النَّبِيُّ اِذَا طَلَّقْتُمُ النِّسَاۤءَ فَطَلِّقُوْهُنَّ لِعِدَّتِهِنَّ وَاَحْصُوا الْعِدَّةَۚ وَاتَّقُوا اللّٰهَ رَبَّكُمْۚ  لَا تُخْرِجُوْهُنَّ مِنْۢ بُيُوْتِهِنَّ وَلَا يَخْرُجْنَ اِلَّآ اَنْ يَّأْتِيْنَ بِفَاحِشَةٍ مُّبَيِّنَةٍۗ وَتِلْكَ حُدُوْدُ اللّٰهِ ۗوَمَنْ يَّتَعَدَّ حُدُوْدَ اللّٰهِ فَقَدْ ظَلَمَ نَفْسَهٗ ۗ لَا تَدْرِيْ لَعَلَّ اللّٰهَ يُحْدِثُ بَعْدَ ذٰلِكَ اَمْرًا",
+      "10": "اَعَدَّ اللّٰهُ لَهُمْ عَذَابًا شَدِيْدًا فَاتَّقُوا اللّٰهَ يٰٓاُولِى الْاَلْبَابِۛ الَّذِيْنَ اٰمَنُوْا ۛ قَدْ اَنْزَلَ اللّٰهُ اِلَيْكُمْ ذِكْرًاۙ ",
+      "11": "رَّسُوْلًا يَّتْلُوْا عَلَيْكُمْ اٰيٰتِ اللّٰهِ مُبَيِّنٰتٍ لِّيُخْرِجَ الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ مِنَ الظُّلُمٰتِ اِلَى النُّوْرِۗ وَمَنْ يُّؤْمِنْۢ بِاللّٰهِ وَيَعْمَلْ صَالِحًا يُّدْخِلْهُ جَنّٰتٍ تَجْرِيْ مِنْ تَحْتِهَا الْاَنْهٰرُ خٰلِدِيْنَ فِيْهَآ اَبَدًاۗ قَدْ اَحْسَنَ اللّٰهُ لَهٗ رِزْقًا ",
+      "12": "اَللّٰهُ الَّذِيْ خَلَقَ سَبْعَ سَمٰوٰتٍ وَّمِنَ الْاَرْضِ مِثْلَهُنَّۗ يَتَنَزَّلُ الْاَمْرُ بَيْنَهُنَّ لِتَعْلَمُوْٓا اَنَّ اللّٰهَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ ەۙ وَّاَنَّ اللّٰهَ قَدْ اَحَاطَ بِكُلِّ شَيْءٍ عِلْمًا ࣖ",
+      "2": "فَاِذَا بَلَغْنَ اَجَلَهُنَّ فَاَمْسِكُوْهُنَّ بِمَعْرُوْفٍ اَوْ فَارِقُوْهُنَّ بِمَعْرُوْفٍ وَّاَشْهِدُوْا ذَوَيْ عَدْلٍ مِّنْكُمْ وَاَقِيْمُوا الشَّهَادَةَ لِلّٰهِ ۗذٰلِكُمْ يُوْعَظُ بِهٖ مَنْ كَانَ يُؤْمِنُ بِاللّٰهِ وَالْيَوْمِ الْاٰخِرِ ەۗ وَمَنْ يَّتَّقِ اللّٰهَ يَجْعَلْ لَّهٗ مَخْرَجًا ۙ",
+      "3": "وَّيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُۗ وَمَنْ يَّتَوَكَّلْ عَلَى اللّٰهِ فَهُوَ حَسْبُهٗ ۗاِنَّ اللّٰهَ بَالِغُ اَمْرِهٖۗ قَدْ جَعَلَ اللّٰهُ لِكُلِّ شَيْءٍ قَدْرًا ",
+      "4": "وَالّٰۤـِٔيْ يَىِٕسْنَ مِنَ الْمَحِيْضِ مِنْ نِّسَاۤىِٕكُمْ اِنِ ارْتَبْتُمْ فَعِدَّتُهُنَّ ثَلٰثَةُ اَشْهُرٍۙ وَّالّٰۤـِٔيْ لَمْ يَحِضْنَۗ وَاُولٰتُ الْاَحْمَالِ اَجَلُهُنَّ اَنْ يَّضَعْنَ حَمْلَهُنَّۗ وَمَنْ يَّتَّقِ اللّٰهَ يَجْعَلْ لَّهٗ مِنْ اَمْرِهٖ يُسْرًا ",
+      "5": "ذٰلِكَ اَمْرُ اللّٰهِ اَنْزَلَهٗٓ اِلَيْكُمْۗ وَمَنْ يَّتَّقِ اللّٰهَ يُكَفِّرْ عَنْهُ سَيِّاٰتِهٖ وَيُعْظِمْ لَهٗٓ اَجْرًا ",
+      "6": "اَسْكِنُوْهُنَّ مِنْ حَيْثُ سَكَنْتُمْ مِّنْ وُّجْدِكُمْ وَلَا تُضَاۤرُّوْهُنَّ لِتُضَيِّقُوْا عَلَيْهِنَّۗ وَاِنْ كُنَّ اُولٰتِ حَمْلٍ فَاَنْفِقُوْا عَلَيْهِنَّ حَتّٰى يَضَعْنَ حَمْلَهُنَّۚ فَاِنْ اَرْضَعْنَ لَكُمْ فَاٰتُوْهُنَّ اُجُوْرَهُنَّۚ وَأْتَمِرُوْا بَيْنَكُمْ بِمَعْرُوْفٍۚ وَاِنْ تَعَاسَرْتُمْ فَسَتُرْضِعُ لَهٗٓ اُخْرٰىۗ ",
+      "7": "لِيُنْفِقْ ذُوْ سَعَةٍ مِّنْ سَعَتِهٖۗ وَمَنْ قُدِرَ عَلَيْهِ رِزْقُهٗ فَلْيُنْفِقْ مِمَّآ اٰتٰىهُ اللّٰهُ ۗ لَا يُكَلِّفُ اللّٰهُ نَفْسًا اِلَّا مَآ اٰتٰىهَاۗ سَيَجْعَلُ اللّٰهُ بَعْدَ عُسْرٍ يُّسْرًا ࣖ ",
+      "8": "وَكَاَيِّنْ مِّنْ قَرْيَةٍ عَتَتْ عَنْ اَمْرِ رَبِّهَا وَرُسُلِهٖ فَحَاسَبْنٰهَا حِسَابًا شَدِيْدًاۙ وَّعَذَّبْنٰهَا عَذَابًا نُّكْرًا ",
+      "9": "فَذَاقَتْ وَبَالَ اَمْرِهَا وَكَانَ عَاقِبَةُ اَمْرِهَا خُسْرًا "
+    },
+    "translations": {
+      "en": {
+        "name": "ath-Thalaq",
+        "text": {
+          "1": "O Prophet! If any of you divorce women, divorce them during their period of purity, and calculate their term. And be pious before God, your Lord. And do not evict them from their homes, nor shall they leave, unless they have committed a proven adultery. These are the limits of God-whoever oversteps God's limits has wronged his own soul. You never know; God may afterwards bring about a new situation.",
+          "10": "God has prepared for them a severe retribution. So beware of God, O you who possess intellect and have faith. God has sent down to you a Reminder.",
+          "11": "A messenger who recites to you God's Verses, clear and distinct, that he may bring those who believe and work righteousness from darkness into light. Whoever believes in God and acts with integrity, He will admit him into gardens beneath which rivers flow, therein to abide forever. God has given him an excellent provision.",
+          "12": "God is He Who created seven heavens, and their like of earth. The command descends through them, so that you may know that God is Capable of everything, and that God Encompasses everything in knowledge.",
+          "2": "Once they have reached their term, either retain them honorably, or separate from them honorably. And call to witness two just people from among you, and give upright testimony for God. By that is exhorted whoever believes in God and the Last Day. And whoever fears God-He will make a way out for him.",
+          "3": "And will provide for him from where he never expected. Whoever relies on God-He will suffice him. God will accomplish His purpose. God has set a measure to all things.",
+          "4": "As for those of your women who have reached menopause, if you have any doubts, their term shall be three months-and also for those who have not yet menstruated. As for those who are pregnant, their term shall be until they have delivered. Whoever fears God-He will make things easy for him.",
+          "5": "This is the ordinance of God, which He sent down to you. Whoever fears God-He will remit his sins, and will amplify his reward.",
+          "6": "Allow them to reside where you reside, according to your means, and do not harass them in order to make things difficult for them. If they are pregnant, spend on them until they give birth. And if they nurse your infant, give them their payment. And conduct your relation in amity. But if you disagree, then let another woman nurse him.",
+          "7": "The wealthy shall spend according to his means; and he whose resources are restricted shall spend according to what God has given him. God never burdens a soul beyond what He has given it. God will bring ease after hardship.",
+          "8": "How many a town defied the command of its Lord and His messengers? So We held it strictly accountable, and We punished it with a dreadful punishment.",
+          "9": "It tasted the result of its decisions, and the outcome of its decisions was perdition."
+        }
+      },
+      "id": {
+        "name": "Talak",
+        "text": {
+          "1": "Wahai Nabi, apabila kamu menceraikan istri-istrimu, hendaklah kamu ceraikan mereka pada waktu mereka dapat (menghadapi) idahnya (yang wajar), dan hitunglah waktu idah itu, serta bertakwalah kepada Allah Tuhanmu. Janganlah kamu keluarkan mereka dari rumahnya dan janganlah (diizinkan) keluar kecuali jika mereka mengerjakan perbuatan keji yang jelas. Itulah hukum-hukum Allah. Siapa melanggar hukum-hukum Allah, maka sungguh, dia telah berbuat zalim terhadap dirinya sendiri. Kamu tidak mengetahui boleh jadi setelah itu Allah mengadakan suatu ketentuan yang baru. ",
+          "10": "Allah telah menyediakan azab yang sangat pedih bagi mereka. Maka, bertakwalah kepada Allah, wahai ululalbab (orang-orang yang berakal sehat, berhati bersih, dan cerdas,) (yaitu) orang-orang yang beriman. Sungguh, Allah telah menurunkan peringatan kepadamu ",
+          "11": "(berupa) seorang Rasul yang membacakan ayat-ayat Allah kepadamu yang menerangkan (bermacam-macam hukum) agar dia mengeluarkan orang-orang yang beriman dan mengerjakan kebajikan dari kegelapan kepada cahaya. Siapa yang beriman kepada Allah dan mengerjakan kebajikan, niscaya akan Dia masukkan ke dalam surga-surga yang mengalir di bawahnya sungai-sungai. Mereka kekal di dalamnya selama-lamanya. Sungguh, Allah telah menganugerahkan rezeki yang baik kepadanya. ",
+          "12": "Allahlah yang menciptakan tujuh langit dan (menciptakan pula) bumi seperti itu. Perintah-Nya berlaku padanya agar kamu mengetahui bahwa Allah Maha Kuasa atas segala sesuatu dan ilmu Allah benar-benar meliputi segala sesuatu.",
+          "2": "Apabila mereka telah mendekati akhir idahnya, rujuklah dengan mereka secara baik atau lepaskanlah mereka secara baik dan persaksikanlah dengan dua orang saksi yang adil dari kamu dan hendaklah kamu tegakkan kesaksian itu karena Allah. Yang demikian itu dinasihatkan kepada orang-orang di antara kamu yang beriman kepada Allah dan hari akhir. Siapa yang bertakwa kepada Allah, niscaya Dia akan membukakan jalan keluar baginya ",
+          "3": "dan menganugerahkan kepadanya rezeki dari arah yang tidak dia duga. Siapa yang bertawakal kepada Allah, niscaya Allah akan mencukupkan (keperluan)-nya. Sesungguhnya Allahlah yang menuntaskan urusan-Nya. Sungguh, Allah telah membuat ketentuan bagi setiap sesuatu.",
+          "4": "Perempuan-perempuan yang tidak mungkin haid lagi (menopause) di antara istri-istrimu jika kamu ragu-ragu (tentang masa idahnya) maka idahnya adalah tiga bulan. Begitu (pula) perempuan-perempuan yang tidak haid (belum dewasa). Adapun perempuan-perempuan yang hamil, waktu idah mereka adalah sampai mereka melahirkan kandungannya. Siapa yang bertakwa kepada Allah, niscaya Dia menjadikan kemudahan baginya dalam urusannya. ",
+          "5": "(Ketentuan idah) itu merupakan perintah Allah yang diturunkan-Nya kepada kamu. Siapa yang bertakwa kepada Allah, niscaya Allah akan menghapus kesalahan-kesalahannya dan akan memperbesar pahala baginya. ",
+          "6": "Tempatkanlah mereka (para istri yang dicerai) di mana kamu bertempat tinggal menurut kemampuanmu dan janganlah kamu menyusahkan mereka untuk menyempitkan (hati) mereka. Jika mereka (para istri yang dicerai) itu sedang hamil, maka berikanlah kepada mereka nafkahnya sampai mereka melahirkan, kemudian jika mereka menyusukan (anak-anak)-mu maka berikanlah imbalannya kepada mereka; dan musyawarahkanlah di antara kamu (segala sesuatu) dengan baik; dan jika kamu sama-sama menemui kesulitan (dalam hal penyusuan), maka perempuan lain boleh menyusukan (anak itu) untuknya.",
+          "7": "Hendaklah orang yang lapang (rezekinya) memberi nafkah menurut kemampuannya, dan orang yang disempitkan rezekinya, hendaklah memberi nafkah dari apa (harta) yang dianugerahkan Allah kepadanya. Allah tidak membebani kepada seseorang melainkan (sesuai) dengan apa yang dianugerahkan Allah kepadanya. Allah kelak akan menganugerahkan kelapangan setelah kesempitan. ",
+          "8": "Betapa banyak (penduduk) negeri yang mendurhakai perintah Tuhan mereka dan rasul-rasul-Nya, maka Kami buat perhitungan terhadap penduduk negeri itu dengan perhitungan yang ketat, dan Kami azab mereka dengan azab yang mengerikan.",
+          "9": "Maka, mereka telah merasakan akibat buruk dari perbuatannya, dan akibat perbuatan mereka itu adalah kerugian yang besar. "
+        }
+      }
     }
+  }
 }

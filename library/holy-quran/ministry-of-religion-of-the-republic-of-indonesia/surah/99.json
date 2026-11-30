@@ -1,146 +1,634 @@
 {
-    "99": {
-        "number": "99",
-        "name": "الزلزلة",
-        "name_latin": "Az-Zalzalah",
-        "number_of_ayah": "8",
-        "text": {
-            "1": "اِذَا زُلْزِلَتِ الْاَرْضُ زِلْزَالَهَاۙ",
-            "2": "وَاَخْرَجَتِ الْاَرْضُ اَثْقَالَهَاۙ",
-            "3": "وَقَالَ الْاِنْسَانُ مَا لَهَاۚ",
-            "4": "يَوْمَىِٕذٍ تُحَدِّثُ اَخْبَارَهَاۙ",
-            "5": "بِاَنَّ رَبَّكَ اَوْحٰى لَهَاۗ",
-            "6": "يَوْمَىِٕذٍ يَّصْدُرُ النَّاسُ اَشْتَاتًا ەۙ لِّيُرَوْا اَعْمَالَهُمْۗ",
-            "7": "فَمَنْ يَّعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَّرَهٗۚ",
-            "8": "وَمَنْ يَّعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَّرَهٗ ࣖ"
+  "99": {
+    "kemenag": {
+      "ayah": {
+        "1": {
+          "arabic": "اِذَا زُلْزِلَتِ الْاَرْضُ زِلْزَالَهَاۙ",
+          "arabic_words": [
+            "اِذَا",
+            "زُلْزِلَتِ",
+            "الْاَرْضُ",
+            "زِلْزَالَهَاۙ"
+          ],
+          "ayah": 1,
+          "footnotes": null,
+          "id": 6139,
+          "juz": 30,
+          "kitabah": "اِذَا زُلْزِلَتِ الْاَرْضُ زِلْزَالَهَاۙ",
+          "latin": "Iżā zulzilatil-arḍu zilzālahā.",
+          "manzil": 7,
+          "page": 599,
+          "quarter_hizb": 60.5,
+          "surah": {
+            "arabic": "الزّلزلة",
+            "id": 99,
+            "latin": "Az-Zalzalah",
+            "location": "Madaniyah",
+            "num_ayah": 8,
+            "page": 599,
+            "translation": "Guncangan",
+            "transliteration": "Az-Zalzalah"
+          },
+          "surah_id": 99,
+          "translation": "Apabila bumi diguncangkan dengan guncangan yang dahsyat,",
+          "updated_at": null
         },
-        "translations": {
-            "id": {
-                "name": "Guncangan",
-                "text": {
-                    "1": "Apabila bumi diguncangkan dengan guncangan yang dahsyat,",
-                    "2": "dan bumi telah mengeluarkan beban-beban berat (yang dikandung)nya,",
-                    "3": "Dan manusia bertanya, “Apa yang terjadi pada bumi ini?”",
-                    "4": "Pada hari itu bumi menyampaikan beritanya,",
-                    "5": "karena sesungguhnya Tuhanmu telah memerintahkan (yang sedemikian itu) padanya.",
-                    "6": "Pada hari itu manusia keluar dari kuburnya dalam keadaan berkelompok-kelompok, untuk diperlihatkan kepada mereka (balasan) semua perbuatannya.",
-                    "7": "Maka barangsiapa mengerjakan kebaikan seberat zarrah, niscaya dia akan melihat (balasan)nya,",
-                    "8": "dan barangsiapa mengerjakan kejahatan seberat zarrah, niscaya dia akan melihat (balasan)nya."
-                }
-            },
-            "en": {
-                "name": "al-Zalzalah",
-                "text": {
-                    "1": "When the earth is shaken with its quake.",
-                    "2": "And the earth brings out its loads.",
-                    "3": "And man says, \"What is the matter with it?\"",
-                    "4": "On that Day, it will tell its tales.",
-                    "5": "For your Lord will have inspired it.",
-                    "6": "On that Day, the people will emerge in droves, to be shown their works.",
-                    "7": "Whoever has done an atom's weight of good will see it.",
-                    "8": "And whoever has done an atom's weight of evil will see it."
-                }
-            }
+        "2": {
+          "arabic": "وَاَخْرَجَتِ الْاَرْضُ اَثْقَالَهَاۙ",
+          "arabic_words": [
+            "وَاَخْرَجَتِ",
+            "الْاَرْضُ",
+            "اَثْقَالَهَاۙ"
+          ],
+          "ayah": 2,
+          "footnotes": null,
+          "id": 6140,
+          "juz": 30,
+          "kitabah": "وَاَخْرَجَتِ الْاَرْضُ اَثْقَالَهَاۙ",
+          "latin": "Wa akhrajatil-arḍu aṡqālahā.",
+          "manzil": 7,
+          "page": 599,
+          "quarter_hizb": 60.5,
+          "surah": {
+            "arabic": "الزّلزلة",
+            "id": 99,
+            "latin": "Az-Zalzalah",
+            "location": "Madaniyah",
+            "num_ayah": 8,
+            "page": 599,
+            "translation": "Guncangan",
+            "transliteration": "Az-Zalzalah"
+          },
+          "surah_id": 99,
+          "translation": "bumi mengeluarkan isi perutnya,",
+          "updated_at": null
         },
-        "tafsir": {
-            "id": {
-                "text": {
-                    "1": "Dalam ayat ini, Allah mengungkapkan bahwa bumi bergeletar dan berguncang sedahsyat-dahsyatnya, sebagaimana diterangkan firman Allah dalam ayat lain:\n\nWahai manusia! Bertakwalah kepada Tuhanmu; sungguh, guncangan (hari) Kiamat itu adalah suatu (kejadian) yang sangat besar. (al-hajj/22: 1)\n\nApabila bumi diguncangkan sedahsyat-dahsyatnya. (al-Waqi'ah/56: 4).\n\nKeterangan ini menunjukkan tentang dahsyatnya keadaan ketika itu. Hal itu dimaksudkan untuk menarik perhatian orang-orang kafir agar memikirkan dan merenungkannya. Seakan-akan dikatakan kepada mereka bahwa apabila bumi sebagai benda padat bisa bergeletar dengan dahsyat pada hari itu, maka mengapa mereka sendiri tidak mau sadar dari kelalaian dengan meninggalkan kekafirannya.",
-                    "2": "Dalam ayat ini, Allah menyatakan bahwa pada hari terjadi kegun-cangan itu, karena dahsyatnya, bumi menghamburkan isi perutnya yang terpendam berupa logam, harta simpanan, dan mayat-mayat dari kubur. Dalam ayat lain, Allah berfirman:\n\nDan apabila bumi diratakan, dan memuntahkan apa yang ada di dalamnya dan menjadi kosong. (al-Insyiqaq/84: 3-4)\n\nContohnya, sebagaimana terjadi dengan letusan gunung Krakatau pada tahun 1883, gempa dan tsunami di Aceh pada tahun 2004, lumpur panas di Sidoarjo Jawa Timur sejak tahun 2006, dan lain-lain yang begitu dahsyat sehingga mengeluarkan lava dan isi perut bumi. Guncangan pada hari kiamat jauh lebih dahsyat lagi.",
-                    "3": "Dalam ayat ini, Allah mengungkapkan bahwa orang-orang yang mengalami dan menyaksikan kejadian yang dahsyat dan membuat terperanjat orang-orang yang melihatnya, berkata, \"Apa gerangan yang terjadi pada bumi. Ini belum pernah terjadi sebelumnya?\" Dalam ayat lain, Allah berfirman:\n\nDan kamu melihat manusia dalam keadaan mabuk, padahal sebenarnya mereka tidak mabuk. (al-hajj/22: 2)",
-                    "4": "Dalam ayat ini, Allah menyatakan bahwa ketika terjadinya keguncangan yang dahsyat itu, saat bumi bergetar dan mengalami kehancuran serta kerusakan, seakan-akan ia menjelaskan kepada manusia bahwa kejadian yang belum pernah terjadi ini tidak menurut ketentuan yang berlaku bagi alam semesta dalam keadaan biasa.\n\nAllah menjelaskan bahwa sebab terjadinya keguncangan tersebut adalah atas perintah-Nya semata. Ketika bumi diperintahkan hancur, maka bumi akan hancur luluh.\n\nPada dasarnya ayat 1-5 di atas berkenaan dengan hari kiamat. Namun dari sekala lebih kecil ayat-ayat tersebut dapat ditafsirkan dengan proses geologi terjadinya gempa, yang sudah barang tentu besarannya jauh lebih kecil dibanding kejadian kiamat kelak.\n\nSeperti telah dijelaskan sebelumnya menurut kajian ilmiah bahwa lempengan-lempengan kulit bumi bergerak dan saling berinteraksi satu sama lain. Pada tempat-tempat saling bertemu, pertemuan lempengan ini menimbulkan gempa bumi. Sebagai contoh adalah Indonesia yang merupakan tempat pertemuan tiga lempeng: Eurasia, Pasifik, dan Indo-Australia. Bila dua lempeng bertemu, maka terjadi tekanan (beban) yang terus menerus, dan bila lempengan tidak tahan lagi menahan tekanan (beban) tersebut, maka lepaslah beban yang telah terkumpul ratusan tahun itu, dan dikeluarkan dalam bentuk gempa bumi.\n\nPada hari itu bumi 'menceritakan beritanya. Beban berat yang dikeluarkan dalam bentuk gempa bumi, merupakan satu proses geologi yang berjalan bertahun-tahun. Begitu seterusnya, setiap selesai beban dilepaskan, kembali proses pengumpulan beban terjadi. Proses geologi atau berita geologi ini dapat direkam baik secara alami maupun dengan menggunakan peralatan geofisika ataupun geodesi (lihat juga an-Naml/27: 88, ath-thur/52: 6). Telaah tentang gempa bumi dapat dilihat pula pada Surah an-Naba'/78: 17-20.",
-                    "5": "Dalam ayat ini, Allah menyatakan bahwa ketika terjadinya keguncangan yang dahsyat itu, saat bumi bergetar dan mengalami kehancuran serta kerusakan, seakan-akan ia menjelaskan kepada manusia bahwa kejadian yang belum pernah terjadi ini tidak menurut ketentuan yang berlaku bagi alam semesta dalam keadaan biasa.\n\nAllah menjelaskan bahwa sebab terjadinya keguncangan tersebut adalah atas perintah-Nya semata. Ketika bumi diperintahkan hancur, maka bumi akan hancur luluh.\n\nPada dasarnya ayat 1-5 di atas berkenaan dengan hari kiamat. Namun dari sekala lebih kecil ayat-ayat tersebut dapat ditafsirkan dengan proses geologi terjadinya gempa, yang sudah barang tentu besarannya jauh lebih kecil dibanding kejadian kiamat kelak.\n\nSeperti telah dijelaskan sebelumnya menurut kajian ilmiah bahwa lempengan-lempengan kulit bumi bergerak dan saling berinteraksi satu sama lain. Pada tempat-tempat saling bertemu, pertemuan lempengan ini menimbulkan gempa bumi. Sebagai contoh adalah Indonesia yang merupakan tempat pertemuan tiga lempeng: Eurasia, Pasifik, dan Indo-Australia. Bila dua lempeng bertemu, maka terjadi tekanan (beban) yang terus menerus, dan bila lempengan tidak tahan lagi menahan tekanan (beban) tersebut, maka lepaslah beban yang telah terkumpul ratusan tahun itu, dan dikeluarkan dalam bentuk gempa bumi.\n\nPada hari itu bumi 'menceritakan beritanya. Beban berat yang dikeluarkan dalam bentuk gempa bumi, merupakan satu proses geologi yang berjalan bertahun-tahun. Begitu seterusnya, setiap selesai beban dilepaskan, kembali proses pengumpulan beban terjadi. Proses geologi atau berita geologi ini dapat direkam baik secara alami maupun dengan menggunakan peralatan geofisika ataupun geodesi (lihat juga an-Naml/27: 88, ath-thur/52: 6). Telaah tentang gempa bumi dapat dilihat pula pada Surah an-Naba'/78: 17-20.",
-                    "6": "Dalam ayat ini, Allah menerangkan bahwa pada hari terjadinya kerusakan dan kehancuran bagi bumi serta terjadinya alam baru dan hidup baru, muncullah manusia dalam keadaan yang berbeda-beda dan berkelompok. Orang-orang yang beramal baik tidak sama dengan orang-orang jahat. Orang-orang yang taat tidak sama dengan orang yang berbuat maksiat. Mereka muncul untuk diperlihatkan Allah kepada mereka apa yang telah mereka lakukan dan untuk memetik hasil usaha mereka selama hidup di dunia.",
-                    "7": "Dalam ayat-ayat ini, Allah merincikan balasan amal masing-masing. Barang siapa beramal baik, walaupun hanya seberat atom niscaya akan diterima balasannya, dan begitu pula yang beramal jahat walaupun hanya seberat atom akan merasakan balasannya. Amal kebajikan orang-orang kafir tidak dapat menolong dan melepaskannya dari siksa karena kekafirannya. Mereka akan tetap sengsara selama-lamanya di dalam neraka.",
-                    "8": "Dalam ayat-ayat ini, Allah merincikan balasan amal masing-masing. Barang siapa beramal baik, walaupun hanya seberat atom niscaya akan diterima balasannya, dan begitu pula yang beramal jahat walaupun hanya seberat atom akan merasakan balasannya. Amal kebajikan orang-orang kafir tidak dapat menolong dan melepaskannya dari siksa karena kekafirannya. Mereka akan tetap sengsara selama-lamanya di dalam neraka."
-                }
-            }
+        "3": {
+          "arabic": "وَقَالَ الْاِنْسَانُ مَا لَهَاۚ",
+          "arabic_words": [
+            "وَقَالَ",
+            "الْاِنْسَانُ",
+            "مَا",
+            "لَهَاۚ"
+          ],
+          "ayah": 3,
+          "footnotes": null,
+          "id": 6141,
+          "juz": 30,
+          "kitabah": "وَقَالَ الْاِنْسَانُ مَا لَهَاۚ",
+          "latin": "Wa qālal-insānu mā lahā.",
+          "manzil": 7,
+          "page": 599,
+          "quarter_hizb": 60.5,
+          "surah": {
+            "arabic": "الزّلزلة",
+            "id": 99,
+            "latin": "Az-Zalzalah",
+            "location": "Madaniyah",
+            "num_ayah": 8,
+            "page": 599,
+            "translation": "Guncangan",
+            "transliteration": "Az-Zalzalah"
+          },
+          "surah_id": 99,
+          "translation": "dan manusia bertanya, “Apa yang terjadi dengannya (bumi)?”",
+          "updated_at": null
         },
-        "tajweed": {
-            "1": [],
-            "2": [],
-            "3": [
-                {
-                    "class": "ikhfa",
-                    "start": 13,
-                    "end": 17
-                }
-            ],
-            "4": [
-                {
-                    "class": "ikhfa",
-                    "start": 9,
-                    "end": 14
-                }
-            ],
-            "5": [
-                {
-                    "class": "ghunnah",
-                    "start": 4,
-                    "end": 6
-                }
-            ],
-            "6": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 9,
-                    "end": 14
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 24,
-                    "end": 26
-                },
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 38,
-                    "end": 40
-                },
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 44,
-                    "end": 46
-                }
-            ],
-            "7": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 4,
-                    "end": 9
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 39,
-                    "end": 41
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 42,
-                    "end": 44
-                }
-            ],
-            "8": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 4,
-                    "end": 9
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 32,
-                    "end": 37
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 37,
-                    "end": 40
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 41,
-                    "end": 43
-                }
-            ]
+        "4": {
+          "arabic": "يَوْمَىِٕذٍ تُحَدِّثُ اَخْبَارَهَاۙ",
+          "arabic_words": [
+            "يَوْمَىِٕذٍ",
+            "تُحَدِّثُ",
+            "اَخْبَارَهَاۙ"
+          ],
+          "ayah": 4,
+          "footnotes": null,
+          "id": 6142,
+          "juz": 30,
+          "kitabah": "يَوْمَىِٕذٍ تُحَدِّثُ اَخْبَارَهَاۙ",
+          "latin": "Yauma'iżin tuḥaddiṡu akhbārahā.",
+          "manzil": 7,
+          "page": 599,
+          "quarter_hizb": 60.5,
+          "surah": {
+            "arabic": "الزّلزلة",
+            "id": 99,
+            "latin": "Az-Zalzalah",
+            "location": "Madaniyah",
+            "num_ayah": 8,
+            "page": 599,
+            "translation": "Guncangan",
+            "transliteration": "Az-Zalzalah"
+          },
+          "surah_id": 99,
+          "translation": "Pada hari itu (bumi) menyampaikan berita (tentang apa yang diperbuat manusia di atasnya)",
+          "updated_at": null
+        },
+        "5": {
+          "arabic": "بِاَنَّ رَبَّكَ اَوْحٰى لَهَاۗ",
+          "arabic_words": [
+            "بِاَنَّ",
+            "رَبَّكَ",
+            "اَوْحٰى",
+            "لَهَاۗ"
+          ],
+          "ayah": 5,
+          "footnotes": null,
+          "id": 6143,
+          "juz": 30,
+          "kitabah": "بِاَنَّ رَبَّكَ اَوْحٰى لَهَاۗ",
+          "latin": "Bi'anna rabbaka auḥā lahā.",
+          "manzil": 7,
+          "page": 599,
+          "quarter_hizb": 60.5,
+          "surah": {
+            "arabic": "الزّلزلة",
+            "id": 99,
+            "latin": "Az-Zalzalah",
+            "location": "Madaniyah",
+            "num_ayah": 8,
+            "page": 599,
+            "translation": "Guncangan",
+            "transliteration": "Az-Zalzalah"
+          },
+          "surah_id": 99,
+          "translation": "karena sesungguhnya Tuhanmu telah memerintahkan (yang demikian itu) kepadanya.",
+          "updated_at": null
+        },
+        "6": {
+          "arabic": "يَوْمَىِٕذٍ يَّصْدُرُ النَّاسُ اَشْتَاتًا ەۙ لِّيُرَوْا اَعْمَالَهُمْۗ",
+          "arabic_words": [
+            "يَوْمَىِٕذٍ",
+            "يَّصْدُرُ",
+            "النَّاسُ",
+            "اَشْتَاتًا",
+            "ەۙ",
+            "لِّيُرَوْا",
+            "اَعْمَالَهُمْۗ"
+          ],
+          "ayah": 6,
+          "footnotes": null,
+          "id": 6144,
+          "juz": 30,
+          "kitabah": "يَوْمَىِٕذٍ يَّصْدُرُ النَّاسُ اَشْتَاتًا ەۙ لِّيُرَوْا اَعْمَالَهُمْۗ",
+          "latin": "Yauma'iżiy yaṣdurun-nāsu asytātā(n), liyurau a‘mālahum.",
+          "manzil": 7,
+          "page": 599,
+          "quarter_hizb": 60.5,
+          "surah": {
+            "arabic": "الزّلزلة",
+            "id": 99,
+            "latin": "Az-Zalzalah",
+            "location": "Madaniyah",
+            "num_ayah": 8,
+            "page": 599,
+            "translation": "Guncangan",
+            "transliteration": "Az-Zalzalah"
+          },
+          "surah_id": 99,
+          "translation": "Pada hari itu manusia keluar (dari kuburnya) dalam keadaan terpencar untuk diperlihatkan kepada mereka (balasan) semua perbuatan mereka.",
+          "updated_at": null
+        },
+        "7": {
+          "arabic": "فَمَنْ يَّعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَّرَهٗۚ",
+          "arabic_words": [
+            "فَمَنْ",
+            "يَّعْمَلْ",
+            "مِثْقَالَ",
+            "ذَرَّةٍ",
+            "خَيْرًا",
+            "يَّرَهٗۚ"
+          ],
+          "ayah": 7,
+          "footnotes": null,
+          "id": 6145,
+          "juz": 30,
+          "kitabah": "فَمَنْ يَّعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَّرَهٗۚ",
+          "latin": "Famay ya‘mal miṡqāla żarratin khairay yarah(ū).",
+          "manzil": 7,
+          "page": 599,
+          "quarter_hizb": 60.5,
+          "surah": {
+            "arabic": "الزّلزلة",
+            "id": 99,
+            "latin": "Az-Zalzalah",
+            "location": "Madaniyah",
+            "num_ayah": 8,
+            "page": 599,
+            "translation": "Guncangan",
+            "transliteration": "Az-Zalzalah"
+          },
+          "surah_id": 99,
+          "translation": "Siapa yang mengerjakan kebaikan seberat zarah, dia akan melihat (balasan)-nya.",
+          "updated_at": null
+        },
+        "8": {
+          "arabic": "وَمَنْ يَّعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَّرَهٗ ࣖ",
+          "arabic_words": [
+            "وَمَنْ",
+            "يَّعْمَلْ",
+            "مِثْقَالَ",
+            "ذَرَّةٍ",
+            "شَرًّا",
+            "يَّرَهٗ ࣖ"
+          ],
+          "ayah": 8,
+          "footnotes": null,
+          "id": 6146,
+          "juz": 30,
+          "kitabah": "وَمَنْ يَّعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَّرَهٗ ࣖ",
+          "latin": "Wa may ya‘mal miṡqāla żarratin syarray yarah(ū).",
+          "manzil": 7,
+          "page": 599,
+          "quarter_hizb": 60.5,
+          "surah": {
+            "arabic": "الزّلزلة",
+            "id": 99,
+            "latin": "Az-Zalzalah",
+            "location": "Madaniyah",
+            "num_ayah": 8,
+            "page": 599,
+            "translation": "Guncangan",
+            "transliteration": "Az-Zalzalah"
+          },
+          "surah_id": 99,
+          "translation": "Siapa yang mengerjakan kejahatan seberat zarah, dia akan melihat (balasan)-nya.",
+          "updated_at": null
         }
+      },
+      "surah": {
+        "arabic": "الزّلزلة",
+        "id": 99,
+        "latin": "Az-Zalzalah",
+        "location": "Madaniyah",
+        "num_ayah": 8,
+        "page": 599,
+        "translation": "Guncangan",
+        "transliteration": "Az-Zalzalah"
+      }
+    },
+    "name": "الزّلزلة",
+    "name_latin": "Az-Zalzalah",
+    "number": "99",
+    "number_of_ayah": "8",
+    "tafsir": {
+      "id": {
+        "text": {
+          "1": "Dalam ayat ini, Allah mengungkapkan bahwa bumi bergeletar dan berguncang sedahsyat-dahsyatnya, sebagaimana diterangkan firman Allah dalam ayat lain:\n\nWahai manusia! Bertakwalah kepada Tuhanmu; sungguh, guncangan (hari) Kiamat itu adalah suatu (kejadian) yang sangat besar. (al-hajj/22: 1)\n\nApabila bumi diguncangkan sedahsyat-dahsyatnya. (al-Waqi'ah/56: 4).\n\nKeterangan ini menunjukkan tentang dahsyatnya keadaan ketika itu. Hal itu dimaksudkan untuk menarik perhatian orang-orang kafir agar memikirkan dan merenungkannya. Seakan-akan dikatakan kepada mereka bahwa apabila bumi sebagai benda padat bisa bergeletar dengan dahsyat pada hari itu, maka mengapa mereka sendiri tidak mau sadar dari kelalaian dengan meninggalkan kekafirannya.",
+          "2": "Dalam ayat ini, Allah menyatakan bahwa pada hari terjadi kegun-cangan itu, karena dahsyatnya, bumi menghamburkan isi perutnya yang terpendam berupa logam, harta simpanan, dan mayat-mayat dari kubur. Dalam ayat lain, Allah berfirman:\n\nDan apabila bumi diratakan, dan memuntahkan apa yang ada di dalamnya dan menjadi kosong. (al-Insyiqaq/84: 3-4)\n\nContohnya, sebagaimana terjadi dengan letusan gunung Krakatau pada tahun 1883, gempa dan tsunami di Aceh pada tahun 2004, lumpur panas di Sidoarjo Jawa Timur sejak tahun 2006, dan lain-lain yang begitu dahsyat sehingga mengeluarkan lava dan isi perut bumi. Guncangan pada hari kiamat jauh lebih dahsyat lagi.",
+          "3": "Dalam ayat ini, Allah mengungkapkan bahwa orang-orang yang mengalami dan menyaksikan kejadian yang dahsyat dan membuat terperanjat orang-orang yang melihatnya, berkata, \"Apa gerangan yang terjadi pada bumi. Ini belum pernah terjadi sebelumnya?\" Dalam ayat lain, Allah berfirman:\n\nDan kamu melihat manusia dalam keadaan mabuk, padahal sebenarnya mereka tidak mabuk. (al-hajj/22: 2)",
+          "4": "Dalam ayat ini, Allah menyatakan bahwa ketika terjadinya keguncangan yang dahsyat itu, saat bumi bergetar dan mengalami kehancuran serta kerusakan, seakan-akan ia menjelaskan kepada manusia bahwa kejadian yang belum pernah terjadi ini tidak menurut ketentuan yang berlaku bagi alam semesta dalam keadaan biasa.\n\nAllah menjelaskan bahwa sebab terjadinya keguncangan tersebut adalah atas perintah-Nya semata. Ketika bumi diperintahkan hancur, maka bumi akan hancur luluh.\n\nPada dasarnya ayat 1-5 di atas berkenaan dengan hari kiamat. Namun dari sekala lebih kecil ayat-ayat tersebut dapat ditafsirkan dengan proses geologi terjadinya gempa, yang sudah barang tentu besarannya jauh lebih kecil dibanding kejadian kiamat kelak.\n\nSeperti telah dijelaskan sebelumnya menurut kajian ilmiah bahwa lempengan-lempengan kulit bumi bergerak dan saling berinteraksi satu sama lain. Pada tempat-tempat saling bertemu, pertemuan lempengan ini menimbulkan gempa bumi. Sebagai contoh adalah Indonesia yang merupakan tempat pertemuan tiga lempeng: Eurasia, Pasifik, dan Indo-Australia. Bila dua lempeng bertemu, maka terjadi tekanan (beban) yang terus menerus, dan bila lempengan tidak tahan lagi menahan tekanan (beban) tersebut, maka lepaslah beban yang telah terkumpul ratusan tahun itu, dan dikeluarkan dalam bentuk gempa bumi.\n\nPada hari itu bumi 'menceritakan beritanya. Beban berat yang dikeluarkan dalam bentuk gempa bumi, merupakan satu proses geologi yang berjalan bertahun-tahun. Begitu seterusnya, setiap selesai beban dilepaskan, kembali proses pengumpulan beban terjadi. Proses geologi atau berita geologi ini dapat direkam baik secara alami maupun dengan menggunakan peralatan geofisika ataupun geodesi (lihat juga an-Naml/27: 88, ath-thur/52: 6). Telaah tentang gempa bumi dapat dilihat pula pada Surah an-Naba'/78: 17-20.",
+          "5": "Dalam ayat ini, Allah menyatakan bahwa ketika terjadinya keguncangan yang dahsyat itu, saat bumi bergetar dan mengalami kehancuran serta kerusakan, seakan-akan ia menjelaskan kepada manusia bahwa kejadian yang belum pernah terjadi ini tidak menurut ketentuan yang berlaku bagi alam semesta dalam keadaan biasa.\n\nAllah menjelaskan bahwa sebab terjadinya keguncangan tersebut adalah atas perintah-Nya semata. Ketika bumi diperintahkan hancur, maka bumi akan hancur luluh.\n\nPada dasarnya ayat 1-5 di atas berkenaan dengan hari kiamat. Namun dari sekala lebih kecil ayat-ayat tersebut dapat ditafsirkan dengan proses geologi terjadinya gempa, yang sudah barang tentu besarannya jauh lebih kecil dibanding kejadian kiamat kelak.\n\nSeperti telah dijelaskan sebelumnya menurut kajian ilmiah bahwa lempengan-lempengan kulit bumi bergerak dan saling berinteraksi satu sama lain. Pada tempat-tempat saling bertemu, pertemuan lempengan ini menimbulkan gempa bumi. Sebagai contoh adalah Indonesia yang merupakan tempat pertemuan tiga lempeng: Eurasia, Pasifik, dan Indo-Australia. Bila dua lempeng bertemu, maka terjadi tekanan (beban) yang terus menerus, dan bila lempengan tidak tahan lagi menahan tekanan (beban) tersebut, maka lepaslah beban yang telah terkumpul ratusan tahun itu, dan dikeluarkan dalam bentuk gempa bumi.\n\nPada hari itu bumi 'menceritakan beritanya. Beban berat yang dikeluarkan dalam bentuk gempa bumi, merupakan satu proses geologi yang berjalan bertahun-tahun. Begitu seterusnya, setiap selesai beban dilepaskan, kembali proses pengumpulan beban terjadi. Proses geologi atau berita geologi ini dapat direkam baik secara alami maupun dengan menggunakan peralatan geofisika ataupun geodesi (lihat juga an-Naml/27: 88, ath-thur/52: 6). Telaah tentang gempa bumi dapat dilihat pula pada Surah an-Naba'/78: 17-20.",
+          "6": "Dalam ayat ini, Allah menerangkan bahwa pada hari terjadinya kerusakan dan kehancuran bagi bumi serta terjadinya alam baru dan hidup baru, muncullah manusia dalam keadaan yang berbeda-beda dan berkelompok. Orang-orang yang beramal baik tidak sama dengan orang-orang jahat. Orang-orang yang taat tidak sama dengan orang yang berbuat maksiat. Mereka muncul untuk diperlihatkan Allah kepada mereka apa yang telah mereka lakukan dan untuk memetik hasil usaha mereka selama hidup di dunia.",
+          "7": "Dalam ayat-ayat ini, Allah merincikan balasan amal masing-masing. Barang siapa beramal baik, walaupun hanya seberat atom niscaya akan diterima balasannya, dan begitu pula yang beramal jahat walaupun hanya seberat atom akan merasakan balasannya. Amal kebajikan orang-orang kafir tidak dapat menolong dan melepaskannya dari siksa karena kekafirannya. Mereka akan tetap sengsara selama-lamanya di dalam neraka.",
+          "8": "Dalam ayat-ayat ini, Allah merincikan balasan amal masing-masing. Barang siapa beramal baik, walaupun hanya seberat atom niscaya akan diterima balasannya, dan begitu pula yang beramal jahat walaupun hanya seberat atom akan merasakan balasannya. Amal kebajikan orang-orang kafir tidak dapat menolong dan melepaskannya dari siksa karena kekafirannya. Mereka akan tetap sengsara selama-lamanya di dalam neraka."
+        }
+      }
+    },
+    "tajweed": {
+      "1": [],
+      "2": [],
+      "3": [
+        {
+          "class": "ikhfa",
+          "end": 17,
+          "start": 13
+        }
+      ],
+      "4": [
+        {
+          "class": "ikhfa",
+          "end": 14,
+          "start": 9
+        }
+      ],
+      "5": [
+        {
+          "class": "ghunnah",
+          "end": 6,
+          "start": 4
+        }
+      ],
+      "6": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 14,
+          "start": 9
+        },
+        {
+          "class": "ghunnah",
+          "end": 26,
+          "start": 24
+        },
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 40,
+          "start": 38
+        },
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 46,
+          "start": 44
+        }
+      ],
+      "7": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 9,
+          "start": 4
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 41,
+          "start": 39
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 44,
+          "start": 42
+        }
+      ],
+      "8": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 9,
+          "start": 4
+        },
+        {
+          "class": "ikhfa",
+          "end": 37,
+          "start": 32
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 40,
+          "start": 37
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 43,
+          "start": 41
+        }
+      ]
+    },
+    "tajweed_basic": {
+      "1": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "101ed5efd252e223c44b09fa6a008b8a3e906bfda5790649dd13c2a5b4095b66",
+          "ayah": 1,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 99
+        },
+        "payload_sha256": "f0cca106820c6db345219663dff5fa9633fe832f1268d3418781b4b4073728c8",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "2": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "5c8fbba9d131f4bc2119b0370dfd5a67dfa24070b4afc1976e1dbaaaf00948c9",
+          "ayah": 2,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 99
+        },
+        "payload_sha256": "834786413a5cf251d02aabda8497e856138f143c225c9d88c381d01b41815e3b",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "3": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 15,
+              "rule": "ikhfa",
+              "start": 13
+            }
+          ],
+          "arabic_sha256": "592c4ae52f4a6b0550c3be8349e7bada3ddabd5d2f895459dbf27172a4e6be85",
+          "ayah": 3,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 99
+        },
+        "payload_sha256": "9cfc9d1643dc90526f2211cd4d212884c844df226ec93eae243d3ee4300468e2",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "4": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 11,
+              "rule": "ikhfa",
+              "start": 9
+            }
+          ],
+          "arabic_sha256": "883f660a4bbe197b7344f2fe71b35a4c400ce838d2e6f36573dfd7482c890125",
+          "ayah": 4,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 99
+        },
+        "payload_sha256": "3148f8bef99a5aed65757214e1e103f38f94c87368676a8d0917227f6b0634ca",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "5": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 7,
+              "rule": "ghunnah",
+              "start": 4
+            }
+          ],
+          "arabic_sha256": "8f2627cd379bda19b5affcde9e7d6432591f306b94f7a1357a2e28f3b846eef0",
+          "ayah": 5,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 99
+        },
+        "payload_sha256": "610a46194cb1e34b4ce3d4a6379ac56cb711191be589b6ae8cdefd67cd4d013f",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "6": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 15,
+              "rule": "idgham-bighunnah",
+              "start": 9
+            },
+            {
+              "end": 27,
+              "rule": "ghunnah",
+              "start": 24
+            }
+          ],
+          "arabic_sha256": "4b679a2756dfd8db3ba39c20724bd4862ed2b65251c3ccb41418103e072cc15e",
+          "ayah": 6,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 99
+        },
+        "payload_sha256": "2c595ca4f33f4322ebd7974d0cff5bf6505594c23e80a8fd0bbcdd3c4743775b",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "7": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 10,
+              "rule": "idgham-bighunnah",
+              "start": 4
+            },
+            {
+              "end": 34,
+              "rule": "izhar-halqi",
+              "start": 32
+            }
+          ],
+          "arabic_sha256": "052365e16e3351b7f006f092928c4cf295e7e68a36fe121551c0d6180dd7eb42",
+          "ayah": 7,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 99
+        },
+        "payload_sha256": "aea923ac7832d25213f5d82892ccb2a18f042eb027420347a17539d041b9d017",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "8": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 10,
+              "rule": "idgham-bighunnah",
+              "start": 4
+            },
+            {
+              "end": 34,
+              "rule": "ikhfa",
+              "start": 32
+            }
+          ],
+          "arabic_sha256": "9f6f8e687e4eda462329f296e2d355eaf66908f522525f58887074f9e8d0484f",
+          "ayah": 8,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 99
+        },
+        "payload_sha256": "6f90ead6b95eb7a59c3bdaf71e926cee1fceb8ff1b41f57ca8f749bd90904e32",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      }
+    },
+    "text": {
+      "1": "اِذَا زُلْزِلَتِ الْاَرْضُ زِلْزَالَهَاۙ",
+      "2": "وَاَخْرَجَتِ الْاَرْضُ اَثْقَالَهَاۙ",
+      "3": "وَقَالَ الْاِنْسَانُ مَا لَهَاۚ",
+      "4": "يَوْمَىِٕذٍ تُحَدِّثُ اَخْبَارَهَاۙ",
+      "5": "بِاَنَّ رَبَّكَ اَوْحٰى لَهَاۗ",
+      "6": "يَوْمَىِٕذٍ يَّصْدُرُ النَّاسُ اَشْتَاتًا ەۙ لِّيُرَوْا اَعْمَالَهُمْۗ",
+      "7": "فَمَنْ يَّعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَّرَهٗۚ",
+      "8": "وَمَنْ يَّعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَّرَهٗ ࣖ"
+    },
+    "translations": {
+      "en": {
+        "name": "al-Zalzalah",
+        "text": {
+          "1": "When the earth is shaken with its quake.",
+          "2": "And the earth brings out its loads.",
+          "3": "And man says, \"What is the matter with it?\"",
+          "4": "On that Day, it will tell its tales.",
+          "5": "For your Lord will have inspired it.",
+          "6": "On that Day, the people will emerge in droves, to be shown their works.",
+          "7": "Whoever has done an atom's weight of good will see it.",
+          "8": "And whoever has done an atom's weight of evil will see it."
+        }
+      },
+      "id": {
+        "name": "Guncangan",
+        "text": {
+          "1": "Apabila bumi diguncangkan dengan guncangan yang dahsyat,",
+          "2": "bumi mengeluarkan isi perutnya,",
+          "3": "dan manusia bertanya, “Apa yang terjadi dengannya (bumi)?”",
+          "4": "Pada hari itu (bumi) menyampaikan berita (tentang apa yang diperbuat manusia di atasnya)",
+          "5": "karena sesungguhnya Tuhanmu telah memerintahkan (yang demikian itu) kepadanya.",
+          "6": "Pada hari itu manusia keluar (dari kuburnya) dalam keadaan terpencar untuk diperlihatkan kepada mereka (balasan) semua perbuatan mereka.",
+          "7": "Siapa yang mengerjakan kebaikan seberat zarah, dia akan melihat (balasan)-nya.",
+          "8": "Siapa yang mengerjakan kejahatan seberat zarah, dia akan melihat (balasan)-nya."
+        }
+      }
     }
+  }
 }

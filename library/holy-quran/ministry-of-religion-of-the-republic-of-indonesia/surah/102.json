@@ -1,141 +1,613 @@
 {
-    "102": {
-        "number": "102",
-        "name": "التكاثر",
-        "name_latin": "At-Takasur",
-        "number_of_ayah": "8",
-        "text": {
-            "1": "اَلْهٰىكُمُ التَّكَاثُرُۙ",
-            "2": "حَتّٰى زُرْتُمُ الْمَقَابِرَۗ",
-            "3": "كَلَّا سَوْفَ تَعْلَمُوْنَۙ",
-            "4": "ثُمَّ كَلَّا سَوْفَ تَعْلَمُوْنَ ",
-            "5": "كَلَّا لَوْ تَعْلَمُوْنَ عِلْمَ الْيَقِيْنِۗ",
-            "6": "لَتَرَوُنَّ الْجَحِيْمَۙ",
-            "7": "ثُمَّ لَتَرَوُنَّهَا عَيْنَ الْيَقِيْنِۙ",
-            "8": "ثُمَّ لَتُسْـَٔلُنَّ يَوْمَىِٕذٍ عَنِ النَّعِيْمِ ࣖ"
+  "102": {
+    "kemenag": {
+      "ayah": {
+        "1": {
+          "arabic": "اَلْهٰىكُمُ التَّكَاثُرُۙ",
+          "arabic_words": [
+            "اَلْهٰىكُمُ",
+            "التَّكَاثُرُۙ"
+          ],
+          "ayah": 1,
+          "footnotes": "760) Maksudnya adalah bersaing memperbanyak anak, harta, pengikut, kemuliaan, dan sebagainya telah melalaikan manusia dari ketaatan kepada Allah Swt.",
+          "id": 6169,
+          "juz": 30,
+          "kitabah": "اَلْهٰىكُمُ التَّكَاثُرُۙ",
+          "latin": "Alhākumut-takāṡur(u). ",
+          "manzil": 7,
+          "page": 600,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": "التّكاثر",
+            "id": 102,
+            "latin": "At-Takāṡur",
+            "location": "Makkiyah",
+            "num_ayah": 8,
+            "page": 600,
+            "translation": "Berbangga-Bangga Dalam Memperbanyak Dunia",
+            "transliteration": "At-Takasur"
+          },
+          "surah_id": 102,
+          "translation": "Berbangga-bangga dalam memperbanyak (dunia) telah melalaikanmu760)",
+          "updated_at": null
         },
-        "translations": {
-            "id": {
-                "name": "Bermegah-Megahan",
-                "text": {
-                    "1": "Bermegah-megahan telah melalaikan kamu,",
-                    "2": "sampai kamu masuk ke dalam kubur.",
-                    "3": "Sekali-kali tidak! Kelak kamu akan mengetahui (akibat perbuatanmu itu),",
-                    "4": "kemudian sekali-kali tidak! Kelak kamu akan mengetahui.",
-                    "5": "Sekali-kali tidak! Sekiranya kamu mengetahui dengan pasti,",
-                    "6": "niscaya kamu benar-benar akan melihat neraka Jahim,",
-                    "7": "kemudian kamu benar-benar akan melihatnya dengan mata kepala sendiri,",
-                    "8": "kemudian kamu benar-benar akan ditanya pada hari itu tentang kenikmatan (yang megah di dunia itu)."
-                }
-            },
-            "en": {
-                "name": "at-Takatsur",
-                "text": {
-                    "1": "Abundance distracts you.",
-                    "2": "Until you visit the graveyards.",
-                    "3": "Indeed, you will know.",
-                    "4": "Certainly, you will know.",
-                    "5": "If you knew with knowledge of certainty.",
-                    "6": "You would see the Inferno.",
-                    "7": "Then you will see it with the eye of certainty.",
-                    "8": "Then, on that Day, you will be questioned about the Bliss."
-                }
-            }
+        "2": {
+          "arabic": "حَتّٰى زُرْتُمُ الْمَقَابِرَۗ",
+          "arabic_words": [
+            "حَتّٰى",
+            "زُرْتُمُ",
+            "الْمَقَابِرَۗ"
+          ],
+          "ayah": 2,
+          "footnotes": null,
+          "id": 6170,
+          "juz": 30,
+          "kitabah": "حَتّٰى زُرْتُمُ الْمَقَابِرَۗ",
+          "latin": "Ḥattā zurtumul-maqābir(a).",
+          "manzil": 7,
+          "page": 600,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": "التّكاثر",
+            "id": 102,
+            "latin": "At-Takāṡur",
+            "location": "Makkiyah",
+            "num_ayah": 8,
+            "page": 600,
+            "translation": "Berbangga-Bangga Dalam Memperbanyak Dunia",
+            "transliteration": "At-Takasur"
+          },
+          "surah_id": 102,
+          "translation": "sampai kamu masuk ke dalam kubur.",
+          "updated_at": null
         },
-        "tafsir": {
-            "id": {
-                "text": {
-                    "1": "Dalam ayat ini, Allah mengungkapkan bahwa manusia sibuk bermegah-megahan dengan harta, teman, dan pengikut yang banyak, sehingga melalaikannya dari kegiatan beramal. Mereka asyik dengan berbicara saja, teperdaya oleh keturunan mereka dan teman sejawat tanpa memikirkan amal perbuatan yang bermanfaat untuk diri dan keluarga mereka.\n\nDiriwayatkan dari Mutharrif dari ayahnya, ia berkata:\n\nSaya menemui Nabi saw ketika beliau sedang membaca al-hakumut-takatsur, beliau bersabda, \"Anak Adam berkata, 'Inilah harta saya, inilah harta saya. Nabi bersabda, \"Wahai anak Adam! Engkau tidak memiliki dari hartamu kecuali apa yang engkau makan dan telah engkau habiskan, atau pakaian yang engkau pakai hingga lapuk, atau yang telah kamu sedekahkan sampai habis.\" (Riwayat Muslim) \n\nDiriwayatkan pula bahwa Nabi saw bersabda:\n\nSeandainya anak Adam memiliki satu lembah harta, sungguh ia ingin memiliki dua lembah harta, dan seandainya ia memiliki dua lembah harta, sungguh ia ingin memiliki tiga lembah harta dan tidak memenuhi perut manusia (tidak merasa puas) kecuali perutnya diisi dengan tanah dan Allah akan menerima tobat (memberi ampunan) kepada orang yang bertobat. (Riwayat Ahmad, al-Bukhari, Muslim, dan at-Tirmidhi dari Anas)\n\nAhli tafsir ada yang berpendapat bahwa maksud ayat ini adalah bangga dalam berlebih-lebihan. Seseorang berusaha memiliki lebih banyak dari yang lain baik harta ataupun kedudukan dengan tujuan semata-mata untuk mencapai ketinggian dan kebanggaan, bukan untuk digunakan pada jalan kebaikan atau untuk membantu menegakkan keadilan dan maksud baik lainnya.\n\nKetahuilah, sesungguhnya kehidupan dunia itu hanyalah permainan dan sendagurauan, perhiasan dan saling berbangga di antara kamu serta berlomba dalam kekayaan dan anak keturunan, seperti hujan yang tanam-tanamannya mengagumkan para petani; kemudian (tanaman) itu menjadi kering dan kamu lihat warnanya kuning kemudian menjadi hancur. Dan di akhirat (nanti) ada azab yang keras dan ampunan dari Allah serta keridaan-Nya. Dan kehidupan dunia tidak lain hanyalah kesenangan yang palsu. (al-hadid/57: 20)",
-                    "2": "Selanjutnya Allah menjelaskan keadaan bermegah-megah di antara manusia atau dengan usaha untuk memiliki lebih banyak dari orang lain akan terus berlanjut hingga mereka masuk lubang kubur. Dengan demikian, mereka telah menyia-nyiakan umur untuk hal yang tidak berfaedah, baik dalam hidup di dunia maupun untuk kehidupan akhirat.\n\nPara ulama berpendapat bahwa menziarahi kuburan adalah obat penawar yang paling ampuh untuk melunakkan hati, karena dengan ziarah kubur itu manusia akan ingat mati dan hari akhirat, maka dengan sendirinya akan membatasi keinginan-keinginan yang bukan-bukan.\n\nNabi Muhammad bersabda:\n\nSaya pernah melarang kamu menziarahi kubur, maka sekarang ziarahilah kubur itu, karena menziarahi kubur itu akan menjadikan zuhud dari kemewahan dunia dan mengingatkan kamu kepada kehidupan akhirat. (Riwayat Ibnu Majah dari Ibnu Mas'ud).",
-                    "3": "Kemudian Allah dengan ayat ini memperingatkan bahwa bermegah-megahan itu tidak pantas dikerjakan karena akibatnya buruk serta menimbulkan kekacauan dan permusuhan. Sebaliknya Allah menganjurkan agar diciptakan kerukunan hidup, bantu-membantu dalam menegakkan kebenaran dan tolong-menolong dalam kebajikan dan dalam melestarikan hidup bermasyarakat, dengan membina akhlak yang luhur serta budi pekerti yang baik.",
-                    "4": "Allah mengulang ancaman-Nya melalui ayat ini dan merupakan ancaman sesudah ancaman, bagaikan seorang tuan berkata kepada hamba sahayanya bahwa agar tidak mengerjakan sesuatu, kemudian tuan itu mengulangi ucapannya itu.",
-                    "5": "Ayat ini merupakan peringatan Allah dalam bentuk perintah agar waspada terhadap tingkah laku yang buruk itu. Keinginan untuk berlebih-lebihan dapat menyibukkan seseorang untuk mengerjakan pekerjaan yang tidak bermanfaat. Pendirian yang dianggapnya benar itu sebenarnya adalah salah. Itu hanya sangkaan belaka yang pasti berubah, karena tidak sesuai dengan kenyataan. Yang harus menjadi pendirian adalah yang sesuai dengan kenyataan yang dapat disaksikan oleh mata, oleh perasaan atau berdasarkan dalil sahih.",
-                    "6": "Dalam ayat ini, Allah menerangkan sebagian azab yang akan dialami oleh orang yang bermegah-megahan itu karena kelalaian tersebut. Mereka akan ditimpa azab di akhirat, dan pasti akan melihat tempat itu dengan mata kepala mereka sendiri. Oleh sebab itu, mereka hendaknya selalu merenungkan kedahsyatan azab itu dalam pikiran agar membawa mereka kepada perbuatan yang baik dan bermanfaat. Maksud perkataan \"melihat neraka Jahim\" adalah merasakan azabnya, sesuai dengan tujuan Al-Qur'an dalam pemakaian kata-kata tersebut.",
-                    "7": "Kemudian dengan ayat ini, Allah menguatkan isi ayat sebelumnya, bahwa azab itu benar-benar akan dirasakan oleh orang yang teperdaya itu. Oleh karena itu, siapa saja dan dari golongan apa saja hendaklah bertakwa kepada Tuhannya serta menghindari perbuatan-perbuatan yang menyebabkan mereka disiksa. Hendaknya seseorang itu memperhatikan nikmat-nikmat Allah yang ada padanya untuk dipelihara dan dipergunakan sesuai dengan fungsi nikmat tersebut. Juga hendaknya mereka tidak melakukan kejahatan, mengada-adakan kemungkaran, dan mengharap-harapkan ampunan Allah hanya semata-mata dengan pengakuan beragama Islam dengan memakai nama dan gelar yang muluk-muluk, sedangkan ia menyalahi hukum-hukum Al-Qur'an dan melakukan tindakan yang sama dengan musuh Islam.",
-                    "8": "Allah lebih memperkuat lagi celaan-Nya terhadap mereka dengan mengatakan bahwa sesungguhnya mereka akan ditanyai pada hari itu tentang kenikmatan-kenikmatan yang mereka megah-megahkan di dunia, apa yang mereka perbuat dengan nikmat-nikmat itu. Apakah mereka telah menunaikan hak Allah daripadanya, atau apakah mereka menjaga batas-batas hukum Allah yang telah ditentukan dalam bersenang-senang dengan nikmat tersebut. Jika mereka tidak melakukannya, ketahuilah bahwa nikmat-nikmat itu adalah puncak kecelakaan di hari akhirat.\n\nDiriwayatkan dari Nabi Muhammad, beliau berkata:\n\nBarangsiapa di antara kamu yang bangun pagi dalam keadaan aman sentosa pada dirinya atau aman di tempatnya, sehat wal afiat badannya serta mempunyai bekal hidup untuk harinya, maka seolah-olah dunia dengan segala kekayaannya telah diserahkan kepadanya. (Riwayat al-Bukhari, Abu Dawud, at-Tirmidhi, dan Ibnu Majah dari 'Ubaidillah bin Muhsan)."
-                }
-            }
+        "3": {
+          "arabic": "كَلَّا سَوْفَ تَعْلَمُوْنَۙ",
+          "arabic_words": [
+            "كَلَّا",
+            "سَوْفَ",
+            "تَعْلَمُوْنَۙ"
+          ],
+          "ayah": 3,
+          "footnotes": null,
+          "id": 6171,
+          "juz": 30,
+          "kitabah": "كَلَّا سَوْفَ تَعْلَمُوْنَۙ",
+          "latin": "Kallā saufa ta‘lamūn(a).",
+          "manzil": 7,
+          "page": 600,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": "التّكاثر",
+            "id": 102,
+            "latin": "At-Takāṡur",
+            "location": "Makkiyah",
+            "num_ayah": 8,
+            "page": 600,
+            "translation": "Berbangga-Bangga Dalam Memperbanyak Dunia",
+            "transliteration": "At-Takasur"
+          },
+          "surah_id": 102,
+          "translation": "Sekali-kali tidak! Kelak kamu akan mengetahui (akibat perbuatanmu itu).",
+          "updated_at": null
         },
-        "tajweed": {
-            "1": [],
-            "2": [],
-            "3": [
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 22,
-                    "end": 24
-                }
-            ],
-            "4": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 28,
-                    "end": 30
-                }
-            ],
-            "5": [
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 39,
-                    "end": 41
-                }
-            ],
-            "6": [
-                {
-                    "class": "ghunnah",
-                    "start": 8,
-                    "end": 10
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 19,
-                    "end": 21
-                }
-            ],
-            "7": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 14,
-                    "end": 16
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 35,
-                    "end": 37
-                }
-            ],
-            "8": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 17,
-                    "end": 19
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 40,
-                    "end": 42
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 45,
-                    "end": 47
-                }
-            ]
+        "4": {
+          "arabic": "ثُمَّ كَلَّا سَوْفَ تَعْلَمُوْنَ ",
+          "arabic_words": [
+            "ثُمَّ",
+            "كَلَّا",
+            "سَوْفَ",
+            "تَعْلَمُوْنَ"
+          ],
+          "ayah": 4,
+          "footnotes": null,
+          "id": 6172,
+          "juz": 30,
+          "kitabah": "ثُمَّ كَلَّا سَوْفَ تَعْلَمُوْنَ ",
+          "latin": "Ṡumma kallā saufa ta‘lamūn(a).",
+          "manzil": 7,
+          "page": 600,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": "التّكاثر",
+            "id": 102,
+            "latin": "At-Takāṡur",
+            "location": "Makkiyah",
+            "num_ayah": 8,
+            "page": 600,
+            "translation": "Berbangga-Bangga Dalam Memperbanyak Dunia",
+            "transliteration": "At-Takasur"
+          },
+          "surah_id": 102,
+          "translation": "Sekali-kali tidak (jangan melakukan itu)! Kelak kamu akan mengetahui (akibatnya).",
+          "updated_at": null
+        },
+        "5": {
+          "arabic": "كَلَّا لَوْ تَعْلَمُوْنَ عِلْمَ الْيَقِيْنِۗ",
+          "arabic_words": [
+            "كَلَّا",
+            "لَوْ",
+            "تَعْلَمُوْنَ",
+            "عِلْمَ",
+            "الْيَقِيْنِۗ"
+          ],
+          "ayah": 5,
+          "footnotes": null,
+          "id": 6173,
+          "juz": 30,
+          "kitabah": "كَلَّا لَوْ تَعْلَمُوْنَ عِلْمَ الْيَقِيْنِۗ",
+          "latin": "Kallā lau ta‘lamūna ‘ilmal-yaqīn(i).",
+          "manzil": 7,
+          "page": 600,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": "التّكاثر",
+            "id": 102,
+            "latin": "At-Takāṡur",
+            "location": "Makkiyah",
+            "num_ayah": 8,
+            "page": 600,
+            "translation": "Berbangga-Bangga Dalam Memperbanyak Dunia",
+            "transliteration": "At-Takasur"
+          },
+          "surah_id": 102,
+          "translation": "Sekali-kali tidak (jangan melakukan itu)! Sekiranya kamu mengetahui dengan pasti, (niscaya kamu tidak akan melakukannya).",
+          "updated_at": null
+        },
+        "6": {
+          "arabic": "لَتَرَوُنَّ الْجَحِيْمَۙ",
+          "arabic_words": [
+            "لَتَرَوُنَّ",
+            "الْجَحِيْمَۙ"
+          ],
+          "ayah": 6,
+          "footnotes": null,
+          "id": 6174,
+          "juz": 30,
+          "kitabah": "لَتَرَوُنَّ الْجَحِيْمَۙ",
+          "latin": "Latarawunnal-jaḥīm(a).",
+          "manzil": 7,
+          "page": 600,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": "التّكاثر",
+            "id": 102,
+            "latin": "At-Takāṡur",
+            "location": "Makkiyah",
+            "num_ayah": 8,
+            "page": 600,
+            "translation": "Berbangga-Bangga Dalam Memperbanyak Dunia",
+            "transliteration": "At-Takasur"
+          },
+          "surah_id": 102,
+          "translation": "Pasti kamu benar-benar akan melihat (neraka) Jahim.",
+          "updated_at": null
+        },
+        "7": {
+          "arabic": "ثُمَّ لَتَرَوُنَّهَا عَيْنَ الْيَقِيْنِۙ",
+          "arabic_words": [
+            "ثُمَّ",
+            "لَتَرَوُنَّهَا",
+            "عَيْنَ",
+            "الْيَقِيْنِۙ"
+          ],
+          "ayah": 7,
+          "footnotes": null,
+          "id": 6175,
+          "juz": 30,
+          "kitabah": "ثُمَّ لَتَرَوُنَّهَا عَيْنَ الْيَقِيْنِۙ",
+          "latin": "Ṡumma latarawunnahā ‘ainal-yaqīn(i).",
+          "manzil": 7,
+          "page": 600,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": "التّكاثر",
+            "id": 102,
+            "latin": "At-Takāṡur",
+            "location": "Makkiyah",
+            "num_ayah": 8,
+            "page": 600,
+            "translation": "Berbangga-Bangga Dalam Memperbanyak Dunia",
+            "transliteration": "At-Takasur"
+          },
+          "surah_id": 102,
+          "translation": "Kemudian, kamu pasti benar-benar akan melihatnya dengan ainulyakin.",
+          "updated_at": null
+        },
+        "8": {
+          "arabic": "ثُمَّ لَتُسْـَٔلُنَّ يَوْمَىِٕذٍ عَنِ النَّعِيْمِ ࣖ",
+          "arabic_words": [
+            "ثُمَّ",
+            "لَتُسْـَٔلُنَّ",
+            "يَوْمَىِٕذٍ",
+            "عَنِ",
+            "النَّعِيْمِ ࣖ"
+          ],
+          "ayah": 8,
+          "footnotes": null,
+          "id": 6176,
+          "juz": 30,
+          "kitabah": "ثُمَّ لَتُسْـَٔلُنَّ يَوْمَىِٕذٍ عَنِ النَّعِيْمِ ࣖ",
+          "latin": "Ṡumma latus'alunna yauma'iżin ‘anin-na‘īm(i).",
+          "manzil": 7,
+          "page": 600,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": "التّكاثر",
+            "id": 102,
+            "latin": "At-Takāṡur",
+            "location": "Makkiyah",
+            "num_ayah": 8,
+            "page": 600,
+            "translation": "Berbangga-Bangga Dalam Memperbanyak Dunia",
+            "transliteration": "At-Takasur"
+          },
+          "surah_id": 102,
+          "translation": "Kemudian, kamu pasti benar-benar akan ditanya pada hari itu tentang kenikmatan (yang megah di dunia itu).",
+          "updated_at": null
         }
+      },
+      "surah": {
+        "arabic": "التّكاثر",
+        "id": 102,
+        "latin": "At-Takāṡur",
+        "location": "Makkiyah",
+        "num_ayah": 8,
+        "page": 600,
+        "translation": "Berbangga-Bangga Dalam Memperbanyak Dunia",
+        "transliteration": "At-Takasur"
+      }
+    },
+    "name": "التّكاثر",
+    "name_latin": "At-Takasur",
+    "number": "102",
+    "number_of_ayah": "8",
+    "tafsir": {
+      "id": {
+        "text": {
+          "1": "Dalam ayat ini, Allah mengungkapkan bahwa manusia sibuk bermegah-megahan dengan harta, teman, dan pengikut yang banyak, sehingga melalaikannya dari kegiatan beramal. Mereka asyik dengan berbicara saja, teperdaya oleh keturunan mereka dan teman sejawat tanpa memikirkan amal perbuatan yang bermanfaat untuk diri dan keluarga mereka.\n\nDiriwayatkan dari Mutharrif dari ayahnya, ia berkata:\n\nSaya menemui Nabi saw ketika beliau sedang membaca al-hakumut-takatsur, beliau bersabda, \"Anak Adam berkata, 'Inilah harta saya, inilah harta saya. Nabi bersabda, \"Wahai anak Adam! Engkau tidak memiliki dari hartamu kecuali apa yang engkau makan dan telah engkau habiskan, atau pakaian yang engkau pakai hingga lapuk, atau yang telah kamu sedekahkan sampai habis.\" (Riwayat Muslim) \n\nDiriwayatkan pula bahwa Nabi saw bersabda:\n\nSeandainya anak Adam memiliki satu lembah harta, sungguh ia ingin memiliki dua lembah harta, dan seandainya ia memiliki dua lembah harta, sungguh ia ingin memiliki tiga lembah harta dan tidak memenuhi perut manusia (tidak merasa puas) kecuali perutnya diisi dengan tanah dan Allah akan menerima tobat (memberi ampunan) kepada orang yang bertobat. (Riwayat Ahmad, al-Bukhari, Muslim, dan at-Tirmidhi dari Anas)\n\nAhli tafsir ada yang berpendapat bahwa maksud ayat ini adalah bangga dalam berlebih-lebihan. Seseorang berusaha memiliki lebih banyak dari yang lain baik harta ataupun kedudukan dengan tujuan semata-mata untuk mencapai ketinggian dan kebanggaan, bukan untuk digunakan pada jalan kebaikan atau untuk membantu menegakkan keadilan dan maksud baik lainnya.\n\nKetahuilah, sesungguhnya kehidupan dunia itu hanyalah permainan dan sendagurauan, perhiasan dan saling berbangga di antara kamu serta berlomba dalam kekayaan dan anak keturunan, seperti hujan yang tanam-tanamannya mengagumkan para petani; kemudian (tanaman) itu menjadi kering dan kamu lihat warnanya kuning kemudian menjadi hancur. Dan di akhirat (nanti) ada azab yang keras dan ampunan dari Allah serta keridaan-Nya. Dan kehidupan dunia tidak lain hanyalah kesenangan yang palsu. (al-hadid/57: 20)",
+          "2": "Selanjutnya Allah menjelaskan keadaan bermegah-megah di antara manusia atau dengan usaha untuk memiliki lebih banyak dari orang lain akan terus berlanjut hingga mereka masuk lubang kubur. Dengan demikian, mereka telah menyia-nyiakan umur untuk hal yang tidak berfaedah, baik dalam hidup di dunia maupun untuk kehidupan akhirat.\n\nPara ulama berpendapat bahwa menziarahi kuburan adalah obat penawar yang paling ampuh untuk melunakkan hati, karena dengan ziarah kubur itu manusia akan ingat mati dan hari akhirat, maka dengan sendirinya akan membatasi keinginan-keinginan yang bukan-bukan.\n\nNabi Muhammad bersabda:\n\nSaya pernah melarang kamu menziarahi kubur, maka sekarang ziarahilah kubur itu, karena menziarahi kubur itu akan menjadikan zuhud dari kemewahan dunia dan mengingatkan kamu kepada kehidupan akhirat. (Riwayat Ibnu Majah dari Ibnu Mas'ud).",
+          "3": "Kemudian Allah dengan ayat ini memperingatkan bahwa bermegah-megahan itu tidak pantas dikerjakan karena akibatnya buruk serta menimbulkan kekacauan dan permusuhan. Sebaliknya Allah menganjurkan agar diciptakan kerukunan hidup, bantu-membantu dalam menegakkan kebenaran dan tolong-menolong dalam kebajikan dan dalam melestarikan hidup bermasyarakat, dengan membina akhlak yang luhur serta budi pekerti yang baik.",
+          "4": "Allah mengulang ancaman-Nya melalui ayat ini dan merupakan ancaman sesudah ancaman, bagaikan seorang tuan berkata kepada hamba sahayanya bahwa agar tidak mengerjakan sesuatu, kemudian tuan itu mengulangi ucapannya itu.",
+          "5": "Ayat ini merupakan peringatan Allah dalam bentuk perintah agar waspada terhadap tingkah laku yang buruk itu. Keinginan untuk berlebih-lebihan dapat menyibukkan seseorang untuk mengerjakan pekerjaan yang tidak bermanfaat. Pendirian yang dianggapnya benar itu sebenarnya adalah salah. Itu hanya sangkaan belaka yang pasti berubah, karena tidak sesuai dengan kenyataan. Yang harus menjadi pendirian adalah yang sesuai dengan kenyataan yang dapat disaksikan oleh mata, oleh perasaan atau berdasarkan dalil sahih.",
+          "6": "Dalam ayat ini, Allah menerangkan sebagian azab yang akan dialami oleh orang yang bermegah-megahan itu karena kelalaian tersebut. Mereka akan ditimpa azab di akhirat, dan pasti akan melihat tempat itu dengan mata kepala mereka sendiri. Oleh sebab itu, mereka hendaknya selalu merenungkan kedahsyatan azab itu dalam pikiran agar membawa mereka kepada perbuatan yang baik dan bermanfaat. Maksud perkataan \"melihat neraka Jahim\" adalah merasakan azabnya, sesuai dengan tujuan Al-Qur'an dalam pemakaian kata-kata tersebut.",
+          "7": "Kemudian dengan ayat ini, Allah menguatkan isi ayat sebelumnya, bahwa azab itu benar-benar akan dirasakan oleh orang yang teperdaya itu. Oleh karena itu, siapa saja dan dari golongan apa saja hendaklah bertakwa kepada Tuhannya serta menghindari perbuatan-perbuatan yang menyebabkan mereka disiksa. Hendaknya seseorang itu memperhatikan nikmat-nikmat Allah yang ada padanya untuk dipelihara dan dipergunakan sesuai dengan fungsi nikmat tersebut. Juga hendaknya mereka tidak melakukan kejahatan, mengada-adakan kemungkaran, dan mengharap-harapkan ampunan Allah hanya semata-mata dengan pengakuan beragama Islam dengan memakai nama dan gelar yang muluk-muluk, sedangkan ia menyalahi hukum-hukum Al-Qur'an dan melakukan tindakan yang sama dengan musuh Islam.",
+          "8": "Allah lebih memperkuat lagi celaan-Nya terhadap mereka dengan mengatakan bahwa sesungguhnya mereka akan ditanyai pada hari itu tentang kenikmatan-kenikmatan yang mereka megah-megahkan di dunia, apa yang mereka perbuat dengan nikmat-nikmat itu. Apakah mereka telah menunaikan hak Allah daripadanya, atau apakah mereka menjaga batas-batas hukum Allah yang telah ditentukan dalam bersenang-senang dengan nikmat tersebut. Jika mereka tidak melakukannya, ketahuilah bahwa nikmat-nikmat itu adalah puncak kecelakaan di hari akhirat.\n\nDiriwayatkan dari Nabi Muhammad, beliau berkata:\n\nBarangsiapa di antara kamu yang bangun pagi dalam keadaan aman sentosa pada dirinya atau aman di tempatnya, sehat wal afiat badannya serta mempunyai bekal hidup untuk harinya, maka seolah-olah dunia dengan segala kekayaannya telah diserahkan kepadanya. (Riwayat al-Bukhari, Abu Dawud, at-Tirmidhi, dan Ibnu Majah dari 'Ubaidillah bin Muhsan)."
+        }
+      }
+    },
+    "tajweed": {
+      "1": [],
+      "2": [],
+      "3": [
+        {
+          "class": "madd-arid-lissukun",
+          "end": 24,
+          "start": 22
+        }
+      ],
+      "4": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 30,
+          "start": 28
+        }
+      ],
+      "5": [
+        {
+          "class": "madd-arid-lissukun",
+          "end": 41,
+          "start": 39
+        }
+      ],
+      "6": [
+        {
+          "class": "ghunnah",
+          "end": 10,
+          "start": 8
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 21,
+          "start": 19
+        }
+      ],
+      "7": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        },
+        {
+          "class": "ghunnah",
+          "end": 16,
+          "start": 14
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 37,
+          "start": 35
+        }
+      ],
+      "8": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        },
+        {
+          "class": "ghunnah",
+          "end": 19,
+          "start": 17
+        },
+        {
+          "class": "ghunnah",
+          "end": 42,
+          "start": 40
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 47,
+          "start": 45
+        }
+      ]
+    },
+    "tajweed_basic": {
+      "1": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "691cc749fd47c9652bf656c49c68767d11a1070936c89cf01311f36e5c3622ad",
+          "ayah": 1,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 102
+        },
+        "payload_sha256": "44b5f59e9c927054990580d35b6fb7f01fb9a223ca7576a25007acedc17e9f0a",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "2": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "8037106e8d6dbf30ae409a0e22a8e3e39d39c765ca6470647a13ad20bd0a81cf",
+          "ayah": 2,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 102
+        },
+        "payload_sha256": "3f9a22a69b7fa611056d85fdaa0996e0ccf7f05163c287502ea3d609fbe29526",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "3": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "c583702356e3ce5c7e52593551e7fae50976b8442614e106a168c87a74b466b6",
+          "ayah": 3,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 102
+        },
+        "payload_sha256": "85736c4f6705710a4f6df09dd44a72d3fae4e682e8d17ebe29438fcc3b4b20e5",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "4": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            }
+          ],
+          "arabic_sha256": "9edcd036302794102929bbed2065669c5fa12c998339ba5b6d39f1618020b2d8",
+          "ayah": 4,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 102
+        },
+        "payload_sha256": "d5896c7033a8c526d780dd1d2e958259fe533f221db19ef3d522d06fb4d58212",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "5": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "42a1588cb04c6ea5d1afecb27d839fa3f34362f1e95f8f80780fb7b3d789d033",
+          "ayah": 5,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 102
+        },
+        "payload_sha256": "ac388b9df06731a717791afc730b8ebaa8e9c6de0780471fd4e211f48ba675cc",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "6": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 11,
+              "rule": "ghunnah",
+              "start": 8
+            }
+          ],
+          "arabic_sha256": "483efdd8fd68885c10fab01a2bbf4270046c8807906ced641709c9bc51a9d85a",
+          "ayah": 6,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 102
+        },
+        "payload_sha256": "c3279f41ad8832b32a95366555428857d69efb082fdf6eefb6a4949f86df7421",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "7": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            },
+            {
+              "end": 17,
+              "rule": "ghunnah",
+              "start": 14
+            }
+          ],
+          "arabic_sha256": "35d35e00457641d6f0db1d1d5ff77aa20e3007806962f6403a99cfe2deb02553",
+          "ayah": 7,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 102
+        },
+        "payload_sha256": "39282e0329ec99148a2249e2fd3c4fba22d689245cc1cc665f2989ec0464f4cb",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "8": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            },
+            {
+              "end": 20,
+              "rule": "ghunnah",
+              "start": 17
+            },
+            {
+              "end": 32,
+              "rule": "izhar-halqi",
+              "start": 30
+            },
+            {
+              "end": 43,
+              "rule": "ghunnah",
+              "start": 40
+            }
+          ],
+          "arabic_sha256": "ea48e898a1ba6894a27a43385d586e5e4506f35af757a4c88ad0103061b14f26",
+          "ayah": 8,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 102
+        },
+        "payload_sha256": "4a51da85f87e370cba33e5670005430621547b5f53edf47a141e1409017796ab",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      }
+    },
+    "text": {
+      "1": "اَلْهٰىكُمُ التَّكَاثُرُۙ",
+      "2": "حَتّٰى زُرْتُمُ الْمَقَابِرَۗ",
+      "3": "كَلَّا سَوْفَ تَعْلَمُوْنَۙ",
+      "4": "ثُمَّ كَلَّا سَوْفَ تَعْلَمُوْنَ ",
+      "5": "كَلَّا لَوْ تَعْلَمُوْنَ عِلْمَ الْيَقِيْنِۗ",
+      "6": "لَتَرَوُنَّ الْجَحِيْمَۙ",
+      "7": "ثُمَّ لَتَرَوُنَّهَا عَيْنَ الْيَقِيْنِۙ",
+      "8": "ثُمَّ لَتُسْـَٔلُنَّ يَوْمَىِٕذٍ عَنِ النَّعِيْمِ ࣖ"
+    },
+    "translations": {
+      "en": {
+        "name": "at-Takatsur",
+        "text": {
+          "1": "Abundance distracts you.",
+          "2": "Until you visit the graveyards.",
+          "3": "Indeed, you will know.",
+          "4": "Certainly, you will know.",
+          "5": "If you knew with knowledge of certainty.",
+          "6": "You would see the Inferno.",
+          "7": "Then you will see it with the eye of certainty.",
+          "8": "Then, on that Day, you will be questioned about the Bliss."
+        }
+      },
+      "id": {
+        "name": "Berbangga-Bangga Dalam Memperbanyak Dunia",
+        "text": {
+          "1": "Berbangga-bangga dalam memperbanyak (dunia) telah melalaikanmu760)",
+          "2": "sampai kamu masuk ke dalam kubur.",
+          "3": "Sekali-kali tidak! Kelak kamu akan mengetahui (akibat perbuatanmu itu).",
+          "4": "Sekali-kali tidak (jangan melakukan itu)! Kelak kamu akan mengetahui (akibatnya).",
+          "5": "Sekali-kali tidak (jangan melakukan itu)! Sekiranya kamu mengetahui dengan pasti, (niscaya kamu tidak akan melakukannya).",
+          "6": "Pasti kamu benar-benar akan melihat (neraka) Jahim.",
+          "7": "Kemudian, kamu pasti benar-benar akan melihatnya dengan ainulyakin.",
+          "8": "Kemudian, kamu pasti benar-benar akan ditanya pada hari itu tentang kenikmatan (yang megah di dunia itu)."
+        }
+      }
     }
+  }
 }

@@ -1,172 +1,791 @@
 {
-    "93": {
-        "number": "93",
-        "name": "الضحى",
-        "name_latin": "Ad-Duha",
-        "number_of_ayah": "11",
-        "text": {
-            "1": "وَالضُّحٰىۙ",
-            "2": "وَالَّيْلِ اِذَا سَجٰىۙ",
-            "3": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلٰىۗ",
-            "4": "وَلَلْاٰخِرَةُ خَيْرٌ لَّكَ مِنَ الْاُوْلٰىۗ",
-            "5": "وَلَسَوْفَ يُعْطِيْكَ رَبُّكَ فَتَرْضٰىۗ",
-            "6": "اَلَمْ يَجِدْكَ يَتِيْمًا فَاٰوٰىۖ",
-            "7": "وَوَجَدَكَ ضَاۤلًّا فَهَدٰىۖ",
-            "8": "وَوَجَدَكَ عَاۤىِٕلًا فَاَغْنٰىۗ",
-            "9": "فَاَمَّا الْيَتِيْمَ فَلَا تَقْهَرْۗ",
-            "10": "وَاَمَّا السَّاۤىِٕلَ فَلَا تَنْهَرْ",
-            "11": "وَاَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ ࣖ"
+  "93": {
+    "kemenag": {
+      "ayah": {
+        "1": {
+          "arabic": "وَالضُّحٰىۙ",
+          "arabic_words": [
+            "وَالضُّحٰىۙ"
+          ],
+          "ayah": 1,
+          "footnotes": null,
+          "id": 6080,
+          "juz": 30,
+          "kitabah": "وَالضُّحٰىۙ",
+          "latin": "Waḍ-ḍuḥā.",
+          "manzil": 7,
+          "page": 596,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الضّحى",
+            "id": 93,
+            "latin": "Aḍ-Ḍuḥā",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 596,
+            "translation": "Duha",
+            "transliteration": "Ad-Duha"
+          },
+          "surah_id": 93,
+          "translation": "Demi waktu duha",
+          "updated_at": null
         },
-        "translations": {
-            "id": {
-                "name": "Duha",
-                "text": {
-                    "1": "Demi waktu duha (ketika matahari naik sepenggalah),",
-                    "2": "dan demi malam apabila telah sunyi,",
-                    "3": "Tuhanmu tidak meninggalkan engkau (Muhammad) dan tidak (pula) membencimu,",
-                    "4": "dan sungguh, yang kemudian itu lebih baik bagimu dari yang permulaan.",
-                    "5": "Dan sungguh, kelak Tuhanmu pasti memberikan karunia-Nya kepadamu, sehingga engkau menjadi puas.",
-                    "6": "Bukankah Dia mendapatimu sebagai seorang yatim, lalu Dia melindungi(mu),",
-                    "7": "dan Dia mendapatimu sebagai seorang yang bingung, lalu Dia memberikan petunjuk,",
-                    "8": "dan Dia mendapatimu sebagai seorang yang kekurangan, lalu Dia memberikan kecukupan.",
-                    "9": "Maka terhadap anak yatim janganlah engkau berlaku sewenang-wenang.",
-                    "10": "Dan terhadap orang yang meminta-minta janganlah engkau menghardik(nya).",
-                    "11": "Dan terhadap nikmat Tuhanmu hendaklah engkau nyatakan (dengan bersyukur)."
-                }
-            },
-            "en": {
-                "name": "ad-Dhuha",
-                "text": {
-                    "1": "By the morning light.",
-                    "2": "And the night as it settles.",
-                    "3": "Your Lord did not abandon you, nor did He forget.",
-                    "4": "The Hereafter is better for you than the First.",
-                    "5": "And your Lord will give you, and you will be satisfied.",
-                    "6": "Did He not find you orphaned, and sheltered you?",
-                    "7": "And found you wandering, and guided you.",
-                    "8": "And found you in need, and enriched you?",
-                    "9": "Therefore, do not mistreat the orphan.",
-                    "10": "Nor rebuff the seeker.",
-                    "11": "But proclaim the blessings of your Lord."
-                }
-            }
+        "10": {
+          "arabic": "وَاَمَّا السَّاۤىِٕلَ فَلَا تَنْهَرْ",
+          "arabic_words": [
+            "وَاَمَّا",
+            "السَّاۤىِٕلَ",
+            "فَلَا",
+            "تَنْهَرْ"
+          ],
+          "ayah": 10,
+          "footnotes": null,
+          "id": 6089,
+          "juz": 30,
+          "kitabah": "وَاَمَّا السَّاۤىِٕلَ فَلَا تَنْهَرْ",
+          "latin": "Wa ammas-sā'ila falā tanhar.",
+          "manzil": 7,
+          "page": 596,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الضّحى",
+            "id": 93,
+            "latin": "Aḍ-Ḍuḥā",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 596,
+            "translation": "Duha",
+            "transliteration": "Ad-Duha"
+          },
+          "surah_id": 93,
+          "translation": "Terhadap orang yang meminta-minta, janganlah engkau menghardik.",
+          "updated_at": null
         },
-        "tafsir": {
-            "id": {
-                "text": {
-                    "1": "Dalam ayat-ayat ini, Allah bersumpah dengan dua macam tanda-tanda kebesaran-Nya, yaitu dhuha (waktu matahari naik sepenggalah) bersama cahayanya dan malam beserta kegelapan dan kesunyiannya, bahwa Dia tidak meninggalkan Rasul-Nya, Muhammad, dan tidak pula memarahinya, sebagaimana orang-orang mengatakannya atau perasaan Rasulullah sendiri.",
-                    "2": "Dalam ayat-ayat ini, Allah bersumpah dengan dua macam tanda-tanda kebesaran-Nya, yaitu dhuha (waktu matahari naik sepenggalah) bersama cahayanya dan malam beserta kegelapan dan kesunyiannya, bahwa Dia tidak meninggalkan Rasul-Nya, Muhammad, dan tidak pula memarahinya, sebagaimana orang-orang mengatakannya atau perasaan Rasulullah sendiri.",
-                    "3": "Dalam ayat-ayat ini, Allah bersumpah dengan dua macam tanda-tanda kebesaran-Nya, yaitu dhuha (waktu matahari naik sepenggalah) bersama cahayanya dan malam beserta kegelapan dan kesunyiannya, bahwa Dia tidak meninggalkan Rasul-Nya, Muhammad, dan tidak pula memarahinya, sebagaimana orang-orang mengatakannya atau perasaan Rasulullah sendiri.",
-                    "4": "Dalam ayat ini, Allah mengungkapkan sesuatu yang melapangkan dada Nabi saw dan menenteramkan jiwanya, bahwa keadaan Nabi dalam kehidupannya di hari-hari mendatang akan lebih baik dibandingkan dengan hari-hari yang telah lalu. Kebesarannya akan bertambah dan namanya akan lebih dikenal. Allah akan selalu membimbingnya untuk mencapai kemuliaan dan untuk menuju kepada kebesaran.\n\nSeakan-akan Allah mengatakan kepada Rasul-Nya, \"Apakah engkau kira bahwa Aku akan meninggalkanmu? Bahkan kedudukanmu di sisi-Ku sekarang lebih kukuh dan lebih dekat dari masa yang sudah-sudah.\"\n\nJanji Allah kepada Nabi Muhammad terus terbukti karena sejak itu nama Nabi saw semakin terkenal, kedudukannya semakin bertambah kuat, sehingga mencapai tingkat yang tidak pernah dicapai oleh para rasul sebelumnya. Allah telah menjadikan Nabi Muhammad sebagai rahmat, petunjuk, dan cahaya untuk seluruh alam dan seluruh hamba-Nya. Allah menjadikan cinta kepada Nabi Muhammad termasuk cinta kepada-Nya juga; mengikuti Nabi dan mematuhinya adalah jalan untuk memperoleh nikmat-nikmat-Nya, serta menjadikan umat Nabi sebagai saksi-saksi untuk manusia seluruhnya. Nabi saw sendiri telah menyiarkan agama Allah sesuai dengan kehendak-Nya sehingga sampai ke pelosok-pelosok dunia.\n\nIni adalah suatu kebesaran yang tiada bandingnya, suatu keunggulan yang tiada taranya, dan suatu kemuliaan yang tidak ada yang dapat mengimbanginya. Semua itu adalah anugerah Allah yang diberikan kepada orang yang dikehendaki-Nya.",
-                    "5": "Dalam ayat ini, Allah menyampaikan berita gembira kepada Nabi Muhammad, bahwa Dia akan terus-menerus melimpahkan anugerah-Nya kepada beliau, sehingga beliau menjadi senang dan bahagia. Di antara pemberian-Nya itu ialah turunnya wahyu terus-menerus setelah itu sebagai petunjuk bagi Nabi saw dan umatnya untuk mendapat kebahagiaan hidup di dunia dan hari akhirat. Dia akan memenangkan agama yang dibawa Nabi Muhammad atas seluruh agama lainnya dan Dia akan mengangkat kedudukannya di atas kedudukan manusia seluruhnya.",
-                    "6": "Dalam ayat ini, Allah mengingatkan nikmat yang pernah diterima Nabi Muhammad dengan mengatakan, \"Bukankah engkau hai Muhammad seorang anak yatim, tidak mempunyai ayah yang bertanggung jawab atas pendidikanmu, menanggulangi kepentingan serta membimbingmu, tetapi Aku telah menjaga, melindungi, dan membimbingmu serta menjauhkanmu dari dosa-dosa perilaku orang-orang Jahiliah dan keburukan mereka, sehingga engkau memperoleh julukan Manusia sempurna.\"\n\nNabi saw hidup dalam keadaan yatim karena ayahnya meninggal dunia sedangkan ia masih dalam kandungan ibunya. Ketika lahir, Allah memelihara Muhammad saw dengan cara menjadikan kakeknya, Abdul Muththalib, mengasihi dan menyayanginya. Nabi Muhammad berada dalam asuhan dan bimbingannya sampai Abdul Muththalib wafat, sedang umur Nabi ketika itu delapan tahun. Dengan meninggalnya Abdul Muththalib, Nabi Muhammad menjadi tanggungan paman beliau, Abu thalib, berdasarkan wasiat dari Abdul Muththalib. Abu thalib telah mengerahkan semua perhatiannya untuk mengasuh Nabi saw, sehingga beliau meningkat dewasa dan diangkat menjadi rasul. Setelah Muhammad diangkat menjadi rasul, orang-orang Quraisy memusuhi dan menyakitinya, tetapi Abu thalib terus membelanya dari semua ancaman orang musyrik hingga Abu thalib wafat.\n\nDengan wafatnya Abu thalib, bangsa Quraisy mendapat peluang untuk menyakiti Nabi dengan perantaraan orang-orang jahat di kalangan mereka yang menyebabkan beliau terpaksa hijrah.\n\nBetapa hebatnya penggemblengan Allah dan asuhan-Nya terhadap Nabi Muhammad. Biasanya keyatiman seorang anak menjadi sebab kehancuran akhlaknya karena tidak ada pengasuh dan pembimbing yang bertanggung jawab. Apalagi suasana dan sikap penduduk Mekah lebih dari cukup untuk menyesatkan Nabi saw. akan tetapi, perlindungan Allah yang sangat rapi dapat mencegah beliau menemani mereka. Dengan demikian, jadilah beliau seorang pemuda yang sangat jujur, terpercaya, tidak pernah berdusta, dan tidak pernah berlumur dengan dosa orang-orang Jahiliah.",
-                    "7": "Dalam ayat ini, Allah mengungkapkan, bahwa Dia mendapatkan Nabi Muhammad dalam keadaan tidak mengerti tentang syariat dan tidak mengetahui tentang Al-Qur'an. Kemudian Allah memberikan petunjuk kepadanya.\n\nHal yang sangat membingungkan Nabi Muhammad adalah apa yang dilihatnya di kalangan bangsa Arab sendiri tentang kerendahan akidah, kelemahan pertimbangan disebabkan pengaruh dugaan-dugaan yang salah, kejelekan amal perbuatan, dan keadaan mereka yang terpecah-belah dan suka bermusuhan. Mereka menuju kepada kehancuran karena memakai orang-orang asing yang leluasa bertindak di kalangan mereka yang terdiri dari bangsa Persi, Habsyi, dan Romawi.\n\nJalan apakah yang harus ditempuh untuk membetulkan akidah-akidah mereka, membebaskan mereka dari pengaruh adat istiadat yang buruk itu, dan cara bagaimana yang harus dijalankan untuk membangunkan mereka dari tidur yang nyenyak itu?\n\nUmat-umat nabi lain pun tidak lebih baik keadaannya daripada umatnya. Tetapi walaupun begitu, Allah tidak membiarkan Nabi Muhammad menjalankan dakwah tanpa bantuan-Nya. Allah bahkan memberikan wahyu yang menjelaskan kepadanya jalan yang harus ditempuh dalam usaha memperbaiki keadaan kaumnya. Allah berfirman:\n\nDan demikianlah Kami wahyukan kepadamu (Muhammad) ruh (Al-Qur'an) dengan perintah Kami. Sebelumnya engkau tidaklah mengetahui apakah Kitab (Al-Qur'an) dan apakah iman itu, tetapi Kami jadikan Al-Qur'an itu cahaya, dengan itu Kami memberi petunjuk siapa yang Kami kehendaki di antara hamba-hamba Kami. (asy-Syura/42: 52)",
-                    "8": "Dalam ayat ini, Allah menyatakan bahwa Nabi Muhammad adalah seorang yang miskin. Ayahnya tidak meninggalkan pusaka baginya kecuali seekor unta betina dan seorang hamba sahaya perempuan. Kemudian Allah memberinya harta benda berupa keuntungan yang amat besar dari memperdagangkan harta Khadijah dan ditambah pula dengan harta yang dihibahkan Khadijah kepadanya dalam perjuangan menegakkan agama Allah.\n\nDari keterangan-keterangan tersebut di atas, sesungguhnya Allah mengatakan kepada Nabi Muhammad bahwa Dialah yang memeliharanya dalam keadaan yatim, menghindarkannya dari kebingungan, dan menjadikannya berkecukupan. Allah tidak akan meninggalkan Nabi Muhammad selama hidupnya.",
-                    "9": "Sesudah menyatakan dalam ayat-ayat terdahulu tentang bermacam-macam nikmat yang diberikan kepada Nabi Muhammad, maka pada ayat ini, Allah meminta kepada Nabi-Nya agar mensyukuri nikmat-nikmat tersebut, serta tidak menghina anak-anak yatim dan memperkosa haknya.\n\nSebaliknya, Nabi Muhammad diminta mendidik mereka dengan adab dan sopan-santun, serta menanamkan akhlak yang mulia dalam jiwa mereka, sehingga mereka menjadi anggota masyarakat yang berguna, tidak menjadi bibit kejahatan yang merusak orang-orang yang bergaul dengannya. Nabi Muhammad bersabda:\n\nAku (kedudukanku) dan orang yang mengasuh anak yatim di surga (sangat dekat), seperti dua ini (dua jari, yaitu telunjuk dan jari tengah).(Riwayat at-Tirmidhi dari Sahl bin Sa'ad)\n\nBarang siapa yang telah merasa kepahitan hidup dalam serba kekurangan maka selayaknya ia dapat merasakan kepahitan itu pada orang lain. Allah telah menghindarkan Nabi Muhammad dari kesengsaraan dan kehinaan, maka selayaknya Nabi memuliakan semua anak yatim sebagai tanda mensyukuri nikmat-nikmat yang dilimpahkan Allah kepadanya.",
-                    "10": "Dalam ayat ini, Allah memerintahkan kepada Nabi Muhammad agar orang-orang yang meminta sesuatu kepadanya jangan ditolak dengan kasar dan dibentak, malah sebaliknya diberi sesuatu atau ditolak secara halus. Ada pendapat bahwa yang dimaksud dengan kata as-sa'il adalah orang yang memohon petunjuk, maka hendaknya pemohon ini dilayani dengan lemah lembut sambil memenuhi permohonannya.",
-                    "11": "Dalam ayat ini, Allah menegaskan lagi kepada Nabi Muhammad agar memperbanyak pemberiannya kepada orang-orang fakir dan miskin serta mensyukuri, menyebut, dan mengingat nikmat Allah yang telah dilimpahkan kepadanya. Menyebut-nyebut nikmat Allah yang telah dilimpahkan kepada kita bukanlah untuk membangga-banggakan diri, tetapi untuk mensyukuri dan mengharapkan orang lain mensyukuri pula nikmat yang telah diperolehnya. Dalam sebuah hadis, Nabi saw mengatakan:\n\nOrang yang tidak berterima kasih kepada manusia tidak mensyukuri Allah. (Riwayat Abu Dawud dan at-Tirmizi dari Abu Hurairah).\n\nKebiasaan orang-orang kikir sering menyembunyikan harta kekayaannya untuk menjadi alasan tidak bersedekah, dan mereka selalu memperdengarkan kekurangan. Sebaliknya, orang-orang dermawan senantiasa menampakkan pemberian dan pengorbanan mereka dari harta kekayaan yang dianugerahkan kepada mereka dengan menyatakan syukur dan terima kasih kepada Allah atas limpahan karunia-Nya itu."
-                }
-            }
+        "11": {
+          "arabic": "وَاَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ ࣖ",
+          "arabic_words": [
+            "وَاَمَّا",
+            "بِنِعْمَةِ",
+            "رَبِّكَ",
+            "فَحَدِّثْ ࣖ"
+          ],
+          "ayah": 11,
+          "footnotes": null,
+          "id": 6090,
+          "juz": 30,
+          "kitabah": "وَاَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ ࣖ",
+          "latin": "Wa ammā bini‘mati rabbika fa ḥaddiṡ.",
+          "manzil": 7,
+          "page": 596,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الضّحى",
+            "id": 93,
+            "latin": "Aḍ-Ḍuḥā",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 596,
+            "translation": "Duha",
+            "transliteration": "Ad-Duha"
+          },
+          "surah_id": 93,
+          "translation": "Terhadap nikmat Tuhanmu, nyatakanlah (dengan bersyukur).",
+          "updated_at": null
         },
-        "tajweed": {
-            "1": [],
-            "2": [],
-            "3": [],
-            "4": [
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 19,
-                    "end": 24
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 38,
-                    "end": 40
-                }
-            ],
-            "5": [],
-            "6": [
-                {
-                    "class": "qalqalah",
-                    "start": 11,
-                    "end": 12
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 22,
-                    "end": 24
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 25,
-                    "end": 27
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 28,
-                    "end": 30
-                }
-            ],
-            "7": [
-                {
-                    "class": "ikhfa",
-                    "start": 15,
-                    "end": 18
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 19,
-                    "end": 21
-                }
-            ],
-            "8": [
-                {
-                    "class": "madd-wajib",
-                    "start": 13,
-                    "end": 16
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 18,
-                    "end": 20
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 21,
-                    "end": 23
-                }
-            ],
-            "9": [
-                {
-                    "class": "ghunnah",
-                    "start": 4,
-                    "end": 6
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 29,
-                    "end": 30
-                }
-            ],
-            "10": [
-                {
-                    "class": "ghunnah",
-                    "start": 4,
-                    "end": 6
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 14,
-                    "end": 17
-                }
-            ],
-            "11": [
-                {
-                    "class": "ghunnah",
-                    "start": 4,
-                    "end": 6
-                }
-            ]
+        "2": {
+          "arabic": "وَالَّيْلِ اِذَا سَجٰىۙ",
+          "arabic_words": [
+            "وَالَّيْلِ",
+            "اِذَا",
+            "سَجٰىۙ"
+          ],
+          "ayah": 2,
+          "footnotes": null,
+          "id": 6081,
+          "juz": 30,
+          "kitabah": "وَالَّيْلِ اِذَا سَجٰىۙ",
+          "latin": "Wal-laili iżā sajā.",
+          "manzil": 7,
+          "page": 596,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الضّحى",
+            "id": 93,
+            "latin": "Aḍ-Ḍuḥā",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 596,
+            "translation": "Duha",
+            "transliteration": "Ad-Duha"
+          },
+          "surah_id": 93,
+          "translation": "dan demi waktu malam apabila telah sunyi,",
+          "updated_at": null
+        },
+        "3": {
+          "arabic": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلٰىۗ",
+          "arabic_words": [
+            "مَا",
+            "وَدَّعَكَ",
+            "رَبُّكَ",
+            "وَمَا",
+            "قَلٰىۗ"
+          ],
+          "ayah": 3,
+          "footnotes": null,
+          "id": 6082,
+          "juz": 30,
+          "kitabah": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلٰىۗ",
+          "latin": "Mā wadda‘aka rabbuka wa mā qalā.",
+          "manzil": 7,
+          "page": 596,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الضّحى",
+            "id": 93,
+            "latin": "Aḍ-Ḍuḥā",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 596,
+            "translation": "Duha",
+            "transliteration": "Ad-Duha"
+          },
+          "surah_id": 93,
+          "translation": "Tuhanmu (Nabi Muhammad) tidak meninggalkan dan tidak (pula) membencimu.",
+          "updated_at": null
+        },
+        "4": {
+          "arabic": "وَلَلْاٰخِرَةُ خَيْرٌ لَّكَ مِنَ الْاُوْلٰىۗ",
+          "arabic_words": [
+            "وَلَلْاٰخِرَةُ",
+            "خَيْرٌ",
+            "لَّكَ",
+            "مِنَ",
+            "الْاُوْلٰىۗ"
+          ],
+          "ayah": 4,
+          "footnotes": null,
+          "id": 6083,
+          "juz": 30,
+          "kitabah": "وَلَلْاٰخِرَةُ خَيْرٌ لَّكَ مِنَ الْاُوْلٰىۗ",
+          "latin": "Wa lal-ākhiratu khairul laka minal-ūlā.",
+          "manzil": 7,
+          "page": 596,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الضّحى",
+            "id": 93,
+            "latin": "Aḍ-Ḍuḥā",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 596,
+            "translation": "Duha",
+            "transliteration": "Ad-Duha"
+          },
+          "surah_id": 93,
+          "translation": "Sungguh, akhirat itu lebih baik bagimu daripada yang permulaan (dunia).",
+          "updated_at": null
+        },
+        "5": {
+          "arabic": "وَلَسَوْفَ يُعْطِيْكَ رَبُّكَ فَتَرْضٰىۗ",
+          "arabic_words": [
+            "وَلَسَوْفَ",
+            "يُعْطِيْكَ",
+            "رَبُّكَ",
+            "فَتَرْضٰىۗ"
+          ],
+          "ayah": 5,
+          "footnotes": null,
+          "id": 6084,
+          "juz": 30,
+          "kitabah": "وَلَسَوْفَ يُعْطِيْكَ رَبُّكَ فَتَرْضٰىۗ",
+          "latin": "Wa lasaufa yu‘ṭīka rabbuka fa tarḍā.",
+          "manzil": 7,
+          "page": 596,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الضّحى",
+            "id": 93,
+            "latin": "Aḍ-Ḍuḥā",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 596,
+            "translation": "Duha",
+            "transliteration": "Ad-Duha"
+          },
+          "surah_id": 93,
+          "translation": "Sungguh, kelak (di akhirat nanti) Tuhanmu pasti memberikan karunia-Nya kepadamu sehingga engkau rida.",
+          "updated_at": null
+        },
+        "6": {
+          "arabic": "اَلَمْ يَجِدْكَ يَتِيْمًا فَاٰوٰىۖ",
+          "arabic_words": [
+            "اَلَمْ",
+            "يَجِدْكَ",
+            "يَتِيْمًا",
+            "فَاٰوٰىۖ"
+          ],
+          "ayah": 6,
+          "footnotes": null,
+          "id": 6085,
+          "juz": 30,
+          "kitabah": "اَلَمْ يَجِدْكَ يَتِيْمًا فَاٰوٰىۖ",
+          "latin": "Alam yajidka yatīman fa āwā.",
+          "manzil": 7,
+          "page": 596,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الضّحى",
+            "id": 93,
+            "latin": "Aḍ-Ḍuḥā",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 596,
+            "translation": "Duha",
+            "transliteration": "Ad-Duha"
+          },
+          "surah_id": 93,
+          "translation": "Bukankah Dia mendapatimu sebagai seorang yatim, lalu Dia melindungi(-mu);",
+          "updated_at": null
+        },
+        "7": {
+          "arabic": "وَوَجَدَكَ ضَاۤلًّا فَهَدٰىۖ",
+          "arabic_words": [
+            "وَوَجَدَكَ",
+            "ضَاۤلًّا",
+            "فَهَدٰىۖ"
+          ],
+          "ayah": 7,
+          "footnotes": null,
+          "id": 6086,
+          "juz": 30,
+          "kitabah": "وَوَجَدَكَ ضَاۤلًّا فَهَدٰىۖ",
+          "latin": "Wa wajadaka ḍāllan fa hadā.",
+          "manzil": 7,
+          "page": 596,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الضّحى",
+            "id": 93,
+            "latin": "Aḍ-Ḍuḥā",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 596,
+            "translation": "Duha",
+            "transliteration": "Ad-Duha"
+          },
+          "surah_id": 93,
+          "translation": "mendapatimu sebagai seorang yang tidak tahu (tentang syariat), lalu Dia memberimu petunjuk (wahyu);",
+          "updated_at": null
+        },
+        "8": {
+          "arabic": "وَوَجَدَكَ عَاۤىِٕلًا فَاَغْنٰىۗ",
+          "arabic_words": [
+            "وَوَجَدَكَ",
+            "عَاۤىِٕلًا",
+            "فَاَغْنٰىۗ"
+          ],
+          "ayah": 8,
+          "footnotes": null,
+          "id": 6087,
+          "juz": 30,
+          "kitabah": "وَوَجَدَكَ عَاۤىِٕلًا فَاَغْنٰىۗ",
+          "latin": "Wa wajadaka ‘ā'ilan fa agnā.",
+          "manzil": 7,
+          "page": 596,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الضّحى",
+            "id": 93,
+            "latin": "Aḍ-Ḍuḥā",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 596,
+            "translation": "Duha",
+            "transliteration": "Ad-Duha"
+          },
+          "surah_id": 93,
+          "translation": "dan mendapatimu sebagai seorang yang fakir, lalu Dia memberimu kecukupan?",
+          "updated_at": null
+        },
+        "9": {
+          "arabic": "فَاَمَّا الْيَتِيْمَ فَلَا تَقْهَرْۗ",
+          "arabic_words": [
+            "فَاَمَّا",
+            "الْيَتِيْمَ",
+            "فَلَا",
+            "تَقْهَرْۗ"
+          ],
+          "ayah": 9,
+          "footnotes": null,
+          "id": 6088,
+          "juz": 30,
+          "kitabah": "فَاَمَّا الْيَتِيْمَ فَلَا تَقْهَرْۗ",
+          "latin": "Fa ammal-yatīma falā taqhar.",
+          "manzil": 7,
+          "page": 596,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الضّحى",
+            "id": 93,
+            "latin": "Aḍ-Ḍuḥā",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 596,
+            "translation": "Duha",
+            "transliteration": "Ad-Duha"
+          },
+          "surah_id": 93,
+          "translation": "Terhadap anak yatim, janganlah engkau berlaku sewenang-wenang.",
+          "updated_at": null
         }
+      },
+      "surah": {
+        "arabic": "الضّحى",
+        "id": 93,
+        "latin": "Aḍ-Ḍuḥā",
+        "location": "Makkiyah",
+        "num_ayah": 11,
+        "page": 596,
+        "translation": "Duha",
+        "transliteration": "Ad-Duha"
+      }
+    },
+    "name": "الضّحى",
+    "name_latin": "Ad-Duha",
+    "number": "93",
+    "number_of_ayah": "11",
+    "tafsir": {
+      "id": {
+        "text": {
+          "1": "Dalam ayat-ayat ini, Allah bersumpah dengan dua macam tanda-tanda kebesaran-Nya, yaitu dhuha (waktu matahari naik sepenggalah) bersama cahayanya dan malam beserta kegelapan dan kesunyiannya, bahwa Dia tidak meninggalkan Rasul-Nya, Muhammad, dan tidak pula memarahinya, sebagaimana orang-orang mengatakannya atau perasaan Rasulullah sendiri.",
+          "10": "Dalam ayat ini, Allah memerintahkan kepada Nabi Muhammad agar orang-orang yang meminta sesuatu kepadanya jangan ditolak dengan kasar dan dibentak, malah sebaliknya diberi sesuatu atau ditolak secara halus. Ada pendapat bahwa yang dimaksud dengan kata as-sa'il adalah orang yang memohon petunjuk, maka hendaknya pemohon ini dilayani dengan lemah lembut sambil memenuhi permohonannya.",
+          "11": "Dalam ayat ini, Allah menegaskan lagi kepada Nabi Muhammad agar memperbanyak pemberiannya kepada orang-orang fakir dan miskin serta mensyukuri, menyebut, dan mengingat nikmat Allah yang telah dilimpahkan kepadanya. Menyebut-nyebut nikmat Allah yang telah dilimpahkan kepada kita bukanlah untuk membangga-banggakan diri, tetapi untuk mensyukuri dan mengharapkan orang lain mensyukuri pula nikmat yang telah diperolehnya. Dalam sebuah hadis, Nabi saw mengatakan:\n\nOrang yang tidak berterima kasih kepada manusia tidak mensyukuri Allah. (Riwayat Abu Dawud dan at-Tirmizi dari Abu Hurairah).\n\nKebiasaan orang-orang kikir sering menyembunyikan harta kekayaannya untuk menjadi alasan tidak bersedekah, dan mereka selalu memperdengarkan kekurangan. Sebaliknya, orang-orang dermawan senantiasa menampakkan pemberian dan pengorbanan mereka dari harta kekayaan yang dianugerahkan kepada mereka dengan menyatakan syukur dan terima kasih kepada Allah atas limpahan karunia-Nya itu.",
+          "2": "Dalam ayat-ayat ini, Allah bersumpah dengan dua macam tanda-tanda kebesaran-Nya, yaitu dhuha (waktu matahari naik sepenggalah) bersama cahayanya dan malam beserta kegelapan dan kesunyiannya, bahwa Dia tidak meninggalkan Rasul-Nya, Muhammad, dan tidak pula memarahinya, sebagaimana orang-orang mengatakannya atau perasaan Rasulullah sendiri.",
+          "3": "Dalam ayat-ayat ini, Allah bersumpah dengan dua macam tanda-tanda kebesaran-Nya, yaitu dhuha (waktu matahari naik sepenggalah) bersama cahayanya dan malam beserta kegelapan dan kesunyiannya, bahwa Dia tidak meninggalkan Rasul-Nya, Muhammad, dan tidak pula memarahinya, sebagaimana orang-orang mengatakannya atau perasaan Rasulullah sendiri.",
+          "4": "Dalam ayat ini, Allah mengungkapkan sesuatu yang melapangkan dada Nabi saw dan menenteramkan jiwanya, bahwa keadaan Nabi dalam kehidupannya di hari-hari mendatang akan lebih baik dibandingkan dengan hari-hari yang telah lalu. Kebesarannya akan bertambah dan namanya akan lebih dikenal. Allah akan selalu membimbingnya untuk mencapai kemuliaan dan untuk menuju kepada kebesaran.\n\nSeakan-akan Allah mengatakan kepada Rasul-Nya, \"Apakah engkau kira bahwa Aku akan meninggalkanmu? Bahkan kedudukanmu di sisi-Ku sekarang lebih kukuh dan lebih dekat dari masa yang sudah-sudah.\"\n\nJanji Allah kepada Nabi Muhammad terus terbukti karena sejak itu nama Nabi saw semakin terkenal, kedudukannya semakin bertambah kuat, sehingga mencapai tingkat yang tidak pernah dicapai oleh para rasul sebelumnya. Allah telah menjadikan Nabi Muhammad sebagai rahmat, petunjuk, dan cahaya untuk seluruh alam dan seluruh hamba-Nya. Allah menjadikan cinta kepada Nabi Muhammad termasuk cinta kepada-Nya juga; mengikuti Nabi dan mematuhinya adalah jalan untuk memperoleh nikmat-nikmat-Nya, serta menjadikan umat Nabi sebagai saksi-saksi untuk manusia seluruhnya. Nabi saw sendiri telah menyiarkan agama Allah sesuai dengan kehendak-Nya sehingga sampai ke pelosok-pelosok dunia.\n\nIni adalah suatu kebesaran yang tiada bandingnya, suatu keunggulan yang tiada taranya, dan suatu kemuliaan yang tidak ada yang dapat mengimbanginya. Semua itu adalah anugerah Allah yang diberikan kepada orang yang dikehendaki-Nya.",
+          "5": "Dalam ayat ini, Allah menyampaikan berita gembira kepada Nabi Muhammad, bahwa Dia akan terus-menerus melimpahkan anugerah-Nya kepada beliau, sehingga beliau menjadi senang dan bahagia. Di antara pemberian-Nya itu ialah turunnya wahyu terus-menerus setelah itu sebagai petunjuk bagi Nabi saw dan umatnya untuk mendapat kebahagiaan hidup di dunia dan hari akhirat. Dia akan memenangkan agama yang dibawa Nabi Muhammad atas seluruh agama lainnya dan Dia akan mengangkat kedudukannya di atas kedudukan manusia seluruhnya.",
+          "6": "Dalam ayat ini, Allah mengingatkan nikmat yang pernah diterima Nabi Muhammad dengan mengatakan, \"Bukankah engkau hai Muhammad seorang anak yatim, tidak mempunyai ayah yang bertanggung jawab atas pendidikanmu, menanggulangi kepentingan serta membimbingmu, tetapi Aku telah menjaga, melindungi, dan membimbingmu serta menjauhkanmu dari dosa-dosa perilaku orang-orang Jahiliah dan keburukan mereka, sehingga engkau memperoleh julukan Manusia sempurna.\"\n\nNabi saw hidup dalam keadaan yatim karena ayahnya meninggal dunia sedangkan ia masih dalam kandungan ibunya. Ketika lahir, Allah memelihara Muhammad saw dengan cara menjadikan kakeknya, Abdul Muththalib, mengasihi dan menyayanginya. Nabi Muhammad berada dalam asuhan dan bimbingannya sampai Abdul Muththalib wafat, sedang umur Nabi ketika itu delapan tahun. Dengan meninggalnya Abdul Muththalib, Nabi Muhammad menjadi tanggungan paman beliau, Abu thalib, berdasarkan wasiat dari Abdul Muththalib. Abu thalib telah mengerahkan semua perhatiannya untuk mengasuh Nabi saw, sehingga beliau meningkat dewasa dan diangkat menjadi rasul. Setelah Muhammad diangkat menjadi rasul, orang-orang Quraisy memusuhi dan menyakitinya, tetapi Abu thalib terus membelanya dari semua ancaman orang musyrik hingga Abu thalib wafat.\n\nDengan wafatnya Abu thalib, bangsa Quraisy mendapat peluang untuk menyakiti Nabi dengan perantaraan orang-orang jahat di kalangan mereka yang menyebabkan beliau terpaksa hijrah.\n\nBetapa hebatnya penggemblengan Allah dan asuhan-Nya terhadap Nabi Muhammad. Biasanya keyatiman seorang anak menjadi sebab kehancuran akhlaknya karena tidak ada pengasuh dan pembimbing yang bertanggung jawab. Apalagi suasana dan sikap penduduk Mekah lebih dari cukup untuk menyesatkan Nabi saw. akan tetapi, perlindungan Allah yang sangat rapi dapat mencegah beliau menemani mereka. Dengan demikian, jadilah beliau seorang pemuda yang sangat jujur, terpercaya, tidak pernah berdusta, dan tidak pernah berlumur dengan dosa orang-orang Jahiliah.",
+          "7": "Dalam ayat ini, Allah mengungkapkan, bahwa Dia mendapatkan Nabi Muhammad dalam keadaan tidak mengerti tentang syariat dan tidak mengetahui tentang Al-Qur'an. Kemudian Allah memberikan petunjuk kepadanya.\n\nHal yang sangat membingungkan Nabi Muhammad adalah apa yang dilihatnya di kalangan bangsa Arab sendiri tentang kerendahan akidah, kelemahan pertimbangan disebabkan pengaruh dugaan-dugaan yang salah, kejelekan amal perbuatan, dan keadaan mereka yang terpecah-belah dan suka bermusuhan. Mereka menuju kepada kehancuran karena memakai orang-orang asing yang leluasa bertindak di kalangan mereka yang terdiri dari bangsa Persi, Habsyi, dan Romawi.\n\nJalan apakah yang harus ditempuh untuk membetulkan akidah-akidah mereka, membebaskan mereka dari pengaruh adat istiadat yang buruk itu, dan cara bagaimana yang harus dijalankan untuk membangunkan mereka dari tidur yang nyenyak itu?\n\nUmat-umat nabi lain pun tidak lebih baik keadaannya daripada umatnya. Tetapi walaupun begitu, Allah tidak membiarkan Nabi Muhammad menjalankan dakwah tanpa bantuan-Nya. Allah bahkan memberikan wahyu yang menjelaskan kepadanya jalan yang harus ditempuh dalam usaha memperbaiki keadaan kaumnya. Allah berfirman:\n\nDan demikianlah Kami wahyukan kepadamu (Muhammad) ruh (Al-Qur'an) dengan perintah Kami. Sebelumnya engkau tidaklah mengetahui apakah Kitab (Al-Qur'an) dan apakah iman itu, tetapi Kami jadikan Al-Qur'an itu cahaya, dengan itu Kami memberi petunjuk siapa yang Kami kehendaki di antara hamba-hamba Kami. (asy-Syura/42: 52)",
+          "8": "Dalam ayat ini, Allah menyatakan bahwa Nabi Muhammad adalah seorang yang miskin. Ayahnya tidak meninggalkan pusaka baginya kecuali seekor unta betina dan seorang hamba sahaya perempuan. Kemudian Allah memberinya harta benda berupa keuntungan yang amat besar dari memperdagangkan harta Khadijah dan ditambah pula dengan harta yang dihibahkan Khadijah kepadanya dalam perjuangan menegakkan agama Allah.\n\nDari keterangan-keterangan tersebut di atas, sesungguhnya Allah mengatakan kepada Nabi Muhammad bahwa Dialah yang memeliharanya dalam keadaan yatim, menghindarkannya dari kebingungan, dan menjadikannya berkecukupan. Allah tidak akan meninggalkan Nabi Muhammad selama hidupnya.",
+          "9": "Sesudah menyatakan dalam ayat-ayat terdahulu tentang bermacam-macam nikmat yang diberikan kepada Nabi Muhammad, maka pada ayat ini, Allah meminta kepada Nabi-Nya agar mensyukuri nikmat-nikmat tersebut, serta tidak menghina anak-anak yatim dan memperkosa haknya.\n\nSebaliknya, Nabi Muhammad diminta mendidik mereka dengan adab dan sopan-santun, serta menanamkan akhlak yang mulia dalam jiwa mereka, sehingga mereka menjadi anggota masyarakat yang berguna, tidak menjadi bibit kejahatan yang merusak orang-orang yang bergaul dengannya. Nabi Muhammad bersabda:\n\nAku (kedudukanku) dan orang yang mengasuh anak yatim di surga (sangat dekat), seperti dua ini (dua jari, yaitu telunjuk dan jari tengah).(Riwayat at-Tirmidhi dari Sahl bin Sa'ad)\n\nBarang siapa yang telah merasa kepahitan hidup dalam serba kekurangan maka selayaknya ia dapat merasakan kepahitan itu pada orang lain. Allah telah menghindarkan Nabi Muhammad dari kesengsaraan dan kehinaan, maka selayaknya Nabi memuliakan semua anak yatim sebagai tanda mensyukuri nikmat-nikmat yang dilimpahkan Allah kepadanya."
+        }
+      }
+    },
+    "tajweed": {
+      "1": [],
+      "10": [
+        {
+          "class": "ghunnah",
+          "end": 6,
+          "start": 4
+        },
+        {
+          "class": "madd-wajib",
+          "end": 17,
+          "start": 14
+        }
+      ],
+      "11": [
+        {
+          "class": "ghunnah",
+          "end": 6,
+          "start": 4
+        }
+      ],
+      "2": [],
+      "3": [],
+      "4": [
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 24,
+          "start": 19
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 40,
+          "start": 38
+        }
+      ],
+      "5": [],
+      "6": [
+        {
+          "class": "qalqalah",
+          "end": 12,
+          "start": 11
+        },
+        {
+          "class": "ikhfa",
+          "end": 24,
+          "start": 22
+        },
+        {
+          "class": "ikhfa",
+          "end": 27,
+          "start": 25
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 30,
+          "start": 28
+        }
+      ],
+      "7": [
+        {
+          "class": "ikhfa",
+          "end": 18,
+          "start": 15
+        },
+        {
+          "class": "ikhfa",
+          "end": 21,
+          "start": 19
+        }
+      ],
+      "8": [
+        {
+          "class": "madd-wajib",
+          "end": 16,
+          "start": 13
+        },
+        {
+          "class": "ikhfa",
+          "end": 20,
+          "start": 18
+        },
+        {
+          "class": "ikhfa",
+          "end": 23,
+          "start": 21
+        }
+      ],
+      "9": [
+        {
+          "class": "ghunnah",
+          "end": 6,
+          "start": 4
+        },
+        {
+          "class": "qalqalah",
+          "end": 30,
+          "start": 29
+        }
+      ]
+    },
+    "tajweed_basic": {
+      "1": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "ea0fe7fcb8a0b606a781e227e17fbbf8952e926bfb13e040f38c1a60939079ef",
+          "ayah": 1,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 93
+        },
+        "payload_sha256": "beaf306c4b1b6c25cde4859cd40fe660ee4838c64263903c4c95ff5338b17a89",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "10": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 7,
+              "rule": "ghunnah",
+              "start": 4
+            },
+            {
+              "end": 32,
+              "rule": "izhar-halqi",
+              "start": 30
+            }
+          ],
+          "arabic_sha256": "8915caef3ef1df1462ed34e7fb916ef4fbab497679581de6b9fb8e836b4b4151",
+          "ayah": 10,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 93
+        },
+        "payload_sha256": "7fee4672a06e99f9027892174d4cc85f991ac232d7701767b3d6cfaeae676105",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "11": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 7,
+              "rule": "ghunnah",
+              "start": 4
+            }
+          ],
+          "arabic_sha256": "c95dc7830a8481311fa3251acce98ee7e5f36a19b7bf430468597d86e004269c",
+          "ayah": 11,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 93
+        },
+        "payload_sha256": "97e1676dd300547a7aa504c475e704d74905b449bc182d5093f99e93809091a3",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "2": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "e767a26c1b3b1d88b0b2f3b6ad805ec683fcfaa9c6408e4e00fec029143efdd8",
+          "ayah": 2,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 93
+        },
+        "payload_sha256": "546cac39e0c80bf54f53fc073aa5914c881606e24259545a2c9bae3a6db12a04",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "3": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "f81bef6b93d1c9444f0bd072f2d0502196c4eb97608d74f066759dca41b3cd2b",
+          "ayah": 3,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 93
+        },
+        "payload_sha256": "135bdc927cb903da7f0ce5eb43d01d1b0036ac725e5d32c2593443d03c6ffaf1",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "4": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 25,
+              "rule": "idgham-bilaghunnah",
+              "start": 19
+            }
+          ],
+          "arabic_sha256": "a56cd307b12c758b4e251d90ce6f1b6eef20c8a72de3a83fa940e91588d2e1ff",
+          "ayah": 4,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 93
+        },
+        "payload_sha256": "dd09f5e8051bd99111e030fd31b7b9c9f5a7d209a74eb71390a4efbfedf9ca65",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "5": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "96461fb8d6ea5ff9d76c5baa3ec014e96532db9242a11aaeaa63f7db93251e40",
+          "ayah": 5,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 93
+        },
+        "payload_sha256": "29cef284116cd54facccbe19b17ef1edbac917106d90d036e5f50afd8970cc9d",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "6": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 6,
+              "rule": "izhar-syafawi",
+              "start": 4
+            }
+          ],
+          "arabic_sha256": "59ba41d9873051ed9eb6fdcd9ad9b03d379bd8aaf0e5853aaf658bb65a8657ba",
+          "ayah": 6,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 93
+        },
+        "payload_sha256": "4b6bf758a5502d1318146b8a27fbb9e239af7b3fc73e51a8d884f94c8f0c2c94",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "7": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "cd26e912e7ac21a25655d7e86fad20d790efc1a0899680b66ef85c727ec94736",
+          "ayah": 7,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 93
+        },
+        "payload_sha256": "d26cd65029fa306d2cbe55f6f17ca202474dc9be70b8b92a3c543a02e491d0fd",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "8": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "eb6a4f01aac549d29f3826aea341e0693030f5a2210001da48964a79c825b787",
+          "ayah": 8,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 93
+        },
+        "payload_sha256": "d9f68699f21b23c45eab7ad5c22cbb78859974dfa5ef520ff6b3df3084e580de",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "9": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 7,
+              "rule": "ghunnah",
+              "start": 4
+            }
+          ],
+          "arabic_sha256": "ce22f6512aa99920b4219d1c105a07b2f018c465c291618f57655548a8e57296",
+          "ayah": 9,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 93
+        },
+        "payload_sha256": "4e3ef34076819bad8d5de2fe4e3c258627c695b33a088c34ceb2eb1604ea83d4",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      }
+    },
+    "text": {
+      "1": "وَالضُّحٰىۙ",
+      "10": "وَاَمَّا السَّاۤىِٕلَ فَلَا تَنْهَرْ",
+      "11": "وَاَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ ࣖ",
+      "2": "وَالَّيْلِ اِذَا سَجٰىۙ",
+      "3": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلٰىۗ",
+      "4": "وَلَلْاٰخِرَةُ خَيْرٌ لَّكَ مِنَ الْاُوْلٰىۗ",
+      "5": "وَلَسَوْفَ يُعْطِيْكَ رَبُّكَ فَتَرْضٰىۗ",
+      "6": "اَلَمْ يَجِدْكَ يَتِيْمًا فَاٰوٰىۖ",
+      "7": "وَوَجَدَكَ ضَاۤلًّا فَهَدٰىۖ",
+      "8": "وَوَجَدَكَ عَاۤىِٕلًا فَاَغْنٰىۗ",
+      "9": "فَاَمَّا الْيَتِيْمَ فَلَا تَقْهَرْۗ"
+    },
+    "translations": {
+      "en": {
+        "name": "ad-Dhuha",
+        "text": {
+          "1": "By the morning light.",
+          "10": "Nor rebuff the seeker.",
+          "11": "But proclaim the blessings of your Lord.",
+          "2": "And the night as it settles.",
+          "3": "Your Lord did not abandon you, nor did He forget.",
+          "4": "The Hereafter is better for you than the First.",
+          "5": "And your Lord will give you, and you will be satisfied.",
+          "6": "Did He not find you orphaned, and sheltered you?",
+          "7": "And found you wandering, and guided you.",
+          "8": "And found you in need, and enriched you?",
+          "9": "Therefore, do not mistreat the orphan."
+        }
+      },
+      "id": {
+        "name": "Duha",
+        "text": {
+          "1": "Demi waktu duha",
+          "10": "Terhadap orang yang meminta-minta, janganlah engkau menghardik.",
+          "11": "Terhadap nikmat Tuhanmu, nyatakanlah (dengan bersyukur).",
+          "2": "dan demi waktu malam apabila telah sunyi,",
+          "3": "Tuhanmu (Nabi Muhammad) tidak meninggalkan dan tidak (pula) membencimu.",
+          "4": "Sungguh, akhirat itu lebih baik bagimu daripada yang permulaan (dunia).",
+          "5": "Sungguh, kelak (di akhirat nanti) Tuhanmu pasti memberikan karunia-Nya kepadamu sehingga engkau rida.",
+          "6": "Bukankah Dia mendapatimu sebagai seorang yatim, lalu Dia melindungi(-mu);",
+          "7": "mendapatimu sebagai seorang yang tidak tahu (tentang syariat), lalu Dia memberimu petunjuk (wahyu);",
+          "8": "dan mendapatimu sebagai seorang yang fakir, lalu Dia memberimu kecukupan?",
+          "9": "Terhadap anak yatim, janganlah engkau berlaku sewenang-wenang."
+        }
+      }
     }
+  }
 }

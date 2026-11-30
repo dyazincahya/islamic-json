@@ -1,608 +1,1796 @@
 {
-    "64": {
-        "number": "64",
-        "name": "التغابن",
-        "name_latin": "At-Tagabun",
-        "number_of_ayah": "18",
-        "text": {
-            "1": "يُسَبِّحُ لِلّٰهِ مَا فِى السَّمٰوٰتِ وَمَا فِى الْاَرْضِۗ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُۖ وَهُوَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ ",
-            "2": "هُوَ الَّذِيْ خَلَقَكُمْ فَمِنْكُمْ كَافِرٌ وَّمِنْكُمْ مُّؤْمِنٌۗ وَاللّٰهُ بِمَا تَعْمَلُوْنَ بَصِيْرٌ ",
-            "3": "خَلَقَ السَّمٰوٰتِ وَالْاَرْضَ بِالْحَقِّ وَصَوَّرَكُمْ فَاَحْسَنَ صُوَرَكُمْۚ وَاِلَيْهِ الْمَصِيْرُ ",
-            "4": "يَعْلَمُ مَا فِى السَّمٰوٰتِ وَالْاَرْضِ وَيَعْلَمُ مَا تُسِرُّوْنَ وَمَا تُعْلِنُوْنَۗ وَاللّٰهُ عَلِيْمٌ ۢبِذَاتِ الصُّدُوْرِ ",
-            "5": "اَلَمْ يَأْتِكُمْ نَبَؤُا الَّذِيْنَ كَفَرُوْا مِنْ قَبْلُ ۖفَذَاقُوْا وَبَالَ اَمْرِهِمْ وَلَهُمْ عَذَابٌ اَلِيْمٌ ",
-            "6": "ذٰلِكَ بِاَنَّهٗ كَانَتْ تَّأْتِيْهِمْ رُسُلُهُمْ بِالْبَيِّنٰتِ فَقَالُوْٓا اَبَشَرٌ يَّهْدُوْنَنَاۖ فَكَفَرُوْا وَتَوَلَّوْا وَّاسْتَغْنَى اللّٰهُ ۗوَاللّٰهُ غَنِيٌّ حَمِيْدٌ ",
-            "7": "زَعَمَ الَّذِيْنَ كَفَرُوْٓا اَنْ لَّنْ يُّبْعَثُوْاۗ قُلْ بَلٰى وَرَبِّيْ لَتُبْعَثُنَّ ثُمَّ لَتُنَبَّؤُنَّ بِمَا عَمِلْتُمْۗ وَذٰلِكَ عَلَى اللّٰهِ يَسِيْرٌ ",
-            "8": "فَاٰمِنُوْا بِاللّٰهِ وَرَسُوْلِهٖ وَالنُّوْرِ الَّذِيْٓ اَنْزَلْنَاۗ وَاللّٰهُ بِمَا تَعْمَلُوْنَ خَبِيْرٌ ",
-            "9": "يَوْمَ يَجْمَعُكُمْ لِيَوْمِ الْجَمْعِ ذٰلِكَ يَوْمُ التَّغَابُنِۗ وَمَنْ يُّؤْمِنْۢ بِاللّٰهِ وَيَعْمَلْ صَالِحًا يُّكَفِّرْ عَنْهُ سَيِّاٰتِهٖ وَيُدْخِلْهُ جَنّٰتٍ تَجْرِيْ مِنْ تَحْتِهَا الْاَنْهٰرُ خٰلِدِيْنَ فِيْهَآ اَبَدًاۗ ذٰلِكَ الْفَوْزُ الْعَظِيْمُ ",
-            "10": "وَالَّذِيْنَ كَفَرُوْا وَكَذَّبُوْا بِاٰيٰتِنَآ اُولٰۤىِٕكَ اَصْحٰبُ النَّارِ خٰلِدِيْنَ فِيْهَاۗ وَبِئْسَ الْمَصِيْرُ ࣖ ",
-            "11": "مَآ اَصَابَ مِنْ مُّصِيْبَةٍ اِلَّا بِاِذْنِ اللّٰهِ ۗوَمَنْ يُّؤْمِنْۢ بِاللّٰهِ يَهْدِ قَلْبَهٗ ۗوَاللّٰهُ بِكُلِّ شَيْءٍ عَلِيْمٌ ",
-            "12": "وَاَطِيْعُوا اللّٰهَ وَاَطِيْعُوا الرَّسُوْلَۚ فَاِنْ تَوَلَّيْتُمْ فَاِنَّمَا عَلٰى رَسُوْلِنَا الْبَلٰغُ الْمُبِيْنُ ",
-            "13": "اَللّٰهُ لَآ اِلٰهَ اِلَّا هُوَۗ وَعَلَى اللّٰهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُوْنَ ",
-            "14": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اِنَّ مِنْ اَزْوَاجِكُمْ وَاَوْلَادِكُمْ عَدُوًّا لَّكُمْ فَاحْذَرُوْهُمْۚ وَاِنْ تَعْفُوْا وَتَصْفَحُوْا وَتَغْفِرُوْا فَاِنَّ اللّٰهَ غَفُوْرٌ رَّحِيْمٌ ",
-            "15": "اِنَّمَآ اَمْوَالُكُمْ وَاَوْلَادُكُمْ فِتْنَةٌ  ۗوَاللّٰهُ عِنْدَهٗٓ اَجْرٌ عَظِيْمٌ ",
-            "16": "فَاتَّقُوا اللّٰهَ مَا اسْتَطَعْتُمْ وَاسْمَعُوْا وَاَطِيْعُوْا وَاَنْفِقُوْا خَيْرًا لِّاَنْفُسِكُمْۗ وَمَنْ يُّوْقَ شُحَّ نَفْسِهٖ فَاُولٰۤىِٕكَ هُمُ الْمُفْلِحُوْنَ ",
-            "17": "اِنْ تُقْرِضُوا اللّٰهَ قَرْضًا حَسَنًا يُّضٰعِفْهُ لَكُمْ وَيَغْفِرْ لَكُمْۗ وَاللّٰهُ شَكُوْرٌ حَلِيْمٌۙ ",
-            "18": "عٰلِمُ الْغَيْبِ وَالشَّهَادَةِ الْعَزِيْزُ الْحَكِيْمُ ࣖ "
+  "64": {
+    "kemenag": {
+      "ayah": {
+        "1": {
+          "arabic": "يُسَبِّحُ لِلّٰهِ مَا فِى السَّمٰوٰتِ وَمَا فِى الْاَرْضِۗ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُۖ وَهُوَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ ",
+          "arabic_words": null,
+          "ayah": 1,
+          "footnotes": null,
+          "id": 5200,
+          "juz": 28,
+          "kitabah": "يُسَبِّحُ لِلّٰهِ مَا فِى السَّمٰوٰتِ وَمَا فِى الْاَرْضِۗ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُۖ وَهُوَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ ",
+          "latin": "Yusabbiḥu lillāhi mā fis-samāwāti wa mā fil-arḍ(i), lahul-mulku wa lahul-ḥamdu wa huwa ‘alā kulli syai'in qadīr(un).",
+          "manzil": 7,
+          "page": 556,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": "التّغابن",
+            "id": 64,
+            "latin": "At-Tagābun",
+            "location": "Madaniyah",
+            "num_ayah": 18,
+            "page": 556,
+            "translation": "Pengungkapan Kesalahan",
+            "transliteration": "At-Tagabun"
+          },
+          "surah_id": 64,
+          "translation": "Apa yang ada di langit dan apa yang ada di bumi senantiasa bertasbih kepada Allah. Milik-Nyalah segala kerajaan dan segala pujian, dan Dia Maha Kuasa atas segala sesuatu. ",
+          "updated_at": null
         },
-        "translations": {
-            "id": {
-                "name": "Pengungkapan Kesalahan",
-                "text": {
-                    "1": "Apa yang ada di langit dan apa yang ada di bumi senantiasa bertasbih kepada Allah; milik-Nya semua kerajaan dan bagi-Nya (pula) segala puji; dan Dia Mahakuasa atas segala sesuatu. ",
-                    "2": "Dialah yang menciptakan kamu, lalu di antara kamu ada yang kafir dan di antara kamu (juga) ada yang mukmin. Dan Allah Maha Melihat apa yang kamu kerjakan.",
-                    "3": "Dia menciptakan langit dan bumi dengan (tujuan) yang benar, Dia membentuk rupamu lalu memperbagus rupamu, dan kepada-Nya tempat kembali. ",
-                    "4": "Dia mengetahui apa yang di langit dan di bumi, dan mengetahui apa yang kamu rahasiakan dan apa yang kamu nyatakan. Dan Allah Maha Mengetahui segala isi hati. ",
-                    "5": "Apakah belum sampai kepadamu (orang-orang kafir) berita orang-orang kafir dahulu? Maka mereka telah merasakan akibat buruk dari perbuatannya dan mereka memperoleh azab yang pedih. ",
-                    "6": "Yang demikian itu karena sesungguhnya ketika rasul-rasul datang kepada mereka (membawa) keterangan-ke-terangan lalu mereka berkata, “Apakah  (pantas) manusia yang memberi petunjuk kepada kami?” Lalu mereka ingkar dan berpaling; padahal Allah tidak memerlukan (mereka). Dan Allah Mahakaya, Maha Terpuji. ",
-                    "7": "Orang-orang yang kafir mengira, bahwa mereka tidak akan dibangkitkan. Katakanlah (Muhammad), “Tidak demikian, demi Tuhanku, kamu pasti dibangkitkan, kemudian diberitakan semua yang telah kamu kerjakan.” Dan yang demikian itu mudah bagi Allah. ",
-                    "8": "Maka berimanlah kamu kepada Allah dan Rasul-Nya dan kepada cahaya (Al-Qur'an) yang telah Kami turunkan. Dan Allah Mahateliti terhadap apa yang kamu kerjakan.",
-                    "9": "(Ingatlah) pada hari (ketika) Allah mengumpulkan kamu pada hari berhimpun, itulah hari pengungkapan kesalahan-kesalahan. Dan barangsiapa beriman kepada Allah dan mengerjakan kebajikan niscaya Allah akan menghapus kesalahan-kesalahannya dan memasukkannya ke dalam surga yang mengalir di bawahnya sungai-sungai, mereka kekal di dalamnya selama-lamanya. Itulah kemenangan yang agung. ",
-                    "10": "Dan orang-orang yang kafir dan mendustakan ayat-ayat Kami, mereka itulah penghuni neraka, mereka kekal di dalamnya. Dan itulah seburuk-buruk tempat kembali. ",
-                    "11": "Tidak ada sesuatu musibah yang menimpa (seseorang), kecuali dengan izin Allah; dan barangsiapa beriman kepada Allah, niscaya Allah akan memberi petunjuk kepada hatinya. Dan Allah Maha Mengetahui segala sesuatu. ",
-                    "12": "Dan taatlah kepada Allah dan taatlah kepada Rasul. Jika kamu berpaling maka sesungguhnya kewajiban Rasul Kami hanyalah menyampaikan (amanah Allah) dengan terang. ",
-                    "13": "(Dialah) Allah, tidak ada tuhan selain Dia. Dan hendaklah orang-orang mukmin bertawakal kepada Allah.",
-                    "14": "Wahai orang-orang yang beriman! Sesungguhnya di antara istri-istrimu dan anak-anakmu ada yang menjadi musuh bagimu, maka berhati-hatilah kamu terhadap mereka; dan jika kamu maafkan dan kamu santuni serta ampuni (mereka), maka sungguh, Allah Maha Pengampun, Maha Penyayang.",
-                    "15": "Sesungguhnya hartamu dan anak-anakmu hanyalah cobaan (bagimu), dan di sisi Allah pahala yang besar. ",
-                    "16": "Maka bertakwalah kamu kepada Allah menurut kesanggupanmu dan dengarlah serta taatlah; dan infakkanlah harta yang baik untuk dirimu. Dan barang-siapa dijaga dirinya dari kekikiran, mereka itulah orang-orang yang beruntung. ",
-                    "17": "Jika kamu meminjamkan kepada Allah dengan pinjaman yang baik, niscaya Dia melipatgandakan (balasan) untukmu dan mengampuni kamu. Dan Allah Maha Mensyukuri, Maha Penyantun.",
-                    "18": "Yang Mengetahui yang gaib dan yang nyata. Yang Mahaperkasa, Mahabijaksana."
-                }
-            },
-            "en": {
-                "name": "at-Taghabun",
-                "text": {
-                    "1": "Everything in the heavens and the earth praises God. To Him belongs the Kingdom, and to Him all praise is due, and He is Able to do all things.",
-                    "2": "It is He who created you. Some of you are unbelievers, and some of you are believers. And God perceives what you do.",
-                    "3": "He created the heavens and the earth with truth, and He designed you, and designed you well, and to Him is the final return.",
-                    "4": "He knows everything in the heavens and the earth, and He knows what you conceal and what you reveal. And God knows what is within the hearts.",
-                    "5": "Has the news not reached you, of those who disbelieved before? They tasted the ill consequences of their conduct, and a painful torment awaits them.",
-                    "6": "That is because their messengers came to them with clear explanations, but they said, \"Are human beings going to guide us?\" So they disbelieved and turned away. But God is in no need. God is Independent and Praiseworthy.",
-                    "7": "Those who disbelieve claim that they will not be resurrected. Say, \"Yes indeed, by my Lord, you will be resurrected; then you will be informed of everything you did; and that is easy for God.\"",
-                    "8": "So believe in God and His Messenger, and the Light which We sent down. God is Aware of everything you do.",
-                    "9": "The Day when He gathers you for the Day of Gathering-that is the Day of Mutual Exchange. Whoever believes in God and acts with integrity, He will remit his misdeeds, and will admit him into gardens beneath which rivers flow, to dwell therein forever. That is the supreme achievement.",
-                    "10": "But as for those who disbelieve and denounce Our revelations-these are the inmates of the Fire, dwelling therein forever; and what a miserable fate!",
-                    "11": "No disaster occurs except by God's leave. Whoever believes in God, He guides his heart. God is Aware of everything.",
-                    "12": "So obey God, and obey the Messenger. But if you turn away-it is only incumbent on Our Messenger to deliver the clear message.",
-                    "13": "God, there is no god but He; and in God let the believers put their trust.",
-                    "14": "O you who believe! Among your wives and your children are enemies to you, so beware of them. But if you pardon, and overlook, and forgive-God is Forgiver and Merciful.",
-                    "15": "Your possessions and your children are a test, but with God is a splendid reward.",
-                    "16": "So be conscious of God as much as you can, and listen, and obey, and give for your own good. He who is protected from his stinginess-these are the prosperous.",
-                    "17": "If you lend God a good loan, He will multiply it for you, and will forgive you. God is Appreciative and Forbearing.",
-                    "18": "The Knower of the Unseen and the Seen, the Almighty, the Wise."
-                }
-            }
+        "10": {
+          "arabic": "وَالَّذِيْنَ كَفَرُوْا وَكَذَّبُوْا بِاٰيٰتِنَآ اُولٰۤىِٕكَ اَصْحٰبُ النَّارِ خٰلِدِيْنَ فِيْهَاۗ وَبِئْسَ الْمَصِيْرُ ࣖ ",
+          "arabic_words": null,
+          "ayah": 10,
+          "footnotes": null,
+          "id": 5209,
+          "juz": 28,
+          "kitabah": "وَالَّذِيْنَ كَفَرُوْا وَكَذَّبُوْا بِاٰيٰتِنَآ اُولٰۤىِٕكَ اَصْحٰبُ النَّارِ خٰلِدِيْنَ فِيْهَاۗ وَبِئْسَ الْمَصِيْرُ ࣖ ",
+          "latin": "Wal-lażīna kafarū wa każżabū bi'āyātinā ulā'ika aṣḥābun-nāri khālidīna fīhā, wa bi'sal-maṣīr(u).",
+          "manzil": 7,
+          "page": 557,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": "التّغابن",
+            "id": 64,
+            "latin": "At-Tagābun",
+            "location": "Madaniyah",
+            "num_ayah": 18,
+            "page": 556,
+            "translation": "Pengungkapan Kesalahan",
+            "transliteration": "At-Tagabun"
+          },
+          "surah_id": 64,
+          "translation": "Adapun orang-orang yang kufur dan mendustakan ayat-ayat Kami, mereka itulah penghuni neraka. Mereka kekal di dalamnya. Itulah seburuk-buruk tempat kembali. ",
+          "updated_at": null
         },
-        "tafsir": {
-            "id": {
-                "text": {
-                    "1": "Allah menerangkan bahwa apa yang ada di langit dan di bumi bertasbih menyucikan-Nya. Ini berarti bahwa apa yang ada di langit dan di bumi menunjukkan kesucian dan kesempurnaan Allah serta semua makhluk itu tunduk dan menyerah kepada-Nya. Dialah Maharaja yang berwenang berbuat sesuai dengan kehendak-Nya terhadap semua yang ada, berhak dipuji atas penciptaan-Nya, karena Dia sumber segala kebaikan. Allah Mahakuasa atas segala sesuatu, apa yang dikehendaki-Nya pasti berwujud dan menjadi kenyataan tanpa ada yang dapat menghalangi-Nya. Sedangkan terhadap apa yang tidak dikehendaki-Nya, hal itu tidak akan ada.",
-                    "2": "Ayat ini menerangkan bahwa Allahlah yang menciptakan semua yang ada menurut kehendak-Nya. Allah berfirman:\n\nAllah pencipta segala sesuatu dan Dia Maha Pemelihara atas segala sesuatu. (az-Zumar/39: 62)\n\nPada dasarnya manusia ketika dilahirkan dalam keadaan fitrah, tetapi sebagian dari manusia itu memilih kekafiran yang bertentangan dengan fitrahnya dan sebahagian lagi memilih iman sesuai dengan tuntutan fitrahnya, sebagaimana sabda Nabi saw:\n\nSetiap anak dilahirkan dalam keadaan fitrah (Islam). Maka kedua orang tualah yang akan menjadikannya seorang Yahudi, Nasrani, atau Majusi. (Riwayat al-Bukhari dan Muslim)\n\nAndaikata manusia itu mau memikirkan kejadiannya dan kejadian yang ada di alam raya ini, pasti cukup menjadi jaminan bagi manusia untuk kembali kepada yang hak dengan memilih iman, dan mensyukuri nikmat yang telah dianugerahkan kepadanya. Akan tetapi, manusia itu tidak sadar dan insaf atas semuanya itu, sehingga terjadilah perpecahan, mengingkari Tuhan yang menciptakannya, serta nikmat-nikmat yang telah dianugerahkan kepadanya. Selayaknya manusia itu menginsafi bahwa Allah melihat segala yang dikerjakannya, dan di akhirat nanti dia akan diberi balasan terhadap semua itu. Yang baik dibalas dengan surga, sedangkan yang jahat dibalas dengan siksaan dan dimasukkan ke dalam neraka Jahanam, sejahat-jahat tempat kediaman, sebagaimana Allah berfirman:\n\nSungguh, Jahanam itu seburuk-buruk tempat menetap dan tempat kediaman. (al-Furqan/25: 66)",
-                    "3": "Ayat ini menerangkan bahwa Allah menciptakan langit dan bumi dengan tujuan yang benar, penuh kebijaksanaan, dan menjamin kebahagiaan makhluknya di dunia dan akhirat. Dia pulalah yang menjadikan manusia dalam bentuk yang sebagus-bagusnya, berbeda dengan makhluk yang lain. Manusia akan mempertanggungjawabkan segala perbuatannya di dunia lalu mendapat balasan yang setimpal, Allah berfirman:\n\nSungguh, Kami telah menciptakan manusia dalam bentuk yang sebaik-baiknya. (at-Tin/95: 4)\n\nDalam ayat lain Allah berfirman:\n\nDan takutlah pada hari (ketika) kamu semua dikembalikan kepada Allah. Kemudian setiap orang diberi balasan yang sempurna sesuai dengan apa yang telah dilakukannya, dan mereka tidak dizalimi (dirugikan). (al-Baqarah/2: 281)\n\nPenjelasan mengenai penciptaan dengan tujuan yang benar dapat dilihat pada uraian mengenai hal yang sama pada Surah ad-Dukhan/44: 38-39 dan sad/38: 27.",
-                    "4": "Ayat ini menyatakan bahwa Allah Maha Mengetahui apa yang ada di langit dan di bumi. Tidak satu pun yang tersembunyi bagi-Nya. Dialah yang mengatur yang ada sesuai dengan ilmu-Nya yang luas dan kekuasaan-Nya yang mencakup dan meliputi segala sesuatu menurut kehendak-Nya, sebagaimana Allah berfirman:\n\nSesungguhnya urusan-Nya apabila Dia menghendaki sesuatu Dia hanya berkata kepadanya, \"Jadilah!\" Maka jadilah sesuatu itu. (Yasin/36: 82)\n\nAllah mengetahui segala sesuatu, baik yang dirahasiakan apalagi yang tampak nyata. Maka seyogyanya manusia berbuat sesuai dengan apa yang digariskan agama Allah yang dibawa junjungan kita Nabi Muhammad saw yaitu agama Islam, untuk mendapat rida-Nya, memperoleh pahala yang berlipat-ganda, dan berbahagia di dunia dan akhirat.\n\nAyat ke-4 ini ditutup dengan satu ketegasan bahwa Allah itu Maha Mengetahui segala isi hati, tidak ada sesuatu pun yang tersembunyi bagi-Nya. Firman Allah:\n\nSungguh, Allah Maha Mengetahui segala sesuatu. (al-'Ankabut/29: 62)\n\nDalam ayat lain Allah berfirman:\n\nSesungguhnya Allah Maha Mengetahui segala isi hati. (Luqman/31: 23)",
-                    "5": "Orang-orang munafik itu apabila diajak mendatangi Rasulullah saw agar beliau memintakan ampunan kepada Allah atas dosa-dosa yang telah diperbuat, mereka itu menolak mentah-mentah ajakan itu. Mereka memalingkan mukanya dengan gaya yang menunjukkan keangkuhan dan kesombongan. Hal ini disebutkan pula dalam firman Allah:\n\nDan apabila dikatakan kepada mereka, \"Marilah (patuh) kepada apa yang telah diturunkan Allah dan (patuh) kepada Rasul,\" (niscaya) engkau (Muhammad) melihat orang munafik menghalangi dengan keras darimu. (an-Nisa'/4: 61)",
-                    "6": "Allah memperingatkan orang-orang musyrik penduduk Mekah tentang kejadian-kejadian yang telah dialami oleh orang-orang yang mengingkari para rasul sebelum mereka, seperti kaum Nuh, kaum Hud, kaum Saleh, dan lainnya. Kepada mereka telah ditimpakan berbagai azab dan siksa yang bermacam-macam bentuknya. Ada yang berupa banjir yang menenggelamkan dan merusak apa yang ada di atas bumi, ada yang berupa angin topan yang menerbangkan dan menghancurkan bangunan-bangunan tempat tinggal mereka, dan lain sebagainya.\n\n(6) Allah menerangkan bahwa sebab-sebab ditimpakan berbagai azab kepada umat terdahulu itu ialah karena kecerobohan mereka mendustakan para rasul sesudah mereka diberi keterangan yang jelas, dan diperlihatkan mukjizat-mukjizat nyata. Mereka berkata, \"Satu hal yang ajaib bahwa orang yang akan memberi petunjuk kepada kami ialah manusia biasa yang tidak mempunyai sedikit pun kelebihan dari kami. Ia tidak mempunyai pikiran lebih unggul dari kami, dan tidak memiliki kekuatan dan kekuasaan untuk menundukkan kami.\" Dalam ayat yang lain Allah berfirman:\n\nMaka mereka berkata, \"Bagaimana kita akan mengikuti seorang manusia (biasa) di antara kita?\" (al-Qamar/54: 24)\n\nMereka tidak mengetahui bahwa para nabi dan rasul itu adalah orang-orang yang telah dipilih Allah menurut kehendak-Nya, sebagaimana diterangkan dalam firman-Nya:\n\nAllah lebih mengetahui di mana Dia menempatkan tugas kerasulan-Nya. (al-An'am/6: 124)\n\nSetelah keingkaran mereka berkepanjangan dan pembangkangan mereka berlarut-larut, maka Allah membinasakan mereka. Allah tidak memerlukan mereka serta tidak mempunyai kepentingan sedikit pun kepada mereka. Dia Mahakuasa, tidak mempunyai keperluan sedikit pun kepada sesuatu, Maha Terpuji atas segala nikmat yang telah ditetapkan kepada makhluk-Nya.",
-                    "7": "Dalam ayat ini, Allah menerangkan bahwa orang musyrik beranggapan tidak akan ada hari kebangkitan, hari perhitungan, dan hari pembalasan. Anggapan mereka ini diungkapkan juga dalam ayat yang berbunyi:\n\nApabila kami telah menjadi tanah, apakah kami akan (dikembalikan) menjadi makhluk yang baru? (ar-Ra'd/13: 5)\n\nFirman Allah:\n\nSiapakah yang dapat menghidupkan tulang-belulang, yang telah hancur luluh? (Yasin/36: 78)\n\nAnggapan orang musyrik yang salah itu ditolak Allah dengan tegas. Allah menyatakan bahwa hari kebangkitan dan hari pembalasan itu pasti ada, dan semua manusia dihidupkan kembali pada hari itu. Lalu diberitakan semua yang pernah mereka perbuat di dunia sampai kepada yang sekecil-kecilnya untuk dihisab dan diberi balasan. Yang demikian ini bagi Allah sangat mudah dan tidak ada kesulitan sama sekali. Firman Allah:\n\nKatakanlah (Muhammad), \"Yang akan menghidupkannya ialah (Allah) yang menciptakannya pertama kali. Dan Dia Maha Mengetahui tentang segala makhluk. (Yasin/36:79)\n\nDalam ayat yang lain Allah berfirman:\n\nDan orang-orang yang kafir berkata, \"Hari Kiamat itu tidak akan datang kepada kami.\" Katakanlah, \"Pasti datang, demi Tuhanku yang mengetahui yang gaib, Kiamat itu pasti akan datang kepadamu. (Saba'/34: 3)",
-                    "8": "Dalam ayat ini, Allah memerintahkan orang-orang musyrik, sesudah ditegaskan bahwa hari kebangkitan itu pasti ada, agar beriman kepada-Nya, Rasul-Nya, dan cahaya Al-Qur'an yang telah diturunkan-Nya, yang akan memberi petunjuk dan membimbing manusia ke jalan yang benar. Amal perbuatan mereka itu tidak ada yang tersembunyi bagi Allah. Semua diketahui-Nya dan akan dibalas pada hari kebangkitan nanti, yang baik maupun yang buruk.",
-                    "9": "Dalam ayat ini, Allah menjelaskan bahwa pada hari Kiamat nanti Dia akan mengumpulkan orang-orang terdahulu dan yang datang kemudian di suatu lapangan, sebagaimana firman-Nya:\n\nItulah hari ketika semua manusia dikumpulkan (untuk dihisab), dan itulah hari yang disaksikan (oleh semua makhluk). (Hud/11: 103)\n\nFirman Allah dalam ayat lain:\n\nKatakanlah, \"(Ya), sesungguhnya orang-orang yang terdahulu dan yang kemudian, pasti semua akan dikumpulkan pada waktu tertentu, pada hari yang sudah dimaklumi.\" (al-Waqi'ah/56: 49-50)\n\nPada hari itulah nanti akan diteliti dan dibalas amal yang telah dilakukan setiap manusia di dunia ini. Semua amal, baik berupa kesalahan atau kebenaran, akan terungkap pada hari itu. Hari itulah yang dinamakan hari \"tagabun\". Orang-orang kafir yang telah menukar kehidupan akhirat dengan dunia yakni memilih kelezatan dunia dari kenikmatan akhirat, akan merugi dan tidak memperoleh keuntungan sedikit pun. Sedangkan orang-orang mukmin yang telah mengorbankan dirinya untuk memperoleh surga, mereka itulah yang beruntung dan tak akan merugi sedikit pun. Dalam sebuah hadis diriwayatkan:\n\nTidak seseorang masuk surga melainkan diperlihatkan kepadanya tempat (yang pernah disediakan baginya) di neraka, seandainya ia berbuat keburukan agar menambah kesyukuran. Dan tidaklah seseorang masuk neraka melainkan diperlihatkan kepadanya tempat (yang pernah disediakan baginya) di surga, seandainya ia berbuat kebaikan agar penyesalannya bertambah. (Riwayat Ahmad dan al-Bukhari dari Abu Hurairah)\n\nOrang-orang yang percaya kepada Allah dan taat kepada perintah-Nya, menjauhi larangan-Nya, niscaya dihapus semua kesalahan dan dosanya, serta diampuni dan dimasukkan ke dalam surga yang mengalir di bawahnya sungai-sungai. Mereka kekal di dalamnya, tidak akan mati, dan tidak akan keluar dari sana. Yang demikian itu adalah satu keuntungan dan kebahagiaan yang tiada taranya, karena telah terhindar dari kebinasaan dan kehancuran. Allah berfirman dalam ayat lain:\n\nTetapi barang siapa datang kepada-Nya dalam keadaan beriman, dan telah mengerjakan kebajikan, maka mereka itulah orang yang memperoleh derajat yang tinggi (mulia), (yaitu) surga-surga 'Adn, yang mengalir di bawahnya sungai-sungai, mereka kekal di dalamnya. Itulah balasan bagi orang yang menyucikan diri. (thaha/20: 75-76)",
-                    "10": "Dalam ayat ini, Allah menerangkan bahwa orang-orang yang mengingkari keesaan-Nya, dan mendustakan ayat-ayat Al-Qur'an yang telah diturunkan kepada Nabi Muhammad, adalah penghuni neraka. Mereka akan tinggal kekal di dalamnya, sebagaimana Allah berfirman:\n\nAdapun orang-orang yang kafir dan mendustakan ayat-ayat Kami, mereka itu penghuni neraka, mereka kekal di dalamnya. (al-Baqarah/2: 39)\n\nDalam ayat yang lain Allah berfirman:\n\nAdapun orang-orang yang kafir dan mendustakan ayat-ayat Kami, mereka itu penghuni neraka. (al-Ma'idah/5: 10)\n\nAlangkah ruginya penghuni neraka karena tempat itu adalah seburuk-buruk tempat kembali, dan sejahat-jahat tempat tinggal, sebagaimana Allah berfirman:\n\nSungguh, Jahanam itu seburuk-buruk tempat menetap dan tempat kediaman. (al-Furqan/25: 66)",
-                    "11": "Allah menerangkan bahwa apa yang menimpa manusia, baik yang merupakan kenikmatan dunia maupun yang berupa siksa adalah qadha' dan qadar, sesuai dengan kehendak Allah yang telah ditetapkan di muka bumi. Dalam berusaha keras, manusia hendaknya tidak menyesal dan merasa kecewa apabila menemui hal-hal yang tidak sesuai dengan usaha dan keinginannya. Hal itu di luar kemampuannya, karena ketentuan Allah-lah yang akan berlaku dan menjadi kenyataan. Sebagaimana firman-Nya:\n\nKatakanlah (Muhammad), \"Tidak akan menimpa kami melainkan apa yang telah ditetapkan Allah bagi kami.\" (at-Taubah/9: 51)\n\nAllah memberi petunjuk kepada orang yang beriman untuk melapangkan dadanya, menerima dengan segala senang hati apa yang terjadi pada dirinya, baik sesuai dengan yang diinginkan, maupun yang tidak, karena ia yakin bahwa kesemuanya itu dari Allah. Ibnu Abbas menafsirkan bahwa Allah memberikan kepada orang mukmin dalam hatinya suatu keyakinan. Begitu pula ketika seseorang ditimpa musibah, ia mengatakan inna lillahi wa inna ilaihi raji'un, hal itu karena iman yang menyebabkan sabar dan akhirnya musibah itu ringan baginya.",
-                    "12": "Allah memerintahkan agar manusia taat kepada-Nya dan rasul-Nya dengan melaksanakan perintah-Nya dan meninggalkan larangan-Nya. Manakala mereka itu tetap tidak menaati dan patuh, ketahuilah bahwa tugas Rasulullah hanyalah sekedar menyampaikan apa yang menjadi tugas dan kewajibannya, sebagaimana ditegaskan dalam firman Allah:\n\nJika kamu berpaling, maka ketahuilah bahwa kewajiban rasul Kami hanyalah menyampaikan (amanat) dengan jelas. (al-Ma'idah/5: 92)",
-                    "13": "Allah menjelaskan bahwa Dialah Tuhan Yang Maha Esa, tidak ada Tuhan selain Dia. Maka hendaklah kita semua mengesakan-Nya, berbakti kepada-Nya dengan ikhlas, dan tidak menyekutukan-Nya dengan sesuatu apa pun, sebagaimana dijelaskan dalam firman-Nya:\n\n(Dialah) Tuhan timur dan barat, tidak ada tuhan selain Dia, maka jadikanlah Dia sebagai pelindung. (al-Muzzammil/73: 9)\n\nDan dijelaskan pula dalam ayat lain:\n\nDan sembahlah Allah dan janganlah kamu mempersekutukan-Nya dengan sesuatu apa pun. (an-Nisa'/4: 36)\n\nKarena Allah adalah Maha Pencipta dan Maha Pemberi rezeki. Kepada Allah-lah orang-orang mukmin itu hendaknya bertawakal. Firman Allah:\n\nDan bertawakallah kamu hanya kepada Allah, jika kamu orang-orang beriman. (al-Ma'idah/5: 23)",
-                    "14": "Allah menjelaskan bahwa ada di antara istri-istri dan anak-anak yang menjadi musuh bagi suami dan orang tuanya yang mencegah mereka berbuat baik dan mendekatkan diri kepada Allah, menghalangi mereka beramal saleh yang berguna bagi akhirat mereka. Bahkan adakalanya menjerumuskan mereka kepada perbuatan maksiat, perbuatan haram yang dilarang oleh agama.\n\nKarena rasa cinta dan sayang kepada istri dan anaknya, agar keduanya hidup mewah dan senang, seorang suami atau ayah tidak segan berbuat yang dilarang agama, seperti korupsi dan lainnya. Oleh karena itu, ia harus berhati-hati, dan sabar menghadapi anak istrinya. Mereka perlu dibimbing, tidak terlalu ditekan, sebaiknya dimaafkan dan tidak dimarahi, tetapi diampuni. Allah sendiri pun Maha Pengampun, lagi Maha Penyayang, sebagaimana dijelaskan dalam firman-Nya:\n\nTetapi jika kamu bersabar, itu lebih baik bagimu. Allah Maha Pengampun, Maha Penyayang. (an-Nisa'/4: 25)",
-                    "15": "Allah menerangkan bahwa cinta terhadap harta dan anak adalah cobaan. Jika tidak berhati-hati, akan mendatangkan bencana. Tidak sedikit orang, karena cintanya yang berlebihan kepada harta dan anaknya, berani berbuat yang bukan-bukan dan melanggar ketentuan agama. Dalam ayat ini, harta didahulukan dari anak karena ujian dan bencana harta itu lebih besar, sebagaimana firman Allah:\n\nSekali-kali tidak! Sungguh, manusia itu benar-benar melampaui batas, apabila melihat dirinya serba cukup. (al-'Alaq/96: 6-7)\n\nDijelaskan pula dalam sabda Nabi saw.\n\nSesungguhnya bagi tiap-tiap umat ada cobaan dan sesungguhnya cobaan umatku (yang berat) ialah harta, (Riwayat Ahmad, at-Tirmidhi, ath-thabrani, dan al-hakim, dari Ka'ab bin 'Iyadh)\n\nKalau manusia dapat menahan diri, tidak akan berlebihan cintanya kepada harta dan anaknya, jika cintanya kepada Allah lebih besar daripada cintanya kepada yang lain, maka ia akan mendapat pahala yang besar dan berlipat ganda.",
-                    "16": "Allah memerintahkan agar manusia yang mempunyai harta, anak, dan istri bertakwa kepada-Nya sekuat tenaga dan kemampuannya, sebagaimana dijelaskan oleh sabda Nabi saw:\n\nApabila saya perintahkan kamu dengan sesuatu maka laksanakanlah dengan maksimal dan apa yang saya larang melakukannya, maka jauhilah ia. (Riwayat al-Bukhari dari Abu Hurairah)\n\n\n\nDalam firman Allah juga dijelaskan:\n\nBertakwalah kepada Allah sebenar-benar takwa kepada-Nya dan janganlah kamu mati kecuali dalam keadaan muslim. (Ali 'Imran/3: 102)\n\nSelanjutnya Allah memerintahkan orang-orang beriman agar mendengar dan patuh kepada perintah Allah dan rasul-Nya. Tidak terpengaruh oleh keadaan sekelilingnya, sehingga melanggar apa yang dilarang agama. Harta benda agar dibelanjakan untuk meringankan penderitaan fakir miskin, menolong orang-orang yang memerlukan pertolongan, dan untuk membantu berbagai kegiatan yang berguna bagi umat dan agama, yang membawa kebahagiaan dunia dan akhirat. Yang demikian itu jauh lebih baik daripada menumpuk harta dan memanjakan anak. \n\nAyat ke-16 ini ditutup dengan satu penegasan bahwa orang yang menjauhi kebakhilan dan ketamakan pada harta adalah orang yang beruntung. Ia akan mencapai keinginannya di dunia dan akhirat, serta disenangi oleh teman-temannya. Di akhirat nanti, ia sangat berbahagia karena dekat dengan Tuhannya, disenangi, diridai, dan dimasukkan ke dalam surga.",
-                    "17": "Allah menerangkan bahwa orang yang meminjamkan kepada-Nya dengan pinjaman yang baik sewaktu di dunia yakni membelanjakan harta-bendanya di jalan yang diridai-Nya, mendekatkan diri kepada-Nya dengan ikhlas dan hati yang lega, akan dilipatgandakan pahalanya. Satu kebaikan akan dibalas dengan sepuluh sampai tujuh ratus pahala. Bahkan akan dilipatgandakan lebih dari itu, sesuai dengan keikhlasannya yang mantap di dalam hati, sebagaimana dijelaskan dalam firman Allah:\n\nBarang siapa meminjami Allah dengan pinjaman yang baik maka Allah melipatgandakan ganti kepadanya dengan banyak. (al-Baqarah/2: 245)\n\nSelain daripada itu, dosanya pun akan diampuni Allah. Dia Maha Pembalas jasa, melipatgandakan pahala bagi orang yang taat kepada-Nya, lagi Maha Penyantun. Allah tidak menyegerakan azab kepada orang yang berdosa, meskipun dosa dan kesalahannya bertumpuk.",
-                    "18": "Ayat ini menjelaskan bahwa Allah Maha Mengetahui yang gaib apalagi yang tampak. Apa saja yang dikerjakan oleh manusia, semuanya tercatat dan tersimpan di sisi-Nya. Tidak satu pun yang luput sekalipun sebesar biji sawi, sebagaimana dijelaskan oleh Allah dengan firman-Nya:\n\nKitab apakah ini, tidak ada yang tertinggal, yang kecil dan yang besar melainkan tercatat semuanya,\" (al-Kahf/18: 49)\n\nAyat di atas mendorong manusia untuk berinfak, karena segala perbuatan pasti terlihat oleh Allah dan dibalas dengan berlipat ganda.\n\nAmal yang tercatat dalam kitab seseorang akan dibalas oleh Allah dengan sangat teliti. Yang baik dibalas dengan baik yaitu surga, dan yang jahat dibalas dengan siksa di dalam neraka. Dia itu Mahaperkasa dan Mahakuasa. Semua kehendak-Nya terwujud menjadi kenyataan, Mahabijaksana mengatur ciptaan-Nya, memberikan apa yang baik kepada siapa yang dikehendaki-Nya."
-                }
-            }
+        "11": {
+          "arabic": "مَآ اَصَابَ مِنْ مُّصِيْبَةٍ اِلَّا بِاِذْنِ اللّٰهِ ۗوَمَنْ يُّؤْمِنْۢ بِاللّٰهِ يَهْدِ قَلْبَهٗ ۗوَاللّٰهُ بِكُلِّ شَيْءٍ عَلِيْمٌ ",
+          "arabic_words": null,
+          "ayah": 11,
+          "footnotes": null,
+          "id": 5210,
+          "juz": 28,
+          "kitabah": "مَآ اَصَابَ مِنْ مُّصِيْبَةٍ اِلَّا بِاِذْنِ اللّٰهِ ۗوَمَنْ يُّؤْمِنْۢ بِاللّٰهِ يَهْدِ قَلْبَهٗ ۗوَاللّٰهُ بِكُلِّ شَيْءٍ عَلِيْمٌ ",
+          "latin": "Mā aṣāba mim muṣībatin illā bi'iżnillāh(i), wa may yu'mim billāhi yahdi qalbah(ū), wallāhu bikulli syai'in ‘alīm(un).",
+          "manzil": 7,
+          "page": 557,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": "التّغابن",
+            "id": 64,
+            "latin": "At-Tagābun",
+            "location": "Madaniyah",
+            "num_ayah": 18,
+            "page": 556,
+            "translation": "Pengungkapan Kesalahan",
+            "transliteration": "At-Tagabun"
+          },
+          "surah_id": 64,
+          "translation": "Tidak ada suatu musibah pun yang menimpa (seseorang), kecuali dengan izin Allah. Siapa yang beriman kepada Allah, niscaya Dia akan memberi petunjuk kepada hatinya. Allah Maha Mengetahui segala sesuatu. ",
+          "updated_at": null
         },
-        "tajweed": {
-            "1": [
-                {
-                    "class": "ikhfa",
-                    "start": 115,
-                    "end": 120
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 122,
-                    "end": 124
-                }
-            ],
-            "2": [
-                {
-                    "class": "ikhfa",
-                    "start": 29,
-                    "end": 33
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 41,
-                    "end": 46
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 49,
-                    "end": 53
-                },
-                {
-                    "class": "idgham-mimi",
-                    "start": 53,
-                    "end": 58
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 63,
-                    "end": 65
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 66,
-                    "end": 68
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 100,
-                    "end": 102
-                }
-            ],
-            "3": [
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 97,
-                    "end": 99
-                }
-            ],
-            "4": [
-                {
-                    "class": "iqlab",
-                    "start": 104,
-                    "end": 106
-                },
-                {
-                    "class": "iqlab",
-                    "start": 107,
-                    "end": 109
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 123,
-                    "end": 125
-                }
-            ],
-            "5": [
-                {
-                    "class": "ikhfa",
-                    "start": 49,
-                    "end": 54
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 54,
-                    "end": 55
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 111,
-                    "end": 113
-                }
-            ],
-            "6": [
-                {
-                    "class": "ghunnah",
-                    "start": 11,
-                    "end": 13
-                },
-                {
-                    "class": "ikhfa-syafawi",
-                    "start": 47,
-                    "end": 52
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 72,
-                    "end": 75
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 83,
-                    "end": 88
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 172,
-                    "end": 174
-                }
-            ],
-            "7": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 24,
-                    "end": 27
-                },
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 31,
-                    "end": 36
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 37,
-                    "end": 42
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 43,
-                    "end": 44
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 79,
-                    "end": 80
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 85,
-                    "end": 87
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 91,
-                    "end": 93
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 106,
-                    "end": 108
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 155,
-                    "end": 157
-                }
-            ],
-            "8": [
-                {
-                    "class": "ghunnah",
-                    "start": 39,
-                    "end": 41
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 53,
-                    "end": 57
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 59,
-                    "end": 63
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 103,
-                    "end": 105
-                }
-            ],
-            "9": [
-                {
-                    "class": "qalqalah",
-                    "start": 9,
-                    "end": 10
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 71,
-                    "end": 76
-                },
-                {
-                    "class": "iqlab",
-                    "start": 81,
-                    "end": 83
-                },
-                {
-                    "class": "iqlab",
-                    "start": 84,
-                    "end": 86
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 111,
-                    "end": 113
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 114,
-                    "end": 116
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 149,
-                    "end": 150
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 160,
-                    "end": 162
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 163,
-                    "end": 168
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 168,
-                    "end": 169
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 177,
-                    "end": 182
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 219,
-                    "end": 222
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 226,
-                    "end": 228
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 230,
-                    "end": 232
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 255,
-                    "end": 257
-                }
-            ],
-            "10": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 46,
-                    "end": 49
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 52,
-                    "end": 56
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 72,
-                    "end": 74
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 115,
-                    "end": 117
-                }
-            ],
-            "11": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 2,
-                    "end": 5
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 15,
-                    "end": 20
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 59,
-                    "end": 64
-                },
-                {
-                    "class": "iqlab",
-                    "start": 69,
-                    "end": 71
-                },
-                {
-                    "class": "iqlab",
-                    "start": 72,
-                    "end": 74
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 129,
-                    "end": 131
-                }
-            ],
-            "12": [
-                {
-                    "class": "ikhfa",
-                    "start": 51,
-                    "end": 56
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 72,
-                    "end": 74
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 114,
-                    "end": 116
-                }
-            ],
-            "13": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 11,
-                    "end": 14
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 77,
-                    "end": 79
-                }
-            ],
-            "14": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 0,
-                    "end": 3
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 29,
-                    "end": 32
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 36,
-                    "end": 38
-                },
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 79,
-                    "end": 82
-                },
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 83,
-                    "end": 85
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 113,
-                    "end": 118
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 158,
-                    "end": 160
-                },
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 176,
-                    "end": 181
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 184,
-                    "end": 186
-                }
-            ],
-            "15": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 7,
-                    "end": 10
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 46,
-                    "end": 48
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 50,
-                    "end": 52
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 63,
-                    "end": 67
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 67,
-                    "end": 71
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 73,
-                    "end": 74
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 82,
-                    "end": 84
-                }
-            ],
-            "16": [
-                {
-                    "class": "ikhfa",
-                    "start": 68,
-                    "end": 72
-                },
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 82,
-                    "end": 84
-                },
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 85,
-                    "end": 87
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 91,
-                    "end": 95
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 107,
-                    "end": 112
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 138,
-                    "end": 142
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 163,
-                    "end": 165
-                }
-            ],
-            "17": [
-                {
-                    "class": "ikhfa",
-                    "start": 2,
-                    "end": 7
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 7,
-                    "end": 8
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 36,
-                    "end": 38
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 39,
-                    "end": 41
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 101,
-                    "end": 103
-                }
-            ],
-            "18": [
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 51,
-                    "end": 53
-                }
-            ]
+        "12": {
+          "arabic": "وَاَطِيْعُوا اللّٰهَ وَاَطِيْعُوا الرَّسُوْلَۚ فَاِنْ تَوَلَّيْتُمْ فَاِنَّمَا عَلٰى رَسُوْلِنَا الْبَلٰغُ الْمُبِيْنُ ",
+          "arabic_words": null,
+          "ayah": 12,
+          "footnotes": null,
+          "id": 5211,
+          "juz": 28,
+          "kitabah": "وَاَطِيْعُوا اللّٰهَ وَاَطِيْعُوا الرَّسُوْلَۚ فَاِنْ تَوَلَّيْتُمْ فَاِنَّمَا عَلٰى رَسُوْلِنَا الْبَلٰغُ الْمُبِيْنُ ",
+          "latin": "Wa aṭī‘ullāha wa aṭī‘ur-rasūl(a), fa'in tawallaitum fa innamā ‘alā rasūlinal-balāgul-mubīn(u).",
+          "manzil": 7,
+          "page": 557,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": "التّغابن",
+            "id": 64,
+            "latin": "At-Tagābun",
+            "location": "Madaniyah",
+            "num_ayah": 18,
+            "page": 556,
+            "translation": "Pengungkapan Kesalahan",
+            "transliteration": "At-Tagabun"
+          },
+          "surah_id": 64,
+          "translation": "Taatlah kepada Allah dan taatlah kepada Rasul. Jika kamu berpaling, sesungguhnya kewajiban rasul Kami hanyalah menyampaikan (risalah) dengan terang. ",
+          "updated_at": null
+        },
+        "13": {
+          "arabic": "اَللّٰهُ لَآ اِلٰهَ اِلَّا هُوَۗ وَعَلَى اللّٰهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُوْنَ ",
+          "arabic_words": null,
+          "ayah": 13,
+          "footnotes": null,
+          "id": 5212,
+          "juz": 28,
+          "kitabah": "اَللّٰهُ لَآ اِلٰهَ اِلَّا هُوَۗ وَعَلَى اللّٰهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُوْنَ ",
+          "latin": "Allāhu lā ilāha illā huw(a), wa ‘alallāhi falyatawakkalil-mu'minūn(a).",
+          "manzil": 7,
+          "page": 557,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": "التّغابن",
+            "id": 64,
+            "latin": "At-Tagābun",
+            "location": "Madaniyah",
+            "num_ayah": 18,
+            "page": 556,
+            "translation": "Pengungkapan Kesalahan",
+            "transliteration": "At-Tagabun"
+          },
+          "surah_id": 64,
+          "translation": "(Dialah) Allah. Tidak ada tuhan selain Dia. Kepada Allahlah hendaknya orang-orang mukmin itu bertawakal.",
+          "updated_at": null
+        },
+        "14": {
+          "arabic": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اِنَّ مِنْ اَزْوَاجِكُمْ وَاَوْلَادِكُمْ عَدُوًّا لَّكُمْ فَاحْذَرُوْهُمْۚ وَاِنْ تَعْفُوْا وَتَصْفَحُوْا وَتَغْفِرُوْا فَاِنَّ اللّٰهَ غَفُوْرٌ رَّحِيْمٌ ",
+          "arabic_words": null,
+          "ayah": 14,
+          "footnotes": "719) Kadang-kadang istri atau anak dapat menjerumuskan suami atau bapaknya untuk melakukan perbuatan-perbuatan yang tidak dibenarkan oleh agama.",
+          "id": 5213,
+          "juz": 28,
+          "kitabah": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اِنَّ مِنْ اَزْوَاجِكُمْ وَاَوْلَادِكُمْ عَدُوًّا لَّكُمْ فَاحْذَرُوْهُمْۚ وَاِنْ تَعْفُوْا وَتَصْفَحُوْا وَتَغْفِرُوْا فَاِنَّ اللّٰهَ غَفُوْرٌ رَّحِيْمٌ ",
+          "latin": "Yā ayyuhal-lażīna āmanū inna min azwājikum wa aulādikum ‘aduwwal lakum faḥżarūhum, wa in ta‘fū wa taṣfaḥū wa tagfirū fa innallāha gafūrur raḥīm(un).",
+          "manzil": 7,
+          "page": 557,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": "التّغابن",
+            "id": 64,
+            "latin": "At-Tagābun",
+            "location": "Madaniyah",
+            "num_ayah": 18,
+            "page": 556,
+            "translation": "Pengungkapan Kesalahan",
+            "transliteration": "At-Tagabun"
+          },
+          "surah_id": 64,
+          "translation": "Wahai orang-orang yang beriman, sesungguhnya di antara istri-istrimu dan anak-anakmu ada yang menjadi musuh bagimu.719) Maka, berhati-hatilah kamu terhadap mereka. Jika kamu memaafkan, menyantuni, dan mengampuni (mereka), sesungguhnya Allah Maha Pengampun lagi Maha Penyayang.",
+          "updated_at": null
+        },
+        "15": {
+          "arabic": "اِنَّمَآ اَمْوَالُكُمْ وَاَوْلَادُكُمْ فِتْنَةٌ  ۗوَاللّٰهُ عِنْدَهٗٓ اَجْرٌ عَظِيْمٌ ",
+          "arabic_words": null,
+          "ayah": 15,
+          "footnotes": null,
+          "id": 5214,
+          "juz": 28,
+          "kitabah": "اِنَّمَآ اَمْوَالُكُمْ وَاَوْلَادُكُمْ فِتْنَةٌ  ۗوَاللّٰهُ عِنْدَهٗٓ اَجْرٌ عَظِيْمٌ ",
+          "latin": "Innamā amwālukum wa aulādukum fitnah(tun), wallāhu ‘indahū ajrun ‘aẓīm(un).",
+          "manzil": 7,
+          "page": 557,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": "التّغابن",
+            "id": 64,
+            "latin": "At-Tagābun",
+            "location": "Madaniyah",
+            "num_ayah": 18,
+            "page": 556,
+            "translation": "Pengungkapan Kesalahan",
+            "transliteration": "At-Tagabun"
+          },
+          "surah_id": 64,
+          "translation": "Sesungguhnya hartamu dan anak-anakmu hanyalah cobaan (bagimu). Di sisi Allahlah (ada) pahala yang besar. ",
+          "updated_at": null
+        },
+        "16": {
+          "arabic": "فَاتَّقُوا اللّٰهَ مَا اسْتَطَعْتُمْ وَاسْمَعُوْا وَاَطِيْعُوْا وَاَنْفِقُوْا خَيْرًا لِّاَنْفُسِكُمْۗ وَمَنْ يُّوْقَ شُحَّ نَفْسِهٖ فَاُولٰۤىِٕكَ هُمُ الْمُفْلِحُوْنَ ",
+          "arabic_words": null,
+          "ayah": 16,
+          "footnotes": null,
+          "id": 5215,
+          "juz": 28,
+          "kitabah": "فَاتَّقُوا اللّٰهَ مَا اسْتَطَعْتُمْ وَاسْمَعُوْا وَاَطِيْعُوْا وَاَنْفِقُوْا خَيْرًا لِّاَنْفُسِكُمْۗ وَمَنْ يُّوْقَ شُحَّ نَفْسِهٖ فَاُولٰۤىِٕكَ هُمُ الْمُفْلِحُوْنَ ",
+          "latin": "Fattaqullāha mastaṭa‘tum wasma‘ū wa aṭī‘ū wa anfiqū khairal li'anfusikum, wa may yūqa syuḥḥa nafsihī fa ulā'ika humul-mufliḥūn(a).",
+          "manzil": 7,
+          "page": 557,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": "التّغابن",
+            "id": 64,
+            "latin": "At-Tagābun",
+            "location": "Madaniyah",
+            "num_ayah": 18,
+            "page": 556,
+            "translation": "Pengungkapan Kesalahan",
+            "transliteration": "At-Tagabun"
+          },
+          "surah_id": 64,
+          "translation": "Bertakwalah kamu kepada Allah sekuat kemampuanmu! Dengarkanlah, taatlah, dan infakkanlah harta yang baik untuk dirimu! Siapa yang dijaga dirinya dari kekikiran, mereka itulah orang-orang yang beruntung. ",
+          "updated_at": null
+        },
+        "17": {
+          "arabic": "اِنْ تُقْرِضُوا اللّٰهَ قَرْضًا حَسَنًا يُّضٰعِفْهُ لَكُمْ وَيَغْفِرْ لَكُمْۗ وَاللّٰهُ شَكُوْرٌ حَلِيْمٌۙ ",
+          "arabic_words": null,
+          "ayah": 17,
+          "footnotes": "720) Pinjaman yang disebut dalam ayat ini adalah sedekah, infak, wakaf, zakat, dan lain-lain.",
+          "id": 5216,
+          "juz": 28,
+          "kitabah": "اِنْ تُقْرِضُوا اللّٰهَ قَرْضًا حَسَنًا يُّضٰعِفْهُ لَكُمْ وَيَغْفِرْ لَكُمْۗ وَاللّٰهُ شَكُوْرٌ حَلِيْمٌۙ ",
+          "latin": "In tuqriḍullāha qarḍan ḥasanay yuḍā‘ifhu lakum wa yagfir lakum, wallāhu syakūrun ḥalīm(un).",
+          "manzil": 7,
+          "page": 557,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": "التّغابن",
+            "id": 64,
+            "latin": "At-Tagābun",
+            "location": "Madaniyah",
+            "num_ayah": 18,
+            "page": 556,
+            "translation": "Pengungkapan Kesalahan",
+            "transliteration": "At-Tagabun"
+          },
+          "surah_id": 64,
+          "translation": "Jika kamu meminjamkan kepada Allah pinjaman yang baik,720) niscaya Dia akan melipatgandakan (balasan) untukmu dan mengampunimu. Allah Maha Mensyukuri lagi Maha Penyantun.",
+          "updated_at": null
+        },
+        "18": {
+          "arabic": "عٰلِمُ الْغَيْبِ وَالشَّهَادَةِ الْعَزِيْزُ الْحَكِيْمُ ࣖ ",
+          "arabic_words": null,
+          "ayah": 18,
+          "footnotes": null,
+          "id": 5217,
+          "juz": 28,
+          "kitabah": "عٰلِمُ الْغَيْبِ وَالشَّهَادَةِ الْعَزِيْزُ الْحَكِيْمُ ࣖ ",
+          "latin": "‘Ālimul-gaibi wasy-syahādatil-‘azīzul-ḥakīm(u).",
+          "manzil": 7,
+          "page": 557,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": "التّغابن",
+            "id": 64,
+            "latin": "At-Tagābun",
+            "location": "Madaniyah",
+            "num_ayah": 18,
+            "page": 556,
+            "translation": "Pengungkapan Kesalahan",
+            "transliteration": "At-Tagabun"
+          },
+          "surah_id": 64,
+          "translation": "Dialah yang mengetahui semua yang gaib dan yang nyata. (Dialah) Yang Maha Perkasa lagi Maha Bijaksana.",
+          "updated_at": null
+        },
+        "2": {
+          "arabic": "هُوَ الَّذِيْ خَلَقَكُمْ فَمِنْكُمْ كَافِرٌ وَّمِنْكُمْ مُّؤْمِنٌۗ وَاللّٰهُ بِمَا تَعْمَلُوْنَ بَصِيْرٌ ",
+          "arabic_words": null,
+          "ayah": 2,
+          "footnotes": null,
+          "id": 5201,
+          "juz": 28,
+          "kitabah": "هُوَ الَّذِيْ خَلَقَكُمْ فَمِنْكُمْ كَافِرٌ وَّمِنْكُمْ مُّؤْمِنٌۗ وَاللّٰهُ بِمَا تَعْمَلُوْنَ بَصِيْرٌ ",
+          "latin": "Huwal-lażī khalaqakum fa minkum kāfiruw wa minkum mu'min(un), wallāhu bimā ta‘malūna baṣīr(un).",
+          "manzil": 7,
+          "page": 556,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": "التّغابن",
+            "id": 64,
+            "latin": "At-Tagābun",
+            "location": "Madaniyah",
+            "num_ayah": 18,
+            "page": 556,
+            "translation": "Pengungkapan Kesalahan",
+            "transliteration": "At-Tagabun"
+          },
+          "surah_id": 64,
+          "translation": "Dialah yang menciptakan kamu, lalu di antara kamu ada yang kafir dan ada yang mukmin. Allah Maha Melihat apa yang kamu kerjakan.",
+          "updated_at": null
+        },
+        "3": {
+          "arabic": "خَلَقَ السَّمٰوٰتِ وَالْاَرْضَ بِالْحَقِّ وَصَوَّرَكُمْ فَاَحْسَنَ صُوَرَكُمْۚ وَاِلَيْهِ الْمَصِيْرُ ",
+          "arabic_words": null,
+          "ayah": 3,
+          "footnotes": null,
+          "id": 5202,
+          "juz": 28,
+          "kitabah": "خَلَقَ السَّمٰوٰتِ وَالْاَرْضَ بِالْحَقِّ وَصَوَّرَكُمْ فَاَحْسَنَ صُوَرَكُمْۚ وَاِلَيْهِ الْمَصِيْرُ ",
+          "latin": "Khalaqas-samāwāti wal-arḍa bil-ḥaqqi wa ṣawwarakum fa'aḥsana ṣuwarakum, wa ilaihil-maṣīr(u).",
+          "manzil": 7,
+          "page": 556,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": "التّغابن",
+            "id": 64,
+            "latin": "At-Tagābun",
+            "location": "Madaniyah",
+            "num_ayah": 18,
+            "page": 556,
+            "translation": "Pengungkapan Kesalahan",
+            "transliteration": "At-Tagabun"
+          },
+          "surah_id": 64,
+          "translation": "Dia menciptakan langit dan bumi dengan benar, Dia membentuk kamu lalu memperindah bentukmu, dan kepada-Nyalah kembali(-mu).",
+          "updated_at": null
+        },
+        "4": {
+          "arabic": "يَعْلَمُ مَا فِى السَّمٰوٰتِ وَالْاَرْضِ وَيَعْلَمُ مَا تُسِرُّوْنَ وَمَا تُعْلِنُوْنَۗ وَاللّٰهُ عَلِيْمٌ ۢبِذَاتِ الصُّدُوْرِ ",
+          "arabic_words": null,
+          "ayah": 4,
+          "footnotes": null,
+          "id": 5203,
+          "juz": 28,
+          "kitabah": "يَعْلَمُ مَا فِى السَّمٰوٰتِ وَالْاَرْضِ وَيَعْلَمُ مَا تُسِرُّوْنَ وَمَا تُعْلِنُوْنَۗ وَاللّٰهُ عَلِيْمٌ ۢبِذَاتِ الصُّدُوْرِ ",
+          "latin": "Ya‘lamu mā fis-samāwāti wal-arḍi wa ya‘lamu mā tusirrūna wa mā tu‘linūn(a), wallāhu ‘alīmum biżātiṣ-ṣudūr(i).",
+          "manzil": 7,
+          "page": 556,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": "التّغابن",
+            "id": 64,
+            "latin": "At-Tagābun",
+            "location": "Madaniyah",
+            "num_ayah": 18,
+            "page": 556,
+            "translation": "Pengungkapan Kesalahan",
+            "transliteration": "At-Tagabun"
+          },
+          "surah_id": 64,
+          "translation": "Dia mengetahui apa yang di langit dan di bumi. Dia juga mengetahui apa yang kamu rahasiakan dan apa yang kamu tampakkan. Allah Maha Mengetahui segala isi hati.",
+          "updated_at": null
+        },
+        "5": {
+          "arabic": "اَلَمْ يَأْتِكُمْ نَبَؤُا الَّذِيْنَ كَفَرُوْا مِنْ قَبْلُ ۖفَذَاقُوْا وَبَالَ اَمْرِهِمْ وَلَهُمْ عَذَابٌ اَلِيْمٌ ",
+          "arabic_words": null,
+          "ayah": 5,
+          "footnotes": null,
+          "id": 5204,
+          "juz": 28,
+          "kitabah": "اَلَمْ يَأْتِكُمْ نَبَؤُا الَّذِيْنَ كَفَرُوْا مِنْ قَبْلُ ۖفَذَاقُوْا وَبَالَ اَمْرِهِمْ وَلَهُمْ عَذَابٌ اَلِيْمٌ ",
+          "latin": "Alam ya'tikum naba'ul-lażīna kafarū min qabl(u), fa żāqū wabāla amrihim wa lahum ‘ażābun alīm(un).",
+          "manzil": 7,
+          "page": 556,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": "التّغابن",
+            "id": 64,
+            "latin": "At-Tagābun",
+            "location": "Madaniyah",
+            "num_ayah": 18,
+            "page": 556,
+            "translation": "Pengungkapan Kesalahan",
+            "transliteration": "At-Tagabun"
+          },
+          "surah_id": 64,
+          "translation": "Apakah belum sampai kepadamu (orang-orang kafir) berita (tentang) orang-orang yang kufur dahulu? Mereka telah merasakan akibat buruk dari perbuatannya dan bagi mereka azab yang sangat pedih.",
+          "updated_at": null
+        },
+        "6": {
+          "arabic": "ذٰلِكَ بِاَنَّهٗ كَانَتْ تَّأْتِيْهِمْ رُسُلُهُمْ بِالْبَيِّنٰتِ فَقَالُوْٓا اَبَشَرٌ يَّهْدُوْنَنَاۖ فَكَفَرُوْا وَتَوَلَّوْا وَّاسْتَغْنَى اللّٰهُ ۗوَاللّٰهُ غَنِيٌّ حَمِيْدٌ ",
+          "arabic_words": null,
+          "ayah": 6,
+          "footnotes": null,
+          "id": 5205,
+          "juz": 28,
+          "kitabah": "ذٰلِكَ بِاَنَّهٗ كَانَتْ تَّأْتِيْهِمْ رُسُلُهُمْ بِالْبَيِّنٰتِ فَقَالُوْٓا اَبَشَرٌ يَّهْدُوْنَنَاۖ فَكَفَرُوْا وَتَوَلَّوْا وَّاسْتَغْنَى اللّٰهُ ۗوَاللّٰهُ غَنِيٌّ حَمِيْدٌ ",
+          "latin": "Żālika bi'annahū kānat ta'tīhim rusuluhum bil-bayyināti fa qālū abasyaruy yahdūnanā, fa kafarū wa tawallau wastagnallāh(u), wallāhu ganiyyun ḥamīd(un).",
+          "manzil": 7,
+          "page": 556,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": "التّغابن",
+            "id": 64,
+            "latin": "At-Tagābun",
+            "location": "Madaniyah",
+            "num_ayah": 18,
+            "page": 556,
+            "translation": "Pengungkapan Kesalahan",
+            "transliteration": "At-Tagabun"
+          },
+          "surah_id": 64,
+          "translation": "(Hukuman) yang demikian itu (terjadi) karena sesungguhnya telah datang kepada mereka rasul-rasul (yang membawa) keterangan-keterangan lalu mereka berkata, “Apakah  (pantas jenis) manusia yang memberi petunjuk kepada kami?” Lalu mereka ingkar dan berpaling; padahal Allah tidak memerlukan (mereka). Allah Maha Kaya lagi Maha Terpuji.",
+          "updated_at": null
+        },
+        "7": {
+          "arabic": "زَعَمَ الَّذِيْنَ كَفَرُوْٓا اَنْ لَّنْ يُّبْعَثُوْاۗ قُلْ بَلٰى وَرَبِّيْ لَتُبْعَثُنَّ ثُمَّ لَتُنَبَّؤُنَّ بِمَا عَمِلْتُمْۗ وَذٰلِكَ عَلَى اللّٰهِ يَسِيْرٌ ",
+          "arabic_words": null,
+          "ayah": 7,
+          "footnotes": null,
+          "id": 5206,
+          "juz": 28,
+          "kitabah": "زَعَمَ الَّذِيْنَ كَفَرُوْٓا اَنْ لَّنْ يُّبْعَثُوْاۗ قُلْ بَلٰى وَرَبِّيْ لَتُبْعَثُنَّ ثُمَّ لَتُنَبَّؤُنَّ بِمَا عَمِلْتُمْۗ وَذٰلِكَ عَلَى اللّٰهِ يَسِيْرٌ ",
+          "latin": "Za‘amal-lażīna kafarū allay yub‘aṡū, qul balā wa rabbī latub‘aṡunna ṡumma latunabba'unna bimā ‘amiltum, wa żālika ‘alallāhi yasīr(un).",
+          "manzil": 7,
+          "page": 556,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": "التّغابن",
+            "id": 64,
+            "latin": "At-Tagābun",
+            "location": "Madaniyah",
+            "num_ayah": 18,
+            "page": 556,
+            "translation": "Pengungkapan Kesalahan",
+            "transliteration": "At-Tagabun"
+          },
+          "surah_id": 64,
+          "translation": "Orang-orang yang kufur mengira bahwa sesungguhnya mereka tidak akan dibangkitkan. Katakanlah (Nabi Muhammad), “Tidak demikian. Demi Tuhanku, kamu pasti akan dibangkitkan, kemudian pasti akan diberitakan apa yang telah kamu kerjakan.” Yang demikian itu mudah bagi Allah. ",
+          "updated_at": null
+        },
+        "8": {
+          "arabic": "فَاٰمِنُوْا بِاللّٰهِ وَرَسُوْلِهٖ وَالنُّوْرِ الَّذِيْٓ اَنْزَلْنَاۗ وَاللّٰهُ بِمَا تَعْمَلُوْنَ خَبِيْرٌ ",
+          "arabic_words": null,
+          "ayah": 8,
+          "footnotes": null,
+          "id": 5207,
+          "juz": 28,
+          "kitabah": "فَاٰمِنُوْا بِاللّٰهِ وَرَسُوْلِهٖ وَالنُّوْرِ الَّذِيْٓ اَنْزَلْنَاۗ وَاللّٰهُ بِمَا تَعْمَلُوْنَ خَبِيْرٌ ",
+          "latin": "Fa āminū billāhi wa rasūlihī wan-nūril-lażī anzalnā, wallāhu bimā ta‘malūna khabīr(un).",
+          "manzil": 7,
+          "page": 556,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": "التّغابن",
+            "id": 64,
+            "latin": "At-Tagābun",
+            "location": "Madaniyah",
+            "num_ayah": 18,
+            "page": 556,
+            "translation": "Pengungkapan Kesalahan",
+            "transliteration": "At-Tagabun"
+          },
+          "surah_id": 64,
+          "translation": "(Jika demikian halnya,) berimanlah kamu kepada Allah, Rasul-Nya, dan cahaya (Al-Qur’an) yang telah Kami turunkan. Allah Maha Teliti terhadap apa yang kamu kerjakan.",
+          "updated_at": null
+        },
+        "9": {
+          "arabic": "يَوْمَ يَجْمَعُكُمْ لِيَوْمِ الْجَمْعِ ذٰلِكَ يَوْمُ التَّغَابُنِۗ وَمَنْ يُّؤْمِنْۢ بِاللّٰهِ وَيَعْمَلْ صَالِحًا يُّكَفِّرْ عَنْهُ سَيِّاٰتِهٖ وَيُدْخِلْهُ جَنّٰتٍ تَجْرِيْ مِنْ تَحْتِهَا الْاَنْهٰرُ خٰلِدِيْنَ فِيْهَآ اَبَدًاۗ ذٰلِكَ الْفَوْزُ الْعَظِيْمُ ",
+          "arabic_words": null,
+          "ayah": 9,
+          "footnotes": null,
+          "id": 5208,
+          "juz": 28,
+          "kitabah": "يَوْمَ يَجْمَعُكُمْ لِيَوْمِ الْجَمْعِ ذٰلِكَ يَوْمُ التَّغَابُنِۗ وَمَنْ يُّؤْمِنْۢ بِاللّٰهِ وَيَعْمَلْ صَالِحًا يُّكَفِّرْ عَنْهُ سَيِّاٰتِهٖ وَيُدْخِلْهُ جَنّٰتٍ تَجْرِيْ مِنْ تَحْتِهَا الْاَنْهٰرُ خٰلِدِيْنَ فِيْهَآ اَبَدًاۗ ذٰلِكَ الْفَوْزُ الْعَظِيْمُ ",
+          "latin": "Yauma yajma‘ukum liyaumil-jam‘i żālika yaumut-tagābun(i), wa may yu'mim billāhi wa ya‘mal ṣāliḥay yukaffir ‘anhu sayyi'ātihī wa yudkhilhu jannātin tajrī min taḥtihal-anhāru khālidīna fīhā abadā(n), żālikal-fauzul-‘aẓīm(u).",
+          "manzil": 7,
+          "page": 556,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": "التّغابن",
+            "id": 64,
+            "latin": "At-Tagābun",
+            "location": "Madaniyah",
+            "num_ayah": 18,
+            "page": 556,
+            "translation": "Pengungkapan Kesalahan",
+            "transliteration": "At-Tagabun"
+          },
+          "surah_id": 64,
+          "translation": "(Ingatlah) hari (ketika) Allah mengumpulkan kamu pada hari berhimpun (hari Kiamat). Itulah hari pengungkapan kesalahan. Siapa yang beriman kepada Allah dan mengerjakan kebajikan, niscaya Dia akan menghapus kesalahan-kesalahannya dan memasukkannya ke dalam surga yang mengalir di bawahnya sungai-sungai. Mereka kekal di dalamnya selama-lamanya. Itulah kemenangan yang agung. ",
+          "updated_at": null
         }
+      },
+      "surah": {
+        "arabic": "التّغابن",
+        "id": 64,
+        "latin": "At-Tagābun",
+        "location": "Madaniyah",
+        "num_ayah": 18,
+        "page": 556,
+        "translation": "Pengungkapan Kesalahan",
+        "transliteration": "At-Tagabun"
+      }
+    },
+    "name": "التّغابن",
+    "name_latin": "At-Tagabun",
+    "number": "64",
+    "number_of_ayah": "18",
+    "tafsir": {
+      "id": {
+        "text": {
+          "1": "Allah menerangkan bahwa apa yang ada di langit dan di bumi bertasbih menyucikan-Nya. Ini berarti bahwa apa yang ada di langit dan di bumi menunjukkan kesucian dan kesempurnaan Allah serta semua makhluk itu tunduk dan menyerah kepada-Nya. Dialah Maharaja yang berwenang berbuat sesuai dengan kehendak-Nya terhadap semua yang ada, berhak dipuji atas penciptaan-Nya, karena Dia sumber segala kebaikan. Allah Mahakuasa atas segala sesuatu, apa yang dikehendaki-Nya pasti berwujud dan menjadi kenyataan tanpa ada yang dapat menghalangi-Nya. Sedangkan terhadap apa yang tidak dikehendaki-Nya, hal itu tidak akan ada.",
+          "10": "Dalam ayat ini, Allah menerangkan bahwa orang-orang yang mengingkari keesaan-Nya, dan mendustakan ayat-ayat Al-Qur'an yang telah diturunkan kepada Nabi Muhammad, adalah penghuni neraka. Mereka akan tinggal kekal di dalamnya, sebagaimana Allah berfirman:\n\nAdapun orang-orang yang kafir dan mendustakan ayat-ayat Kami, mereka itu penghuni neraka, mereka kekal di dalamnya. (al-Baqarah/2: 39)\n\nDalam ayat yang lain Allah berfirman:\n\nAdapun orang-orang yang kafir dan mendustakan ayat-ayat Kami, mereka itu penghuni neraka. (al-Ma'idah/5: 10)\n\nAlangkah ruginya penghuni neraka karena tempat itu adalah seburuk-buruk tempat kembali, dan sejahat-jahat tempat tinggal, sebagaimana Allah berfirman:\n\nSungguh, Jahanam itu seburuk-buruk tempat menetap dan tempat kediaman. (al-Furqan/25: 66)",
+          "11": "Allah menerangkan bahwa apa yang menimpa manusia, baik yang merupakan kenikmatan dunia maupun yang berupa siksa adalah qadha' dan qadar, sesuai dengan kehendak Allah yang telah ditetapkan di muka bumi. Dalam berusaha keras, manusia hendaknya tidak menyesal dan merasa kecewa apabila menemui hal-hal yang tidak sesuai dengan usaha dan keinginannya. Hal itu di luar kemampuannya, karena ketentuan Allah-lah yang akan berlaku dan menjadi kenyataan. Sebagaimana firman-Nya:\n\nKatakanlah (Muhammad), \"Tidak akan menimpa kami melainkan apa yang telah ditetapkan Allah bagi kami.\" (at-Taubah/9: 51)\n\nAllah memberi petunjuk kepada orang yang beriman untuk melapangkan dadanya, menerima dengan segala senang hati apa yang terjadi pada dirinya, baik sesuai dengan yang diinginkan, maupun yang tidak, karena ia yakin bahwa kesemuanya itu dari Allah. Ibnu Abbas menafsirkan bahwa Allah memberikan kepada orang mukmin dalam hatinya suatu keyakinan. Begitu pula ketika seseorang ditimpa musibah, ia mengatakan inna lillahi wa inna ilaihi raji'un, hal itu karena iman yang menyebabkan sabar dan akhirnya musibah itu ringan baginya.",
+          "12": "Allah memerintahkan agar manusia taat kepada-Nya dan rasul-Nya dengan melaksanakan perintah-Nya dan meninggalkan larangan-Nya. Manakala mereka itu tetap tidak menaati dan patuh, ketahuilah bahwa tugas Rasulullah hanyalah sekedar menyampaikan apa yang menjadi tugas dan kewajibannya, sebagaimana ditegaskan dalam firman Allah:\n\nJika kamu berpaling, maka ketahuilah bahwa kewajiban rasul Kami hanyalah menyampaikan (amanat) dengan jelas. (al-Ma'idah/5: 92)",
+          "13": "Allah menjelaskan bahwa Dialah Tuhan Yang Maha Esa, tidak ada Tuhan selain Dia. Maka hendaklah kita semua mengesakan-Nya, berbakti kepada-Nya dengan ikhlas, dan tidak menyekutukan-Nya dengan sesuatu apa pun, sebagaimana dijelaskan dalam firman-Nya:\n\n(Dialah) Tuhan timur dan barat, tidak ada tuhan selain Dia, maka jadikanlah Dia sebagai pelindung. (al-Muzzammil/73: 9)\n\nDan dijelaskan pula dalam ayat lain:\n\nDan sembahlah Allah dan janganlah kamu mempersekutukan-Nya dengan sesuatu apa pun. (an-Nisa'/4: 36)\n\nKarena Allah adalah Maha Pencipta dan Maha Pemberi rezeki. Kepada Allah-lah orang-orang mukmin itu hendaknya bertawakal. Firman Allah:\n\nDan bertawakallah kamu hanya kepada Allah, jika kamu orang-orang beriman. (al-Ma'idah/5: 23)",
+          "14": "Allah menjelaskan bahwa ada di antara istri-istri dan anak-anak yang menjadi musuh bagi suami dan orang tuanya yang mencegah mereka berbuat baik dan mendekatkan diri kepada Allah, menghalangi mereka beramal saleh yang berguna bagi akhirat mereka. Bahkan adakalanya menjerumuskan mereka kepada perbuatan maksiat, perbuatan haram yang dilarang oleh agama.\n\nKarena rasa cinta dan sayang kepada istri dan anaknya, agar keduanya hidup mewah dan senang, seorang suami atau ayah tidak segan berbuat yang dilarang agama, seperti korupsi dan lainnya. Oleh karena itu, ia harus berhati-hati, dan sabar menghadapi anak istrinya. Mereka perlu dibimbing, tidak terlalu ditekan, sebaiknya dimaafkan dan tidak dimarahi, tetapi diampuni. Allah sendiri pun Maha Pengampun, lagi Maha Penyayang, sebagaimana dijelaskan dalam firman-Nya:\n\nTetapi jika kamu bersabar, itu lebih baik bagimu. Allah Maha Pengampun, Maha Penyayang. (an-Nisa'/4: 25)",
+          "15": "Allah menerangkan bahwa cinta terhadap harta dan anak adalah cobaan. Jika tidak berhati-hati, akan mendatangkan bencana. Tidak sedikit orang, karena cintanya yang berlebihan kepada harta dan anaknya, berani berbuat yang bukan-bukan dan melanggar ketentuan agama. Dalam ayat ini, harta didahulukan dari anak karena ujian dan bencana harta itu lebih besar, sebagaimana firman Allah:\n\nSekali-kali tidak! Sungguh, manusia itu benar-benar melampaui batas, apabila melihat dirinya serba cukup. (al-'Alaq/96: 6-7)\n\nDijelaskan pula dalam sabda Nabi saw.\n\nSesungguhnya bagi tiap-tiap umat ada cobaan dan sesungguhnya cobaan umatku (yang berat) ialah harta, (Riwayat Ahmad, at-Tirmidhi, ath-thabrani, dan al-hakim, dari Ka'ab bin 'Iyadh)\n\nKalau manusia dapat menahan diri, tidak akan berlebihan cintanya kepada harta dan anaknya, jika cintanya kepada Allah lebih besar daripada cintanya kepada yang lain, maka ia akan mendapat pahala yang besar dan berlipat ganda.",
+          "16": "Allah memerintahkan agar manusia yang mempunyai harta, anak, dan istri bertakwa kepada-Nya sekuat tenaga dan kemampuannya, sebagaimana dijelaskan oleh sabda Nabi saw:\n\nApabila saya perintahkan kamu dengan sesuatu maka laksanakanlah dengan maksimal dan apa yang saya larang melakukannya, maka jauhilah ia. (Riwayat al-Bukhari dari Abu Hurairah)\n\n\n\nDalam firman Allah juga dijelaskan:\n\nBertakwalah kepada Allah sebenar-benar takwa kepada-Nya dan janganlah kamu mati kecuali dalam keadaan muslim. (Ali 'Imran/3: 102)\n\nSelanjutnya Allah memerintahkan orang-orang beriman agar mendengar dan patuh kepada perintah Allah dan rasul-Nya. Tidak terpengaruh oleh keadaan sekelilingnya, sehingga melanggar apa yang dilarang agama. Harta benda agar dibelanjakan untuk meringankan penderitaan fakir miskin, menolong orang-orang yang memerlukan pertolongan, dan untuk membantu berbagai kegiatan yang berguna bagi umat dan agama, yang membawa kebahagiaan dunia dan akhirat. Yang demikian itu jauh lebih baik daripada menumpuk harta dan memanjakan anak. \n\nAyat ke-16 ini ditutup dengan satu penegasan bahwa orang yang menjauhi kebakhilan dan ketamakan pada harta adalah orang yang beruntung. Ia akan mencapai keinginannya di dunia dan akhirat, serta disenangi oleh teman-temannya. Di akhirat nanti, ia sangat berbahagia karena dekat dengan Tuhannya, disenangi, diridai, dan dimasukkan ke dalam surga.",
+          "17": "Allah menerangkan bahwa orang yang meminjamkan kepada-Nya dengan pinjaman yang baik sewaktu di dunia yakni membelanjakan harta-bendanya di jalan yang diridai-Nya, mendekatkan diri kepada-Nya dengan ikhlas dan hati yang lega, akan dilipatgandakan pahalanya. Satu kebaikan akan dibalas dengan sepuluh sampai tujuh ratus pahala. Bahkan akan dilipatgandakan lebih dari itu, sesuai dengan keikhlasannya yang mantap di dalam hati, sebagaimana dijelaskan dalam firman Allah:\n\nBarang siapa meminjami Allah dengan pinjaman yang baik maka Allah melipatgandakan ganti kepadanya dengan banyak. (al-Baqarah/2: 245)\n\nSelain daripada itu, dosanya pun akan diampuni Allah. Dia Maha Pembalas jasa, melipatgandakan pahala bagi orang yang taat kepada-Nya, lagi Maha Penyantun. Allah tidak menyegerakan azab kepada orang yang berdosa, meskipun dosa dan kesalahannya bertumpuk.",
+          "18": "Ayat ini menjelaskan bahwa Allah Maha Mengetahui yang gaib apalagi yang tampak. Apa saja yang dikerjakan oleh manusia, semuanya tercatat dan tersimpan di sisi-Nya. Tidak satu pun yang luput sekalipun sebesar biji sawi, sebagaimana dijelaskan oleh Allah dengan firman-Nya:\n\nKitab apakah ini, tidak ada yang tertinggal, yang kecil dan yang besar melainkan tercatat semuanya,\" (al-Kahf/18: 49)\n\nAyat di atas mendorong manusia untuk berinfak, karena segala perbuatan pasti terlihat oleh Allah dan dibalas dengan berlipat ganda.\n\nAmal yang tercatat dalam kitab seseorang akan dibalas oleh Allah dengan sangat teliti. Yang baik dibalas dengan baik yaitu surga, dan yang jahat dibalas dengan siksa di dalam neraka. Dia itu Mahaperkasa dan Mahakuasa. Semua kehendak-Nya terwujud menjadi kenyataan, Mahabijaksana mengatur ciptaan-Nya, memberikan apa yang baik kepada siapa yang dikehendaki-Nya.",
+          "2": "Ayat ini menerangkan bahwa Allahlah yang menciptakan semua yang ada menurut kehendak-Nya. Allah berfirman:\n\nAllah pencipta segala sesuatu dan Dia Maha Pemelihara atas segala sesuatu. (az-Zumar/39: 62)\n\nPada dasarnya manusia ketika dilahirkan dalam keadaan fitrah, tetapi sebagian dari manusia itu memilih kekafiran yang bertentangan dengan fitrahnya dan sebahagian lagi memilih iman sesuai dengan tuntutan fitrahnya, sebagaimana sabda Nabi saw:\n\nSetiap anak dilahirkan dalam keadaan fitrah (Islam). Maka kedua orang tualah yang akan menjadikannya seorang Yahudi, Nasrani, atau Majusi. (Riwayat al-Bukhari dan Muslim)\n\nAndaikata manusia itu mau memikirkan kejadiannya dan kejadian yang ada di alam raya ini, pasti cukup menjadi jaminan bagi manusia untuk kembali kepada yang hak dengan memilih iman, dan mensyukuri nikmat yang telah dianugerahkan kepadanya. Akan tetapi, manusia itu tidak sadar dan insaf atas semuanya itu, sehingga terjadilah perpecahan, mengingkari Tuhan yang menciptakannya, serta nikmat-nikmat yang telah dianugerahkan kepadanya. Selayaknya manusia itu menginsafi bahwa Allah melihat segala yang dikerjakannya, dan di akhirat nanti dia akan diberi balasan terhadap semua itu. Yang baik dibalas dengan surga, sedangkan yang jahat dibalas dengan siksaan dan dimasukkan ke dalam neraka Jahanam, sejahat-jahat tempat kediaman, sebagaimana Allah berfirman:\n\nSungguh, Jahanam itu seburuk-buruk tempat menetap dan tempat kediaman. (al-Furqan/25: 66)",
+          "3": "Ayat ini menerangkan bahwa Allah menciptakan langit dan bumi dengan tujuan yang benar, penuh kebijaksanaan, dan menjamin kebahagiaan makhluknya di dunia dan akhirat. Dia pulalah yang menjadikan manusia dalam bentuk yang sebagus-bagusnya, berbeda dengan makhluk yang lain. Manusia akan mempertanggungjawabkan segala perbuatannya di dunia lalu mendapat balasan yang setimpal, Allah berfirman:\n\nSungguh, Kami telah menciptakan manusia dalam bentuk yang sebaik-baiknya. (at-Tin/95: 4)\n\nDalam ayat lain Allah berfirman:\n\nDan takutlah pada hari (ketika) kamu semua dikembalikan kepada Allah. Kemudian setiap orang diberi balasan yang sempurna sesuai dengan apa yang telah dilakukannya, dan mereka tidak dizalimi (dirugikan). (al-Baqarah/2: 281)\n\nPenjelasan mengenai penciptaan dengan tujuan yang benar dapat dilihat pada uraian mengenai hal yang sama pada Surah ad-Dukhan/44: 38-39 dan sad/38: 27.",
+          "4": "Ayat ini menyatakan bahwa Allah Maha Mengetahui apa yang ada di langit dan di bumi. Tidak satu pun yang tersembunyi bagi-Nya. Dialah yang mengatur yang ada sesuai dengan ilmu-Nya yang luas dan kekuasaan-Nya yang mencakup dan meliputi segala sesuatu menurut kehendak-Nya, sebagaimana Allah berfirman:\n\nSesungguhnya urusan-Nya apabila Dia menghendaki sesuatu Dia hanya berkata kepadanya, \"Jadilah!\" Maka jadilah sesuatu itu. (Yasin/36: 82)\n\nAllah mengetahui segala sesuatu, baik yang dirahasiakan apalagi yang tampak nyata. Maka seyogyanya manusia berbuat sesuai dengan apa yang digariskan agama Allah yang dibawa junjungan kita Nabi Muhammad saw yaitu agama Islam, untuk mendapat rida-Nya, memperoleh pahala yang berlipat-ganda, dan berbahagia di dunia dan akhirat.\n\nAyat ke-4 ini ditutup dengan satu ketegasan bahwa Allah itu Maha Mengetahui segala isi hati, tidak ada sesuatu pun yang tersembunyi bagi-Nya. Firman Allah:\n\nSungguh, Allah Maha Mengetahui segala sesuatu. (al-'Ankabut/29: 62)\n\nDalam ayat lain Allah berfirman:\n\nSesungguhnya Allah Maha Mengetahui segala isi hati. (Luqman/31: 23)",
+          "5": "Orang-orang munafik itu apabila diajak mendatangi Rasulullah saw agar beliau memintakan ampunan kepada Allah atas dosa-dosa yang telah diperbuat, mereka itu menolak mentah-mentah ajakan itu. Mereka memalingkan mukanya dengan gaya yang menunjukkan keangkuhan dan kesombongan. Hal ini disebutkan pula dalam firman Allah:\n\nDan apabila dikatakan kepada mereka, \"Marilah (patuh) kepada apa yang telah diturunkan Allah dan (patuh) kepada Rasul,\" (niscaya) engkau (Muhammad) melihat orang munafik menghalangi dengan keras darimu. (an-Nisa'/4: 61)",
+          "6": "Allah memperingatkan orang-orang musyrik penduduk Mekah tentang kejadian-kejadian yang telah dialami oleh orang-orang yang mengingkari para rasul sebelum mereka, seperti kaum Nuh, kaum Hud, kaum Saleh, dan lainnya. Kepada mereka telah ditimpakan berbagai azab dan siksa yang bermacam-macam bentuknya. Ada yang berupa banjir yang menenggelamkan dan merusak apa yang ada di atas bumi, ada yang berupa angin topan yang menerbangkan dan menghancurkan bangunan-bangunan tempat tinggal mereka, dan lain sebagainya.\n\n(6) Allah menerangkan bahwa sebab-sebab ditimpakan berbagai azab kepada umat terdahulu itu ialah karena kecerobohan mereka mendustakan para rasul sesudah mereka diberi keterangan yang jelas, dan diperlihatkan mukjizat-mukjizat nyata. Mereka berkata, \"Satu hal yang ajaib bahwa orang yang akan memberi petunjuk kepada kami ialah manusia biasa yang tidak mempunyai sedikit pun kelebihan dari kami. Ia tidak mempunyai pikiran lebih unggul dari kami, dan tidak memiliki kekuatan dan kekuasaan untuk menundukkan kami.\" Dalam ayat yang lain Allah berfirman:\n\nMaka mereka berkata, \"Bagaimana kita akan mengikuti seorang manusia (biasa) di antara kita?\" (al-Qamar/54: 24)\n\nMereka tidak mengetahui bahwa para nabi dan rasul itu adalah orang-orang yang telah dipilih Allah menurut kehendak-Nya, sebagaimana diterangkan dalam firman-Nya:\n\nAllah lebih mengetahui di mana Dia menempatkan tugas kerasulan-Nya. (al-An'am/6: 124)\n\nSetelah keingkaran mereka berkepanjangan dan pembangkangan mereka berlarut-larut, maka Allah membinasakan mereka. Allah tidak memerlukan mereka serta tidak mempunyai kepentingan sedikit pun kepada mereka. Dia Mahakuasa, tidak mempunyai keperluan sedikit pun kepada sesuatu, Maha Terpuji atas segala nikmat yang telah ditetapkan kepada makhluk-Nya.",
+          "7": "Dalam ayat ini, Allah menerangkan bahwa orang musyrik beranggapan tidak akan ada hari kebangkitan, hari perhitungan, dan hari pembalasan. Anggapan mereka ini diungkapkan juga dalam ayat yang berbunyi:\n\nApabila kami telah menjadi tanah, apakah kami akan (dikembalikan) menjadi makhluk yang baru? (ar-Ra'd/13: 5)\n\nFirman Allah:\n\nSiapakah yang dapat menghidupkan tulang-belulang, yang telah hancur luluh? (Yasin/36: 78)\n\nAnggapan orang musyrik yang salah itu ditolak Allah dengan tegas. Allah menyatakan bahwa hari kebangkitan dan hari pembalasan itu pasti ada, dan semua manusia dihidupkan kembali pada hari itu. Lalu diberitakan semua yang pernah mereka perbuat di dunia sampai kepada yang sekecil-kecilnya untuk dihisab dan diberi balasan. Yang demikian ini bagi Allah sangat mudah dan tidak ada kesulitan sama sekali. Firman Allah:\n\nKatakanlah (Muhammad), \"Yang akan menghidupkannya ialah (Allah) yang menciptakannya pertama kali. Dan Dia Maha Mengetahui tentang segala makhluk. (Yasin/36:79)\n\nDalam ayat yang lain Allah berfirman:\n\nDan orang-orang yang kafir berkata, \"Hari Kiamat itu tidak akan datang kepada kami.\" Katakanlah, \"Pasti datang, demi Tuhanku yang mengetahui yang gaib, Kiamat itu pasti akan datang kepadamu. (Saba'/34: 3)",
+          "8": "Dalam ayat ini, Allah memerintahkan orang-orang musyrik, sesudah ditegaskan bahwa hari kebangkitan itu pasti ada, agar beriman kepada-Nya, Rasul-Nya, dan cahaya Al-Qur'an yang telah diturunkan-Nya, yang akan memberi petunjuk dan membimbing manusia ke jalan yang benar. Amal perbuatan mereka itu tidak ada yang tersembunyi bagi Allah. Semua diketahui-Nya dan akan dibalas pada hari kebangkitan nanti, yang baik maupun yang buruk.",
+          "9": "Dalam ayat ini, Allah menjelaskan bahwa pada hari Kiamat nanti Dia akan mengumpulkan orang-orang terdahulu dan yang datang kemudian di suatu lapangan, sebagaimana firman-Nya:\n\nItulah hari ketika semua manusia dikumpulkan (untuk dihisab), dan itulah hari yang disaksikan (oleh semua makhluk). (Hud/11: 103)\n\nFirman Allah dalam ayat lain:\n\nKatakanlah, \"(Ya), sesungguhnya orang-orang yang terdahulu dan yang kemudian, pasti semua akan dikumpulkan pada waktu tertentu, pada hari yang sudah dimaklumi.\" (al-Waqi'ah/56: 49-50)\n\nPada hari itulah nanti akan diteliti dan dibalas amal yang telah dilakukan setiap manusia di dunia ini. Semua amal, baik berupa kesalahan atau kebenaran, akan terungkap pada hari itu. Hari itulah yang dinamakan hari \"tagabun\". Orang-orang kafir yang telah menukar kehidupan akhirat dengan dunia yakni memilih kelezatan dunia dari kenikmatan akhirat, akan merugi dan tidak memperoleh keuntungan sedikit pun. Sedangkan orang-orang mukmin yang telah mengorbankan dirinya untuk memperoleh surga, mereka itulah yang beruntung dan tak akan merugi sedikit pun. Dalam sebuah hadis diriwayatkan:\n\nTidak seseorang masuk surga melainkan diperlihatkan kepadanya tempat (yang pernah disediakan baginya) di neraka, seandainya ia berbuat keburukan agar menambah kesyukuran. Dan tidaklah seseorang masuk neraka melainkan diperlihatkan kepadanya tempat (yang pernah disediakan baginya) di surga, seandainya ia berbuat kebaikan agar penyesalannya bertambah. (Riwayat Ahmad dan al-Bukhari dari Abu Hurairah)\n\nOrang-orang yang percaya kepada Allah dan taat kepada perintah-Nya, menjauhi larangan-Nya, niscaya dihapus semua kesalahan dan dosanya, serta diampuni dan dimasukkan ke dalam surga yang mengalir di bawahnya sungai-sungai. Mereka kekal di dalamnya, tidak akan mati, dan tidak akan keluar dari sana. Yang demikian itu adalah satu keuntungan dan kebahagiaan yang tiada taranya, karena telah terhindar dari kebinasaan dan kehancuran. Allah berfirman dalam ayat lain:\n\nTetapi barang siapa datang kepada-Nya dalam keadaan beriman, dan telah mengerjakan kebajikan, maka mereka itulah orang yang memperoleh derajat yang tinggi (mulia), (yaitu) surga-surga 'Adn, yang mengalir di bawahnya sungai-sungai, mereka kekal di dalamnya. Itulah balasan bagi orang yang menyucikan diri. (thaha/20: 75-76)"
+        }
+      }
+    },
+    "tajweed": {
+      "1": [
+        {
+          "class": "ikhfa",
+          "end": 120,
+          "start": 115
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 124,
+          "start": 122
+        }
+      ],
+      "10": [
+        {
+          "class": "madd-jaiz",
+          "end": 49,
+          "start": 46
+        },
+        {
+          "class": "madd-wajib",
+          "end": 56,
+          "start": 52
+        },
+        {
+          "class": "ghunnah",
+          "end": 74,
+          "start": 72
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 117,
+          "start": 115
+        }
+      ],
+      "11": [
+        {
+          "class": "madd-jaiz",
+          "end": 5,
+          "start": 2
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 20,
+          "start": 15
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 64,
+          "start": 59
+        },
+        {
+          "class": "iqlab",
+          "end": 71,
+          "start": 69
+        },
+        {
+          "class": "iqlab",
+          "end": 74,
+          "start": 72
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 131,
+          "start": 129
+        }
+      ],
+      "12": [
+        {
+          "class": "ikhfa",
+          "end": 56,
+          "start": 51
+        },
+        {
+          "class": "ghunnah",
+          "end": 74,
+          "start": 72
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 116,
+          "start": 114
+        }
+      ],
+      "13": [
+        {
+          "class": "madd-jaiz",
+          "end": 14,
+          "start": 11
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 79,
+          "start": 77
+        }
+      ],
+      "14": [
+        {
+          "class": "madd-jaiz",
+          "end": 3,
+          "start": 0
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 32,
+          "start": 29
+        },
+        {
+          "class": "ghunnah",
+          "end": 38,
+          "start": 36
+        },
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 82,
+          "start": 79
+        },
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 85,
+          "start": 83
+        },
+        {
+          "class": "ikhfa",
+          "end": 118,
+          "start": 113
+        },
+        {
+          "class": "ghunnah",
+          "end": 160,
+          "start": 158
+        },
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 181,
+          "start": 176
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 186,
+          "start": 184
+        }
+      ],
+      "15": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 10,
+          "start": 7
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 48,
+          "start": 46
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 52,
+          "start": 50
+        },
+        {
+          "class": "ikhfa",
+          "end": 67,
+          "start": 63
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 71,
+          "start": 67
+        },
+        {
+          "class": "qalqalah",
+          "end": 74,
+          "start": 73
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 84,
+          "start": 82
+        }
+      ],
+      "16": [
+        {
+          "class": "ikhfa",
+          "end": 72,
+          "start": 68
+        },
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 84,
+          "start": 82
+        },
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 87,
+          "start": 85
+        },
+        {
+          "class": "ikhfa",
+          "end": 95,
+          "start": 91
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 112,
+          "start": 107
+        },
+        {
+          "class": "madd-wajib",
+          "end": 142,
+          "start": 138
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 165,
+          "start": 163
+        }
+      ],
+      "17": [
+        {
+          "class": "ikhfa",
+          "end": 7,
+          "start": 2
+        },
+        {
+          "class": "qalqalah",
+          "end": 8,
+          "start": 7
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 38,
+          "start": 36
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 41,
+          "start": 39
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 103,
+          "start": 101
+        }
+      ],
+      "18": [
+        {
+          "class": "madd-arid-lissukun",
+          "end": 53,
+          "start": 51
+        }
+      ],
+      "2": [
+        {
+          "class": "ikhfa",
+          "end": 33,
+          "start": 29
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 46,
+          "start": 41
+        },
+        {
+          "class": "ikhfa",
+          "end": 53,
+          "start": 49
+        },
+        {
+          "class": "idgham-mimi",
+          "end": 58,
+          "start": 53
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 65,
+          "start": 63
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 68,
+          "start": 66
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 102,
+          "start": 100
+        }
+      ],
+      "3": [
+        {
+          "class": "madd-arid-lissukun",
+          "end": 99,
+          "start": 97
+        }
+      ],
+      "4": [
+        {
+          "class": "iqlab",
+          "end": 106,
+          "start": 104
+        },
+        {
+          "class": "iqlab",
+          "end": 109,
+          "start": 107
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 125,
+          "start": 123
+        }
+      ],
+      "5": [
+        {
+          "class": "ikhfa",
+          "end": 54,
+          "start": 49
+        },
+        {
+          "class": "qalqalah",
+          "end": 55,
+          "start": 54
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 113,
+          "start": 111
+        }
+      ],
+      "6": [
+        {
+          "class": "ghunnah",
+          "end": 13,
+          "start": 11
+        },
+        {
+          "class": "ikhfa-syafawi",
+          "end": 52,
+          "start": 47
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 75,
+          "start": 72
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 88,
+          "start": 83
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 174,
+          "start": 172
+        }
+      ],
+      "7": [
+        {
+          "class": "madd-jaiz",
+          "end": 27,
+          "start": 24
+        },
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 36,
+          "start": 31
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 42,
+          "start": 37
+        },
+        {
+          "class": "qalqalah",
+          "end": 44,
+          "start": 43
+        },
+        {
+          "class": "qalqalah",
+          "end": 80,
+          "start": 79
+        },
+        {
+          "class": "ghunnah",
+          "end": 87,
+          "start": 85
+        },
+        {
+          "class": "ghunnah",
+          "end": 93,
+          "start": 91
+        },
+        {
+          "class": "ghunnah",
+          "end": 108,
+          "start": 106
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 157,
+          "start": 155
+        }
+      ],
+      "8": [
+        {
+          "class": "ghunnah",
+          "end": 41,
+          "start": 39
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 57,
+          "start": 53
+        },
+        {
+          "class": "ikhfa",
+          "end": 63,
+          "start": 59
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 105,
+          "start": 103
+        }
+      ],
+      "9": [
+        {
+          "class": "qalqalah",
+          "end": 10,
+          "start": 9
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 76,
+          "start": 71
+        },
+        {
+          "class": "iqlab",
+          "end": 83,
+          "start": 81
+        },
+        {
+          "class": "iqlab",
+          "end": 86,
+          "start": 84
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 113,
+          "start": 111
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 116,
+          "start": 114
+        },
+        {
+          "class": "qalqalah",
+          "end": 150,
+          "start": 149
+        },
+        {
+          "class": "ghunnah",
+          "end": 162,
+          "start": 160
+        },
+        {
+          "class": "ikhfa",
+          "end": 168,
+          "start": 163
+        },
+        {
+          "class": "qalqalah",
+          "end": 169,
+          "start": 168
+        },
+        {
+          "class": "ikhfa",
+          "end": 182,
+          "start": 177
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 222,
+          "start": 219
+        },
+        {
+          "class": "ikhfa",
+          "end": 228,
+          "start": 226
+        },
+        {
+          "class": "ikhfa",
+          "end": 232,
+          "start": 230
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 257,
+          "start": 255
+        }
+      ]
+    },
+    "tajweed_basic": {
+      "1": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 117,
+              "rule": "ikhfa",
+              "start": 115
+            }
+          ],
+          "arabic_sha256": "c6f84bac9ee7278d9c8a20d2c3e3bd09e384dc16c88f249d689f01dfbfcea7bd",
+          "ayah": 1,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 64
+        },
+        "payload_sha256": "905bc87f9ff2aea63641b218a3ed5790ff7c092e1044ab6c24a496ae57b98463",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "10": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 75,
+              "rule": "ghunnah",
+              "start": 72
+            }
+          ],
+          "arabic_sha256": "0e463ebe767432c69899d0b1548dc713eea9256f30baacdfa1d51299d613077d",
+          "ayah": 10,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 64
+        },
+        "payload_sha256": "7e26673b3d9d8b0eed6e5e2054c2dfc2fe64dd1e360844cf8028202966929e06",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "11": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 21,
+              "rule": "idgham-bighunnah",
+              "start": 15
+            },
+            {
+              "end": 65,
+              "rule": "idgham-bighunnah",
+              "start": 59
+            },
+            {
+              "end": 72,
+              "rule": "iqlab",
+              "start": 69
+            },
+            {
+              "end": 124,
+              "rule": "izhar-halqi",
+              "start": 122
+            }
+          ],
+          "arabic_sha256": "9b2e22eefc9f035ba91b8a4d17e42c82138ac1056c381af1341187e68ca92bb2",
+          "ayah": 11,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 64
+        },
+        "payload_sha256": "61242b6a280a2b72a5c261fccc945ceb644459ba6c4a04fd9f0538f32697faf4",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "12": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 53,
+              "rule": "ikhfa",
+              "start": 51
+            },
+            {
+              "end": 67,
+              "rule": "izhar-syafawi",
+              "start": 65
+            },
+            {
+              "end": 75,
+              "rule": "ghunnah",
+              "start": 72
+            }
+          ],
+          "arabic_sha256": "01012e8de630250a8db399e2562c16bd107439882975e2228388f7226531269c",
+          "ayah": 12,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 64
+        },
+        "payload_sha256": "9660ce394b79d70a6f362aa56feafb3f754c3c05ae28b1b047a6b5fd4aa3d04d",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "13": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "3ecbebfb5a1960824eabad71f853e1e776439aa1088d506121ca3fcb4b2a0b74",
+          "ayah": 13,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 64
+        },
+        "payload_sha256": "0f096020199152818b440925af705c5e35b32545b60972f595f9f5e979088fa7",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "14": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 39,
+              "rule": "ghunnah",
+              "start": 36
+            },
+            {
+              "end": 58,
+              "rule": "izhar-syafawi",
+              "start": 56
+            },
+            {
+              "end": 74,
+              "rule": "izhar-syafawi",
+              "start": 72
+            },
+            {
+              "end": 91,
+              "rule": "izhar-syafawi",
+              "start": 89
+            },
+            {
+              "end": 115,
+              "rule": "ikhfa",
+              "start": 113
+            },
+            {
+              "end": 161,
+              "rule": "ghunnah",
+              "start": 158
+            },
+            {
+              "end": 182,
+              "rule": "idgham-bilaghunnah",
+              "start": 176
+            }
+          ],
+          "arabic_sha256": "0abd72abb3f87d70ed1e0b032685fe8c157c787874a4bb367226e04281a2485e",
+          "ayah": 14,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 64
+        },
+        "payload_sha256": "fd3943e08c4298db0beae2a8992e9c9a609ea3ff98b431a83b09d008d5cc37eb",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "15": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            },
+            {
+              "end": 14,
+              "rule": "izhar-syafawi",
+              "start": 12
+            },
+            {
+              "end": 23,
+              "rule": "izhar-syafawi",
+              "start": 21
+            },
+            {
+              "end": 39,
+              "rule": "izhar-syafawi",
+              "start": 37
+            },
+            {
+              "end": 65,
+              "rule": "ikhfa",
+              "start": 63
+            },
+            {
+              "end": 77,
+              "rule": "izhar-halqi",
+              "start": 75
+            }
+          ],
+          "arabic_sha256": "5b2494708d652365675708c798dc1ceea7589000bf4226399c13d15478cf8f80",
+          "ayah": 15,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 64
+        },
+        "payload_sha256": "cecb63564c411ca1b41b91dff00c2cc157eac57fbe6a848a6b1f693ee3f7e372",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "16": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 36,
+              "rule": "izhar-syafawi",
+              "start": 34
+            },
+            {
+              "end": 70,
+              "rule": "ikhfa",
+              "start": 68
+            },
+            {
+              "end": 93,
+              "rule": "ikhfa",
+              "start": 91
+            },
+            {
+              "end": 113,
+              "rule": "idgham-bighunnah",
+              "start": 107
+            }
+          ],
+          "arabic_sha256": "986d0a56e971a5b04571ae42eaa9cef9f70b9a88799f4f0f763cb23bac353527",
+          "ayah": 16,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 64
+        },
+        "payload_sha256": "4b9721c592b3f94e4f0b34466aabc7b071af04244b7500902133e9fda1a38441",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "17": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 4,
+              "rule": "ikhfa",
+              "start": 2
+            },
+            {
+              "end": 58,
+              "rule": "izhar-syafawi",
+              "start": 56
+            },
+            {
+              "end": 96,
+              "rule": "izhar-halqi",
+              "start": 94
+            }
+          ],
+          "arabic_sha256": "664e0a0d61ecb101d2b617495d381c0066d23f177d149f721f1939ceb586bc69",
+          "ayah": 17,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 64
+        },
+        "payload_sha256": "9abd280b8e358d286484a1a7989dca2dfeb3a8fa0ea88978739fbb776ba68374",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "18": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "1b4422c659fdb19f22ed9b92c37fc5dbaf3a67ae849f6aaad6652ab03e461747",
+          "ayah": 18,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 64
+        },
+        "payload_sha256": "a0a267ce02dbcd0404e567cda720b53aaac4090b353afdbd338aa07fdd8dfa88",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "2": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 24,
+              "rule": "izhar-syafawi",
+              "start": 22
+            },
+            {
+              "end": 31,
+              "rule": "ikhfa",
+              "start": 29
+            },
+            {
+              "end": 35,
+              "rule": "izhar-syafawi",
+              "start": 33
+            },
+            {
+              "end": 47,
+              "rule": "idgham-bighunnah",
+              "start": 41
+            },
+            {
+              "end": 51,
+              "rule": "ikhfa",
+              "start": 49
+            },
+            {
+              "end": 59,
+              "rule": "idgham-mimi",
+              "start": 53
+            }
+          ],
+          "arabic_sha256": "0163ce2c385c4108f3570268bcf3814945b241b15289eb707ee551678fff9d99",
+          "ayah": 2,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 64
+        },
+        "payload_sha256": "dd7b6c74caaf3064aa7d39a597627f97718a445464bd9e0b1d4b122127b57924",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "3": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 55,
+              "rule": "izhar-syafawi",
+              "start": 53
+            }
+          ],
+          "arabic_sha256": "f71a80961358d8498b7f4927e077f95f77a7deb65f8ff92542701e2c39ef55ad",
+          "ayah": 3,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 64
+        },
+        "payload_sha256": "31791022fc0bad7ea8482fd1e9681b300e2eafebf9c60a4926e6e8ae00df2947",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "4": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 106,
+              "rule": "iqlab",
+              "start": 104
+            }
+          ],
+          "arabic_sha256": "c9dad1b05a1a1a1343b40ab64d294056f2dc4ffa70e56f31357e9e7a73b68672",
+          "ayah": 4,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 64
+        },
+        "payload_sha256": "20e384077fb04e3f5018506c2ffc23ba0a3f7b771b5eff974d8d7a764da519b8",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "5": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 6,
+              "rule": "izhar-syafawi",
+              "start": 4
+            },
+            {
+              "end": 17,
+              "rule": "izhar-syafawi",
+              "start": 15
+            },
+            {
+              "end": 51,
+              "rule": "ikhfa",
+              "start": 49
+            },
+            {
+              "end": 83,
+              "rule": "izhar-syafawi",
+              "start": 81
+            },
+            {
+              "end": 89,
+              "rule": "izhar-syafawi",
+              "start": 87
+            },
+            {
+              "end": 98,
+              "rule": "izhar-syafawi",
+              "start": 96
+            }
+          ],
+          "arabic_sha256": "d83249407c03b1f47359831a383ec7391204b9585199a1f195e17a023703340b",
+          "ayah": 5,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 64
+        },
+        "payload_sha256": "b35151694e6b256aaa522ecc4cad623998d2dcfe8d02e4edb47f04a7cdb74d91",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "6": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 14,
+              "rule": "ghunnah",
+              "start": 11
+            },
+            {
+              "end": 38,
+              "rule": "izhar-syafawi",
+              "start": 36
+            },
+            {
+              "end": 49,
+              "rule": "ikhfa-syafawi",
+              "start": 47
+            },
+            {
+              "end": 89,
+              "rule": "idgham-bighunnah",
+              "start": 83
+            },
+            {
+              "end": 167,
+              "rule": "izhar-halqi",
+              "start": 164
+            }
+          ],
+          "arabic_sha256": "dd641849a0c5d65a05b0d774fe1993d654d34db6052e5959f581276958132639",
+          "ayah": 6,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 64
+        },
+        "payload_sha256": "d324cb6bb51915e4bb357a427f326391d7f24763d4a9913493374b5f981f5875",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "7": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 37,
+              "rule": "idgham-bilaghunnah",
+              "start": 31
+            },
+            {
+              "end": 43,
+              "rule": "idgham-bighunnah",
+              "start": 37
+            },
+            {
+              "end": 88,
+              "rule": "ghunnah",
+              "start": 85
+            },
+            {
+              "end": 94,
+              "rule": "ghunnah",
+              "start": 91
+            },
+            {
+              "end": 109,
+              "rule": "ghunnah",
+              "start": 106
+            }
+          ],
+          "arabic_sha256": "393e63c1120ea10fb3c13a6750398f016432e6b6993a5c896b79c0436c6ad041",
+          "ayah": 7,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 64
+        },
+        "payload_sha256": "136e9dba5af3bd4216ac850174c6255e029abcd212426c77429a3e39319ba41d",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "8": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 42,
+              "rule": "ghunnah",
+              "start": 39
+            },
+            {
+              "end": 61,
+              "rule": "ikhfa",
+              "start": 59
+            }
+          ],
+          "arabic_sha256": "5142e4c4b9803e3d10a52605c829198a6de33377ab78a734543e313835cf28a4",
+          "ayah": 8,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 64
+        },
+        "payload_sha256": "7fbc67bd098fdf58cc905ea53721687709ffef68d9f1a8639f6e2895f45a0568",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "9": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 19,
+              "rule": "izhar-syafawi",
+              "start": 17
+            },
+            {
+              "end": 36,
+              "rule": "izhar-syafawi",
+              "start": 34
+            },
+            {
+              "end": 77,
+              "rule": "idgham-bighunnah",
+              "start": 71
+            },
+            {
+              "end": 84,
+              "rule": "iqlab",
+              "start": 81
+            },
+            {
+              "end": 130,
+              "rule": "izhar-halqi",
+              "start": 128
+            },
+            {
+              "end": 165,
+              "rule": "ikhfa",
+              "start": 163
+            },
+            {
+              "end": 179,
+              "rule": "ikhfa",
+              "start": 177
+            }
+          ],
+          "arabic_sha256": "3177ff63936162be09fbea8cdd17e5a586e90a7677e4044df045eb46629fe15e",
+          "ayah": 9,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 64
+        },
+        "payload_sha256": "b154cb29a65dcb8ba63f109b87b8e410de7f0c7beb3f0520b23cfa5e57cd92e8",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      }
+    },
+    "text": {
+      "1": "يُسَبِّحُ لِلّٰهِ مَا فِى السَّمٰوٰتِ وَمَا فِى الْاَرْضِۗ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُۖ وَهُوَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ ",
+      "10": "وَالَّذِيْنَ كَفَرُوْا وَكَذَّبُوْا بِاٰيٰتِنَآ اُولٰۤىِٕكَ اَصْحٰبُ النَّارِ خٰلِدِيْنَ فِيْهَاۗ وَبِئْسَ الْمَصِيْرُ ࣖ ",
+      "11": "مَآ اَصَابَ مِنْ مُّصِيْبَةٍ اِلَّا بِاِذْنِ اللّٰهِ ۗوَمَنْ يُّؤْمِنْۢ بِاللّٰهِ يَهْدِ قَلْبَهٗ ۗوَاللّٰهُ بِكُلِّ شَيْءٍ عَلِيْمٌ ",
+      "12": "وَاَطِيْعُوا اللّٰهَ وَاَطِيْعُوا الرَّسُوْلَۚ فَاِنْ تَوَلَّيْتُمْ فَاِنَّمَا عَلٰى رَسُوْلِنَا الْبَلٰغُ الْمُبِيْنُ ",
+      "13": "اَللّٰهُ لَآ اِلٰهَ اِلَّا هُوَۗ وَعَلَى اللّٰهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُوْنَ ",
+      "14": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اِنَّ مِنْ اَزْوَاجِكُمْ وَاَوْلَادِكُمْ عَدُوًّا لَّكُمْ فَاحْذَرُوْهُمْۚ وَاِنْ تَعْفُوْا وَتَصْفَحُوْا وَتَغْفِرُوْا فَاِنَّ اللّٰهَ غَفُوْرٌ رَّحِيْمٌ ",
+      "15": "اِنَّمَآ اَمْوَالُكُمْ وَاَوْلَادُكُمْ فِتْنَةٌ  ۗوَاللّٰهُ عِنْدَهٗٓ اَجْرٌ عَظِيْمٌ ",
+      "16": "فَاتَّقُوا اللّٰهَ مَا اسْتَطَعْتُمْ وَاسْمَعُوْا وَاَطِيْعُوْا وَاَنْفِقُوْا خَيْرًا لِّاَنْفُسِكُمْۗ وَمَنْ يُّوْقَ شُحَّ نَفْسِهٖ فَاُولٰۤىِٕكَ هُمُ الْمُفْلِحُوْنَ ",
+      "17": "اِنْ تُقْرِضُوا اللّٰهَ قَرْضًا حَسَنًا يُّضٰعِفْهُ لَكُمْ وَيَغْفِرْ لَكُمْۗ وَاللّٰهُ شَكُوْرٌ حَلِيْمٌۙ ",
+      "18": "عٰلِمُ الْغَيْبِ وَالشَّهَادَةِ الْعَزِيْزُ الْحَكِيْمُ ࣖ ",
+      "2": "هُوَ الَّذِيْ خَلَقَكُمْ فَمِنْكُمْ كَافِرٌ وَّمِنْكُمْ مُّؤْمِنٌۗ وَاللّٰهُ بِمَا تَعْمَلُوْنَ بَصِيْرٌ ",
+      "3": "خَلَقَ السَّمٰوٰتِ وَالْاَرْضَ بِالْحَقِّ وَصَوَّرَكُمْ فَاَحْسَنَ صُوَرَكُمْۚ وَاِلَيْهِ الْمَصِيْرُ ",
+      "4": "يَعْلَمُ مَا فِى السَّمٰوٰتِ وَالْاَرْضِ وَيَعْلَمُ مَا تُسِرُّوْنَ وَمَا تُعْلِنُوْنَۗ وَاللّٰهُ عَلِيْمٌ ۢبِذَاتِ الصُّدُوْرِ ",
+      "5": "اَلَمْ يَأْتِكُمْ نَبَؤُا الَّذِيْنَ كَفَرُوْا مِنْ قَبْلُ ۖفَذَاقُوْا وَبَالَ اَمْرِهِمْ وَلَهُمْ عَذَابٌ اَلِيْمٌ ",
+      "6": "ذٰلِكَ بِاَنَّهٗ كَانَتْ تَّأْتِيْهِمْ رُسُلُهُمْ بِالْبَيِّنٰتِ فَقَالُوْٓا اَبَشَرٌ يَّهْدُوْنَنَاۖ فَكَفَرُوْا وَتَوَلَّوْا وَّاسْتَغْنَى اللّٰهُ ۗوَاللّٰهُ غَنِيٌّ حَمِيْدٌ ",
+      "7": "زَعَمَ الَّذِيْنَ كَفَرُوْٓا اَنْ لَّنْ يُّبْعَثُوْاۗ قُلْ بَلٰى وَرَبِّيْ لَتُبْعَثُنَّ ثُمَّ لَتُنَبَّؤُنَّ بِمَا عَمِلْتُمْۗ وَذٰلِكَ عَلَى اللّٰهِ يَسِيْرٌ ",
+      "8": "فَاٰمِنُوْا بِاللّٰهِ وَرَسُوْلِهٖ وَالنُّوْرِ الَّذِيْٓ اَنْزَلْنَاۗ وَاللّٰهُ بِمَا تَعْمَلُوْنَ خَبِيْرٌ ",
+      "9": "يَوْمَ يَجْمَعُكُمْ لِيَوْمِ الْجَمْعِ ذٰلِكَ يَوْمُ التَّغَابُنِۗ وَمَنْ يُّؤْمِنْۢ بِاللّٰهِ وَيَعْمَلْ صَالِحًا يُّكَفِّرْ عَنْهُ سَيِّاٰتِهٖ وَيُدْخِلْهُ جَنّٰتٍ تَجْرِيْ مِنْ تَحْتِهَا الْاَنْهٰرُ خٰلِدِيْنَ فِيْهَآ اَبَدًاۗ ذٰلِكَ الْفَوْزُ الْعَظِيْمُ "
+    },
+    "translations": {
+      "en": {
+        "name": "at-Taghabun",
+        "text": {
+          "1": "Everything in the heavens and the earth praises God. To Him belongs the Kingdom, and to Him all praise is due, and He is Able to do all things.",
+          "10": "But as for those who disbelieve and denounce Our revelations-these are the inmates of the Fire, dwelling therein forever; and what a miserable fate!",
+          "11": "No disaster occurs except by God's leave. Whoever believes in God, He guides his heart. God is Aware of everything.",
+          "12": "So obey God, and obey the Messenger. But if you turn away-it is only incumbent on Our Messenger to deliver the clear message.",
+          "13": "God, there is no god but He; and in God let the believers put their trust.",
+          "14": "O you who believe! Among your wives and your children are enemies to you, so beware of them. But if you pardon, and overlook, and forgive-God is Forgiver and Merciful.",
+          "15": "Your possessions and your children are a test, but with God is a splendid reward.",
+          "16": "So be conscious of God as much as you can, and listen, and obey, and give for your own good. He who is protected from his stinginess-these are the prosperous.",
+          "17": "If you lend God a good loan, He will multiply it for you, and will forgive you. God is Appreciative and Forbearing.",
+          "18": "The Knower of the Unseen and the Seen, the Almighty, the Wise.",
+          "2": "It is He who created you. Some of you are unbelievers, and some of you are believers. And God perceives what you do.",
+          "3": "He created the heavens and the earth with truth, and He designed you, and designed you well, and to Him is the final return.",
+          "4": "He knows everything in the heavens and the earth, and He knows what you conceal and what you reveal. And God knows what is within the hearts.",
+          "5": "Has the news not reached you, of those who disbelieved before? They tasted the ill consequences of their conduct, and a painful torment awaits them.",
+          "6": "That is because their messengers came to them with clear explanations, but they said, \"Are human beings going to guide us?\" So they disbelieved and turned away. But God is in no need. God is Independent and Praiseworthy.",
+          "7": "Those who disbelieve claim that they will not be resurrected. Say, \"Yes indeed, by my Lord, you will be resurrected; then you will be informed of everything you did; and that is easy for God.\"",
+          "8": "So believe in God and His Messenger, and the Light which We sent down. God is Aware of everything you do.",
+          "9": "The Day when He gathers you for the Day of Gathering-that is the Day of Mutual Exchange. Whoever believes in God and acts with integrity, He will remit his misdeeds, and will admit him into gardens beneath which rivers flow, to dwell therein forever. That is the supreme achievement."
+        }
+      },
+      "id": {
+        "name": "Pengungkapan Kesalahan",
+        "text": {
+          "1": "Apa yang ada di langit dan apa yang ada di bumi senantiasa bertasbih kepada Allah. Milik-Nyalah segala kerajaan dan segala pujian, dan Dia Maha Kuasa atas segala sesuatu. ",
+          "10": "Adapun orang-orang yang kufur dan mendustakan ayat-ayat Kami, mereka itulah penghuni neraka. Mereka kekal di dalamnya. Itulah seburuk-buruk tempat kembali. ",
+          "11": "Tidak ada suatu musibah pun yang menimpa (seseorang), kecuali dengan izin Allah. Siapa yang beriman kepada Allah, niscaya Dia akan memberi petunjuk kepada hatinya. Allah Maha Mengetahui segala sesuatu. ",
+          "12": "Taatlah kepada Allah dan taatlah kepada Rasul. Jika kamu berpaling, sesungguhnya kewajiban rasul Kami hanyalah menyampaikan (risalah) dengan terang. ",
+          "13": "(Dialah) Allah. Tidak ada tuhan selain Dia. Kepada Allahlah hendaknya orang-orang mukmin itu bertawakal.",
+          "14": "Wahai orang-orang yang beriman, sesungguhnya di antara istri-istrimu dan anak-anakmu ada yang menjadi musuh bagimu.719) Maka, berhati-hatilah kamu terhadap mereka. Jika kamu memaafkan, menyantuni, dan mengampuni (mereka), sesungguhnya Allah Maha Pengampun lagi Maha Penyayang.",
+          "15": "Sesungguhnya hartamu dan anak-anakmu hanyalah cobaan (bagimu). Di sisi Allahlah (ada) pahala yang besar. ",
+          "16": "Bertakwalah kamu kepada Allah sekuat kemampuanmu! Dengarkanlah, taatlah, dan infakkanlah harta yang baik untuk dirimu! Siapa yang dijaga dirinya dari kekikiran, mereka itulah orang-orang yang beruntung. ",
+          "17": "Jika kamu meminjamkan kepada Allah pinjaman yang baik,720) niscaya Dia akan melipatgandakan (balasan) untukmu dan mengampunimu. Allah Maha Mensyukuri lagi Maha Penyantun.",
+          "18": "Dialah yang mengetahui semua yang gaib dan yang nyata. (Dialah) Yang Maha Perkasa lagi Maha Bijaksana.",
+          "2": "Dialah yang menciptakan kamu, lalu di antara kamu ada yang kafir dan ada yang mukmin. Allah Maha Melihat apa yang kamu kerjakan.",
+          "3": "Dia menciptakan langit dan bumi dengan benar, Dia membentuk kamu lalu memperindah bentukmu, dan kepada-Nyalah kembali(-mu).",
+          "4": "Dia mengetahui apa yang di langit dan di bumi. Dia juga mengetahui apa yang kamu rahasiakan dan apa yang kamu tampakkan. Allah Maha Mengetahui segala isi hati.",
+          "5": "Apakah belum sampai kepadamu (orang-orang kafir) berita (tentang) orang-orang yang kufur dahulu? Mereka telah merasakan akibat buruk dari perbuatannya dan bagi mereka azab yang sangat pedih.",
+          "6": "(Hukuman) yang demikian itu (terjadi) karena sesungguhnya telah datang kepada mereka rasul-rasul (yang membawa) keterangan-keterangan lalu mereka berkata, “Apakah  (pantas jenis) manusia yang memberi petunjuk kepada kami?” Lalu mereka ingkar dan berpaling; padahal Allah tidak memerlukan (mereka). Allah Maha Kaya lagi Maha Terpuji.",
+          "7": "Orang-orang yang kufur mengira bahwa sesungguhnya mereka tidak akan dibangkitkan. Katakanlah (Nabi Muhammad), “Tidak demikian. Demi Tuhanku, kamu pasti akan dibangkitkan, kemudian pasti akan diberitakan apa yang telah kamu kerjakan.” Yang demikian itu mudah bagi Allah. ",
+          "8": "(Jika demikian halnya,) berimanlah kamu kepada Allah, Rasul-Nya, dan cahaya (Al-Qur’an) yang telah Kami turunkan. Allah Maha Teliti terhadap apa yang kamu kerjakan.",
+          "9": "(Ingatlah) hari (ketika) Allah mengumpulkan kamu pada hari berhimpun (hari Kiamat). Itulah hari pengungkapan kesalahan. Siapa yang beriman kepada Allah dan mengerjakan kebajikan, niscaya Dia akan menghapus kesalahan-kesalahannya dan memasukkannya ke dalam surga yang mengalir di bawahnya sungai-sungai. Mereka kekal di dalamnya selama-lamanya. Itulah kemenangan yang agung. "
+        }
+      }
     }
+  }
 }

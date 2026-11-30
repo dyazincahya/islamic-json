@@ -1,661 +1,2356 @@
 {
-    "71": {
-        "number": "71",
-        "name": "نوح",
-        "name_latin": "Nuh",
-        "number_of_ayah": "28",
-        "text": {
-            "1": "اِنَّآ اَرْسَلْنَا نُوْحًا اِلٰى قَوْمِهٖٓ اَنْ اَنْذِرْ قَوْمَكَ مِنْ قَبْلِ اَنْ يَّأْتِيَهُمْ عَذَابٌ اَلِيْمٌ ",
-            "2": "قَالَ يٰقَوْمِ اِنِّيْ لَكُمْ نَذِيْرٌ مُّبِيْنٌۙ",
-            "3": "اَنِ اعْبُدُوا اللّٰهَ وَاتَّقُوْهُ وَاَطِيْعُوْنِۙ ",
-            "4": "يَغْفِرْ لَكُمْ مِّنْ ذُنُوْبِكُمْ وَيُؤَخِّرْكُمْ اِلٰٓى اَجَلٍ مُّسَمًّىۗ اِنَّ اَجَلَ اللّٰهِ اِذَا جَاۤءَ لَا يُؤَخَّرُۘ لَوْ كُنْتُمْ تَعْلَمُوْنَ ",
-            "5": "قَالَ رَبِّ اِنِّيْ دَعَوْتُ قَوْمِيْ لَيْلًا وَّنَهَارًاۙ",
-            "6": "فَلَمْ يَزِدْهُمْ دُعَاۤءِيْٓ اِلَّا فِرَارًا ",
-            "7": "وَاِنِّيْ كُلَّمَا دَعَوْتُهُمْ لِتَغْفِرَ لَهُمْ جَعَلُوْٓا اَصَابِعَهُمْ فِيْٓ اٰذَانِهِمْ وَاسْتَغْشَوْا ثِيَابَهُمْ وَاَصَرُّوْا وَاسْتَكْبَرُوا اسْتِكْبَارًاۚ ",
-            "8": "ثُمَّ اِنِّيْ دَعَوْتُهُمْ جِهَارًاۙ",
-            "9": "ثُمَّ اِنِّيْٓ اَعْلَنْتُ لَهُمْ وَاَسْرَرْتُ لَهُمْ اِسْرَارًاۙ",
-            "10": "فَقُلْتُ اسْتَغْفِرُوْا رَبَّكُمْ اِنَّهٗ كَانَ غَفَّارًاۙ",
-            "11": "يُّرْسِلِ السَّمَاۤءَ عَلَيْكُمْ مِّدْرَارًاۙ",
-            "12": "وَّيُمْدِدْكُمْ بِاَمْوَالٍ وَّبَنِيْنَ وَيَجْعَلْ لَّكُمْ جَنّٰتٍ وَّيَجْعَلْ لَّكُمْ اَنْهٰرًاۗ",
-            "13": "مَا لَكُمْ لَا تَرْجُوْنَ لِلّٰهِ وَقَارًاۚ",
-            "14": "وَقَدْ خَلَقَكُمْ اَطْوَارًا ",
-            "15": "اَلَمْ تَرَوْا كَيْفَ خَلَقَ اللّٰهُ سَبْعَ سَمٰوٰتٍ طِبَاقًاۙ",
-            "16": "وَّجَعَلَ الْقَمَرَ فِيْهِنَّ نُوْرًا وَّجَعَلَ الشَّمْسَ سِرَاجًا ",
-            "17": "وَاللّٰهُ اَنْۢبَتَكُمْ مِّنَ الْاَرْضِ نَبَاتًاۙ",
-            "18": "ثُمَّ يُعِيْدُكُمْ فِيْهَا وَيُخْرِجُكُمْ اِخْرَاجًا ",
-            "19": "وَاللّٰهُ جَعَلَ لَكُمُ الْاَرْضَ بِسَاطًاۙ",
-            "20": "لِّتَسْلُكُوْا مِنْهَا سُبُلًا فِجَاجًا ࣖ ",
-            "21": "قَالَ نُوْحٌ رَّبِّ اِنَّهُمْ عَصَوْنِيْ وَاتَّبَعُوْا مَنْ لَّمْ يَزِدْهُ مَالُهٗ وَوَلَدُهٗٓ اِلَّا خَسَارًاۚ ",
-            "22": "وَمَكَرُوْا مَكْرًا كُبَّارًاۚ",
-            "23": "وَقَالُوْا لَا تَذَرُنَّ اٰلِهَتَكُمْ وَلَا تَذَرُنَّ وَدًّا وَّلَا سُوَاعًا ەۙ وَّلَا يَغُوْثَ وَيَعُوْقَ وَنَسْرًاۚ",
-            "24": "وَقَدْ اَضَلُّوْا كَثِيْرًا ەۚ وَلَا تَزِدِ الظّٰلِمِيْنَ اِلَّا ضَلٰلًا",
-            "25": "مِمَّا خَطِيْۤـٰٔتِهِمْ اُغْرِقُوْا فَاُدْخِلُوْا نَارًا ەۙ فَلَمْ يَجِدُوْا لَهُمْ مِّنْ دُوْنِ اللّٰهِ اَنْصَارًا",
-            "26": "وَقَالَ نُوْحٌ رَّبِّ لَا تَذَرْ عَلَى الْاَرْضِ مِنَ الْكٰفِرِيْنَ دَيَّارًا ",
-            "27": "اِنَّكَ اِنْ تَذَرْهُمْ يُضِلُّوْا عِبَادَكَ وَلَا يَلِدُوْٓا اِلَّا فَاجِرًا كَفَّارًا ",
-            "28": "رَبِّ اغْفِرْ لِيْ وَلِوَالِدَيَّ وَلِمَنْ دَخَلَ بَيْتِيَ مُؤْمِنًا وَّلِلْمُؤْمِنِيْنَ وَالْمُؤْمِنٰتِۗ وَلَا تَزِدِ الظّٰلِمِيْنَ اِلَّا تَبَارًا ࣖ"
+  "71": {
+    "kemenag": {
+      "ayah": {
+        "1": {
+          "arabic": "اِنَّآ اَرْسَلْنَا نُوْحًا اِلٰى قَوْمِهٖٓ اَنْ اَنْذِرْ قَوْمَكَ مِنْ قَبْلِ اَنْ يَّأْتِيَهُمْ عَذَابٌ اَلِيْمٌ ",
+          "arabic_words": null,
+          "ayah": 1,
+          "footnotes": null,
+          "id": 5420,
+          "juz": 29,
+          "kitabah": "اِنَّآ اَرْسَلْنَا نُوْحًا اِلٰى قَوْمِهٖٓ اَنْ اَنْذِرْ قَوْمَكَ مِنْ قَبْلِ اَنْ يَّأْتِيَهُمْ عَذَابٌ اَلِيْمٌ ",
+          "latin": "Innā arsalnā nūḥan ilā qaumihī an anżir qaumaka min qabli ay ya'tiyahum ‘ażābun alīm(un).",
+          "manzil": 7,
+          "page": 570,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "Sesungguhnya Kami telah mengutus Nuh kepada kaumnya (dengan perintah), “Berilah peringatan kepada kaummu sebelum datang azab yang pedih kepadanya!”",
+          "updated_at": null
         },
-        "translations": {
-            "id": {
-                "name": "Nuh",
-                "text": {
-                    "1": "Sesungguhnya Kami telah mengutus Nuh kepada kaumnya (dengan perintah), “Berilah kaummu peringatan sebelum datang kepadanya azab yang pedih.” ",
-                    "2": "Dia (Nuh) berkata, “Wahai kaumku! Sesungguhnya aku ini seorang pemberi peringatan yang menjelaskan kepada kamu, ",
-                    "3": "(yaitu) sembahlah Allah, bertakwalah kepada-Nya dan taatlah kepadaku, ",
-                    "4": "niscaya Dia mengampuni sebagian dosa-dosamu dan menangguhkan kamu (memanjangkan umurmu) sampai pada batas waktu yang ditentukan. Sungguh, ketetapan Allah itu apabila telah datang tidak dapat ditunda, seandainya kamu mengetahui.” ",
-                    "5": "Dia (Nuh) berkata, “Ya Tuhanku, sesungguhnya aku telah menyeru kaumku siang dan malam,",
-                    "6": "tetapi seruanku itu tidak menambah (iman) mereka, justru mereka lari (dari kebenaran).",
-                    "7": "Dan sesungguhnya aku setiap kali menyeru mereka (untuk beriman) agar Engkau mengampuni mereka, mereka memasukkan anak jarinya ke telinganya dan menutupkan bajunya (ke wajahnya) dan mereka tetap (mengingkari) dan sangat menyombongkan diri.",
-                    "8": "Lalu sesungguhnya aku menyeru mereka dengan cara terang-terangan.",
-                    "9": "Kemudian aku menyeru mereka secara terbuka dan dengan diam-diam,",
-                    "10": "maka aku berkata (kepada mereka), “Mohonlah ampunan kepada Tuhanmu, Sungguh, Dia Maha Pengampun, ",
-                    "11": "niscaya Dia akan menurunkan hujan yang lebat dari langit kepadamu, ",
-                    "12": "dan Dia memperbanyak harta dan anak-anakmu, dan mengadakan kebun-kebun untukmu dan mengadakan sungai-sungai untukmu.” ",
-                    "13": "Mengapa kamu tidak takut akan kebesaran Allah? ",
-                    "14": "Dan sungguh, Dia telah menciptakan kamu dalam beberapa tingkatan (kejadian). ",
-                    "15": "Tidakkah kamu memperhatikan bagai-mana Allah telah menciptakan tujuh langit berlapis-lapis?",
-                    "16": "Dan di sana Dia menciptakan bulan yang bercahaya dan menjadikan matahari sebagai pelita (yang cemerlang)?",
-                    "17": "Dan Allah menumbuhkan kamu dari tanah, tumbuh (berangsur-angsur), ",
-                    "18": "kemudian Dia akan mengembalikan kamu ke dalamnya (tanah) dan mengeluarkan kamu (pada hari Kiamat) dengan pasti. ",
-                    "19": "Dan Allah menjadikan bumi untukmu sebagai hamparan, ",
-                    "20": "agar kamu dapat pergi kian kemari di jalan-jalan yang luas. ",
-                    "21": "Nuh berkata, “Ya Tuhanku, sesungguhnya mereka durhaka kepadaku, dan mereka mengikuti orang-orang yang harta dan anak-anaknya hanya menambah kerugian baginya, ",
-                    "22": "dan mereka melakukan tipu daya yang sangat besar.” ",
-                    "23": "Dan mereka berkata, “Jangan sekali-kali kamu meninggalkan (penyembahan) tuhan-tuhan kamu dan jangan pula sekali-kali kamu meninggalkan (penyembahan) Wadd, dan jangan pula Suwa‘, Yagus, Ya‘uq dan Nasr.” ",
-                    "24": "Dan sungguh, mereka telah menyesatkan banyak orang; dan janganlah Engkau tambahkan bagi orang-orang yang zalim itu selain kesesatan. ",
-                    "25": "Disebabkan kesalahan-kesalahan mereka, mereka ditenggelamkan lalu dimasukkan ke neraka, maka mereka tidak mendapat penolong selain Allah.",
-                    "26": "Dan Nuh berkata, “Ya Tuhanku, janganlah Engkau biarkan seorang pun di antara orang-orang kafir itu tinggal di atas bumi.",
-                    "27": "Sesungguhnya jika Engkau biarkan mereka tinggal, niscaya mereka akan menyesatkan hamba-hamba-Mu, dan mereka hanya akan melahirkan anak-anak yang jahat dan tidak tahu bersyukur. ",
-                    "28": "Ya Tuhanku, ampunilah aku, ibu bapakku, dan siapa pun yang memasuki rumahku dengan beriman dan semua orang yang beriman laki-laki dan perempuan. Dan janganlah Engkau tambahkan bagi orang-orang yang zalim itu selain kehancuran.”"
-                }
-            },
-            "en": {
-                "name": "Nuh",
-                "text": {
-                    "1": "We sent Noah to his people: \"Warn your people before there comes upon them a painful punishment.\"",
-                    "2": "He said, \"O my people, I am to you a clear warner.",
-                    "3": "Worship God and reverence Him, and obey me.",
-                    "4": "And He will forgive you of your sins, and reprieve you until a stated term. God's term cannot be deferred once it has arrived, if you only knew.\"",
-                    "5": "He said, \"My Lord, I have called my people night and day.",
-                    "6": "But my call added only to their flight.",
-                    "7": "Whenever I called them to Your forgiveness, they thrust their fingers into their ears, and wrapped themselves in their garments, and insisted, and became more and more arrogant.",
-                    "8": "Then I called them openly.",
-                    "9": "Then I appealed to them publicly, and I spoke to them privately.",
-                    "10": "I said, 'Ask your Lord for forgiveness; He is Forgiving.",
-                    "11": "He will let loose the sky upon you in torrents.",
-                    "12": "And provide you with wealth and children, and allot for you gardens, and allot for you rivers.",
-                    "13": "What is the matter with you, that you do not appreciate God's Greatness?",
-                    "14": "Although He created you in stages.",
-                    "15": "Do you not realize that God created seven heavens in layers?",
-                    "16": "And He set the moon in their midst for light, and He made the sun a lamp.",
-                    "17": "And God germinated you from the earth like plants.",
-                    "18": "Then He will return you into it, and will bring you out again.",
-                    "19": "And God made the earth a spread for you.",
-                    "20": "That you may travel its diverse roads.'\"",
-                    "21": "Noah said, \"My Lord, they have defied me, and followed him whose wealth and children increase him only in perdition.\"",
-                    "22": "And they schemed outrageous schemes.",
-                    "23": "And they said, \"Do not give up your gods; do not give up Wadd, nor Souwa, nor Yaghoos, and Yaooq, and Nassr.",
-                    "24": "They have misled many, so do not increase the wrongdoers except in confusion.\"",
-                    "25": "Because of their wrongs, they were drowned, and were hurled into a Fire. They did not find apart from God any helpers.",
-                    "26": "Noah said, \"My Lord, do not leave of the unbelievers a single dweller on earth.",
-                    "27": "If You leave them, they will mislead your servants, and will breed only wicked unbelievers.",
-                    "28": "My Lord! Forgive me and my parents, and anyone who enters my home in faith, and all the believing men and believing women; and do not increase the wrongdoers except in perdition.\""
-                }
-            }
+        "10": {
+          "arabic": "فَقُلْتُ اسْتَغْفِرُوْا رَبَّكُمْ اِنَّهٗ كَانَ غَفَّارًاۙ",
+          "arabic_words": null,
+          "ayah": 10,
+          "footnotes": null,
+          "id": 5429,
+          "juz": 29,
+          "kitabah": "فَقُلْتُ اسْتَغْفِرُوْا رَبَّكُمْ اِنَّهٗ كَانَ غَفَّارًاۙ",
+          "latin": "Faqultustagfirū rabbakum innahū kāna gaffārā(n).",
+          "manzil": 7,
+          "page": 570,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "Lalu, aku berkata (kepada mereka), “Mohonlah ampun kepada Tuhanmu. Sesungguhnya Dia Maha Pengampun.",
+          "updated_at": null
         },
-        "tafsir": {
-            "id": {
-                "text": {
-                    "1": "Ayat ini menerangkan bahwa Allah telah mengutus Nabi Nuh kepada kaumnya untuk menyampaikan agama-Nya, supaya mereka takut kepada azab-Nya yang dahsyat sebelum saatnya tiba, serta beriman dan mengikuti ajarannya.\n\nNabi Nuh adalah nabi dan rasul Allah yang ketiga setelah Adam dan Idris. Beliau diutus kepada kaumnya yang menyembah berhala. Allah memerintahkan Nuh agar berdakwah kepada kaumnya itu supaya mereka beriman kepada-Nya dan menghentikan penyembahan berhala. Allah mengancam bahwa jika mereka tidak mengindahkan peringatan itu, mereka akan ditimpa azab yang dahsyat sebagai akibat keingkaran mereka.",
-                    "2": "Nuh segera berdakwah untuk melaksanakan tugas kerasulannya. Ia mengatakan bahwa ia benar-benar rasul Allah untuk mengajak mereka beriman dan meninggalkan penyembahan berhala.",
-                    "3": "Dalam ayat ini, diterangkan isi seruan Nabi Nuh, yaitu:\n\n1.Hendaklah mereka menyembah Allah saja, Tuhan Yang Maha Esa, tidak ada Tuhan selain Dia. Dalam perintah menyembah Allah yang disampaikan Nuh itu, terkandung isyarat agar mereka mengerjakan segala yang wajib, dan menghentikan segala yang diharamkan. Dari perintah Allah untuk hanya menyembah-Nya, dapat dipahami bahwa agama yang dianut kaum Nuh itu adalah agama syirik.\n\n2.Hendaklah mereka bertakwa kepada Allah, yaitu melaksanakan semua yang diperintahkan dan menjauhi segala yang dilarang-Nya.\n\n3.Menaati segala yang diperintahkan dan dilarangnya, karena apa yang ia perintahkan dan larang itu berasal dari Allah. Menaati Nuh berarti menaati Allah. Untuk dapat beribadah dengan baik kepada Allah dan bertakwa kepada-Nya, kaum Nuh perlu mengikuti penjelasan dan contoh yang diberikan Nabi Nuh.",
-                    "4": "Dalam ayat ini, diterangkan janji Allah kepada kaum Nuh bila mereka mematuhi seruannya, yaitu:\n\n1.Allah akan mengampuni dosa-dosa mereka. Dosa-dosa mereka karena menyembah berhala-berhala itu akan terhapus oleh keimanan mereka. \n\n1.Allah akan memanjangkan umur mereka. Sekalipun umur mereka telah ditentukan, namun jika mereka beriman, Allah akan memanjangkan umur mereka dan menghentikan azab yang akan dijatuhkan kepada mereka. Melakukan yang demikian itu merupakan perkara yang mudah bagi Allah, karena Dia Mahakuasa dan Maha Menentukan segala sesuatu yang dikehendaki-Nya.\n\nSehubungan dengan masalah menangguhkan kedatangan ajal, yakni memanjang umur yang disebut dalam ayat ini, sebagian ahli tafsir menyatakan bahwa Allah akan mengubah takdir yang telah ditentukan-Nya, jika Dia menghendakinya. Oleh karena itu, taat kepada Allah, melakukan perbuatan-perbuatan takwa, dan menghubungkan silaturrahim dapat memanjangkan umur manusia. Nabi Muhammad bersabda:\n\nDari Anas bin Malik, Rasulullah saw bersabda: Barang siapa menghendaki diluaskan rezekinya dan dipanjangkan umurnya maka hendaknya ia menjalin silaturrahim. (Riwayat al-Bukhari)\n\nHal ini akan lebih jelas maksudnya jika dihubungkan dengan ilmu jiwa. Menurut ilmu jiwa, ada hubungan timbal-balik antara jasmani seseorang dengan rohaninya. Kesehatan rohani besar pengaruhnya terhadap kesehatan jasmani, begitu pula sebaliknya. Oleh karena itu, orang dikatakan sehat jika jasmani dan rohaninya sehat. Pada umumnya orang yang tekun mengerjakan amal saleh dan menghubungkan silaturrahim adalah orang yang sehat rohaninya. Dengan perkataan lain, takwa kepada Allah dapat menghilangkan penyakit-penyakit rohani. Jika rohani sehat, tentulah jasmani sehat pula dan umur pun akan panjang.\n\nPada akhir ayat ini, Allah menegaskan bahwa apabila Ia telah menetapkan ajal seseorang atau semua manusia, setelah ikhtiarnya, maka kedatangannya itu tidak dapat ditangguhkan atau tidak pula dapat dipercepat sesaat pun.",
-                    "5": "Nabi Nuh mengeluhkan sikap kaumnya kepada Allah bahwa sekalipun ia sudah menyeru umatnya siang dan malam, tetapi mereka tetap tidak menghiraukannya. Bahkan, mereka semakin diseru, semakin menjauh dan lari dari seruan itu.",
-                    "6": "Nabi Nuh mengeluhkan sikap kaumnya kepada Allah bahwa sekalipun ia sudah menyeru umatnya siang dan malam, tetapi mereka tetap tidak menghiraukannya. Bahkan, mereka semakin diseru, semakin menjauh dan lari dari seruan itu.",
-                    "7": "Nabi Nuh juga mengeluhkan bahwa setiap kali ia menyeru mereka agar beriman dan tidak lagi menyembah berhala-berhala agar dosa-dosa mereka diampuni, mereka menyumbatkan jari-jari mereka ke lubang telinga agar tidak mendengar seruannya. Mereka bahkan menutupi muka masing-masing supaya tidak melihatnya. Hal ini didorong oleh kebencian mereka terhadapnya. Lebih dari itu, mereka juga semakin ingkar dan sombong.",
-                    "8": "Nabi Nuh mengadukan kepada Allah bahwa segala upaya telah ia lakukan supaya mereka beriman. Ia telah menyeru mereka secara terang-terangan di hadapan umum, dan adakalanya dengan dua cara sekaligus, yaitu mengajak mereka secara bersama di depan umum, dan mendekati mereka seorang demi seorang secara pribadi. Akan tetapi, mereka tetap menampik dan menolak seruan itu.\n\nDari ayat ini dapat dipahami bahwa Nabi Nuh telah melaksanakan tugas tanpa menghiraukan bahaya yang dapat mengancam jiwanya. Nuh sangat cinta kepada kaumnya, dan beliau ingin mereka beriman supaya terhindar dari azab Allah. Dan ia telah melaksanakan tugasnya dengan penuh pengabdian kepada Allah.",
-                    "9": "Nabi Nuh mengadukan kepada Allah bahwa segala upaya telah ia lakukan supaya mereka beriman. Ia telah menyeru mereka secara terang-terangan di hadapan umum, dan adakalanya dengan dua cara sekaligus, yaitu mengajak mereka secara bersama di depan umum, dan mendekati mereka seorang demi seorang secara pribadi. Akan tetapi, mereka tetap menampik dan menolak seruan itu.\n\nDari ayat ini dapat dipahami bahwa Nabi Nuh telah melaksanakan tugas tanpa menghiraukan bahaya yang dapat mengancam jiwanya. Nuh sangat cinta kepada kaumnya, dan beliau ingin mereka beriman supaya terhindar dari azab Allah. Dan ia telah melaksanakan tugasnya dengan penuh pengabdian kepada Allah.",
-                    "10": "Nuh menyeru kaumnya agar memohon ampun kepada Allah atas dosa-dosa mereka menyembah berhala. Bila mereka memohon ampunan, maka Allah pasti akan mengabulkannya, karena Ia Maha Pengampun. Keimanan mereka akan menghapus dosa-dosa syirik yang telah mereka lakukan.",
-                    "11": "Nabi Nuh menyampaikan kepada kaumnya janji Allah bila mereka beriman kepada-Nya, yaitu:\n\n1.Allah akan menurunkan hujan lebat yang akan menyuburkan tanah mereka dan memberikan hasil yang berlimpah sehingga mereka akan makmur.\n\n2.Allah akan menganugerahkan kepada mereka kekayaan yang berlimpah.\n\n3.Allah akan menganugerahkan anak-anak yang banyak untuk melanjutkan keturunan mereka, sehingga tidak punah.\n\n4.Allah akan menyuburkan kebun-kebun mereka, sehingga memberi hasil yang berlimpah.\n\n5.Allah akan memberi mereka sungai-sungai dan irigasi untuk mengairi kebun-kebun mereka, sehingga subur dan hijau.\n\nJanji Allah kepada umat Nuh sangat cocok dengan masyarakat waktu itu. Umat Nabi Nuh adalah nenek moyang umat manusia sekarang. Kebudayaan mereka masih dalam taraf permulaan kebudayaan manusia. Akan tetapi, janji Allah itu tidak menarik hati mereka sedikit pun. Hal ini menunjukkan keingkaran mereka yang sangat hebat. \n\nJanji Allah itu mengandung isyarat bahwa Ia menyuruh mereka mempergunakan akal pikiran. Mereka seakan-akan disuruh memikirkan kegunaan hujan bagi mereka. Hujan akan menyuburkan bumi tempat mereka berdiam, menghasilkan tanam-tanaman dan buah-buahan yang mereka perlukan. Sebagian hasil pertanian itu bisa mereka makan dan sebagian lainnya dijual, sehingga menambah kekayaan mereka. Hujan akan mengalirkan air menjadi sungai-sungai yang bermanfaat bagi mereka. Jika mereka mau menggunakan pikiran seperti itu, mereka tentu akan sampai kepada kesimpulan tentang siapa yang menurunkan hujan dan menyuburkan bumi sehingga menghasilkan keperluan-keperluan hidup mereka. Akhirnya, mereka tentu akan sampai kepada suatu kesimpulan sebagaimana seruan yang disampaikan Nuh kepada mereka, yaitu beriman kepada Tuhan Yang Maha Esa dan yang menciptakan semua keperluan mereka.",
-                    "12": "Nabi Nuh menyampaikan kepada kaumnya janji Allah bila mereka beriman kepada-Nya, yaitu:\n\n1.Allah akan menurunkan hujan lebat yang akan menyuburkan tanah mereka dan memberikan hasil yang berlimpah sehingga mereka akan makmur.\n\n2.Allah akan menganugerahkan kepada mereka kekayaan yang berlimpah.\n\n3.Allah akan menganugerahkan anak-anak yang banyak untuk melanjutkan keturunan mereka, sehingga tidak punah.\n\n4.Allah akan menyuburkan kebun-kebun mereka, sehingga memberi hasil yang berlimpah.\n\n5.Allah akan memberi mereka sungai-sungai dan irigasi untuk mengairi kebun-kebun mereka, sehingga subur dan hijau.\n\nJanji Allah kepada umat Nuh sangat cocok dengan masyarakat waktu itu. Umat Nabi Nuh adalah nenek moyang umat manusia sekarang. Kebudayaan mereka masih dalam taraf permulaan kebudayaan manusia. Akan tetapi, janji Allah itu tidak menarik hati mereka sedikit pun. Hal ini menunjukkan keingkaran mereka yang sangat hebat. \n\nJanji Allah itu mengandung isyarat bahwa Ia menyuruh mereka mempergunakan akal pikiran. Mereka seakan-akan disuruh memikirkan kegunaan hujan bagi mereka. Hujan akan menyuburkan bumi tempat mereka berdiam, menghasilkan tanam-tanaman dan buah-buahan yang mereka perlukan. Sebagian hasil pertanian itu bisa mereka makan dan sebagian lainnya dijual, sehingga menambah kekayaan mereka. Hujan akan mengalirkan air menjadi sungai-sungai yang bermanfaat bagi mereka. Jika mereka mau menggunakan pikiran seperti itu, mereka tentu akan sampai kepada kesimpulan tentang siapa yang menurunkan hujan dan menyuburkan bumi sehingga menghasilkan keperluan-keperluan hidup mereka. Akhirnya, mereka tentu akan sampai kepada suatu kesimpulan sebagaimana seruan yang disampaikan Nuh kepada mereka, yaitu beriman kepada Tuhan Yang Maha Esa dan yang menciptakan semua keperluan mereka.",
-                    "13": "Nabi Nuh menasihati kaumnya bahwa mereka seharusnya mengakui kekuasaan Allah yang Mahabesar. Mereka juga seharusnya berharap agar dimuliakan Allah dengan beriman kepada-Nya. Akan tetapi, hal itu tetap tidak mereka lakukan.",
-                    "14": "Nabi Nuh mengingatkan lagi kebesaran dan kekuasaan Allah yang terdapat di dalam diri mereka, yaitu bahwa mereka diciptakan-Nya secara bertahap. Dari setetes air mani, kemudian menjadi zigot, darah, seberkas lempeng daging dan tulang, janin, dan kemudian dilahirkan. Dari bayi yang tidak tahu suatu apa pun, mereka menjadi manusia dewasa, berketurunan, dan akhirnya meninggal dunia. Berdasarkan kekuasaan Allah itu, mereka seharusnya beriman kepada-Nya.\n\nTahap-tahap kejadian manusia yang menunjukkan kekuasaan Allah itu dinyatakan pula dalam ayat-ayat lain:\n\nDialah yang menciptakanmu dari tanah, kemudian dari setetes mani, lalu dari segumpal darah, kemudian kamu dilahirkan sebagai seorang anak, kemudian dibiarkan kamu sampai dewasa, lalu menjadi tua. Tetapi di antara kamu ada yang dimatikan sebelum itu. (Kami perbuat demikian) agar kamu sampai kepada kurun waktu yang ditentukan, agar kamu mengerti. (al-Mu'min/40: 67)\n\nDalam ayat lain, Allah berfirman:\n\nDan sungguh, Kami telah menciptakan manusia dari saripati (berasal) dari tanah. Kemudian Kami menjadikannya air mani (yang disimpan) dalam tempat yang kokoh (rahim). Kemudian, air mani itu Kami jadikan sesuatu yang melekat, lalu sesuatu yang melekat itu Kami jadikan segumpal daging, dan segumpal daging itu Kami jadikan tulang belulang, lalu tulang belulang itu Kami bungkus dengan daging. Kemudian, Kami menjadikannya makhluk yang (berbentuk) lain. Mahasuci Allah, Pencipta yang paling baik. (al-Mu'minun/23: 12-14)\n\nSecara ilmiah, tahapan penciptaan manusia itu dapat dijelaskan sebagai berikut: \n\n1.Tingkat sari pati tanah, ketika manusia belum bisa disebut sebagai apa-apa. Mohon dilihat kembali penjelasan tentang \"sari pati tanah pada telaah ilmiah Surah al-hijr/15 ayat 26, 28, dan 33.\n\n2.Tingkat nuthfah. Ketika semua sari pati tanah, masuk ke dalam tubuh kita, kemudian digunakan oleh tubuh sebagai 'starting materials dalam proses metabolisme pembentukan nuthfah di dalam sel-sel reproduksi. Nuthfah diterjemahkan sebagai air mani atau setetes mani. Pengertian harfiahnya adalah tetes atau bagian kecil dari fluida (cairan kental, konsentrat). Dalam dunia sains, merupakan konsentrasi fluida yang mengandung sperma. Disebut pula sebagai nuthfatun amsyaj atau setetes mani yang bercampur. Ini mengandung arti percampuran dua nuthfah atau benih, yaitu dari pihak laki-laki (sperma) dan dari pihak wanita (sel telur, ovarium). Dalam Surah al-Insan/76:2, tampak sekali bahwa hanya satu tetes mani (satu sperma) yang bercampur (membuahi) ovarium. Ini sangat bersesuaian dengan ilmu embryology. Nuthfah disebut pula sebagai air yang hina (ma'in mahin, al-Mursalat/77: 20) atau air yang terpancar (ma'in dafiq, ath-thariq/86: 6). Yang pertama, menyiratkan tentang hakikat keluarnya air mani melalui alat genetalia, yang kesehariannya untuk membuang kotoran (urine). Yang terakhir ini menunjukkan proses masuknya nutfah (sperma) ke dalam rahim.\n\n3.Tingkat 'alaqah. 'Alaqah merupakan bentuk perkembangan pra-embrionik, yang terjadi setelah percampuran sel mani (sperma) dan sel telur. Moore dan Azzindani (1982) menjelaskan bahwa 'alaqah dalam Bahasa Arab berarti lintah (leech) atau suatu suspensi (suspended thing) atau segumpal darah (a clot of blood). Lintah merupakan binatang tingkat rendah, berbentuk seperti buah pir, dan hidup dengan cara menghisap darah. Jadi 'alaqah merupakan tingkatan (stadium) embrionik, yang berbentuk seperti buah pir, di mana sistem kardiovaskuler (sistem pembuluh-jantung) sudah mulai tampak, dan hidupnya tergantung dari darah ibunya, mirip dengan lintah. 'Alaqah terbentuk sekitar 24-25 hari sejak pembuahan. Jika jaringan pra-embrionik 'alaqah ini diambil keluar (digugurkan), memang tampak seperti segumpal darah (a blood clot like).\n\n4.Tingkat Mudhgah. 'Alaqah yang terbentuk sekitar 24-25 hari setelah pembuahan, kemudian berkembang menjadi mudhgah pada hari ke 26-27, dan berakhir sebelum hari ke-42. Cepatnya perubahan dari 'alaqah ke mudhgah terlihat dalam penggunaan kata fa pada surah 23:14. Dalam bahasa Arab kata fa menunjukkan rangkaian perubahan yang cepat. Secara umum, mudhgah diterjemahkan sebagai 'segumpal daging. Mudhgah merupakan tingkatan embrionik yang berbentuk seperti 'kunyahan permen karet, yang menunjukkan permukaan yang tidak teratur. Mudhgah atau 'segumpal daging terdiri dari sel-sel atau jaringan-jaringan yang telah mengalami diferensiasi maupun yang belum mengalami diferensiasi. sebagaimana dapat dilihat pada penjelasan pada Surah al-hajj/22: 5 di atas oleh Moore dan Azzadani. Pada ayat 5, surah al-hajj/22, dijelaskan: \"....,kemudian dari segumpal daging (mudhgah) yang sempurna kejadiannya dan yang tidak sempurna, agar Kami jelaskan kepada kamu dan Kami tetapkan dalam rahim,...\" Moore dan Azzindani (1982), menerjemahkan dengan kalimat \"....,kemudian dari segumpal daging (mudhgah) yang telah terdiferensiasi dan yang belum terdiferensiasi, agar Kami jelaskan kepada kamu dan Kami tetapkan dalam rahim,...\" . Memang hakikat dari mudhgah, terdiri dari sel-sel atau jaringan/organ yang telah mengalami diferensiasi maupun yang belum.\n\n5.Tingkat pembentukkan tulang. Setelah tingkat mudhgah inilah, mulai dibentuk tulang. Ini sangat bersesuaian sekali dengan embryology modern dewasa ini.\n\n6.Tingkat pembungkusan tulang oleh daging, Janin mulai terbentuk.\n\n7.Tingkat bayi dalam kandungan, merupakan perkembangan lanjutan dari Tingkat ke-6 di atas. Kemudian dilanjutkan dengan penyempurnaan pembentukan manusia. Wallahu a'lam bi as-sawab\n\nDemikianlah perjalanan hidup manusia yang menunjukkan bahwa kejadian manusia itu melalui proses yang rumit dan rentan. Oleh karena itu, terwujudnya mereka di alam ini hendaknya disyukuri dengan beriman kepada Allah.",
-                    "15": "Dalam ayat ini, Nuh meminta kaumnya agar memperhatikan langit yang terdiri atas tujuh tingkat. Ayat ini dapat berarti khusus untuk kaum Nuh dan dapat pula berarti umum (untuk seluruh manusia) karena ayat ini menggunakan kata-kata alam tarau (tidakkah kamu memperhatikan). Memperhatikan di sini artinya dengan mempergunakan pikiran. Oleh karena itu, cara memperhatikan yang diperintahkan adalah dengan cara yang lazim digunakan dunia ilmu pengetahuan.\n\nAyat ini berarti khusus untuk umat Nabi Nuh maksudnya adalah mereka seharusnya mempergunakan pancaindra dan akal dalam mengamati alam ini. Dengan pengamatan demikian, mereka juga bisa mengetahui betapa besar dan hebat alam ini. Bahwa langit itu begitu luas dan bertingkat-tingkat juga dapat mereka pahami menurut pemahaman mereka yang sederhana. Mereka seharusnya mengakui kebesaran Allah dengan beriman kepada-Nya.\n\nAyat ini juga berlaku secara umum, yaitu ditujukan kepada umat Nabi Muhammad sampai sekarang dan masa yang akan datang. Sampai sekarang pun para ahli tafsir belum dapat memastikan \"langit\" yang terdiri atas tujuh tingkat itu. Tapi tentang \"langit\" itu tidak mustahil akan ditemukan oleh generasi yang akan datang. Mengenai langit, ayat lain menginformasikan:\n\nDan apakah orang-orang kafir tidak mengetahui bahwa langit dan bumi keduanya dahulunya menyatu, kemudian Kami pisahkan antara keduanya; dan Kami jadikan segala sesuatu yang hidup berasal dari air; maka mengapa mereka tidak beriman? (al-Anbiya'/21: 30)\n\nApa yang baru dapat dipahami oleh para ilmuwan sekarang adalah bahwa alam semesta ini terjadi dari satu massa yang amat padat, kemudian meledak, dan memunculkan galaksi-galaksi, tata surya, planet-planet, dan sebagainya. Akan tetapi, itu pun masih merupakan teori yang disebut teori big bang (ledakan besar).\n\nDari ayat ini dapat dipahami bahwa perintah memikirkan dan merenungkan kekuasaan dan kebesaran Allah itu tertuju kepada seluruh manusia, baik yang tinggi tingkat pengetahuannya maupun yang masih rendah. Seluruh manusia sanggup dan mampu melakukannya, sehingga menambah kuat imannya kepada Allah, Tuhan Yang Maha Esa.\n\nAyat ini juga mengajarkan kepada manusia mengenai cara mengenal dan mencari agama-Nya, yaitu dengan merenungkan kejadian alam ini. Dengan perenungan itu, manusia akan sampai kepada Penciptanya. Pencipta alam ini tentulah Yang Mahatahu dan Mahakuasa, bukan sesuatu yang tidak tahu apa-apa dan tidak berdaya sama sekali. Dialah yang menentukan segala sesuatu, Yang Maha Esa, tidak berserikat dengan sesuatu apa pun. Oleh karena itu, agama yang benar adalah agama yang mengakui keesaan Tuhan dan ibadah yang benar ialah ibadah yang langsung ditujukan kepada-Nya, tidak menggunakan perantara dan sebagainya.",
-                    "16": "Nabi Nuh menerangkan kepada kaumnya bahwa Allah yang disembah itu menciptakan bulan bercahaya dan matahari bersinar. Dari ayat itu dapat dipahami bahwa:\n\n1.Matahari memancarkan sinar sendiri, sedang bulan mendapat cahaya dari matahari. Cahaya yang dipancarkan bulan berasal dari sinar matahari yang dipantulkannya ke bumi. Oleh karena itu, sinar matahari lebih keras dan terang dari cahaya bulan.\n\n2.Sinar dan cahaya itu berguna bagi manusia, tetapi bentuk kegunaannya berbeda-beda.\n\nAyat yang membedakan cahaya dan sinar dari dua benda langit, matahari dan bulan telah berkali-kali dikemukakan. Bintang mempunyai sumber sinar, sedangkan planet tidak. Penjelasan mengenai hal ini dapat dilihat pada Surah Yunus/10: 5. Uraian mengenai hal ini secara ilmiah adalah demikian:\n\nDalam membicarakan benda-benda angkasa, Al-Qur'an juga sudah membedakan bintang dan planet. Bintang adalah benda langit yang memancarkan sinar, sedangkan planet hanya memantulkan sinar yang diterima dari bintang. \n\nDialah yang menjadikan matahari bersinar dan bulan bercahaya, dan Dialah yang menetapkan tempat-tempat orbitnya, agar kamu mengetahui bilangan tahun, dan perhitungan waktu. Allah tidak menciptakan demikian itu melainkan dengan benar. Dia menjelaskan tanda-tanda (kebesaran-Nya) kepada orang-orang yang mengetahui. (Yunus/10: 5)\n\nMatahari adalah benda angkasa terbesar dalam tata surya kita. Ia merupakan gumpalan gas yang berpijar, dengan garis tengah sekitar 1,4 juta km. Jarak rata-rata antara titik pusat bumi dan matahari sekitar 150 juta km. Di pusat matahari, suhu mencapai sekitar 20.0000C.\n\nDalam ilmu astronomi, matahari merupakan benda langit yang digolongkan ke dalam jenis bintang. Di jagad raya ini terdapat miliaran, bahkan triliunan bintang. Matahari adalah salah satunya. Bintang merupakan benda langit yang memancarkan sinar karena di permukaan maupun bagian dalam bintang masih berlangsung reaksi-reaksi nuklir hidrogen yang dahsyat. Hasil reaksi inilah yang menimbulkan pancaran sinar. Sedangkan 10 benda langit yang mengorbit matahari, termasuk di dalamnya bumi (dan bulan yang mengorbit bumi), digolongkan ke dalam jenis planet.\n\nJumlah bintang diperkirakan lebih dari 6 miliar, bahkan boleh jadi mencapai 100 miliar. Akan tetapi, hanya sekitar 6.000 bintang yang dapat diamati dengan mata telanjang. Suhu, warna, ukuran, dan kepadatan bintang bervariasi. Bintang yang terpanas umumnya berwarna putih kebiruan. Suhu permukaannya dapat mencapai 20.0000C. Sedangkan yang kurang panas berwarna kuning, sebagaimana matahari. Ukurannya ada yang melebihi ribuan atau jutaan kali ukuran Matahari. Adapun jarak bintang terdekat dari tata surya adalah 4.000 tahun cahaya. Apabila kecepatan cahaya 186.000 mil per detik, maka jarak bintang terdekat tersebut mencapai 104 x 109 mil. Cahaya bintang terdekat ke tata surya, Alpha Centauri, memerlukan waktu 4 tahun untuk mencapai bumi. Sedang bintang \"terjauh\", Riga, cahayanya baru mencapai bumi lebih dari 1.000 tahun kemudian. Bandingkan dengan cahaya matahari yang mencapai bumi dalam hanya 4 menit saja.\n\nPlanet dapat dikategorikan sebagai bintang yang telah 'mati. Permukaannya telah mendingin, dan berubah menjadi padatan. Planet tidak memancarkan sinar. Akan tetapi, apabila ia disinari oleh satu sumber sinar (misal matahari), maka ia akan memantulkannya, sehingga tampak seperti bercahaya. Dengan demikian, kata 'bercahaya dapat diartikan sebagai dapat dilihat oleh mata karena memantulkan sinar yang diterima dari sumber sinar. Bulan bercahaya karena memantulkan sinar yang diterimanya dari matahari.",
-                    "17": "Nabi Nuh selanjutnya menerangkan kepada kaumnya bahwa Allah Yang Maha Esa dan wajib disembah itu adalah Tuhan yang membuat manusia tumbuh dengan nutrisi yang berasal dari tanah. Di samping itu, manusia juga diciptakan dari tanah yaitu dari mani dan ovum yang terbentuk dari makanan yang berasal dari tanah. \n\nDari mani dan ovum yang terbentuk dari nutrisi yang berasal dari tanah itu terjadi pembuahan, kemudian mereka tumbuh menjadi manusia seperti tumbuhnya tanaman. Tanaman dalam perjalanan hidupnya mengalami berbagai macam proses, manusia juga demikian. Umat kaum Nuh tidak mengambil pelajaran dari proses penciptaan manusia itu. Mereka tetap mengingkari Tuhan dan tidak mempercayai kebesaran-Nya. Inilah yang diingatkan oleh Nabi Nuh kepada mereka dalam ayat ini.",
-                    "18": "Nabi Nuh juga menerangkan kepada kaumnya bahwa mereka akan mati dan akan dikembalikan ke dalam tanah atau dikuburkan. Selanjutnya mereka akan dikeluarkan dari tanah itu pada hari Kiamat untuk diminta pertanggungjawabannya. Karena adanya pertanggungjawaban itu, mereka seharusnya beriman dan berbuat baik dalam kehidupan di dunia ini.",
-                    "19": "Allah menegaskan lagi nikmat yang telah dilimpahkan-Nya kepada manusia, yaitu Dia telah menciptakan bumi luas dan datar sehingga mereka dapat menjalankan kehidupan dengan mudah. Dengan datarnya permukaan bumi, manusia dapat membuat jalan sehingga mereka dapat menjelajahi bumi sampai ke tempat-tempat yang jauh letaknya.\n\nAyat-ayat ini menggambarkan bahwa bumi telah dijadikan Allah relatif datar (plane), terlepas dari fakta bahwa di bumi banyak gunung yang dijadikan sebagai tiang pancang permukaan bumi, dan fakta bahwa 70% dari permukaan bumi berupa permukaan laut. Namun demikian, profil permukaan bumi relatif lebih rata dan mulus dibandingkan dengan planet atau benda-benda langit lainnya di alam semesta. Menurut para ahli, kondisi bumi termasuk permukaannya sangat sesuai dengan kondisi kehidupan dan kenyamanan manusia yang menghuninya. Allah dengan kerahmanan-Nya telah mengkondisikan permukaan bumi sehingga manusia menikmati kenyamanan kehidupan di dunia. Mengapa Allah menjadikan permukaan bumi datar (sebagai hamparan)? Sebabnya ialah supaya manusia dapat menjelajahi jalan-jalannya. Ini berarti bahwa Allah mengharapkan manusia agar mempelajari dan mengeksplorasi seluruh permukaan maupun kandungan perut bumi. Yang dimaksud dengan \"menjalani jalan-jalan\" ini ialah bukan hanya secara fisik menjelajahi permukaan bumi, tapi juga secara ilmiah. Untuk mencapai atau menghasilkan pengetahuan manusia perlu mengembara, menjelajahi seraya mengamati seluruh seluk beluk dan semua pelosok bumi, agar bisa menjalankan fungsinya sebagai khalifah Allah di permukaan bumi. Akumulasi pengetahuan manusia mengenai bumi disebut ilmu bumi, dan pada perkembangan lebih lanjut manusia perlu mempelajari ilmu bumi dan juga ilmu-ilmu kebumian serta ilmu pengetahuan dan teknologi yang relevan untuk dapat mengelola bumi ini.",
-                    "20": "Allah menegaskan lagi nikmat yang telah dilimpahkan-Nya kepada manusia, yaitu Dia telah menciptakan bumi luas dan datar sehingga mereka dapat menjalankan kehidupan dengan mudah. Dengan datarnya permukaan bumi, manusia dapat membuat jalan sehingga mereka dapat menjelajahi bumi sampai ke tempat-tempat yang jauh letaknya.\n\nAyat-ayat ini menggambarkan bahwa bumi telah dijadikan Allah relatif datar (plane), terlepas dari fakta bahwa di bumi banyak gunung yang dijadikan sebagai tiang pancang permukaan bumi, dan fakta bahwa 70% dari permukaan bumi berupa permukaan laut. Namun demikian, profil permukaan bumi relatif lebih rata dan mulus dibandingkan dengan planet atau benda-benda langit lainnya di alam semesta. Menurut para ahli, kondisi bumi termasuk permukaannya sangat sesuai dengan kondisi kehidupan dan kenyamanan manusia yang menghuninya. Allah dengan kerahmanan-Nya telah mengkondisikan permukaan bumi sehingga manusia menikmati kenyamanan kehidupan di dunia. Mengapa Allah menjadikan permukaan bumi datar (sebagai hamparan)? Sebabnya ialah supaya manusia dapat menjelajahi jalan-jalannya. Ini berarti bahwa Allah mengharapkan manusia agar mempelajari dan mengeksplorasi seluruh permukaan maupun kandungan perut bumi. Yang dimaksud dengan \"menjalani jalan-jalan\" ini ialah bukan hanya secara fisik menjelajahi permukaan bumi, tapi juga secara ilmiah. Untuk mencapai atau menghasilkan pengetahuan manusia perlu mengembara, menjelajahi seraya mengamati seluruh seluk beluk dan semua pelosok bumi, agar bisa menjalankan fungsinya sebagai khalifah Allah di permukaan bumi. Akumulasi pengetahuan manusia mengenai bumi disebut ilmu bumi, dan pada perkembangan lebih lanjut manusia perlu mempelajari ilmu bumi dan juga ilmu-ilmu kebumian serta ilmu pengetahuan dan teknologi yang relevan untuk dapat mengelola bumi ini.",
-                    "21": "Nuh mengadu kepada Allah bahwa umatnya tetap durhaka kepadanya. Mereka tidak mau mengikuti seruannya, dan tetap mengikuti pemimpin-pemimpin mereka yang terdiri dari orang-orang kaya, yang mempunyai harta dan anak-anak yang banyak. Akan tetapi, harta itu hanya digunakan untuk berfoya-foya. Anak-anak mereka juga tidak dididik dengan baik, sehingga bila dewasa nanti, mereka menjadi sesat dan jahat",
-                    "22": "Ayat ini menerangkan bahwa para pembesar dan pemimpin umat Nabi Nuh, melakukan segala macam tipu muslihat untuk menghambat dan menghancurkan agama yang dibawa Nabi Nuh. Di antaranya adalah dengan menghalangi dan mengancam orang-orang yang hendak mengikuti seruan Nuh, memperkuat kedudukan berhala, dan bahkan menghasut masyarakat untuk menganiaya Nabi Nuh.",
-                    "23": "Pembesar-pembesar umat Nabi Nuh meminta kaumnya agar tidak meninggalkan tuhan-tuhan yang telah disembah nenek moyang mereka dahulu. Mereka disuruh untuk tetap menyembah berhala-berhala mereka yaitu, wadd, suwa', yuguts, ya'uq dan nasr.\n\nKelima berhala tersebut merupakan berhala yang paling dihormati di antara sekian banyak berhala kabilah-kabilah kaum Nuh. Masing-masing kabilah juga mempunyai berhala-berhala sendiri yang berbeda-beda satu sama lain. Dari sinilah para ulama berpendapat bahwa agama syirik mulai berkembang pada zaman Nabi Nuh. Sebelumnya, yaitu pada masa Nabi Adam dan Idris, belum ada keyakinan syirik ataupun penyembahan berhala.\n\nPenyembahan kepada banyak berhala itu kemudian turun kepada bangsa Arab. Oleh karena itu, bangsa Arab juga memiliki berhala-berhala yang dinamai dengan nama-nama yang pernah dipakai oleh umat Nuh.\n\nMenurut riwayat al-Bukhari, Ibnu al-Mundhir, dan Ibnu Mardawaih dari Ibnu 'Abbas bahwa ia berkata, \"Kemudian berhala-berhala itu pindah kepada bangsa Arab, maka Wadd menjadi berhala kabilah Kalb, Suwa' menjadi berhala kabilah Hudhail, Yaguts menjadi berhala kabilah Murad yang kemudian berpindah kepada kabilah Guthaif; Ya'uq menjadi berhala kabilah Hamdan, dan Nasr menjadi adalah nama berhala kabilah Himyar.\"\n\nDi samping itu, juga terdapat berhala-berhala selain tersebut dalam ayat di atas yang disembah oleh umat Nuh, yang kemudian berpindah pula kepada bangsa Arab, seperti al-Lat, berhala kaum tsaqif di tha'if; al-'Uzza, berhala kabilah Sulaim, Gathfan, dan Jusyam; Manah, berhala kabilah Khuza'ah di Qudaid; Asaf, Na'ilah, dan Hubal, berhala-berhala yang disembah penduduk Mekah. Hubal adalah berhala yang terbesar dan teragung, menurut mereka, yang diletakkan di atas Ka'bah. Berhala-berhala itu mereka buat sendiri untuk disembah.\n\nPerpindahan berhala-berhala itu dari bangsa-bangsa lain ke bangsa Arab seperti diisyaratkan oleh riwayat di atas menunjukkan bahwa ajaran monoteisme yang dibawa oleh Nabi Muhammad berlaku atau bersifat universal. Ajaran itu tidak hanya untuk bangsa Arab, tetapi juga untuk bangsa-bangsa lain.",
-                    "24": "Para pembesar dan pemimpin umat Nabi Nuh telah menyesatkan masyarakatnya dari jalan Allah dan mempengaruhi mereka dengan berbagai macam tipu muslihat, sehingga mereka mengikutinya. Dengan demikian, orang-orang yang datang sesudah mereka kemudian mengikuti jejak mereka, sampai kepada orang-orang Arab Jahiliah.\n\nDoa Nabi Ibrahim berikut mengindikasikan bahwa penyembahan berhala itu terus berlangsung sampai ke zamannya. Oleh karena itulah, ia berdoa kepada Allah agar anak cucunya terhindar dari meyembah berhala tersebut. Firman Allah:\n\nDan (ingatlah), ketika Ibrahim berdoa, \"Ya Tuhan, jadikanlah negeri ini (Mekah), negeri yang aman, dan jauhkanlah aku beserta anak cucuku agar tidak menyembah berhala. Ya Tuhan, berhala-berhala itu telah menyesatkan banyak dari manusia. Barang siapa mengikutiku, maka orang itu termasuk golonganku, dan barang siapa mendurhakaiku, maka Engkau Maha Pengampun, Maha Penyayang.\" (Ibrahim/14: 35-36)\n\nPada akhir ayat ini, Nuh berdoa agar Allah menambah kesesatan kaumnya itu. Hal itu ia lakukan karena mereka sudah zalim, yaitu ingkar dan semakin ingkar ketika dinasihati. Doa itu dimohonkan Nabi Nuh setelah melihat bahwa kaumnya tidak mungkin lagi dinasihati dengan cara apa pun.",
-                    "25": "Ayat ini menerangkan bahwa Allah menenggelamkan umat Nabi Nuh yang zalim itu dengan banjir yang luar biasa besarnya. Semua itu disebabkan keingkaran dan dosa mereka kepada Allah. Dalam keadaan demikian, tidak seorang pun yang dapat menghindarkan mereka dari azab Allah. Bahkan berhala yang mereka sembah itu tidak dapat menolong diri dari kehancuran, apalagi menolong orang lain. Di akhirat nanti, mereka akan dijebloskan ke dalam neraka Jahanam.\n\nDalam ayat-ayat yang sebelumnya, seperti dalam Surah Hud, telah diterangkan bahwa setelah Nabi Nuh berpendapat bahwa kaumnya tidak mungkin memperkenankan seruannya, maka atas wahyu Allah, beliau mulai membuat kapal. Setelah kapal selesai, banjir pun datang, sehingga Nuh dan keluarganya beserta orang-orang yang beriman dengannya dapat diselamatkan dengan kapal itu",
-                    "26": "Pada waktu terjadinya banjir itu, Nabi Nuh berdoa kepada Allah agar Dia memusnahkan seluruh orang-orang kafir dengan menenggelamkan mereka. Permohonan Nuh ini dikabulkan Allah.\n\nAlasan Nabi Nuh berdoa kepada Allah agar memusnahkan seluruh orang-orang kafir adalah:\n\n1.Jika di antara mereka ada yang dibiarkan hidup, mereka tetap akan berusaha menyesatkan manusia.\n\n2.Jika di antara mereka ada yang dibiarkan hidup, mereka akan menurunkan anak-anak yang kafir pula dan akan berusaha menjadikan orang-orang lain menjadi kafir.\n\nNabi Nuh berkesimpulan bahwa orang-orang kafir yang berada di zamannya itu tidak mungkin lagi akan beriman. Kesimpulannya ini didasarkan pada pengalamannya menyeru mereka selama 950 tahun. Oleh karena itulah, dia berdoa kepada Tuhan agar seluruh orang kafir itu ditenggelamkan tanpa meninggalkan seorang pun di antara mereka.\n\nPada ayat yang lain, Allah berfirman:\n\nDan Kami menolongnya dari orang-orang yang telah mendustakan ayat-ayat Kami. Sesungguhnya mereka adalah orang-orang yang jahat, maka Kami tenggelamkan mereka semuanya. (al-Anbiya'/21: 77)",
-                    "27": "Pada waktu terjadinya banjir itu, Nabi Nuh berdoa kepada Allah agar Dia memusnahkan seluruh orang-orang kafir dengan menenggelamkan mereka. Permohonan Nuh ini dikabulkan Allah.\n\nAlasan Nabi Nuh berdoa kepada Allah agar memusnahkan seluruh orang-orang kafir adalah:\n\n1.Jika di antara mereka ada yang dibiarkan hidup, mereka tetap akan berusaha menyesatkan manusia.\n\n2.Jika di antara mereka ada yang dibiarkan hidup, mereka akan menurunkan anak-anak yang kafir pula dan akan berusaha menjadikan orang-orang lain menjadi kafir.\n\nNabi Nuh berkesimpulan bahwa orang-orang kafir yang berada di zamannya itu tidak mungkin lagi akan beriman. Kesimpulannya ini didasarkan pada pengalamannya menyeru mereka selama 950 tahun. Oleh karena itulah, dia berdoa kepada Tuhan agar seluruh orang kafir itu ditenggelamkan tanpa meninggalkan seorang pun di antara mereka.\n\nPada ayat yang lain, Allah berfirman:\n\nDan Kami menolongnya dari orang-orang yang telah mendustakan ayat-ayat Kami. Sesungguhnya mereka adalah orang-orang yang jahat, maka Kami tenggelamkan mereka semuanya. (al-Anbiya'/21: 77)",
-                    "28": "Setelah Nuh berdoa kepada Allah agar membinasakan orang-orang kafir, beliau berdoa untuk keselamatan diri dan kedua orang tuanya serta seluruh orang-orang yang beriman. \n\nPada akhir ayat, Nuh memohon lagi kepada Allah agar menambah kesesatan orang-orang kafir, sehingga mereka akhirnya akan merasakan azab yang tidak terkirakan di hari Kiamat."
-                }
-            }
+        "11": {
+          "arabic": "يُّرْسِلِ السَّمَاۤءَ عَلَيْكُمْ مِّدْرَارًاۙ",
+          "arabic_words": null,
+          "ayah": 11,
+          "footnotes": null,
+          "id": 5430,
+          "juz": 29,
+          "kitabah": "يُّرْسِلِ السَّمَاۤءَ عَلَيْكُمْ مِّدْرَارًاۙ",
+          "latin": "Yursilis-samā'a ‘alaikum midrārā(n).",
+          "manzil": 7,
+          "page": 571,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "(Jika kamu memohon ampun,) niscaya Dia akan menurunkan hujan yang lebat dari langit kepadamu,",
+          "updated_at": null
         },
-        "tajweed": {
-            "1": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 5,
-                    "end": 8
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 40,
-                    "end": 44
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 51,
-                    "end": 55
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 69,
-                    "end": 74
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 74,
-                    "end": 75
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 81,
-                    "end": 86
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 110,
-                    "end": 112
-                }
-            ],
-            "2": [
-                {
-                    "class": "ghunnah",
-                    "start": 17,
-                    "end": 19
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 36,
-                    "end": 41
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 44,
-                    "end": 46
-                }
-            ],
-            "3": [
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 46,
-                    "end": 48
-                }
-            ],
-            "4": [
-                {
-                    "class": "idgham-mimi",
-                    "start": 13,
-                    "end": 18
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 19,
-                    "end": 24
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 53,
-                    "end": 58
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 62,
-                    "end": 67
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 70,
-                    "end": 72
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 78,
-                    "end": 80
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 105,
-                    "end": 107
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 132,
-                    "end": 136
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 147,
-                    "end": 149
-                }
-            ],
-            "5": [
-                {
-                    "class": "ghunnah",
-                    "start": 14,
-                    "end": 16
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 42,
-                    "end": 44
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 45,
-                    "end": 47
-                }
-            ],
-            "6": [
-                {
-                    "class": "qalqalah",
-                    "start": 11,
-                    "end": 12
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 22,
-                    "end": 24
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 26,
-                    "end": 30
-                }
-            ],
-            "7": [
-                {
-                    "class": "ghunnah",
-                    "start": 4,
-                    "end": 6
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 56,
-                    "end": 59
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 77,
-                    "end": 81
-                }
-            ],
-            "8": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 8,
-                    "end": 10
-                }
-            ],
-            "9": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 8,
-                    "end": 10
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 11,
-                    "end": 15
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 21,
-                    "end": 25
-                }
-            ],
-            "10": [
-                {
-                    "class": "ghunnah",
-                    "start": 36,
-                    "end": 38
-                }
-            ],
-            "11": [
-                {
-                    "class": "madd-wajib",
-                    "start": 17,
-                    "end": 19
-                },
-                {
-                    "class": "idgham-mimi",
-                    "start": 30,
-                    "end": 35
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 36,
-                    "end": 37
-                }
-            ],
-            "12": [
-                {
-                    "class": "qalqalah",
-                    "start": 9,
-                    "end": 10
-                },
-                {
-                    "class": "ikhfa-syafawi",
-                    "start": 13,
-                    "end": 18
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 25,
-                    "end": 30
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 44,
-                    "end": 45
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 61,
-                    "end": 63
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 64,
-                    "end": 69
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 72,
-                    "end": 73
-                }
-            ],
-            "13": [],
-            "14": [
-                {
-                    "class": "qalqalah",
-                    "start": 4,
-                    "end": 5
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 20,
-                    "end": 21
-                }
-            ],
-            "15": [
-                {
-                    "class": "qalqalah",
-                    "start": 39,
-                    "end": 40
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 50,
-                    "end": 55
-                }
-            ],
-            "16": [
-                {
-                    "class": "ghunnah",
-                    "start": 26,
-                    "end": 28
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 34,
-                    "end": 36
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 37,
-                    "end": 39
-                }
-            ],
-            "17": [
-                {
-                    "class": "iqlab",
-                    "start": 12,
-                    "end": 14
-                },
-                {
-                    "class": "iqlab",
-                    "start": 14,
-                    "end": 16
-                },
-                {
-                    "class": "idgham-mimi",
-                    "start": 21,
-                    "end": 26
-                }
-            ],
-            "18": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                }
-            ],
-            "19": [],
-            "20": [
-                {
-                    "class": "ikhfa",
-                    "start": 27,
-                    "end": 29
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 30,
-                    "end": 32
-                }
-            ],
-            "21": [
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 10,
-                    "end": 15
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 22,
-                    "end": 24
-                },
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 57,
-                    "end": 62
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 70,
-                    "end": 71
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 91,
-                    "end": 95
-                }
-            ],
-            "22": [
-                {
-                    "class": "ikhfa",
-                    "start": 16,
-                    "end": 18
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 19,
-                    "end": 21
-                }
-            ],
-            "23": [
-                {
-                    "class": "ghunnah",
-                    "start": 21,
-                    "end": 23
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 50,
-                    "end": 52
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 56,
-                    "end": 59
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 60,
-                    "end": 62
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 73,
-                    "end": 75
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 79,
-                    "end": 81
-                }
-            ],
-            "24": [
-                {
-                    "class": "qalqalah",
-                    "start": 4,
-                    "end": 5
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 24,
-                    "end": 26
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 30,
-                    "end": 32
-                }
-            ],
-            "25": [
-                {
-                    "class": "ghunnah",
-                    "start": 0,
-                    "end": 2
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 40,
-                    "end": 41
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 53,
-                    "end": 55
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 59,
-                    "end": 61
-                },
-                {
-                    "class": "idgham-mimi",
-                    "start": 81,
-                    "end": 86
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 87,
-                    "end": 92
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 107,
-                    "end": 111
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 111,
-                    "end": 112
-                }
-            ],
-            "26": [
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 12,
-                    "end": 17
-                }
-            ],
-            "27": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 10,
-                    "end": 15
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 57,
-                    "end": 60
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 74,
-                    "end": 76
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 77,
-                    "end": 79
-                }
-            ],
-            "28": [
-                {
-                    "class": "ikhfa",
-                    "start": 40,
-                    "end": 45
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 65,
-                    "end": 67
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 68,
-                    "end": 70
-                }
-            ]
+        "12": {
+          "arabic": "وَّيُمْدِدْكُمْ بِاَمْوَالٍ وَّبَنِيْنَ وَيَجْعَلْ لَّكُمْ جَنّٰتٍ وَّيَجْعَلْ لَّكُمْ اَنْهٰرًاۗ",
+          "arabic_words": null,
+          "ayah": 12,
+          "footnotes": null,
+          "id": 5431,
+          "juz": 29,
+          "kitabah": "وَّيُمْدِدْكُمْ بِاَمْوَالٍ وَّبَنِيْنَ وَيَجْعَلْ لَّكُمْ جَنّٰتٍ وَّيَجْعَلْ لَّكُمْ اَنْهٰرًاۗ",
+          "latin": "Wa yumdidkum bi'amwāliw wa banīna wa yaj‘al lakum jannātiw wa yaj‘al lakum anhārā(n).",
+          "manzil": 7,
+          "page": 571,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "memperbanyak harta dan anak-anakmu, serta mengadakan kebun-kebun dan sungai-sungai untukmu.”",
+          "updated_at": null
+        },
+        "13": {
+          "arabic": "مَا لَكُمْ لَا تَرْجُوْنَ لِلّٰهِ وَقَارًاۚ",
+          "arabic_words": null,
+          "ayah": 13,
+          "footnotes": null,
+          "id": 5432,
+          "juz": 29,
+          "kitabah": "مَا لَكُمْ لَا تَرْجُوْنَ لِلّٰهِ وَقَارًاۚ",
+          "latin": "Mā lakum lā tarjūna lillāhi waqārā(n).",
+          "manzil": 7,
+          "page": 571,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "Mengapa kamu tidak takut akan kebesaran Allah?",
+          "updated_at": null
+        },
+        "14": {
+          "arabic": "وَقَدْ خَلَقَكُمْ اَطْوَارًا ",
+          "arabic_words": null,
+          "ayah": 14,
+          "footnotes": "729) Lihat surah al-Mu’minūn (23): 12‒14.",
+          "id": 5433,
+          "juz": 29,
+          "kitabah": "وَقَدْ خَلَقَكُمْ اَطْوَارًا ",
+          "latin": "Wa qad khalaqakum aṭwārā(n).",
+          "manzil": 7,
+          "page": 571,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "Padahal, sungguh, Dia telah menciptakanmu dalam beberapa tahapan (penciptaan).729)",
+          "updated_at": null
+        },
+        "15": {
+          "arabic": "اَلَمْ تَرَوْا كَيْفَ خَلَقَ اللّٰهُ سَبْعَ سَمٰوٰتٍ طِبَاقًاۙ",
+          "arabic_words": null,
+          "ayah": 15,
+          "footnotes": null,
+          "id": 5434,
+          "juz": 29,
+          "kitabah": "اَلَمْ تَرَوْا كَيْفَ خَلَقَ اللّٰهُ سَبْعَ سَمٰوٰتٍ طِبَاقًاۙ",
+          "latin": "Alam tara kaifa khalaqallāhu sab‘a samāwātin ṭibāqā(n).",
+          "manzil": 7,
+          "page": 571,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "Tidakkah kamu memperhatikan bagaimana Allah telah menciptakan tujuh langit berlapis-lapis?",
+          "updated_at": null
+        },
+        "16": {
+          "arabic": "وَّجَعَلَ الْقَمَرَ فِيْهِنَّ نُوْرًا وَّجَعَلَ الشَّمْسَ سِرَاجًا ",
+          "arabic_words": null,
+          "ayah": 16,
+          "footnotes": null,
+          "id": 5435,
+          "juz": 29,
+          "kitabah": "وَّجَعَلَ الْقَمَرَ فِيْهِنَّ نُوْرًا وَّجَعَلَ الشَّمْسَ سِرَاجًا ",
+          "latin": "Wa ja‘alal-qamara fīhinna nūraw wa ja‘alasy-syamsa sirājā(n).",
+          "manzil": 7,
+          "page": 571,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "Di sana Dia menjadikan bulan bercahaya dan matahari sebagai pelita (yang cemerlang).",
+          "updated_at": null
+        },
+        "17": {
+          "arabic": "وَاللّٰهُ اَنْۢبَتَكُمْ مِّنَ الْاَرْضِ نَبَاتًاۙ",
+          "arabic_words": null,
+          "ayah": 17,
+          "footnotes": null,
+          "id": 5436,
+          "juz": 29,
+          "kitabah": "وَاللّٰهُ اَنْۢبَتَكُمْ مِّنَ الْاَرْضِ نَبَاتًاۙ",
+          "latin": "Wallāhu ambatakum minal-arḍi nabātā(n).",
+          "manzil": 7,
+          "page": 571,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "Allah benar-benar menciptakanmu dari tanah.",
+          "updated_at": null
+        },
+        "18": {
+          "arabic": "ثُمَّ يُعِيْدُكُمْ فِيْهَا وَيُخْرِجُكُمْ اِخْرَاجًا ",
+          "arabic_words": null,
+          "ayah": 18,
+          "footnotes": null,
+          "id": 5437,
+          "juz": 29,
+          "kitabah": "ثُمَّ يُعِيْدُكُمْ فِيْهَا وَيُخْرِجُكُمْ اِخْرَاجًا ",
+          "latin": "Ṡumma yu‘īdukum fīhā wa yukhrijukum ikhrājā(n).",
+          "manzil": 7,
+          "page": 571,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "Kemudian, dia akan mengembalikanmu ke dalamnya (tanah) dan mengeluarkanmu (pada hari Kiamat) dengan pasti. ",
+          "updated_at": null
+        },
+        "19": {
+          "arabic": "وَاللّٰهُ جَعَلَ لَكُمُ الْاَرْضَ بِسَاطًاۙ",
+          "arabic_words": null,
+          "ayah": 19,
+          "footnotes": null,
+          "id": 5438,
+          "juz": 29,
+          "kitabah": "وَاللّٰهُ جَعَلَ لَكُمُ الْاَرْضَ بِسَاطًاۙ",
+          "latin": "Wallāhu ja‘ala lakumul-arḍa bisāṭā(n).",
+          "manzil": 7,
+          "page": 571,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "Allah menjadikan bumi untukmu sebagai hamparan",
+          "updated_at": null
+        },
+        "2": {
+          "arabic": "قَالَ يٰقَوْمِ اِنِّيْ لَكُمْ نَذِيْرٌ مُّبِيْنٌۙ",
+          "arabic_words": null,
+          "ayah": 2,
+          "footnotes": null,
+          "id": 5421,
+          "juz": 29,
+          "kitabah": "قَالَ يٰقَوْمِ اِنِّيْ لَكُمْ نَذِيْرٌ مُّبِيْنٌۙ",
+          "latin": "Qāla yā qaumi innī lakum nażīrum mubīn(un).",
+          "manzil": 7,
+          "page": 570,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "Dia (Nuh) berkata, “Wahai kaumku, sesungguhnya aku ini adalah seorang pemberi peringatan yang menjelaskan kepadamu,",
+          "updated_at": null
+        },
+        "20": {
+          "arabic": "لِّتَسْلُكُوْا مِنْهَا سُبُلًا فِجَاجًا ࣖ ",
+          "arabic_words": null,
+          "ayah": 20,
+          "footnotes": null,
+          "id": 5439,
+          "juz": 29,
+          "kitabah": "لِّتَسْلُكُوْا مِنْهَا سُبُلًا فِجَاجًا ࣖ ",
+          "latin": "Litaslukū minhā subulan fijājā(n).",
+          "manzil": 7,
+          "page": 571,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "agar kamu dapat pergi dengan leluasa di jalan-jalan yang luas.",
+          "updated_at": null
+        },
+        "21": {
+          "arabic": "قَالَ نُوْحٌ رَّبِّ اِنَّهُمْ عَصَوْنِيْ وَاتَّبَعُوْا مَنْ لَّمْ يَزِدْهُ مَالُهٗ وَوَلَدُهٗٓ اِلَّا خَسَارًاۚ ",
+          "arabic_words": null,
+          "ayah": 21,
+          "footnotes": null,
+          "id": 5440,
+          "juz": 29,
+          "kitabah": "قَالَ نُوْحٌ رَّبِّ اِنَّهُمْ عَصَوْنِيْ وَاتَّبَعُوْا مَنْ لَّمْ يَزِدْهُ مَالُهٗ وَوَلَدُهٗٓ اِلَّا خَسَارًاۚ ",
+          "latin": "Qāla nūḥur rabbi innahum ‘aṣaunī wattaba‘ū mal lam yazidhu māluhū wa waladuhū illā khasārā(n).",
+          "manzil": 7,
+          "page": 571,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "Nuh berkata, “Ya Tuhanku, sesungguhnya mereka durhaka kepadaku dan mengikuti orang-orang yang harta dan anak-anaknya hanya menambah kerugian baginya.",
+          "updated_at": null
+        },
+        "22": {
+          "arabic": "وَمَكَرُوْا مَكْرًا كُبَّارًاۚ",
+          "arabic_words": null,
+          "ayah": 22,
+          "footnotes": null,
+          "id": 5441,
+          "juz": 29,
+          "kitabah": "وَمَكَرُوْا مَكْرًا كُبَّارًاۚ",
+          "latin": "Wa makarū makran kubbārā(n).",
+          "manzil": 7,
+          "page": 571,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "Mereka pun melakukan tipu daya yang sangat besar.",
+          "updated_at": null
+        },
+        "23": {
+          "arabic": "وَقَالُوْا لَا تَذَرُنَّ اٰلِهَتَكُمْ وَلَا تَذَرُنَّ وَدًّا وَّلَا سُوَاعًا ەۙ وَّلَا يَغُوْثَ وَيَعُوْقَ وَنَسْرًاۚ",
+          "arabic_words": null,
+          "ayah": 23,
+          "footnotes": "730) Kelimanya adalah nama-nama berhala terbesar pada kabilah-kabilah kaum Nabi Nuh a.s. yang semula merupakan nama-nama orang saleh.",
+          "id": 5442,
+          "juz": 29,
+          "kitabah": "وَقَالُوْا لَا تَذَرُنَّ اٰلِهَتَكُمْ وَلَا تَذَرُنَّ وَدًّا وَّلَا سُوَاعًا ەۙ وَّلَا يَغُوْثَ وَيَعُوْقَ وَنَسْرًاۚ",
+          "latin": "Wa qālū lā tażarunna ālihatakum wa lā tażarunna waddaw wa lā suwā‘ā(n), wa lā yagūṡa wa ya‘ūqa wa nasrā(n).",
+          "manzil": 7,
+          "page": 571,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "Mereka berkata, ‘Jangan sekali-kali kamu meninggalkan tuhan-tuhanmu dan jangan pula sekali-kali kamu meninggalkan Wadd, Suwā‘, Yagūṡ, Ya‘ūq, dan Nasr.’730)",
+          "updated_at": null
+        },
+        "24": {
+          "arabic": "وَقَدْ اَضَلُّوْا كَثِيْرًا ەۚ وَلَا تَزِدِ الظّٰلِمِيْنَ اِلَّا ضَلٰلًا",
+          "arabic_words": null,
+          "ayah": 24,
+          "footnotes": null,
+          "id": 5443,
+          "juz": 29,
+          "kitabah": "وَقَدْ اَضَلُّوْا كَثِيْرًا ەۚ وَلَا تَزِدِ الظّٰلِمِيْنَ اِلَّا ضَلٰلًا",
+          "latin": "Wa qad aḍallū kaṡīrā(n), wa lā tazidiẓ-ẓālimīna illā ḍalālā(n).",
+          "manzil": 7,
+          "page": 571,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "Sungguh, mereka telah menyesatkan banyak orang. Janganlah Engkau tambahkan bagi orang-orang zalim itu selain kesesatan.”",
+          "updated_at": null
+        },
+        "25": {
+          "arabic": "مِمَّا خَطِيْۤـٰٔتِهِمْ اُغْرِقُوْا فَاُدْخِلُوْا نَارًا ەۙ فَلَمْ يَجِدُوْا لَهُمْ مِّنْ دُوْنِ اللّٰهِ اَنْصَارًا",
+          "arabic_words": null,
+          "ayah": 25,
+          "footnotes": null,
+          "id": 5444,
+          "juz": 29,
+          "kitabah": "مِمَّا خَطِيْۤـٰٔتِهِمْ اُغْرِقُوْا فَاُدْخِلُوْا نَارًا ەۙ فَلَمْ يَجِدُوْا لَهُمْ مِّنْ دُوْنِ اللّٰهِ اَنْصَارًا",
+          "latin": "Mimmā khaṭī'ātihim ugriqū fa'udkhilū nārā(n), falam yajidū lahum min dūnillāhi anṣārā(n).",
+          "manzil": 7,
+          "page": 571,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "Disebabkan kesalahan-kesalahan mereka, mereka ditenggelamkan, lalu dimasukkan ke neraka. Mereka tidak mendapat penolong selain Allah.",
+          "updated_at": null
+        },
+        "26": {
+          "arabic": "وَقَالَ نُوْحٌ رَّبِّ لَا تَذَرْ عَلَى الْاَرْضِ مِنَ الْكٰفِرِيْنَ دَيَّارًا ",
+          "arabic_words": null,
+          "ayah": 26,
+          "footnotes": null,
+          "id": 5445,
+          "juz": 29,
+          "kitabah": "وَقَالَ نُوْحٌ رَّبِّ لَا تَذَرْ عَلَى الْاَرْضِ مِنَ الْكٰفِرِيْنَ دَيَّارًا ",
+          "latin": "Wa qāla nūḥur rabbi lā tażar ‘alal-arḍi minal-kāfirīna dayyārā(n).",
+          "manzil": 7,
+          "page": 571,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "Nuh berkata, “Ya Tuhanku, janganlah Engkau biarkan seorang pun di antara orang-orang kafir itu tinggal di atas bumi.",
+          "updated_at": null
+        },
+        "27": {
+          "arabic": "اِنَّكَ اِنْ تَذَرْهُمْ يُضِلُّوْا عِبَادَكَ وَلَا يَلِدُوْٓا اِلَّا فَاجِرًا كَفَّارًا ",
+          "arabic_words": null,
+          "ayah": 27,
+          "footnotes": null,
+          "id": 5446,
+          "juz": 29,
+          "kitabah": "اِنَّكَ اِنْ تَذَرْهُمْ يُضِلُّوْا عِبَادَكَ وَلَا يَلِدُوْٓا اِلَّا فَاجِرًا كَفَّارًا ",
+          "latin": "Innaka in tażarhum yuḍillū ‘ibādaka wa lā yalidū illā fājiran kaffārā(n).",
+          "manzil": 7,
+          "page": 571,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "Sesungguhnya jika Engkau biarkan mereka tinggal, niscaya mereka akan menyesatkan hamba-hamba-Mu. Mereka pun hanya akan melahirkan anak-anak yang jahat dan tidak tahu bersyukur.",
+          "updated_at": null
+        },
+        "28": {
+          "arabic": "رَبِّ اغْفِرْ لِيْ وَلِوَالِدَيَّ وَلِمَنْ دَخَلَ بَيْتِيَ مُؤْمِنًا وَّلِلْمُؤْمِنِيْنَ وَالْمُؤْمِنٰتِۗ وَلَا تَزِدِ الظّٰلِمِيْنَ اِلَّا تَبَارًا ࣖ",
+          "arabic_words": null,
+          "ayah": 28,
+          "footnotes": null,
+          "id": 5447,
+          "juz": 29,
+          "kitabah": "رَبِّ اغْفِرْ لِيْ وَلِوَالِدَيَّ وَلِمَنْ دَخَلَ بَيْتِيَ مُؤْمِنًا وَّلِلْمُؤْمِنِيْنَ وَالْمُؤْمِنٰتِۗ وَلَا تَزِدِ الظّٰلِمِيْنَ اِلَّا تَبَارًا ࣖ",
+          "latin": "Rabbigfir lī wa liwālidayya wa liman dakhala baitiya  mu'minaw wa lil-mu'minīna wal-mu'mināt(i), wa lā tazidiẓ-ẓālimīna illā tabārā(n).",
+          "manzil": 7,
+          "page": 571,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "Ya Tuhanku, ampunilah aku, ibu bapakku, dan siapa pun yang memasuki rumahku dengan beriman dan semua orang yang beriman laki-laki dan perempuan. Janganlah Engkau tambahkan bagi orang-orang zalim itu selain kehancuran.”",
+          "updated_at": null
+        },
+        "3": {
+          "arabic": "اَنِ اعْبُدُوا اللّٰهَ وَاتَّقُوْهُ وَاَطِيْعُوْنِۙ ",
+          "arabic_words": null,
+          "ayah": 3,
+          "footnotes": null,
+          "id": 5422,
+          "juz": 29,
+          "kitabah": "اَنِ اعْبُدُوا اللّٰهَ وَاتَّقُوْهُ وَاَطِيْعُوْنِۙ ",
+          "latin": "Ani‘budullāha wattaqūhu wa aṭī‘ūn(i).",
+          "manzil": 7,
+          "page": 570,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "(yaitu) sembahlah Allah, bertakwalah kepada-Nya, dan taatlah kepadaku,",
+          "updated_at": null
+        },
+        "4": {
+          "arabic": "يَغْفِرْ لَكُمْ مِّنْ ذُنُوْبِكُمْ وَيُؤَخِّرْكُمْ اِلٰٓى اَجَلٍ مُّسَمًّىۗ اِنَّ اَجَلَ اللّٰهِ اِذَا جَاۤءَ لَا يُؤَخَّرُۘ لَوْ كُنْتُمْ تَعْلَمُوْنَ ",
+          "arabic_words": null,
+          "ayah": 4,
+          "footnotes": null,
+          "id": 5423,
+          "juz": 29,
+          "kitabah": "يَغْفِرْ لَكُمْ مِّنْ ذُنُوْبِكُمْ وَيُؤَخِّرْكُمْ اِلٰٓى اَجَلٍ مُّسَمًّىۗ اِنَّ اَجَلَ اللّٰهِ اِذَا جَاۤءَ لَا يُؤَخَّرُۘ لَوْ كُنْتُمْ تَعْلَمُوْنَ ",
+          "latin": "Yagfir lakum min żunūbikum wa yu'akhkhirkum ilā ajalim musammā(n), inna ajalallāhi iżā jā'a lā yu'akhkhar(u), lau kuntum ta‘lamūn(a).",
+          "manzil": 7,
+          "page": 570,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "niscaya Dia akan mengampuni sebagian dosa-dosamu dan menangguhkanmu (memanjangkan umurmu) sampai pada batas waktu yang ditentukan. Sesungguhnya ketetapan Allah itu, apabila telah datang, tidak dapat ditunda. Seandainya kamu mengetahui(-nya).”",
+          "updated_at": null
+        },
+        "5": {
+          "arabic": "قَالَ رَبِّ اِنِّيْ دَعَوْتُ قَوْمِيْ لَيْلًا وَّنَهَارًاۙ",
+          "arabic_words": null,
+          "ayah": 5,
+          "footnotes": null,
+          "id": 5424,
+          "juz": 29,
+          "kitabah": "قَالَ رَبِّ اِنِّيْ دَعَوْتُ قَوْمِيْ لَيْلًا وَّنَهَارًاۙ",
+          "latin": "Qāla rabbi innī da‘atu qaumī lailaw wa nahārā(n).",
+          "manzil": 7,
+          "page": 570,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "Dia (Nuh) berkata, “Ya Tuhanku, sesungguhnya aku telah menyeru kaumku siang dan malam,",
+          "updated_at": null
+        },
+        "6": {
+          "arabic": "فَلَمْ يَزِدْهُمْ دُعَاۤءِيْٓ اِلَّا فِرَارًا ",
+          "arabic_words": null,
+          "ayah": 6,
+          "footnotes": null,
+          "id": 5425,
+          "juz": 29,
+          "kitabah": "فَلَمْ يَزِدْهُمْ دُعَاۤءِيْٓ اِلَّا فِرَارًا ",
+          "latin": "Falam yazidhum du‘ā'ī illā firārā(n).",
+          "manzil": 7,
+          "page": 570,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "tetapi seruanku itu tidak menambah (iman) mereka, melainkan mereka (makin) lari (dari kebenaran).",
+          "updated_at": null
+        },
+        "7": {
+          "arabic": "وَاِنِّيْ كُلَّمَا دَعَوْتُهُمْ لِتَغْفِرَ لَهُمْ جَعَلُوْٓا اَصَابِعَهُمْ فِيْٓ اٰذَانِهِمْ وَاسْتَغْشَوْا ثِيَابَهُمْ وَاَصَرُّوْا وَاسْتَكْبَرُوا اسْتِكْبَارًاۚ ",
+          "arabic_words": null,
+          "ayah": 7,
+          "footnotes": null,
+          "id": 5426,
+          "juz": 29,
+          "kitabah": "وَاِنِّيْ كُلَّمَا دَعَوْتُهُمْ لِتَغْفِرَ لَهُمْ جَعَلُوْٓا اَصَابِعَهُمْ فِيْٓ اٰذَانِهِمْ وَاسْتَغْشَوْا ثِيَابَهُمْ وَاَصَرُّوْا وَاسْتَكْبَرُوا اسْتِكْبَارًاۚ ",
+          "latin": "Wa innī kullamā da‘autuhum litagfira lahum ja‘alū aṣābi‘ahum fī āżānihim wastagsyau ṡiyābahum wa aṣarrū wastakbarustikbārā(n).",
+          "manzil": 7,
+          "page": 570,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "Sesungguhnya setiap kali aku menyeru mereka (untuk beriman) agar Engkau mengampuni mereka, mereka memasukkan anak jarinya ke telinganya dan menutupkan bajunya (ke wajahnya). Mereka pun tetap (mengingkari) dan sangat menyombongkan diri.",
+          "updated_at": null
+        },
+        "8": {
+          "arabic": "ثُمَّ اِنِّيْ دَعَوْتُهُمْ جِهَارًاۙ",
+          "arabic_words": null,
+          "ayah": 8,
+          "footnotes": "727) Dakwah ini dilakukan setelah dakwah dengan cara diam-diam tidak berhasil.",
+          "id": 5427,
+          "juz": 29,
+          "kitabah": "ثُمَّ اِنِّيْ دَعَوْتُهُمْ جِهَارًاۙ",
+          "latin": "Ṡumma innī da‘autuhum jihārā(n).",
+          "manzil": 7,
+          "page": 570,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "Kemudian, sesungguhnya aku menyeru mereka dengan cara terang-terangan.727)",
+          "updated_at": null
+        },
+        "9": {
+          "arabic": "ثُمَّ اِنِّيْٓ اَعْلَنْتُ لَهُمْ وَاَسْرَرْتُ لَهُمْ اِسْرَارًاۙ",
+          "arabic_words": null,
+          "ayah": 9,
+          "footnotes": "728) Setelah gagalnya dakwah secara diam-diam dan dakwah secara terang-terangan, Nabi Nuh a.s. melakukan keduanya sekaligus.",
+          "id": 5428,
+          "juz": 29,
+          "kitabah": "ثُمَّ اِنِّٓيْ اَعْلَنْتُ لَهُمْ وَاَسْرَرْتُ لَهُمْ اِسْرَارًاۙ",
+          "latin": "Ṡumma innī a‘lantu lahum wa asrartu lahum isrārā(n).",
+          "manzil": 7,
+          "page": 570,
+          "quarter_hizb": 57.75,
+          "surah": {
+            "arabic": " نوح",
+            "id": 71,
+            "latin": "Nūḥ",
+            "location": "Makkiyah",
+            "num_ayah": 28,
+            "page": 570,
+            "translation": "Nuh",
+            "transliteration": "Nuh"
+          },
+          "surah_id": 71,
+          "translation": "Lalu, aku menyeru mereka secara terbuka dan diam-diam.728)",
+          "updated_at": null
         }
+      },
+      "surah": {
+        "arabic": " نوح",
+        "id": 71,
+        "latin": "Nūḥ",
+        "location": "Makkiyah",
+        "num_ayah": 28,
+        "page": 570,
+        "translation": "Nuh",
+        "transliteration": "Nuh"
+      }
+    },
+    "name": " نوح",
+    "name_latin": "Nuh",
+    "number": "71",
+    "number_of_ayah": "28",
+    "tafsir": {
+      "id": {
+        "text": {
+          "1": "Ayat ini menerangkan bahwa Allah telah mengutus Nabi Nuh kepada kaumnya untuk menyampaikan agama-Nya, supaya mereka takut kepada azab-Nya yang dahsyat sebelum saatnya tiba, serta beriman dan mengikuti ajarannya.\n\nNabi Nuh adalah nabi dan rasul Allah yang ketiga setelah Adam dan Idris. Beliau diutus kepada kaumnya yang menyembah berhala. Allah memerintahkan Nuh agar berdakwah kepada kaumnya itu supaya mereka beriman kepada-Nya dan menghentikan penyembahan berhala. Allah mengancam bahwa jika mereka tidak mengindahkan peringatan itu, mereka akan ditimpa azab yang dahsyat sebagai akibat keingkaran mereka.",
+          "10": "Nuh menyeru kaumnya agar memohon ampun kepada Allah atas dosa-dosa mereka menyembah berhala. Bila mereka memohon ampunan, maka Allah pasti akan mengabulkannya, karena Ia Maha Pengampun. Keimanan mereka akan menghapus dosa-dosa syirik yang telah mereka lakukan.",
+          "11": "Nabi Nuh menyampaikan kepada kaumnya janji Allah bila mereka beriman kepada-Nya, yaitu:\n\n1.Allah akan menurunkan hujan lebat yang akan menyuburkan tanah mereka dan memberikan hasil yang berlimpah sehingga mereka akan makmur.\n\n2.Allah akan menganugerahkan kepada mereka kekayaan yang berlimpah.\n\n3.Allah akan menganugerahkan anak-anak yang banyak untuk melanjutkan keturunan mereka, sehingga tidak punah.\n\n4.Allah akan menyuburkan kebun-kebun mereka, sehingga memberi hasil yang berlimpah.\n\n5.Allah akan memberi mereka sungai-sungai dan irigasi untuk mengairi kebun-kebun mereka, sehingga subur dan hijau.\n\nJanji Allah kepada umat Nuh sangat cocok dengan masyarakat waktu itu. Umat Nabi Nuh adalah nenek moyang umat manusia sekarang. Kebudayaan mereka masih dalam taraf permulaan kebudayaan manusia. Akan tetapi, janji Allah itu tidak menarik hati mereka sedikit pun. Hal ini menunjukkan keingkaran mereka yang sangat hebat. \n\nJanji Allah itu mengandung isyarat bahwa Ia menyuruh mereka mempergunakan akal pikiran. Mereka seakan-akan disuruh memikirkan kegunaan hujan bagi mereka. Hujan akan menyuburkan bumi tempat mereka berdiam, menghasilkan tanam-tanaman dan buah-buahan yang mereka perlukan. Sebagian hasil pertanian itu bisa mereka makan dan sebagian lainnya dijual, sehingga menambah kekayaan mereka. Hujan akan mengalirkan air menjadi sungai-sungai yang bermanfaat bagi mereka. Jika mereka mau menggunakan pikiran seperti itu, mereka tentu akan sampai kepada kesimpulan tentang siapa yang menurunkan hujan dan menyuburkan bumi sehingga menghasilkan keperluan-keperluan hidup mereka. Akhirnya, mereka tentu akan sampai kepada suatu kesimpulan sebagaimana seruan yang disampaikan Nuh kepada mereka, yaitu beriman kepada Tuhan Yang Maha Esa dan yang menciptakan semua keperluan mereka.",
+          "12": "Nabi Nuh menyampaikan kepada kaumnya janji Allah bila mereka beriman kepada-Nya, yaitu:\n\n1.Allah akan menurunkan hujan lebat yang akan menyuburkan tanah mereka dan memberikan hasil yang berlimpah sehingga mereka akan makmur.\n\n2.Allah akan menganugerahkan kepada mereka kekayaan yang berlimpah.\n\n3.Allah akan menganugerahkan anak-anak yang banyak untuk melanjutkan keturunan mereka, sehingga tidak punah.\n\n4.Allah akan menyuburkan kebun-kebun mereka, sehingga memberi hasil yang berlimpah.\n\n5.Allah akan memberi mereka sungai-sungai dan irigasi untuk mengairi kebun-kebun mereka, sehingga subur dan hijau.\n\nJanji Allah kepada umat Nuh sangat cocok dengan masyarakat waktu itu. Umat Nabi Nuh adalah nenek moyang umat manusia sekarang. Kebudayaan mereka masih dalam taraf permulaan kebudayaan manusia. Akan tetapi, janji Allah itu tidak menarik hati mereka sedikit pun. Hal ini menunjukkan keingkaran mereka yang sangat hebat. \n\nJanji Allah itu mengandung isyarat bahwa Ia menyuruh mereka mempergunakan akal pikiran. Mereka seakan-akan disuruh memikirkan kegunaan hujan bagi mereka. Hujan akan menyuburkan bumi tempat mereka berdiam, menghasilkan tanam-tanaman dan buah-buahan yang mereka perlukan. Sebagian hasil pertanian itu bisa mereka makan dan sebagian lainnya dijual, sehingga menambah kekayaan mereka. Hujan akan mengalirkan air menjadi sungai-sungai yang bermanfaat bagi mereka. Jika mereka mau menggunakan pikiran seperti itu, mereka tentu akan sampai kepada kesimpulan tentang siapa yang menurunkan hujan dan menyuburkan bumi sehingga menghasilkan keperluan-keperluan hidup mereka. Akhirnya, mereka tentu akan sampai kepada suatu kesimpulan sebagaimana seruan yang disampaikan Nuh kepada mereka, yaitu beriman kepada Tuhan Yang Maha Esa dan yang menciptakan semua keperluan mereka.",
+          "13": "Nabi Nuh menasihati kaumnya bahwa mereka seharusnya mengakui kekuasaan Allah yang Mahabesar. Mereka juga seharusnya berharap agar dimuliakan Allah dengan beriman kepada-Nya. Akan tetapi, hal itu tetap tidak mereka lakukan.",
+          "14": "Nabi Nuh mengingatkan lagi kebesaran dan kekuasaan Allah yang terdapat di dalam diri mereka, yaitu bahwa mereka diciptakan-Nya secara bertahap. Dari setetes air mani, kemudian menjadi zigot, darah, seberkas lempeng daging dan tulang, janin, dan kemudian dilahirkan. Dari bayi yang tidak tahu suatu apa pun, mereka menjadi manusia dewasa, berketurunan, dan akhirnya meninggal dunia. Berdasarkan kekuasaan Allah itu, mereka seharusnya beriman kepada-Nya.\n\nTahap-tahap kejadian manusia yang menunjukkan kekuasaan Allah itu dinyatakan pula dalam ayat-ayat lain:\n\nDialah yang menciptakanmu dari tanah, kemudian dari setetes mani, lalu dari segumpal darah, kemudian kamu dilahirkan sebagai seorang anak, kemudian dibiarkan kamu sampai dewasa, lalu menjadi tua. Tetapi di antara kamu ada yang dimatikan sebelum itu. (Kami perbuat demikian) agar kamu sampai kepada kurun waktu yang ditentukan, agar kamu mengerti. (al-Mu'min/40: 67)\n\nDalam ayat lain, Allah berfirman:\n\nDan sungguh, Kami telah menciptakan manusia dari saripati (berasal) dari tanah. Kemudian Kami menjadikannya air mani (yang disimpan) dalam tempat yang kokoh (rahim). Kemudian, air mani itu Kami jadikan sesuatu yang melekat, lalu sesuatu yang melekat itu Kami jadikan segumpal daging, dan segumpal daging itu Kami jadikan tulang belulang, lalu tulang belulang itu Kami bungkus dengan daging. Kemudian, Kami menjadikannya makhluk yang (berbentuk) lain. Mahasuci Allah, Pencipta yang paling baik. (al-Mu'minun/23: 12-14)\n\nSecara ilmiah, tahapan penciptaan manusia itu dapat dijelaskan sebagai berikut: \n\n1.Tingkat sari pati tanah, ketika manusia belum bisa disebut sebagai apa-apa. Mohon dilihat kembali penjelasan tentang \"sari pati tanah pada telaah ilmiah Surah al-hijr/15 ayat 26, 28, dan 33.\n\n2.Tingkat nuthfah. Ketika semua sari pati tanah, masuk ke dalam tubuh kita, kemudian digunakan oleh tubuh sebagai 'starting materials dalam proses metabolisme pembentukan nuthfah di dalam sel-sel reproduksi. Nuthfah diterjemahkan sebagai air mani atau setetes mani. Pengertian harfiahnya adalah tetes atau bagian kecil dari fluida (cairan kental, konsentrat). Dalam dunia sains, merupakan konsentrasi fluida yang mengandung sperma. Disebut pula sebagai nuthfatun amsyaj atau setetes mani yang bercampur. Ini mengandung arti percampuran dua nuthfah atau benih, yaitu dari pihak laki-laki (sperma) dan dari pihak wanita (sel telur, ovarium). Dalam Surah al-Insan/76:2, tampak sekali bahwa hanya satu tetes mani (satu sperma) yang bercampur (membuahi) ovarium. Ini sangat bersesuaian dengan ilmu embryology. Nuthfah disebut pula sebagai air yang hina (ma'in mahin, al-Mursalat/77: 20) atau air yang terpancar (ma'in dafiq, ath-thariq/86: 6). Yang pertama, menyiratkan tentang hakikat keluarnya air mani melalui alat genetalia, yang kesehariannya untuk membuang kotoran (urine). Yang terakhir ini menunjukkan proses masuknya nutfah (sperma) ke dalam rahim.\n\n3.Tingkat 'alaqah. 'Alaqah merupakan bentuk perkembangan pra-embrionik, yang terjadi setelah percampuran sel mani (sperma) dan sel telur. Moore dan Azzindani (1982) menjelaskan bahwa 'alaqah dalam Bahasa Arab berarti lintah (leech) atau suatu suspensi (suspended thing) atau segumpal darah (a clot of blood). Lintah merupakan binatang tingkat rendah, berbentuk seperti buah pir, dan hidup dengan cara menghisap darah. Jadi 'alaqah merupakan tingkatan (stadium) embrionik, yang berbentuk seperti buah pir, di mana sistem kardiovaskuler (sistem pembuluh-jantung) sudah mulai tampak, dan hidupnya tergantung dari darah ibunya, mirip dengan lintah. 'Alaqah terbentuk sekitar 24-25 hari sejak pembuahan. Jika jaringan pra-embrionik 'alaqah ini diambil keluar (digugurkan), memang tampak seperti segumpal darah (a blood clot like).\n\n4.Tingkat Mudhgah. 'Alaqah yang terbentuk sekitar 24-25 hari setelah pembuahan, kemudian berkembang menjadi mudhgah pada hari ke 26-27, dan berakhir sebelum hari ke-42. Cepatnya perubahan dari 'alaqah ke mudhgah terlihat dalam penggunaan kata fa pada surah 23:14. Dalam bahasa Arab kata fa menunjukkan rangkaian perubahan yang cepat. Secara umum, mudhgah diterjemahkan sebagai 'segumpal daging. Mudhgah merupakan tingkatan embrionik yang berbentuk seperti 'kunyahan permen karet, yang menunjukkan permukaan yang tidak teratur. Mudhgah atau 'segumpal daging terdiri dari sel-sel atau jaringan-jaringan yang telah mengalami diferensiasi maupun yang belum mengalami diferensiasi. sebagaimana dapat dilihat pada penjelasan pada Surah al-hajj/22: 5 di atas oleh Moore dan Azzadani. Pada ayat 5, surah al-hajj/22, dijelaskan: \"....,kemudian dari segumpal daging (mudhgah) yang sempurna kejadiannya dan yang tidak sempurna, agar Kami jelaskan kepada kamu dan Kami tetapkan dalam rahim,...\" Moore dan Azzindani (1982), menerjemahkan dengan kalimat \"....,kemudian dari segumpal daging (mudhgah) yang telah terdiferensiasi dan yang belum terdiferensiasi, agar Kami jelaskan kepada kamu dan Kami tetapkan dalam rahim,...\" . Memang hakikat dari mudhgah, terdiri dari sel-sel atau jaringan/organ yang telah mengalami diferensiasi maupun yang belum.\n\n5.Tingkat pembentukkan tulang. Setelah tingkat mudhgah inilah, mulai dibentuk tulang. Ini sangat bersesuaian sekali dengan embryology modern dewasa ini.\n\n6.Tingkat pembungkusan tulang oleh daging, Janin mulai terbentuk.\n\n7.Tingkat bayi dalam kandungan, merupakan perkembangan lanjutan dari Tingkat ke-6 di atas. Kemudian dilanjutkan dengan penyempurnaan pembentukan manusia. Wallahu a'lam bi as-sawab\n\nDemikianlah perjalanan hidup manusia yang menunjukkan bahwa kejadian manusia itu melalui proses yang rumit dan rentan. Oleh karena itu, terwujudnya mereka di alam ini hendaknya disyukuri dengan beriman kepada Allah.",
+          "15": "Dalam ayat ini, Nuh meminta kaumnya agar memperhatikan langit yang terdiri atas tujuh tingkat. Ayat ini dapat berarti khusus untuk kaum Nuh dan dapat pula berarti umum (untuk seluruh manusia) karena ayat ini menggunakan kata-kata alam tarau (tidakkah kamu memperhatikan). Memperhatikan di sini artinya dengan mempergunakan pikiran. Oleh karena itu, cara memperhatikan yang diperintahkan adalah dengan cara yang lazim digunakan dunia ilmu pengetahuan.\n\nAyat ini berarti khusus untuk umat Nabi Nuh maksudnya adalah mereka seharusnya mempergunakan pancaindra dan akal dalam mengamati alam ini. Dengan pengamatan demikian, mereka juga bisa mengetahui betapa besar dan hebat alam ini. Bahwa langit itu begitu luas dan bertingkat-tingkat juga dapat mereka pahami menurut pemahaman mereka yang sederhana. Mereka seharusnya mengakui kebesaran Allah dengan beriman kepada-Nya.\n\nAyat ini juga berlaku secara umum, yaitu ditujukan kepada umat Nabi Muhammad sampai sekarang dan masa yang akan datang. Sampai sekarang pun para ahli tafsir belum dapat memastikan \"langit\" yang terdiri atas tujuh tingkat itu. Tapi tentang \"langit\" itu tidak mustahil akan ditemukan oleh generasi yang akan datang. Mengenai langit, ayat lain menginformasikan:\n\nDan apakah orang-orang kafir tidak mengetahui bahwa langit dan bumi keduanya dahulunya menyatu, kemudian Kami pisahkan antara keduanya; dan Kami jadikan segala sesuatu yang hidup berasal dari air; maka mengapa mereka tidak beriman? (al-Anbiya'/21: 30)\n\nApa yang baru dapat dipahami oleh para ilmuwan sekarang adalah bahwa alam semesta ini terjadi dari satu massa yang amat padat, kemudian meledak, dan memunculkan galaksi-galaksi, tata surya, planet-planet, dan sebagainya. Akan tetapi, itu pun masih merupakan teori yang disebut teori big bang (ledakan besar).\n\nDari ayat ini dapat dipahami bahwa perintah memikirkan dan merenungkan kekuasaan dan kebesaran Allah itu tertuju kepada seluruh manusia, baik yang tinggi tingkat pengetahuannya maupun yang masih rendah. Seluruh manusia sanggup dan mampu melakukannya, sehingga menambah kuat imannya kepada Allah, Tuhan Yang Maha Esa.\n\nAyat ini juga mengajarkan kepada manusia mengenai cara mengenal dan mencari agama-Nya, yaitu dengan merenungkan kejadian alam ini. Dengan perenungan itu, manusia akan sampai kepada Penciptanya. Pencipta alam ini tentulah Yang Mahatahu dan Mahakuasa, bukan sesuatu yang tidak tahu apa-apa dan tidak berdaya sama sekali. Dialah yang menentukan segala sesuatu, Yang Maha Esa, tidak berserikat dengan sesuatu apa pun. Oleh karena itu, agama yang benar adalah agama yang mengakui keesaan Tuhan dan ibadah yang benar ialah ibadah yang langsung ditujukan kepada-Nya, tidak menggunakan perantara dan sebagainya.",
+          "16": "Nabi Nuh menerangkan kepada kaumnya bahwa Allah yang disembah itu menciptakan bulan bercahaya dan matahari bersinar. Dari ayat itu dapat dipahami bahwa:\n\n1.Matahari memancarkan sinar sendiri, sedang bulan mendapat cahaya dari matahari. Cahaya yang dipancarkan bulan berasal dari sinar matahari yang dipantulkannya ke bumi. Oleh karena itu, sinar matahari lebih keras dan terang dari cahaya bulan.\n\n2.Sinar dan cahaya itu berguna bagi manusia, tetapi bentuk kegunaannya berbeda-beda.\n\nAyat yang membedakan cahaya dan sinar dari dua benda langit, matahari dan bulan telah berkali-kali dikemukakan. Bintang mempunyai sumber sinar, sedangkan planet tidak. Penjelasan mengenai hal ini dapat dilihat pada Surah Yunus/10: 5. Uraian mengenai hal ini secara ilmiah adalah demikian:\n\nDalam membicarakan benda-benda angkasa, Al-Qur'an juga sudah membedakan bintang dan planet. Bintang adalah benda langit yang memancarkan sinar, sedangkan planet hanya memantulkan sinar yang diterima dari bintang. \n\nDialah yang menjadikan matahari bersinar dan bulan bercahaya, dan Dialah yang menetapkan tempat-tempat orbitnya, agar kamu mengetahui bilangan tahun, dan perhitungan waktu. Allah tidak menciptakan demikian itu melainkan dengan benar. Dia menjelaskan tanda-tanda (kebesaran-Nya) kepada orang-orang yang mengetahui. (Yunus/10: 5)\n\nMatahari adalah benda angkasa terbesar dalam tata surya kita. Ia merupakan gumpalan gas yang berpijar, dengan garis tengah sekitar 1,4 juta km. Jarak rata-rata antara titik pusat bumi dan matahari sekitar 150 juta km. Di pusat matahari, suhu mencapai sekitar 20.0000C.\n\nDalam ilmu astronomi, matahari merupakan benda langit yang digolongkan ke dalam jenis bintang. Di jagad raya ini terdapat miliaran, bahkan triliunan bintang. Matahari adalah salah satunya. Bintang merupakan benda langit yang memancarkan sinar karena di permukaan maupun bagian dalam bintang masih berlangsung reaksi-reaksi nuklir hidrogen yang dahsyat. Hasil reaksi inilah yang menimbulkan pancaran sinar. Sedangkan 10 benda langit yang mengorbit matahari, termasuk di dalamnya bumi (dan bulan yang mengorbit bumi), digolongkan ke dalam jenis planet.\n\nJumlah bintang diperkirakan lebih dari 6 miliar, bahkan boleh jadi mencapai 100 miliar. Akan tetapi, hanya sekitar 6.000 bintang yang dapat diamati dengan mata telanjang. Suhu, warna, ukuran, dan kepadatan bintang bervariasi. Bintang yang terpanas umumnya berwarna putih kebiruan. Suhu permukaannya dapat mencapai 20.0000C. Sedangkan yang kurang panas berwarna kuning, sebagaimana matahari. Ukurannya ada yang melebihi ribuan atau jutaan kali ukuran Matahari. Adapun jarak bintang terdekat dari tata surya adalah 4.000 tahun cahaya. Apabila kecepatan cahaya 186.000 mil per detik, maka jarak bintang terdekat tersebut mencapai 104 x 109 mil. Cahaya bintang terdekat ke tata surya, Alpha Centauri, memerlukan waktu 4 tahun untuk mencapai bumi. Sedang bintang \"terjauh\", Riga, cahayanya baru mencapai bumi lebih dari 1.000 tahun kemudian. Bandingkan dengan cahaya matahari yang mencapai bumi dalam hanya 4 menit saja.\n\nPlanet dapat dikategorikan sebagai bintang yang telah 'mati. Permukaannya telah mendingin, dan berubah menjadi padatan. Planet tidak memancarkan sinar. Akan tetapi, apabila ia disinari oleh satu sumber sinar (misal matahari), maka ia akan memantulkannya, sehingga tampak seperti bercahaya. Dengan demikian, kata 'bercahaya dapat diartikan sebagai dapat dilihat oleh mata karena memantulkan sinar yang diterima dari sumber sinar. Bulan bercahaya karena memantulkan sinar yang diterimanya dari matahari.",
+          "17": "Nabi Nuh selanjutnya menerangkan kepada kaumnya bahwa Allah Yang Maha Esa dan wajib disembah itu adalah Tuhan yang membuat manusia tumbuh dengan nutrisi yang berasal dari tanah. Di samping itu, manusia juga diciptakan dari tanah yaitu dari mani dan ovum yang terbentuk dari makanan yang berasal dari tanah. \n\nDari mani dan ovum yang terbentuk dari nutrisi yang berasal dari tanah itu terjadi pembuahan, kemudian mereka tumbuh menjadi manusia seperti tumbuhnya tanaman. Tanaman dalam perjalanan hidupnya mengalami berbagai macam proses, manusia juga demikian. Umat kaum Nuh tidak mengambil pelajaran dari proses penciptaan manusia itu. Mereka tetap mengingkari Tuhan dan tidak mempercayai kebesaran-Nya. Inilah yang diingatkan oleh Nabi Nuh kepada mereka dalam ayat ini.",
+          "18": "Nabi Nuh juga menerangkan kepada kaumnya bahwa mereka akan mati dan akan dikembalikan ke dalam tanah atau dikuburkan. Selanjutnya mereka akan dikeluarkan dari tanah itu pada hari Kiamat untuk diminta pertanggungjawabannya. Karena adanya pertanggungjawaban itu, mereka seharusnya beriman dan berbuat baik dalam kehidupan di dunia ini.",
+          "19": "Allah menegaskan lagi nikmat yang telah dilimpahkan-Nya kepada manusia, yaitu Dia telah menciptakan bumi luas dan datar sehingga mereka dapat menjalankan kehidupan dengan mudah. Dengan datarnya permukaan bumi, manusia dapat membuat jalan sehingga mereka dapat menjelajahi bumi sampai ke tempat-tempat yang jauh letaknya.\n\nAyat-ayat ini menggambarkan bahwa bumi telah dijadikan Allah relatif datar (plane), terlepas dari fakta bahwa di bumi banyak gunung yang dijadikan sebagai tiang pancang permukaan bumi, dan fakta bahwa 70% dari permukaan bumi berupa permukaan laut. Namun demikian, profil permukaan bumi relatif lebih rata dan mulus dibandingkan dengan planet atau benda-benda langit lainnya di alam semesta. Menurut para ahli, kondisi bumi termasuk permukaannya sangat sesuai dengan kondisi kehidupan dan kenyamanan manusia yang menghuninya. Allah dengan kerahmanan-Nya telah mengkondisikan permukaan bumi sehingga manusia menikmati kenyamanan kehidupan di dunia. Mengapa Allah menjadikan permukaan bumi datar (sebagai hamparan)? Sebabnya ialah supaya manusia dapat menjelajahi jalan-jalannya. Ini berarti bahwa Allah mengharapkan manusia agar mempelajari dan mengeksplorasi seluruh permukaan maupun kandungan perut bumi. Yang dimaksud dengan \"menjalani jalan-jalan\" ini ialah bukan hanya secara fisik menjelajahi permukaan bumi, tapi juga secara ilmiah. Untuk mencapai atau menghasilkan pengetahuan manusia perlu mengembara, menjelajahi seraya mengamati seluruh seluk beluk dan semua pelosok bumi, agar bisa menjalankan fungsinya sebagai khalifah Allah di permukaan bumi. Akumulasi pengetahuan manusia mengenai bumi disebut ilmu bumi, dan pada perkembangan lebih lanjut manusia perlu mempelajari ilmu bumi dan juga ilmu-ilmu kebumian serta ilmu pengetahuan dan teknologi yang relevan untuk dapat mengelola bumi ini.",
+          "2": "Nuh segera berdakwah untuk melaksanakan tugas kerasulannya. Ia mengatakan bahwa ia benar-benar rasul Allah untuk mengajak mereka beriman dan meninggalkan penyembahan berhala.",
+          "20": "Allah menegaskan lagi nikmat yang telah dilimpahkan-Nya kepada manusia, yaitu Dia telah menciptakan bumi luas dan datar sehingga mereka dapat menjalankan kehidupan dengan mudah. Dengan datarnya permukaan bumi, manusia dapat membuat jalan sehingga mereka dapat menjelajahi bumi sampai ke tempat-tempat yang jauh letaknya.\n\nAyat-ayat ini menggambarkan bahwa bumi telah dijadikan Allah relatif datar (plane), terlepas dari fakta bahwa di bumi banyak gunung yang dijadikan sebagai tiang pancang permukaan bumi, dan fakta bahwa 70% dari permukaan bumi berupa permukaan laut. Namun demikian, profil permukaan bumi relatif lebih rata dan mulus dibandingkan dengan planet atau benda-benda langit lainnya di alam semesta. Menurut para ahli, kondisi bumi termasuk permukaannya sangat sesuai dengan kondisi kehidupan dan kenyamanan manusia yang menghuninya. Allah dengan kerahmanan-Nya telah mengkondisikan permukaan bumi sehingga manusia menikmati kenyamanan kehidupan di dunia. Mengapa Allah menjadikan permukaan bumi datar (sebagai hamparan)? Sebabnya ialah supaya manusia dapat menjelajahi jalan-jalannya. Ini berarti bahwa Allah mengharapkan manusia agar mempelajari dan mengeksplorasi seluruh permukaan maupun kandungan perut bumi. Yang dimaksud dengan \"menjalani jalan-jalan\" ini ialah bukan hanya secara fisik menjelajahi permukaan bumi, tapi juga secara ilmiah. Untuk mencapai atau menghasilkan pengetahuan manusia perlu mengembara, menjelajahi seraya mengamati seluruh seluk beluk dan semua pelosok bumi, agar bisa menjalankan fungsinya sebagai khalifah Allah di permukaan bumi. Akumulasi pengetahuan manusia mengenai bumi disebut ilmu bumi, dan pada perkembangan lebih lanjut manusia perlu mempelajari ilmu bumi dan juga ilmu-ilmu kebumian serta ilmu pengetahuan dan teknologi yang relevan untuk dapat mengelola bumi ini.",
+          "21": "Nuh mengadu kepada Allah bahwa umatnya tetap durhaka kepadanya. Mereka tidak mau mengikuti seruannya, dan tetap mengikuti pemimpin-pemimpin mereka yang terdiri dari orang-orang kaya, yang mempunyai harta dan anak-anak yang banyak. Akan tetapi, harta itu hanya digunakan untuk berfoya-foya. Anak-anak mereka juga tidak dididik dengan baik, sehingga bila dewasa nanti, mereka menjadi sesat dan jahat",
+          "22": "Ayat ini menerangkan bahwa para pembesar dan pemimpin umat Nabi Nuh, melakukan segala macam tipu muslihat untuk menghambat dan menghancurkan agama yang dibawa Nabi Nuh. Di antaranya adalah dengan menghalangi dan mengancam orang-orang yang hendak mengikuti seruan Nuh, memperkuat kedudukan berhala, dan bahkan menghasut masyarakat untuk menganiaya Nabi Nuh.",
+          "23": "Pembesar-pembesar umat Nabi Nuh meminta kaumnya agar tidak meninggalkan tuhan-tuhan yang telah disembah nenek moyang mereka dahulu. Mereka disuruh untuk tetap menyembah berhala-berhala mereka yaitu, wadd, suwa', yuguts, ya'uq dan nasr.\n\nKelima berhala tersebut merupakan berhala yang paling dihormati di antara sekian banyak berhala kabilah-kabilah kaum Nuh. Masing-masing kabilah juga mempunyai berhala-berhala sendiri yang berbeda-beda satu sama lain. Dari sinilah para ulama berpendapat bahwa agama syirik mulai berkembang pada zaman Nabi Nuh. Sebelumnya, yaitu pada masa Nabi Adam dan Idris, belum ada keyakinan syirik ataupun penyembahan berhala.\n\nPenyembahan kepada banyak berhala itu kemudian turun kepada bangsa Arab. Oleh karena itu, bangsa Arab juga memiliki berhala-berhala yang dinamai dengan nama-nama yang pernah dipakai oleh umat Nuh.\n\nMenurut riwayat al-Bukhari, Ibnu al-Mundhir, dan Ibnu Mardawaih dari Ibnu 'Abbas bahwa ia berkata, \"Kemudian berhala-berhala itu pindah kepada bangsa Arab, maka Wadd menjadi berhala kabilah Kalb, Suwa' menjadi berhala kabilah Hudhail, Yaguts menjadi berhala kabilah Murad yang kemudian berpindah kepada kabilah Guthaif; Ya'uq menjadi berhala kabilah Hamdan, dan Nasr menjadi adalah nama berhala kabilah Himyar.\"\n\nDi samping itu, juga terdapat berhala-berhala selain tersebut dalam ayat di atas yang disembah oleh umat Nuh, yang kemudian berpindah pula kepada bangsa Arab, seperti al-Lat, berhala kaum tsaqif di tha'if; al-'Uzza, berhala kabilah Sulaim, Gathfan, dan Jusyam; Manah, berhala kabilah Khuza'ah di Qudaid; Asaf, Na'ilah, dan Hubal, berhala-berhala yang disembah penduduk Mekah. Hubal adalah berhala yang terbesar dan teragung, menurut mereka, yang diletakkan di atas Ka'bah. Berhala-berhala itu mereka buat sendiri untuk disembah.\n\nPerpindahan berhala-berhala itu dari bangsa-bangsa lain ke bangsa Arab seperti diisyaratkan oleh riwayat di atas menunjukkan bahwa ajaran monoteisme yang dibawa oleh Nabi Muhammad berlaku atau bersifat universal. Ajaran itu tidak hanya untuk bangsa Arab, tetapi juga untuk bangsa-bangsa lain.",
+          "24": "Para pembesar dan pemimpin umat Nabi Nuh telah menyesatkan masyarakatnya dari jalan Allah dan mempengaruhi mereka dengan berbagai macam tipu muslihat, sehingga mereka mengikutinya. Dengan demikian, orang-orang yang datang sesudah mereka kemudian mengikuti jejak mereka, sampai kepada orang-orang Arab Jahiliah.\n\nDoa Nabi Ibrahim berikut mengindikasikan bahwa penyembahan berhala itu terus berlangsung sampai ke zamannya. Oleh karena itulah, ia berdoa kepada Allah agar anak cucunya terhindar dari meyembah berhala tersebut. Firman Allah:\n\nDan (ingatlah), ketika Ibrahim berdoa, \"Ya Tuhan, jadikanlah negeri ini (Mekah), negeri yang aman, dan jauhkanlah aku beserta anak cucuku agar tidak menyembah berhala. Ya Tuhan, berhala-berhala itu telah menyesatkan banyak dari manusia. Barang siapa mengikutiku, maka orang itu termasuk golonganku, dan barang siapa mendurhakaiku, maka Engkau Maha Pengampun, Maha Penyayang.\" (Ibrahim/14: 35-36)\n\nPada akhir ayat ini, Nuh berdoa agar Allah menambah kesesatan kaumnya itu. Hal itu ia lakukan karena mereka sudah zalim, yaitu ingkar dan semakin ingkar ketika dinasihati. Doa itu dimohonkan Nabi Nuh setelah melihat bahwa kaumnya tidak mungkin lagi dinasihati dengan cara apa pun.",
+          "25": "Ayat ini menerangkan bahwa Allah menenggelamkan umat Nabi Nuh yang zalim itu dengan banjir yang luar biasa besarnya. Semua itu disebabkan keingkaran dan dosa mereka kepada Allah. Dalam keadaan demikian, tidak seorang pun yang dapat menghindarkan mereka dari azab Allah. Bahkan berhala yang mereka sembah itu tidak dapat menolong diri dari kehancuran, apalagi menolong orang lain. Di akhirat nanti, mereka akan dijebloskan ke dalam neraka Jahanam.\n\nDalam ayat-ayat yang sebelumnya, seperti dalam Surah Hud, telah diterangkan bahwa setelah Nabi Nuh berpendapat bahwa kaumnya tidak mungkin memperkenankan seruannya, maka atas wahyu Allah, beliau mulai membuat kapal. Setelah kapal selesai, banjir pun datang, sehingga Nuh dan keluarganya beserta orang-orang yang beriman dengannya dapat diselamatkan dengan kapal itu",
+          "26": "Pada waktu terjadinya banjir itu, Nabi Nuh berdoa kepada Allah agar Dia memusnahkan seluruh orang-orang kafir dengan menenggelamkan mereka. Permohonan Nuh ini dikabulkan Allah.\n\nAlasan Nabi Nuh berdoa kepada Allah agar memusnahkan seluruh orang-orang kafir adalah:\n\n1.Jika di antara mereka ada yang dibiarkan hidup, mereka tetap akan berusaha menyesatkan manusia.\n\n2.Jika di antara mereka ada yang dibiarkan hidup, mereka akan menurunkan anak-anak yang kafir pula dan akan berusaha menjadikan orang-orang lain menjadi kafir.\n\nNabi Nuh berkesimpulan bahwa orang-orang kafir yang berada di zamannya itu tidak mungkin lagi akan beriman. Kesimpulannya ini didasarkan pada pengalamannya menyeru mereka selama 950 tahun. Oleh karena itulah, dia berdoa kepada Tuhan agar seluruh orang kafir itu ditenggelamkan tanpa meninggalkan seorang pun di antara mereka.\n\nPada ayat yang lain, Allah berfirman:\n\nDan Kami menolongnya dari orang-orang yang telah mendustakan ayat-ayat Kami. Sesungguhnya mereka adalah orang-orang yang jahat, maka Kami tenggelamkan mereka semuanya. (al-Anbiya'/21: 77)",
+          "27": "Pada waktu terjadinya banjir itu, Nabi Nuh berdoa kepada Allah agar Dia memusnahkan seluruh orang-orang kafir dengan menenggelamkan mereka. Permohonan Nuh ini dikabulkan Allah.\n\nAlasan Nabi Nuh berdoa kepada Allah agar memusnahkan seluruh orang-orang kafir adalah:\n\n1.Jika di antara mereka ada yang dibiarkan hidup, mereka tetap akan berusaha menyesatkan manusia.\n\n2.Jika di antara mereka ada yang dibiarkan hidup, mereka akan menurunkan anak-anak yang kafir pula dan akan berusaha menjadikan orang-orang lain menjadi kafir.\n\nNabi Nuh berkesimpulan bahwa orang-orang kafir yang berada di zamannya itu tidak mungkin lagi akan beriman. Kesimpulannya ini didasarkan pada pengalamannya menyeru mereka selama 950 tahun. Oleh karena itulah, dia berdoa kepada Tuhan agar seluruh orang kafir itu ditenggelamkan tanpa meninggalkan seorang pun di antara mereka.\n\nPada ayat yang lain, Allah berfirman:\n\nDan Kami menolongnya dari orang-orang yang telah mendustakan ayat-ayat Kami. Sesungguhnya mereka adalah orang-orang yang jahat, maka Kami tenggelamkan mereka semuanya. (al-Anbiya'/21: 77)",
+          "28": "Setelah Nuh berdoa kepada Allah agar membinasakan orang-orang kafir, beliau berdoa untuk keselamatan diri dan kedua orang tuanya serta seluruh orang-orang yang beriman. \n\nPada akhir ayat, Nuh memohon lagi kepada Allah agar menambah kesesatan orang-orang kafir, sehingga mereka akhirnya akan merasakan azab yang tidak terkirakan di hari Kiamat.",
+          "3": "Dalam ayat ini, diterangkan isi seruan Nabi Nuh, yaitu:\n\n1.Hendaklah mereka menyembah Allah saja, Tuhan Yang Maha Esa, tidak ada Tuhan selain Dia. Dalam perintah menyembah Allah yang disampaikan Nuh itu, terkandung isyarat agar mereka mengerjakan segala yang wajib, dan menghentikan segala yang diharamkan. Dari perintah Allah untuk hanya menyembah-Nya, dapat dipahami bahwa agama yang dianut kaum Nuh itu adalah agama syirik.\n\n2.Hendaklah mereka bertakwa kepada Allah, yaitu melaksanakan semua yang diperintahkan dan menjauhi segala yang dilarang-Nya.\n\n3.Menaati segala yang diperintahkan dan dilarangnya, karena apa yang ia perintahkan dan larang itu berasal dari Allah. Menaati Nuh berarti menaati Allah. Untuk dapat beribadah dengan baik kepada Allah dan bertakwa kepada-Nya, kaum Nuh perlu mengikuti penjelasan dan contoh yang diberikan Nabi Nuh.",
+          "4": "Dalam ayat ini, diterangkan janji Allah kepada kaum Nuh bila mereka mematuhi seruannya, yaitu:\n\n1.Allah akan mengampuni dosa-dosa mereka. Dosa-dosa mereka karena menyembah berhala-berhala itu akan terhapus oleh keimanan mereka. \n\n1.Allah akan memanjangkan umur mereka. Sekalipun umur mereka telah ditentukan, namun jika mereka beriman, Allah akan memanjangkan umur mereka dan menghentikan azab yang akan dijatuhkan kepada mereka. Melakukan yang demikian itu merupakan perkara yang mudah bagi Allah, karena Dia Mahakuasa dan Maha Menentukan segala sesuatu yang dikehendaki-Nya.\n\nSehubungan dengan masalah menangguhkan kedatangan ajal, yakni memanjang umur yang disebut dalam ayat ini, sebagian ahli tafsir menyatakan bahwa Allah akan mengubah takdir yang telah ditentukan-Nya, jika Dia menghendakinya. Oleh karena itu, taat kepada Allah, melakukan perbuatan-perbuatan takwa, dan menghubungkan silaturrahim dapat memanjangkan umur manusia. Nabi Muhammad bersabda:\n\nDari Anas bin Malik, Rasulullah saw bersabda: Barang siapa menghendaki diluaskan rezekinya dan dipanjangkan umurnya maka hendaknya ia menjalin silaturrahim. (Riwayat al-Bukhari)\n\nHal ini akan lebih jelas maksudnya jika dihubungkan dengan ilmu jiwa. Menurut ilmu jiwa, ada hubungan timbal-balik antara jasmani seseorang dengan rohaninya. Kesehatan rohani besar pengaruhnya terhadap kesehatan jasmani, begitu pula sebaliknya. Oleh karena itu, orang dikatakan sehat jika jasmani dan rohaninya sehat. Pada umumnya orang yang tekun mengerjakan amal saleh dan menghubungkan silaturrahim adalah orang yang sehat rohaninya. Dengan perkataan lain, takwa kepada Allah dapat menghilangkan penyakit-penyakit rohani. Jika rohani sehat, tentulah jasmani sehat pula dan umur pun akan panjang.\n\nPada akhir ayat ini, Allah menegaskan bahwa apabila Ia telah menetapkan ajal seseorang atau semua manusia, setelah ikhtiarnya, maka kedatangannya itu tidak dapat ditangguhkan atau tidak pula dapat dipercepat sesaat pun.",
+          "5": "Nabi Nuh mengeluhkan sikap kaumnya kepada Allah bahwa sekalipun ia sudah menyeru umatnya siang dan malam, tetapi mereka tetap tidak menghiraukannya. Bahkan, mereka semakin diseru, semakin menjauh dan lari dari seruan itu.",
+          "6": "Nabi Nuh mengeluhkan sikap kaumnya kepada Allah bahwa sekalipun ia sudah menyeru umatnya siang dan malam, tetapi mereka tetap tidak menghiraukannya. Bahkan, mereka semakin diseru, semakin menjauh dan lari dari seruan itu.",
+          "7": "Nabi Nuh juga mengeluhkan bahwa setiap kali ia menyeru mereka agar beriman dan tidak lagi menyembah berhala-berhala agar dosa-dosa mereka diampuni, mereka menyumbatkan jari-jari mereka ke lubang telinga agar tidak mendengar seruannya. Mereka bahkan menutupi muka masing-masing supaya tidak melihatnya. Hal ini didorong oleh kebencian mereka terhadapnya. Lebih dari itu, mereka juga semakin ingkar dan sombong.",
+          "8": "Nabi Nuh mengadukan kepada Allah bahwa segala upaya telah ia lakukan supaya mereka beriman. Ia telah menyeru mereka secara terang-terangan di hadapan umum, dan adakalanya dengan dua cara sekaligus, yaitu mengajak mereka secara bersama di depan umum, dan mendekati mereka seorang demi seorang secara pribadi. Akan tetapi, mereka tetap menampik dan menolak seruan itu.\n\nDari ayat ini dapat dipahami bahwa Nabi Nuh telah melaksanakan tugas tanpa menghiraukan bahaya yang dapat mengancam jiwanya. Nuh sangat cinta kepada kaumnya, dan beliau ingin mereka beriman supaya terhindar dari azab Allah. Dan ia telah melaksanakan tugasnya dengan penuh pengabdian kepada Allah.",
+          "9": "Nabi Nuh mengadukan kepada Allah bahwa segala upaya telah ia lakukan supaya mereka beriman. Ia telah menyeru mereka secara terang-terangan di hadapan umum, dan adakalanya dengan dua cara sekaligus, yaitu mengajak mereka secara bersama di depan umum, dan mendekati mereka seorang demi seorang secara pribadi. Akan tetapi, mereka tetap menampik dan menolak seruan itu.\n\nDari ayat ini dapat dipahami bahwa Nabi Nuh telah melaksanakan tugas tanpa menghiraukan bahaya yang dapat mengancam jiwanya. Nuh sangat cinta kepada kaumnya, dan beliau ingin mereka beriman supaya terhindar dari azab Allah. Dan ia telah melaksanakan tugasnya dengan penuh pengabdian kepada Allah."
+        }
+      }
+    },
+    "tajweed": {
+      "1": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 8,
+          "start": 5
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 44,
+          "start": 40
+        },
+        {
+          "class": "ikhfa",
+          "end": 55,
+          "start": 51
+        },
+        {
+          "class": "ikhfa",
+          "end": 74,
+          "start": 69
+        },
+        {
+          "class": "qalqalah",
+          "end": 75,
+          "start": 74
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 86,
+          "start": 81
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 112,
+          "start": 110
+        }
+      ],
+      "10": [
+        {
+          "class": "ghunnah",
+          "end": 38,
+          "start": 36
+        }
+      ],
+      "11": [
+        {
+          "class": "madd-wajib",
+          "end": 19,
+          "start": 17
+        },
+        {
+          "class": "idgham-mimi",
+          "end": 35,
+          "start": 30
+        },
+        {
+          "class": "qalqalah",
+          "end": 37,
+          "start": 36
+        }
+      ],
+      "12": [
+        {
+          "class": "qalqalah",
+          "end": 10,
+          "start": 9
+        },
+        {
+          "class": "ikhfa-syafawi",
+          "end": 18,
+          "start": 13
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 30,
+          "start": 25
+        },
+        {
+          "class": "qalqalah",
+          "end": 45,
+          "start": 44
+        },
+        {
+          "class": "ghunnah",
+          "end": 63,
+          "start": 61
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 69,
+          "start": 64
+        },
+        {
+          "class": "qalqalah",
+          "end": 73,
+          "start": 72
+        }
+      ],
+      "13": [],
+      "14": [
+        {
+          "class": "qalqalah",
+          "end": 5,
+          "start": 4
+        },
+        {
+          "class": "qalqalah",
+          "end": 21,
+          "start": 20
+        }
+      ],
+      "15": [
+        {
+          "class": "qalqalah",
+          "end": 40,
+          "start": 39
+        },
+        {
+          "class": "ikhfa",
+          "end": 55,
+          "start": 50
+        }
+      ],
+      "16": [
+        {
+          "class": "ghunnah",
+          "end": 28,
+          "start": 26
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 36,
+          "start": 34
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 39,
+          "start": 37
+        }
+      ],
+      "17": [
+        {
+          "class": "iqlab",
+          "end": 14,
+          "start": 12
+        },
+        {
+          "class": "iqlab",
+          "end": 16,
+          "start": 14
+        },
+        {
+          "class": "idgham-mimi",
+          "end": 26,
+          "start": 21
+        }
+      ],
+      "18": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        }
+      ],
+      "19": [],
+      "2": [
+        {
+          "class": "ghunnah",
+          "end": 19,
+          "start": 17
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 41,
+          "start": 36
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 46,
+          "start": 44
+        }
+      ],
+      "20": [
+        {
+          "class": "ikhfa",
+          "end": 29,
+          "start": 27
+        },
+        {
+          "class": "ikhfa",
+          "end": 32,
+          "start": 30
+        }
+      ],
+      "21": [
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 15,
+          "start": 10
+        },
+        {
+          "class": "ghunnah",
+          "end": 24,
+          "start": 22
+        },
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 62,
+          "start": 57
+        },
+        {
+          "class": "qalqalah",
+          "end": 71,
+          "start": 70
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 95,
+          "start": 91
+        }
+      ],
+      "22": [
+        {
+          "class": "ikhfa",
+          "end": 18,
+          "start": 16
+        },
+        {
+          "class": "ikhfa",
+          "end": 21,
+          "start": 19
+        }
+      ],
+      "23": [
+        {
+          "class": "ghunnah",
+          "end": 23,
+          "start": 21
+        },
+        {
+          "class": "ghunnah",
+          "end": 52,
+          "start": 50
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 59,
+          "start": 56
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 62,
+          "start": 60
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 75,
+          "start": 73
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 81,
+          "start": 79
+        }
+      ],
+      "24": [
+        {
+          "class": "qalqalah",
+          "end": 5,
+          "start": 4
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 26,
+          "start": 24
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 32,
+          "start": 30
+        }
+      ],
+      "25": [
+        {
+          "class": "ghunnah",
+          "end": 2,
+          "start": 0
+        },
+        {
+          "class": "qalqalah",
+          "end": 41,
+          "start": 40
+        },
+        {
+          "class": "ikhfa",
+          "end": 55,
+          "start": 53
+        },
+        {
+          "class": "ikhfa",
+          "end": 61,
+          "start": 59
+        },
+        {
+          "class": "idgham-mimi",
+          "end": 86,
+          "start": 81
+        },
+        {
+          "class": "ikhfa",
+          "end": 92,
+          "start": 87
+        },
+        {
+          "class": "ikhfa",
+          "end": 111,
+          "start": 107
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 112,
+          "start": 111
+        }
+      ],
+      "26": [
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 17,
+          "start": 12
+        }
+      ],
+      "27": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        },
+        {
+          "class": "ikhfa",
+          "end": 15,
+          "start": 10
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 60,
+          "start": 57
+        },
+        {
+          "class": "ikhfa",
+          "end": 76,
+          "start": 74
+        },
+        {
+          "class": "ikhfa",
+          "end": 79,
+          "start": 77
+        }
+      ],
+      "28": [
+        {
+          "class": "ikhfa",
+          "end": 45,
+          "start": 40
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 67,
+          "start": 65
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 70,
+          "start": 68
+        }
+      ],
+      "3": [
+        {
+          "class": "madd-arid-lissukun",
+          "end": 48,
+          "start": 46
+        }
+      ],
+      "4": [
+        {
+          "class": "idgham-mimi",
+          "end": 18,
+          "start": 13
+        },
+        {
+          "class": "ikhfa",
+          "end": 24,
+          "start": 19
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 58,
+          "start": 53
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 67,
+          "start": 62
+        },
+        {
+          "class": "ghunnah",
+          "end": 72,
+          "start": 70
+        },
+        {
+          "class": "ghunnah",
+          "end": 80,
+          "start": 78
+        },
+        {
+          "class": "madd-wajib",
+          "end": 107,
+          "start": 105
+        },
+        {
+          "class": "ikhfa",
+          "end": 136,
+          "start": 132
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 149,
+          "start": 147
+        }
+      ],
+      "5": [
+        {
+          "class": "ghunnah",
+          "end": 16,
+          "start": 14
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 44,
+          "start": 42
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 47,
+          "start": 45
+        }
+      ],
+      "6": [
+        {
+          "class": "qalqalah",
+          "end": 12,
+          "start": 11
+        },
+        {
+          "class": "madd-wajib",
+          "end": 24,
+          "start": 22
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 30,
+          "start": 26
+        }
+      ],
+      "7": [
+        {
+          "class": "ghunnah",
+          "end": 6,
+          "start": 4
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 59,
+          "start": 56
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 81,
+          "start": 77
+        }
+      ],
+      "8": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        },
+        {
+          "class": "ghunnah",
+          "end": 10,
+          "start": 8
+        }
+      ],
+      "9": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        },
+        {
+          "class": "ghunnah",
+          "end": 10,
+          "start": 8
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 15,
+          "start": 11
+        },
+        {
+          "class": "ikhfa",
+          "end": 25,
+          "start": 21
+        }
+      ]
+    },
+    "tajweed_basic": {
+      "1": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            },
+            {
+              "end": 53,
+              "rule": "ikhfa",
+              "start": 51
+            },
+            {
+              "end": 71,
+              "rule": "ikhfa",
+              "start": 69
+            },
+            {
+              "end": 87,
+              "rule": "idgham-bighunnah",
+              "start": 81
+            },
+            {
+              "end": 97,
+              "rule": "izhar-syafawi",
+              "start": 95
+            }
+          ],
+          "arabic_sha256": "bae937c5c660b6ebd9fe26294b42c5f62b9d1c6653d34cc3a1a52aac3b16d835",
+          "ayah": 1,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "28398ab84da99c561b260f68ba3cb587372dfd2fc1823f1d4c469d9a556c5e91",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "10": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 39,
+              "rule": "ghunnah",
+              "start": 36
+            }
+          ],
+          "arabic_sha256": "35b1e585574aacc944d184416fef941a8248a4e18053a694f524a0679742b266",
+          "ayah": 10,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "58906da8a6e0da94aa21f7fa67cf39a4e7c994800eb388148b42bb70f3aad3bc",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "11": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 36,
+              "rule": "idgham-mimi",
+              "start": 30
+            }
+          ],
+          "arabic_sha256": "8431fae29306560588eb29e227114fe59914c90d04d31af0e1b6b59f43f67520",
+          "ayah": 11,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "f075bb8b9b051084f7cac0c2698684df358927c2ac4cb4e1fdbfe7d8fd7e32ee",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "12": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 7,
+              "rule": "izhar-syafawi",
+              "start": 5
+            },
+            {
+              "end": 15,
+              "rule": "ikhfa-syafawi",
+              "start": 13
+            },
+            {
+              "end": 22,
+              "rule": "izhar-syafawi",
+              "start": 20
+            },
+            {
+              "end": 31,
+              "rule": "idgham-bighunnah",
+              "start": 25
+            },
+            {
+              "end": 58,
+              "rule": "izhar-syafawi",
+              "start": 56
+            },
+            {
+              "end": 70,
+              "rule": "idgham-bighunnah",
+              "start": 64
+            }
+          ],
+          "arabic_sha256": "5890b07ce91bef8015c584f8b52dbec70b7beaae5cc7e58f57d6b6de5c78e8b0",
+          "ayah": 12,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "45af22ac018173213552df7c85424f44c2ce2693b97a101d82e21d87a007e7c1",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "13": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 10,
+              "rule": "izhar-syafawi",
+              "start": 8
+            }
+          ],
+          "arabic_sha256": "5383f6dcf286f8df3695b9a65ab26f273588fe6dee1f0c5a6d288592deb93b2d",
+          "ayah": 13,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "cc7e97b7001250eccf0fced5b4b4fda51c33f5b26e60764a03bfd38b5d388978",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "14": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "95d51ca5b8930a9de3365658c48d50b88e50b0c95387db594a918ef6539a11d8",
+          "ayah": 14,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "7c9f9ffc55fd1a248486be48e54df59c3eddb3634333d3ef801a24b15b699441",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "15": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 6,
+              "rule": "izhar-syafawi",
+              "start": 4
+            },
+            {
+              "end": 52,
+              "rule": "ikhfa",
+              "start": 50
+            }
+          ],
+          "arabic_sha256": "41eed6333dea6567bc77babf03c5abf9bff78594fddeb551ae5d1e0a37cd7b50",
+          "ayah": 15,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "f81a3ff3d91d9ac00e99c07834981bd1e0fb99721a1bf0b12abe50e3d7cc2bff",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "16": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 29,
+              "rule": "ghunnah",
+              "start": 26
+            },
+            {
+              "end": 55,
+              "rule": "izhar-syafawi",
+              "start": 53
+            }
+          ],
+          "arabic_sha256": "26b2847f8d287a4f68b458b8fefcc0ff6780f34592724d0471cc5813a1269449",
+          "ayah": 16,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "09e6c4aec55be34361c06c78036dfcb9af26887111fd7093f9c0a7e25e82b69f",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "17": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 15,
+              "rule": "iqlab",
+              "start": 12
+            },
+            {
+              "end": 27,
+              "rule": "idgham-mimi",
+              "start": 21
+            }
+          ],
+          "arabic_sha256": "86b5c9f1fe5299e04187f9a7afeb50bc08c535f64d54fc4f28b32faf6c118da3",
+          "ayah": 17,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "f619f391f4d7847dbac2f1c2516a229282465595d370438666fd790424560cec",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "18": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            },
+            {
+              "end": 18,
+              "rule": "izhar-syafawi",
+              "start": 16
+            }
+          ],
+          "arabic_sha256": "6ff292c9e246240adbeb7bc773827044ad54e62ba4f1486f9e9d848408fc0fd3",
+          "ayah": 18,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "cbbaaa1b6c550a3dd6aa9ccccf458cb5b8d1418dc0fc6ca6d89dc3c70d3f3507",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "19": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "11266a2ec60a97ec9bb526025f224a5ea113dabd5569b6499c3b7dfb11e18dab",
+          "ayah": 19,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "9f96f4ba107e183f8263fe396cadae9055160fe8fca68d0310cb08b47d5aa2f3",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "2": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 20,
+              "rule": "ghunnah",
+              "start": 17
+            },
+            {
+              "end": 29,
+              "rule": "izhar-syafawi",
+              "start": 27
+            },
+            {
+              "end": 42,
+              "rule": "idgham-bighunnah",
+              "start": 36
+            }
+          ],
+          "arabic_sha256": "7cad1c4ad8c8e56ca60ffe1f508756b338101ce231a3dd74c33b967acd7d984d",
+          "ayah": 2,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "7e75540c60abbc8c36f0b6c211d1a47970b45cf9905dd24647b12e8fb1363ecb",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "20": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 19,
+              "rule": "izhar-halqi",
+              "start": 17
+            }
+          ],
+          "arabic_sha256": "a551ac31886538994137bae5a1842ba281f5694e90f6fc3c3454420e6f87e6f0",
+          "ayah": 20,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "7b74e21cbe017c1fd878dcf1cc50ee9911f609f64dbd06ce6bbbad3c496665ad",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "21": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 16,
+              "rule": "idgham-bilaghunnah",
+              "start": 10
+            },
+            {
+              "end": 25,
+              "rule": "ghunnah",
+              "start": 22
+            },
+            {
+              "end": 29,
+              "rule": "izhar-syafawi",
+              "start": 27
+            },
+            {
+              "end": 63,
+              "rule": "idgham-bilaghunnah",
+              "start": 57
+            },
+            {
+              "end": 65,
+              "rule": "izhar-syafawi",
+              "start": 63
+            }
+          ],
+          "arabic_sha256": "bb8e94dac1b1cd4b9f3d7967b70c0899898918566aa37dbd23154b008a9fe632",
+          "ayah": 21,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "93c9cddc7fb5cf6b09a6417729badbd8a34a315a7fcfebac1d4327aa5ba9bb05",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "22": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "feec39febdf780ddaed455c53babfa17be4c6a906ea1f1d3e577c5429cf288b5",
+          "ayah": 22,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "288bff33a06e1ba3d2daca4ff7bb63f6b9480b08773fecbdad647cd7bdf49415",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "23": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 24,
+              "rule": "ghunnah",
+              "start": 21
+            },
+            {
+              "end": 37,
+              "rule": "izhar-syafawi",
+              "start": 35
+            },
+            {
+              "end": 53,
+              "rule": "ghunnah",
+              "start": 50
+            }
+          ],
+          "arabic_sha256": "fd05ea42dac9538185dd6054abc2bba137c37f6b896588e1a30f67700b9acdcc",
+          "ayah": 23,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "cb5c7f20f2693961f3c6f7e78572c5247cef3565011669a363a3154f9c571143",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "24": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "80ee2a19bbf7db66969459f532cfc05a9d75287d8ee86770fd2a2f5f5ce299c6",
+          "ayah": 24,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "19f0a4571e2f53318db18cd122f1bc088d5a5db8b870b55578bad7223ca60b39",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "25": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            },
+            {
+              "end": 66,
+              "rule": "izhar-syafawi",
+              "start": 64
+            },
+            {
+              "end": 87,
+              "rule": "idgham-mimi",
+              "start": 81
+            },
+            {
+              "end": 89,
+              "rule": "ikhfa",
+              "start": 87
+            },
+            {
+              "end": 109,
+              "rule": "ikhfa",
+              "start": 107
+            }
+          ],
+          "arabic_sha256": "f99793f386e5125de0850487365237b43b1a59832a269e8c7a81cf00bfcfd101",
+          "ayah": 25,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "9cd50bfa878d697aa6fcb4e0f5aadba1a3378654f71cd4276f1a58d1c65d66d4",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "26": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 18,
+              "rule": "idgham-bilaghunnah",
+              "start": 12
+            }
+          ],
+          "arabic_sha256": "816451dd0dc4b53bb9664f5f5b195dc66ba637006961c565729e128cc270638f",
+          "ayah": 26,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "a39eb6b8e7ba38234be50271f818d3a592c20dee2967e8e481396372a32d2dd1",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "27": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            },
+            {
+              "end": 12,
+              "rule": "ikhfa",
+              "start": 10
+            },
+            {
+              "end": 23,
+              "rule": "izhar-syafawi",
+              "start": 21
+            }
+          ],
+          "arabic_sha256": "3a0ee81be11c99062358adb051dedd5b3e6cfc064dec11e97c599d358a445a53",
+          "ayah": 27,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "498e99d0fce67910778b1657a00b7e2a02be257b9506a23d88ae109e2010fbcb",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "28": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 42,
+              "rule": "ikhfa",
+              "start": 40
+            }
+          ],
+          "arabic_sha256": "15eb50f23ce7bb27dbb2b0e11e34e63d7d137a58ec4ab43cab3c99ac3f3eca71",
+          "ayah": 28,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "011485f6fcc3ee0b0f906558416d76ec8308072ec6ad33f09388890418c24829",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "3": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "b169ec9ec7a95f0ec62eba193a40ce9823a9e3ccbb29abe011676f44a286561b",
+          "ayah": 3,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "0a429ae5c6bea33398e9c4f2de5c183ac8fd11d14296d2a80ec8e23052ef5e43",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "4": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 19,
+              "rule": "idgham-mimi",
+              "start": 13
+            },
+            {
+              "end": 21,
+              "rule": "ikhfa",
+              "start": 19
+            },
+            {
+              "end": 34,
+              "rule": "izhar-syafawi",
+              "start": 32
+            },
+            {
+              "end": 68,
+              "rule": "idgham-bighunnah",
+              "start": 62
+            },
+            {
+              "end": 73,
+              "rule": "ghunnah",
+              "start": 70
+            },
+            {
+              "end": 81,
+              "rule": "ghunnah",
+              "start": 78
+            },
+            {
+              "end": 134,
+              "rule": "ikhfa",
+              "start": 132
+            },
+            {
+              "end": 138,
+              "rule": "izhar-syafawi",
+              "start": 136
+            }
+          ],
+          "arabic_sha256": "266b68605dbf5a4e2ad86445d2ddbb8c2e30149a8da5ae5f1438ffebfa4a4325",
+          "ayah": 4,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "42fe02669395819307b4d061f77f2121c612164968f4b3a8322d7a499af135f3",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "5": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 17,
+              "rule": "ghunnah",
+              "start": 14
+            }
+          ],
+          "arabic_sha256": "f4dd2c28f8d43ee44017713e57c5a3708298e05546f7ed41f169feac18996505",
+          "ayah": 5,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "b3d8c93b6d20b9ff20a4344bc1968571952c26a846fa623bc5abd8ba86b9ee96",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "6": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 6,
+              "rule": "izhar-syafawi",
+              "start": 4
+            },
+            {
+              "end": 17,
+              "rule": "izhar-syafawi",
+              "start": 15
+            }
+          ],
+          "arabic_sha256": "d41eabe6fd48d055ce32e00fcfec2a6ce4603f596a4b9cdd64ae568586af45c1",
+          "ayah": 6,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "816b61eaef6cdc3559f15c6e3a1b539ea011c26cc9f2b3955f9c64c10b500b03",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "7": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 7,
+              "rule": "ghunnah",
+              "start": 4
+            },
+            {
+              "end": 31,
+              "rule": "izhar-syafawi",
+              "start": 29
+            },
+            {
+              "end": 49,
+              "rule": "izhar-syafawi",
+              "start": 47
+            },
+            {
+              "end": 74,
+              "rule": "izhar-syafawi",
+              "start": 72
+            },
+            {
+              "end": 92,
+              "rule": "izhar-syafawi",
+              "start": 90
+            },
+            {
+              "end": 119,
+              "rule": "izhar-syafawi",
+              "start": 117
+            }
+          ],
+          "arabic_sha256": "c017238ea9ba4439450f1314fd658721eb58bfa223abff3dc964393c865db1e3",
+          "ayah": 7,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "c959a5cd26e6c28a9265b0ec36f6cc56bd07da3b0cc2ce544596386ad6258a0c",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "8": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            },
+            {
+              "end": 11,
+              "rule": "ghunnah",
+              "start": 8
+            },
+            {
+              "end": 26,
+              "rule": "izhar-syafawi",
+              "start": 24
+            }
+          ],
+          "arabic_sha256": "874e05224497c89ad16a5441e98fea7b0052f3ece66e056d3e7d868c6db8d9ac",
+          "ayah": 8,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "9e522a81d2425cc688c54c4d079e64ef0bb1a94c281fae0fc9c1c745adb22a86",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "9": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            },
+            {
+              "end": 11,
+              "rule": "ghunnah",
+              "start": 8
+            },
+            {
+              "end": 23,
+              "rule": "ikhfa",
+              "start": 21
+            },
+            {
+              "end": 32,
+              "rule": "izhar-syafawi",
+              "start": 30
+            }
+          ],
+          "arabic_sha256": "d2d3792b8342f625144bea5ebbf9483cc8a6dfab912e77bf7e42808ffd7c9194",
+          "ayah": 9,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 71
+        },
+        "payload_sha256": "878b4034bd7091e123b4d00458f53ef9d4282b61d80d8c903e136f0ac26fa174",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      }
+    },
+    "text": {
+      "1": "اِنَّآ اَرْسَلْنَا نُوْحًا اِلٰى قَوْمِهٖٓ اَنْ اَنْذِرْ قَوْمَكَ مِنْ قَبْلِ اَنْ يَّأْتِيَهُمْ عَذَابٌ اَلِيْمٌ ",
+      "10": "فَقُلْتُ اسْتَغْفِرُوْا رَبَّكُمْ اِنَّهٗ كَانَ غَفَّارًاۙ",
+      "11": "يُّرْسِلِ السَّمَاۤءَ عَلَيْكُمْ مِّدْرَارًاۙ",
+      "12": "وَّيُمْدِدْكُمْ بِاَمْوَالٍ وَّبَنِيْنَ وَيَجْعَلْ لَّكُمْ جَنّٰتٍ وَّيَجْعَلْ لَّكُمْ اَنْهٰرًاۗ",
+      "13": "مَا لَكُمْ لَا تَرْجُوْنَ لِلّٰهِ وَقَارًاۚ",
+      "14": "وَقَدْ خَلَقَكُمْ اَطْوَارًا ",
+      "15": "اَلَمْ تَرَوْا كَيْفَ خَلَقَ اللّٰهُ سَبْعَ سَمٰوٰتٍ طِبَاقًاۙ",
+      "16": "وَّجَعَلَ الْقَمَرَ فِيْهِنَّ نُوْرًا وَّجَعَلَ الشَّمْسَ سِرَاجًا ",
+      "17": "وَاللّٰهُ اَنْۢبَتَكُمْ مِّنَ الْاَرْضِ نَبَاتًاۙ",
+      "18": "ثُمَّ يُعِيْدُكُمْ فِيْهَا وَيُخْرِجُكُمْ اِخْرَاجًا ",
+      "19": "وَاللّٰهُ جَعَلَ لَكُمُ الْاَرْضَ بِسَاطًاۙ",
+      "2": "قَالَ يٰقَوْمِ اِنِّيْ لَكُمْ نَذِيْرٌ مُّبِيْنٌۙ",
+      "20": "لِّتَسْلُكُوْا مِنْهَا سُبُلًا فِجَاجًا ࣖ ",
+      "21": "قَالَ نُوْحٌ رَّبِّ اِنَّهُمْ عَصَوْنِيْ وَاتَّبَعُوْا مَنْ لَّمْ يَزِدْهُ مَالُهٗ وَوَلَدُهٗٓ اِلَّا خَسَارًاۚ ",
+      "22": "وَمَكَرُوْا مَكْرًا كُبَّارًاۚ",
+      "23": "وَقَالُوْا لَا تَذَرُنَّ اٰلِهَتَكُمْ وَلَا تَذَرُنَّ وَدًّا وَّلَا سُوَاعًا ەۙ وَّلَا يَغُوْثَ وَيَعُوْقَ وَنَسْرًاۚ",
+      "24": "وَقَدْ اَضَلُّوْا كَثِيْرًا ەۚ وَلَا تَزِدِ الظّٰلِمِيْنَ اِلَّا ضَلٰلًا",
+      "25": "مِمَّا خَطِيْۤـٰٔتِهِمْ اُغْرِقُوْا فَاُدْخِلُوْا نَارًا ەۙ فَلَمْ يَجِدُوْا لَهُمْ مِّنْ دُوْنِ اللّٰهِ اَنْصَارًا",
+      "26": "وَقَالَ نُوْحٌ رَّبِّ لَا تَذَرْ عَلَى الْاَرْضِ مِنَ الْكٰفِرِيْنَ دَيَّارًا ",
+      "27": "اِنَّكَ اِنْ تَذَرْهُمْ يُضِلُّوْا عِبَادَكَ وَلَا يَلِدُوْٓا اِلَّا فَاجِرًا كَفَّارًا ",
+      "28": "رَبِّ اغْفِرْ لِيْ وَلِوَالِدَيَّ وَلِمَنْ دَخَلَ بَيْتِيَ مُؤْمِنًا وَّلِلْمُؤْمِنِيْنَ وَالْمُؤْمِنٰتِۗ وَلَا تَزِدِ الظّٰلِمِيْنَ اِلَّا تَبَارًا ࣖ",
+      "3": "اَنِ اعْبُدُوا اللّٰهَ وَاتَّقُوْهُ وَاَطِيْعُوْنِۙ ",
+      "4": "يَغْفِرْ لَكُمْ مِّنْ ذُنُوْبِكُمْ وَيُؤَخِّرْكُمْ اِلٰٓى اَجَلٍ مُّسَمًّىۗ اِنَّ اَجَلَ اللّٰهِ اِذَا جَاۤءَ لَا يُؤَخَّرُۘ لَوْ كُنْتُمْ تَعْلَمُوْنَ ",
+      "5": "قَالَ رَبِّ اِنِّيْ دَعَوْتُ قَوْمِيْ لَيْلًا وَّنَهَارًاۙ",
+      "6": "فَلَمْ يَزِدْهُمْ دُعَاۤءِيْٓ اِلَّا فِرَارًا ",
+      "7": "وَاِنِّيْ كُلَّمَا دَعَوْتُهُمْ لِتَغْفِرَ لَهُمْ جَعَلُوْٓا اَصَابِعَهُمْ فِيْٓ اٰذَانِهِمْ وَاسْتَغْشَوْا ثِيَابَهُمْ وَاَصَرُّوْا وَاسْتَكْبَرُوا اسْتِكْبَارًاۚ ",
+      "8": "ثُمَّ اِنِّيْ دَعَوْتُهُمْ جِهَارًاۙ",
+      "9": "ثُمَّ اِنِّيْٓ اَعْلَنْتُ لَهُمْ وَاَسْرَرْتُ لَهُمْ اِسْرَارًاۙ"
+    },
+    "translations": {
+      "en": {
+        "name": "Nuh",
+        "text": {
+          "1": "We sent Noah to his people: \"Warn your people before there comes upon them a painful punishment.\"",
+          "10": "I said, 'Ask your Lord for forgiveness; He is Forgiving.",
+          "11": "He will let loose the sky upon you in torrents.",
+          "12": "And provide you with wealth and children, and allot for you gardens, and allot for you rivers.",
+          "13": "What is the matter with you, that you do not appreciate God's Greatness?",
+          "14": "Although He created you in stages.",
+          "15": "Do you not realize that God created seven heavens in layers?",
+          "16": "And He set the moon in their midst for light, and He made the sun a lamp.",
+          "17": "And God germinated you from the earth like plants.",
+          "18": "Then He will return you into it, and will bring you out again.",
+          "19": "And God made the earth a spread for you.",
+          "2": "He said, \"O my people, I am to you a clear warner.",
+          "20": "That you may travel its diverse roads.'\"",
+          "21": "Noah said, \"My Lord, they have defied me, and followed him whose wealth and children increase him only in perdition.\"",
+          "22": "And they schemed outrageous schemes.",
+          "23": "And they said, \"Do not give up your gods; do not give up Wadd, nor Souwa, nor Yaghoos, and Yaooq, and Nassr.",
+          "24": "They have misled many, so do not increase the wrongdoers except in confusion.\"",
+          "25": "Because of their wrongs, they were drowned, and were hurled into a Fire. They did not find apart from God any helpers.",
+          "26": "Noah said, \"My Lord, do not leave of the unbelievers a single dweller on earth.",
+          "27": "If You leave them, they will mislead your servants, and will breed only wicked unbelievers.",
+          "28": "My Lord! Forgive me and my parents, and anyone who enters my home in faith, and all the believing men and believing women; and do not increase the wrongdoers except in perdition.\"",
+          "3": "Worship God and reverence Him, and obey me.",
+          "4": "And He will forgive you of your sins, and reprieve you until a stated term. God's term cannot be deferred once it has arrived, if you only knew.\"",
+          "5": "He said, \"My Lord, I have called my people night and day.",
+          "6": "But my call added only to their flight.",
+          "7": "Whenever I called them to Your forgiveness, they thrust their fingers into their ears, and wrapped themselves in their garments, and insisted, and became more and more arrogant.",
+          "8": "Then I called them openly.",
+          "9": "Then I appealed to them publicly, and I spoke to them privately."
+        }
+      },
+      "id": {
+        "name": "Nuh",
+        "text": {
+          "1": "Sesungguhnya Kami telah mengutus Nuh kepada kaumnya (dengan perintah), “Berilah peringatan kepada kaummu sebelum datang azab yang pedih kepadanya!”",
+          "10": "Lalu, aku berkata (kepada mereka), “Mohonlah ampun kepada Tuhanmu. Sesungguhnya Dia Maha Pengampun.",
+          "11": "(Jika kamu memohon ampun,) niscaya Dia akan menurunkan hujan yang lebat dari langit kepadamu,",
+          "12": "memperbanyak harta dan anak-anakmu, serta mengadakan kebun-kebun dan sungai-sungai untukmu.”",
+          "13": "Mengapa kamu tidak takut akan kebesaran Allah?",
+          "14": "Padahal, sungguh, Dia telah menciptakanmu dalam beberapa tahapan (penciptaan).729)",
+          "15": "Tidakkah kamu memperhatikan bagaimana Allah telah menciptakan tujuh langit berlapis-lapis?",
+          "16": "Di sana Dia menjadikan bulan bercahaya dan matahari sebagai pelita (yang cemerlang).",
+          "17": "Allah benar-benar menciptakanmu dari tanah.",
+          "18": "Kemudian, dia akan mengembalikanmu ke dalamnya (tanah) dan mengeluarkanmu (pada hari Kiamat) dengan pasti. ",
+          "19": "Allah menjadikan bumi untukmu sebagai hamparan",
+          "2": "Dia (Nuh) berkata, “Wahai kaumku, sesungguhnya aku ini adalah seorang pemberi peringatan yang menjelaskan kepadamu,",
+          "20": "agar kamu dapat pergi dengan leluasa di jalan-jalan yang luas.",
+          "21": "Nuh berkata, “Ya Tuhanku, sesungguhnya mereka durhaka kepadaku dan mengikuti orang-orang yang harta dan anak-anaknya hanya menambah kerugian baginya.",
+          "22": "Mereka pun melakukan tipu daya yang sangat besar.",
+          "23": "Mereka berkata, ‘Jangan sekali-kali kamu meninggalkan tuhan-tuhanmu dan jangan pula sekali-kali kamu meninggalkan Wadd, Suwā‘, Yagūṡ, Ya‘ūq, dan Nasr.’730)",
+          "24": "Sungguh, mereka telah menyesatkan banyak orang. Janganlah Engkau tambahkan bagi orang-orang zalim itu selain kesesatan.”",
+          "25": "Disebabkan kesalahan-kesalahan mereka, mereka ditenggelamkan, lalu dimasukkan ke neraka. Mereka tidak mendapat penolong selain Allah.",
+          "26": "Nuh berkata, “Ya Tuhanku, janganlah Engkau biarkan seorang pun di antara orang-orang kafir itu tinggal di atas bumi.",
+          "27": "Sesungguhnya jika Engkau biarkan mereka tinggal, niscaya mereka akan menyesatkan hamba-hamba-Mu. Mereka pun hanya akan melahirkan anak-anak yang jahat dan tidak tahu bersyukur.",
+          "28": "Ya Tuhanku, ampunilah aku, ibu bapakku, dan siapa pun yang memasuki rumahku dengan beriman dan semua orang yang beriman laki-laki dan perempuan. Janganlah Engkau tambahkan bagi orang-orang zalim itu selain kehancuran.”",
+          "3": "(yaitu) sembahlah Allah, bertakwalah kepada-Nya, dan taatlah kepadaku,",
+          "4": "niscaya Dia akan mengampuni sebagian dosa-dosamu dan menangguhkanmu (memanjangkan umurmu) sampai pada batas waktu yang ditentukan. Sesungguhnya ketetapan Allah itu, apabila telah datang, tidak dapat ditunda. Seandainya kamu mengetahui(-nya).”",
+          "5": "Dia (Nuh) berkata, “Ya Tuhanku, sesungguhnya aku telah menyeru kaumku siang dan malam,",
+          "6": "tetapi seruanku itu tidak menambah (iman) mereka, melainkan mereka (makin) lari (dari kebenaran).",
+          "7": "Sesungguhnya setiap kali aku menyeru mereka (untuk beriman) agar Engkau mengampuni mereka, mereka memasukkan anak jarinya ke telinganya dan menutupkan bajunya (ke wajahnya). Mereka pun tetap (mengingkari) dan sangat menyombongkan diri.",
+          "8": "Kemudian, sesungguhnya aku menyeru mereka dengan cara terang-terangan.727)",
+          "9": "Lalu, aku menyeru mereka secara terbuka dan diam-diam.728)"
+        }
+      }
     }
+  }
 }

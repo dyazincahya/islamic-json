@@ -1,186 +1,815 @@
 {
-    "100": {
-        "number": "100",
-        "name": "العٰديٰت",
-        "name_latin": "Al-'Adiyat",
-        "number_of_ayah": "11",
-        "text": {
-            "1": "وَالْعٰدِيٰتِ ضَبْحًاۙ ",
-            "2": "فَالْمُوْرِيٰتِ قَدْحًاۙ",
-            "3": "فَالْمُغِيْرٰتِ صُبْحًاۙ",
-            "4": "فَاَثَرْنَ بِهٖ نَقْعًاۙ",
-            "5": "فَوَسَطْنَ بِهٖ جَمْعًاۙ",
-            "6": "اِنَّ الْاِنْسَانَ لِرَبِّهٖ لَكَنُوْدٌ ۚ",
-            "7": "وَاِنَّهٗ عَلٰى ذٰلِكَ لَشَهِيْدٌۚ",
-            "8": "وَاِنَّهٗ لِحُبِّ الْخَيْرِ لَشَدِيْدٌ ۗ",
-            "9": "۞ اَفَلَا يَعْلَمُ اِذَا بُعْثِرَ مَا فِى الْقُبُوْرِۙ",
-            "10": "وَحُصِّلَ مَا فِى الصُّدُوْرِۙ",
-            "11": "اِنَّ رَبَّهُمْ بِهِمْ يَوْمَىِٕذٍ لَّخَبِيْرٌ ࣖ"
+  "100": {
+    "kemenag": {
+      "ayah": {
+        "1": {
+          "arabic": "وَالْعٰدِيٰتِ ضَبْحًاۙ ",
+          "arabic_words": [
+            "وَالْعٰدِيٰتِ",
+            "ضَبْحًاۙ"
+          ],
+          "ayah": 1,
+          "footnotes": null,
+          "id": 6147,
+          "juz": 30,
+          "kitabah": "وَالْعٰدِيٰتِ ضَبْحًاۙ ",
+          "latin": "Wal-‘ādiyāti ḍabḥā(n). ",
+          "manzil": 7,
+          "page": 599,
+          "quarter_hizb": 60.5,
+          "surah": {
+            "arabic": " العٰديٰت",
+            "id": 100,
+            "latin": "Al-‘Ādiyāt",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 599,
+            "translation": "Kuda Perang Yang Berlari Kencang",
+            "transliteration": "Al-‘Adiyat"
+          },
+          "surah_id": 100,
+          "translation": "Demi kuda-kuda perang yang berlari kencang terengah-engah,",
+          "updated_at": null
         },
-        "translations": {
-            "id": {
-                "name": "Kuda Yang Berlari Kencang",
-                "text": {
-                    "1": "Demi kuda perang yang berlari kencang terengah-engah,",
-                    "2": "dan kuda yang memercikkan bunga api (dengan pukulan kuku kakinya),",
-                    "3": "dan kuda yang menyerang (dengan tiba-tiba) pada waktu pagi,",
-                    "4": "sehingga menerbangkan debu,",
-                    "5": "lalu menyerbu ke tengah-tengah kumpulan musuh,",
-                    "6": "sungguh, manusia itu sangat ingkar, (tidak bersyukur) kepada Tuhannya,",
-                    "7": "dan sesungguhnya dia (manusia) menyaksikan (mengakui) keingkarannya,",
-                    "8": "dan sesungguhnya cintanya kepada harta benar-benar berlebihan.",
-                    "9": "Maka tidakkah dia mengetahui apabila apa yang di dalam kubur dikeluarkan,",
-                    "10": "dan apa yang tersimpan di dalam dada dilahirkan?",
-                    "11": "sungguh, Tuhan mereka pada hari itu Mahateliti terhadap keadaan mereka."
-                }
-            },
-            "en": {
-                "name": "al-'Adiyat ",
-                "text": {
-                    "1": "By the racers panting.",
-                    "2": "Igniting sparks.",
-                    "3": "Raiding at dawn.",
-                    "4": "Raising clouds of dust.",
-                    "5": "Storming into the midst.",
-                    "6": "Indeed, the human being is ungrateful to his Lord.",
-                    "7": "And he bears witness to that.",
-                    "8": "And he is fierce in his love of wealth.",
-                    "9": "Does he not know? When the contents of the graves are scattered around.",
-                    "10": "And the contents of the hearts are obtained.",
-                    "11": "Their Lord, on that Day, is fully informed of them."
-                }
-            }
+        "10": {
+          "arabic": "وَحُصِّلَ مَا فِى الصُّدُوْرِۙ",
+          "arabic_words": [
+            "وَحُصِّلَ",
+            "مَا",
+            "فِى",
+            "الصُّدُوْرِۙ"
+          ],
+          "ayah": 10,
+          "footnotes": null,
+          "id": 6156,
+          "juz": 30,
+          "kitabah": "وَحُصِّلَ مَا فِى الصُّدُوْرِۙ",
+          "latin": "Wa ḥuṣṣila mā fiṣ-ṣudūr(i).",
+          "manzil": 7,
+          "page": 600,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " العٰديٰت",
+            "id": 100,
+            "latin": "Al-‘Ādiyāt",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 599,
+            "translation": "Kuda Perang Yang Berlari Kencang",
+            "transliteration": "Al-‘Adiyat"
+          },
+          "surah_id": 100,
+          "translation": "dan ditampakkan apa yang tersimpan di dalam dada?",
+          "updated_at": null
         },
-        "tafsir": {
-            "id": {
-                "text": {
-                    "1": "Allah bersumpah dengan kuda perang yang memperdengarkan suaranya yang gemuruh. Kuda-kuda yang memancarkan bunga api dari kuku kakinya karena berlari kencang. Kuda-kuda yang menyerang di waktu subuh untuk menyergap musuh di waktu mereka tidak siap siaga. Karena kencangnya lari kuda itu, debu-debu jadi beterbangan. Allah menyatakan bahwa kuda yang menyerang itu tiba-tiba berada di tengah-tengah musuh sehingga menyebabkan mereka panik.\n\nAllah bersumpah dengan kuda dan sifat-sifatnya dalam suasana perang bertujuan untuk membangkitkan semangat perjuangan di kalangan orang-orang Mukmin. Sudah selayaknya mereka bersifat demikian dengan membiasakan diri menunggang kuda dengan tangkas untuk menyerbu musuh. Mereka juga diperintahkan agar selalu siap siaga untuk terjun ke medan pertempuran bila genderang perang memanggil mereka untuk menghancurkan musuh yang menyerang, sebagaimana Allah berfirman:\n\nDan persiapkanlah dengan segala kemampuan untuk menghadapi mereka dengan kekuatan yang kamu miliki dan dari pasukan berkuda yang dapat menggentarkan musuh Allah dan musuhmu. (al-Anfal/8: 60).\n\nAllah bersumpah dengan kuda perang yang dalam keadaan berlari kencang, hilir-mudik, memancarkan percikan bunga api dari kakinya karena berlari kencang, dan dengan penyergapan di waktu subuh, menunjukkan bahwa kuda-kuda yang dipelihara itu bukan untuk kebanggaan. Hendaknya kuda yang dipuji adalah yang digunakan untuk memadamkan keganasan musuh, melumpuhkan kekuatan mereka, atau menghadang serangan mereka.\n\nMaksudnya, dalam ketangkasan berkuda terkandung faedah yang tidak terkira banyaknya. Di antaranya adalah dapat dipergunakan untuk mencari nafkah, cepat bergerak untuk suatu keperluan yang mendadak, digunakan untuk menyergap musuh, dan dapat mencapai tempat yang jauh dalam waktu yang singkat.",
-                    "2": "Allah bersumpah dengan kuda perang yang memperdengarkan suaranya yang gemuruh. Kuda-kuda yang memancarkan bunga api dari kuku kakinya karena berlari kencang. Kuda-kuda yang menyerang di waktu subuh untuk menyergap musuh di waktu mereka tidak siap siaga. Karena kencangnya lari kuda itu, debu-debu jadi beterbangan. Allah menyatakan bahwa kuda yang menyerang itu tiba-tiba berada di tengah-tengah musuh sehingga menyebabkan mereka panik.\n\nAllah bersumpah dengan kuda dan sifat-sifatnya dalam suasana perang bertujuan untuk membangkitkan semangat perjuangan di kalangan orang-orang Mukmin. Sudah selayaknya mereka bersifat demikian dengan membiasakan diri menunggang kuda dengan tangkas untuk menyerbu musuh. Mereka juga diperintahkan agar selalu siap siaga untuk terjun ke medan pertempuran bila genderang perang memanggil mereka untuk menghancurkan musuh yang menyerang, sebagaimana Allah berfirman:\n\nDan persiapkanlah dengan segala kemampuan untuk menghadapi mereka dengan kekuatan yang kamu miliki dan dari pasukan berkuda yang dapat menggentarkan musuh Allah dan musuhmu. (al-Anfal/8: 60).\n\nAllah bersumpah dengan kuda perang yang dalam keadaan berlari kencang, hilir-mudik, memancarkan percikan bunga api dari kakinya karena berlari kencang, dan dengan penyergapan di waktu subuh, menunjukkan bahwa kuda-kuda yang dipelihara itu bukan untuk kebanggaan. Hendaknya kuda yang dipuji adalah yang digunakan untuk memadamkan keganasan musuh, melumpuhkan kekuatan mereka, atau menghadang serangan mereka.\n\nMaksudnya, dalam ketangkasan berkuda terkandung faedah yang tidak terkira banyaknya. Di antaranya adalah dapat dipergunakan untuk mencari nafkah, cepat bergerak untuk suatu keperluan yang mendadak, digunakan untuk menyergap musuh, dan dapat mencapai tempat yang jauh dalam waktu yang singkat.",
-                    "3": "Allah bersumpah dengan kuda perang yang memperdengarkan suaranya yang gemuruh. Kuda-kuda yang memancarkan bunga api dari kuku kakinya karena berlari kencang. Kuda-kuda yang menyerang di waktu subuh untuk menyergap musuh di waktu mereka tidak siap siaga. Karena kencangnya lari kuda itu, debu-debu jadi beterbangan. Allah menyatakan bahwa kuda yang menyerang itu tiba-tiba berada di tengah-tengah musuh sehingga menyebabkan mereka panik.\n\nAllah bersumpah dengan kuda dan sifat-sifatnya dalam suasana perang bertujuan untuk membangkitkan semangat perjuangan di kalangan orang-orang Mukmin. Sudah selayaknya mereka bersifat demikian dengan membiasakan diri menunggang kuda dengan tangkas untuk menyerbu musuh. Mereka juga diperintahkan agar selalu siap siaga untuk terjun ke medan pertempuran bila genderang perang memanggil mereka untuk menghancurkan musuh yang menyerang, sebagaimana Allah berfirman:\n\nDan persiapkanlah dengan segala kemampuan untuk menghadapi mereka dengan kekuatan yang kamu miliki dan dari pasukan berkuda yang dapat menggentarkan musuh Allah dan musuhmu. (al-Anfal/8: 60).\n\nAllah bersumpah dengan kuda perang yang dalam keadaan berlari kencang, hilir-mudik, memancarkan percikan bunga api dari kakinya karena berlari kencang, dan dengan penyergapan di waktu subuh, menunjukkan bahwa kuda-kuda yang dipelihara itu bukan untuk kebanggaan. Hendaknya kuda yang dipuji adalah yang digunakan untuk memadamkan keganasan musuh, melumpuhkan kekuatan mereka, atau menghadang serangan mereka.\n\nMaksudnya, dalam ketangkasan berkuda terkandung faedah yang tidak terkira banyaknya. Di antaranya adalah dapat dipergunakan untuk mencari nafkah, cepat bergerak untuk suatu keperluan yang mendadak, digunakan untuk menyergap musuh, dan dapat mencapai tempat yang jauh dalam waktu yang singkat.",
-                    "4": "Allah bersumpah dengan kuda perang yang memperdengarkan suaranya yang gemuruh. Kuda-kuda yang memancarkan bunga api dari kuku kakinya karena berlari kencang. Kuda-kuda yang menyerang di waktu subuh untuk menyergap musuh di waktu mereka tidak siap siaga. Karena kencangnya lari kuda itu, debu-debu jadi beterbangan. Allah menyatakan bahwa kuda yang menyerang itu tiba-tiba berada di tengah-tengah musuh sehingga menyebabkan mereka panik.\n\nAllah bersumpah dengan kuda dan sifat-sifatnya dalam suasana perang bertujuan untuk membangkitkan semangat perjuangan di kalangan orang-orang Mukmin. Sudah selayaknya mereka bersifat demikian dengan membiasakan diri menunggang kuda dengan tangkas untuk menyerbu musuh. Mereka juga diperintahkan agar selalu siap siaga untuk terjun ke medan pertempuran bila genderang perang memanggil mereka untuk menghancurkan musuh yang menyerang, sebagaimana Allah berfirman:\n\nDan persiapkanlah dengan segala kemampuan untuk menghadapi mereka dengan kekuatan yang kamu miliki dan dari pasukan berkuda yang dapat menggentarkan musuh Allah dan musuhmu. (al-Anfal/8: 60).\n\nAllah bersumpah dengan kuda perang yang dalam keadaan berlari kencang, hilir-mudik, memancarkan percikan bunga api dari kakinya karena berlari kencang, dan dengan penyergapan di waktu subuh, menunjukkan bahwa kuda-kuda yang dipelihara itu bukan untuk kebanggaan. Hendaknya kuda yang dipuji adalah yang digunakan untuk memadamkan keganasan musuh, melumpuhkan kekuatan mereka, atau menghadang serangan mereka.\n\nMaksudnya, dalam ketangkasan berkuda terkandung faedah yang tidak terkira banyaknya. Di antaranya adalah dapat dipergunakan untuk mencari nafkah, cepat bergerak untuk suatu keperluan yang mendadak, digunakan untuk menyergap musuh, dan dapat mencapai tempat yang jauh dalam waktu yang singkat.",
-                    "5": "Allah bersumpah dengan kuda perang yang memperdengarkan suaranya yang gemuruh. Kuda-kuda yang memancarkan bunga api dari kuku kakinya karena berlari kencang. Kuda-kuda yang menyerang di waktu subuh untuk menyergap musuh di waktu mereka tidak siap siaga. Karena kencangnya lari kuda itu, debu-debu jadi beterbangan. Allah menyatakan bahwa kuda yang menyerang itu tiba-tiba berada di tengah-tengah musuh sehingga menyebabkan mereka panik.\n\nAllah bersumpah dengan kuda dan sifat-sifatnya dalam suasana perang bertujuan untuk membangkitkan semangat perjuangan di kalangan orang-orang Mukmin. Sudah selayaknya mereka bersifat demikian dengan membiasakan diri menunggang kuda dengan tangkas untuk menyerbu musuh. Mereka juga diperintahkan agar selalu siap siaga untuk terjun ke medan pertempuran bila genderang perang memanggil mereka untuk menghancurkan musuh yang menyerang, sebagaimana Allah berfirman:\n\nDan persiapkanlah dengan segala kemampuan untuk menghadapi mereka dengan kekuatan yang kamu miliki dan dari pasukan berkuda yang dapat menggentarkan musuh Allah dan musuhmu. (al-Anfal/8: 60).\n\nAllah bersumpah dengan kuda perang yang dalam keadaan berlari kencang, hilir-mudik, memancarkan percikan bunga api dari kakinya karena berlari kencang, dan dengan penyergapan di waktu subuh, menunjukkan bahwa kuda-kuda yang dipelihara itu bukan untuk kebanggaan. Hendaknya kuda yang dipuji adalah yang digunakan untuk memadamkan keganasan musuh, melumpuhkan kekuatan mereka, atau menghadang serangan mereka.\n\nMaksudnya, dalam ketangkasan berkuda terkandung faedah yang tidak terkira banyaknya. Di antaranya adalah dapat dipergunakan untuk mencari nafkah, cepat bergerak untuk suatu keperluan yang mendadak, digunakan untuk menyergap musuh, dan dapat mencapai tempat yang jauh dalam waktu yang singkat.",
-                    "6": "Dalam ayat ini, Allah menerangkan isi sumpah-Nya, yaitu: watak manusia adalah mengingkari kebenaran dan tidak mengakui hal-hal yang menyebabkan mereka harus bersyukur kepada penciptanya, kecuali orang-orang yang mendapat taufik, membiasakan diri berbuat kebajikan dan menjauhkan diri dari kemungkaran.\n\nHubungan antara ayat 5 yang menggambarkan persoalan kuda dan ayat 6 yang memberi informasi tentang sifat dasar manusia adalah bahwa manusia itu mempunyai potensi menjadi liar seperti kuda yang tidak terkendali, sehingga menyebabkannya ingkar kepada Allah.\n\nSifat yang terpendam dalam jiwa manusia ini menyebabkan ia tidak mementingkan apa yang terdapat di sekelilingnya, tidak menghiraukan apa yang akan datang, dan lupa apa yang telah lalu. Bila Allah memberikan kepadanya sesuatu nikmat, dia menjadi bingung, hatinya menjadi bengis, dan sikapnya menjadi kasar terhadap hamba-hamba Allah.",
-                    "7": "Dalam ayat ini, Allah menjelaskan bahwa seorang manusia meskipun ingkar, aniaya, dan tetap dalam keingkaran serta kebohongan, bila ia mawas diri, seharusnya ia akan kembali kepada yang benar. \n\nDia mengaku bahwa dia tidak mensyukuri nikmat-nikmat Allah yang dianugerahkan kepadanya. Dia juga mengakui bahwa semua tindakannya merupakan penentangan dan pengingkaran terhadap nikmat tersebut. Ini adalah kesaksian sendiri atas keingkarannya, pengakuan tersebut lebih kuat daripada pengakuan yang timbul dari diri sendiri dengan lisan.",
-                    "8": "Allah menyatakan bahwa karena sangat sayang dan cinta kepada harta serta keinginan untuk mengumpulkan dan menyimpannya menyebabkan manusia menjadi sangat kikir, tamak, serta melampaui batas. Allah berfirman:\n\nDan kamu mencintai harta dengan kecintaan yang berlebihan. (al-Fajr/89: 20)",
-                    "9": "Dalam ayat-ayat berikut ini, Allah menerangkan ancaman-Nya kepada orang-orang yang ingkar terhadap nikmat-nikmat-Nya dengan menyatakan apakah mereka tidak sadar bahwa Allah mengetahui isi hatinya. Allah juga menyatakan bahwa Dia akan membalas keingkaran mereka itu pada hari dikeluarkan apa yang ada di dalam dada dan dibangkitkan apa yang ada di dalam kubur.",
-                    "10": "Dalam ayat-ayat berikut ini, Allah menerangkan ancaman-Nya kepada orang-orang yang ingkar terhadap nikmat-nikmat-Nya dengan menyatakan apakah mereka tidak sadar bahwa Allah mengetahui isi hatinya. Allah juga menyatakan bahwa Dia akan membalas keingkaran mereka itu pada hari dikeluarkan apa yang ada di dalam dada dan dibangkitkan apa yang ada di dalam kubur.",
-                    "11": "Dalam ayat-ayat berikut ini, Allah menerangkan ancaman-Nya kepada orang-orang yang ingkar terhadap nikmat-nikmat-Nya dengan menyatakan apakah mereka tidak sadar bahwa Allah mengetahui isi hatinya. Allah juga menyatakan bahwa Dia akan membalas keingkaran mereka itu pada hari dikeluarkan apa yang ada di dalam dada dan dibangkitkan apa yang ada di dalam kubur."
-                }
-            }
+        "11": {
+          "arabic": "اِنَّ رَبَّهُمْ بِهِمْ يَوْمَىِٕذٍ لَّخَبِيْرٌ ࣖ",
+          "arabic_words": [
+            "اِنَّ",
+            "رَبَّهُمْ",
+            "بِهِمْ",
+            "يَوْمَىِٕذٍ",
+            "لَّخَبِيْرٌ ࣖ"
+          ],
+          "ayah": 11,
+          "footnotes": null,
+          "id": 6157,
+          "juz": 30,
+          "kitabah": "اِنَّ رَبَّهُمْ بِهِمْ يَوْمَىِٕذٍ لَّخَبِيْرٌ ࣖ",
+          "latin": "Inna rabbahum bihim yauma'iżil lakhabīr(un).",
+          "manzil": 7,
+          "page": 600,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " العٰديٰت",
+            "id": 100,
+            "latin": "Al-‘Ādiyāt",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 599,
+            "translation": "Kuda Perang Yang Berlari Kencang",
+            "transliteration": "Al-‘Adiyat"
+          },
+          "surah_id": 100,
+          "translation": "Sesungguhnya Tuhan mereka pada hari itu benar-benar Maha Teliti terhadap (keadaan) mereka.",
+          "updated_at": null
         },
-        "tajweed": {
-            "1": [
-                {
-                    "class": "qalqalah",
-                    "start": 16,
-                    "end": 17
-                }
-            ],
-            "2": [
-                {
-                    "class": "qalqalah",
-                    "start": 18,
-                    "end": 19
-                }
-            ],
-            "3": [
-                {
-                    "class": "qalqalah",
-                    "start": 18,
-                    "end": 19
-                }
-            ],
-            "4": [
-                {
-                    "class": "qalqalah",
-                    "start": 18,
-                    "end": 19
-                }
-            ],
-            "5": [
-                {
-                    "class": "qalqalah",
-                    "start": 6,
-                    "end": 7
-                }
-            ],
-            "6": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 11,
-                    "end": 15
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 35,
-                    "end": 37
-                }
-            ],
-            "7": [
-                {
-                    "class": "ghunnah",
-                    "start": 4,
-                    "end": 6
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 29,
-                    "end": 31
-                }
-            ],
-            "8": [
-                {
-                    "class": "ghunnah",
-                    "start": 4,
-                    "end": 6
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 34,
-                    "end": 36
-                }
-            ],
-            "9": [
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 49,
-                    "end": 51
-                }
-            ],
-            "10": [
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 25,
-                    "end": 27
-                }
-            ],
-            "11": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                },
-                {
-                    "class": "ikhfa-syafawi",
-                    "start": 13,
-                    "end": 18
-                },
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 32,
-                    "end": 37
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 42,
-                    "end": 44
-                }
-            ]
+        "2": {
+          "arabic": "فَالْمُوْرِيٰتِ قَدْحًاۙ",
+          "arabic_words": [
+            "فَالْمُوْرِيٰتِ",
+            "قَدْحًاۙ"
+          ],
+          "ayah": 2,
+          "footnotes": null,
+          "id": 6148,
+          "juz": 30,
+          "kitabah": "فَالْمُوْرِيٰتِ قَدْحًاۙ",
+          "latin": "Fal-mūriyāti qadḥā(n).",
+          "manzil": 7,
+          "page": 599,
+          "quarter_hizb": 60.5,
+          "surah": {
+            "arabic": " العٰديٰت",
+            "id": 100,
+            "latin": "Al-‘Ādiyāt",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 599,
+            "translation": "Kuda Perang Yang Berlari Kencang",
+            "transliteration": "Al-‘Adiyat"
+          },
+          "surah_id": 100,
+          "translation": "yang memercikkan bunga api (dengan entakan kakinya),",
+          "updated_at": null
+        },
+        "3": {
+          "arabic": "فَالْمُغِيْرٰتِ صُبْحًاۙ",
+          "arabic_words": [
+            "فَالْمُغِيْرٰتِ",
+            "صُبْحًاۙ"
+          ],
+          "ayah": 3,
+          "footnotes": null,
+          "id": 6149,
+          "juz": 30,
+          "kitabah": "فَالْمُغِيْرٰتِ صُبْحًاۙ",
+          "latin": "Fal-mugīrāti ṣubḥā(n).",
+          "manzil": 7,
+          "page": 599,
+          "quarter_hizb": 60.5,
+          "surah": {
+            "arabic": " العٰديٰت",
+            "id": 100,
+            "latin": "Al-‘Ādiyāt",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 599,
+            "translation": "Kuda Perang Yang Berlari Kencang",
+            "transliteration": "Al-‘Adiyat"
+          },
+          "surah_id": 100,
+          "translation": "yang menyerang (dengan tiba-tiba) pada waktu pagi",
+          "updated_at": null
+        },
+        "4": {
+          "arabic": "فَاَثَرْنَ بِهٖ نَقْعًاۙ",
+          "arabic_words": [
+            "فَاَثَرْنَ",
+            "بِهٖ",
+            "نَقْعًاۙ"
+          ],
+          "ayah": 4,
+          "footnotes": null,
+          "id": 6150,
+          "juz": 30,
+          "kitabah": "فَاَثَرْنَ بِهٖ نَقْعًاۙ",
+          "latin": "Fa'aṡarna bihī naq‘ā(n).",
+          "manzil": 7,
+          "page": 599,
+          "quarter_hizb": 60.5,
+          "surah": {
+            "arabic": " العٰديٰت",
+            "id": 100,
+            "latin": "Al-‘Ādiyāt",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 599,
+            "translation": "Kuda Perang Yang Berlari Kencang",
+            "transliteration": "Al-‘Adiyat"
+          },
+          "surah_id": 100,
+          "translation": "sehingga menerbangkan debu,",
+          "updated_at": null
+        },
+        "5": {
+          "arabic": "فَوَسَطْنَ بِهٖ جَمْعًاۙ",
+          "arabic_words": [
+            "فَوَسَطْنَ",
+            "بِهٖ",
+            "جَمْعًاۙ"
+          ],
+          "ayah": 5,
+          "footnotes": null,
+          "id": 6151,
+          "juz": 30,
+          "kitabah": "فَوَسَطْنَ بِهٖ جَمْعًاۙ",
+          "latin": "Fawasaṭna bihī jam‘ā(n).",
+          "manzil": 7,
+          "page": 599,
+          "quarter_hizb": 60.5,
+          "surah": {
+            "arabic": " العٰديٰت",
+            "id": 100,
+            "latin": "Al-‘Ādiyāt",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 599,
+            "translation": "Kuda Perang Yang Berlari Kencang",
+            "transliteration": "Al-‘Adiyat"
+          },
+          "surah_id": 100,
+          "translation": "lalu menyerbu ke tengah-tengah kumpulan musuh,",
+          "updated_at": null
+        },
+        "6": {
+          "arabic": "اِنَّ الْاِنْسَانَ لِرَبِّهٖ لَكَنُوْدٌ ۚ",
+          "arabic_words": [
+            "اِنَّ",
+            "الْاِنْسَانَ",
+            "لِرَبِّهٖ",
+            "لَكَنُوْدٌ ۚ"
+          ],
+          "ayah": 6,
+          "footnotes": null,
+          "id": 6152,
+          "juz": 30,
+          "kitabah": "اِنَّ الْاِنْسَانَ لِرَبِّهٖ لَكَنُوْدٌ ۚ",
+          "latin": "Innal-insāna lirabbihī lakanūd(un).",
+          "manzil": 7,
+          "page": 599,
+          "quarter_hizb": 60.5,
+          "surah": {
+            "arabic": " العٰديٰت",
+            "id": 100,
+            "latin": "Al-‘Ādiyāt",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 599,
+            "translation": "Kuda Perang Yang Berlari Kencang",
+            "transliteration": "Al-‘Adiyat"
+          },
+          "surah_id": 100,
+          "translation": "sesungguhnya manusia itu sangatlah ingkar kepada Tuhannya. ",
+          "updated_at": null
+        },
+        "7": {
+          "arabic": "وَاِنَّهٗ عَلٰى ذٰلِكَ لَشَهِيْدٌۚ",
+          "arabic_words": [
+            "وَاِنَّهٗ",
+            "عَلٰى",
+            "ذٰلِكَ",
+            "لَشَهِيْدٌۚ"
+          ],
+          "ayah": 7,
+          "footnotes": null,
+          "id": 6153,
+          "juz": 30,
+          "kitabah": "وَاِنَّهٗ عَلٰى ذٰلِكَ لَشَهِيْدٌۚ",
+          "latin": "Wa innahū ‘alā żālika lasyahīd(un).",
+          "manzil": 7,
+          "page": 599,
+          "quarter_hizb": 60.5,
+          "surah": {
+            "arabic": " العٰديٰت",
+            "id": 100,
+            "latin": "Al-‘Ādiyāt",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 599,
+            "translation": "Kuda Perang Yang Berlari Kencang",
+            "transliteration": "Al-‘Adiyat"
+          },
+          "surah_id": 100,
+          "translation": "Sesungguhnya dia benar-benar menjadi saksi atas hal itu (keingkarannya).",
+          "updated_at": null
+        },
+        "8": {
+          "arabic": "وَاِنَّهٗ لِحُبِّ الْخَيْرِ لَشَدِيْدٌ ۗ",
+          "arabic_words": [
+            "وَاِنَّهٗ",
+            "لِحُبِّ",
+            "الْخَيْرِ",
+            "لَشَدِيْدٌ ۗ"
+          ],
+          "ayah": 8,
+          "footnotes": null,
+          "id": 6154,
+          "juz": 30,
+          "kitabah": "وَاِنَّهٗ لِحُبِّ الْخَيْرِ لَشَدِيْدٌ ۗ",
+          "latin": "Wa innahū liḥubbil-khairi lasyadīd(un).",
+          "manzil": 7,
+          "page": 599,
+          "quarter_hizb": 60.5,
+          "surah": {
+            "arabic": " العٰديٰت",
+            "id": 100,
+            "latin": "Al-‘Ādiyāt",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 599,
+            "translation": "Kuda Perang Yang Berlari Kencang",
+            "transliteration": "Al-‘Adiyat"
+          },
+          "surah_id": 100,
+          "translation": "Sesungguhnya cintanya pada harta benar-benar berlebihan.",
+          "updated_at": null
+        },
+        "9": {
+          "arabic": "۞ اَفَلَا يَعْلَمُ اِذَا بُعْثِرَ مَا فِى الْقُبُوْرِۙ",
+          "arabic_words": [
+            "۞",
+            "اَفَلَا",
+            "يَعْلَمُ",
+            "اِذَا",
+            "بُعْثِرَ",
+            "مَا",
+            "فِى",
+            "الْقُبُوْرِۙ"
+          ],
+          "ayah": 9,
+          "footnotes": null,
+          "id": 6155,
+          "juz": 30,
+          "kitabah": "۞ اَفَلَا يَعْلَمُ اِذَا بُعْثِرَ مَا فِى الْقُبُوْرِۙ",
+          "latin": "Afalā ya‘lamu iżā bu‘ṡira mā fil-qubūr(i).",
+          "manzil": 7,
+          "page": 599,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " العٰديٰت",
+            "id": 100,
+            "latin": "Al-‘Ādiyāt",
+            "location": "Makkiyah",
+            "num_ayah": 11,
+            "page": 599,
+            "translation": "Kuda Perang Yang Berlari Kencang",
+            "transliteration": "Al-‘Adiyat"
+          },
+          "surah_id": 100,
+          "translation": "Maka, tidakkah dia mengetahui (apa yang akan dialaminya) apabila dikeluarkan apa yang ada di dalam kubur",
+          "updated_at": null
         }
+      },
+      "surah": {
+        "arabic": " العٰديٰت",
+        "id": 100,
+        "latin": "Al-‘Ādiyāt",
+        "location": "Makkiyah",
+        "num_ayah": 11,
+        "page": 599,
+        "translation": "Kuda Perang Yang Berlari Kencang",
+        "transliteration": "Al-‘Adiyat"
+      }
+    },
+    "name": " العٰديٰت",
+    "name_latin": "Al-‘Adiyat",
+    "number": "100",
+    "number_of_ayah": "11",
+    "tafsir": {
+      "id": {
+        "text": {
+          "1": "Allah bersumpah dengan kuda perang yang memperdengarkan suaranya yang gemuruh. Kuda-kuda yang memancarkan bunga api dari kuku kakinya karena berlari kencang. Kuda-kuda yang menyerang di waktu subuh untuk menyergap musuh di waktu mereka tidak siap siaga. Karena kencangnya lari kuda itu, debu-debu jadi beterbangan. Allah menyatakan bahwa kuda yang menyerang itu tiba-tiba berada di tengah-tengah musuh sehingga menyebabkan mereka panik.\n\nAllah bersumpah dengan kuda dan sifat-sifatnya dalam suasana perang bertujuan untuk membangkitkan semangat perjuangan di kalangan orang-orang Mukmin. Sudah selayaknya mereka bersifat demikian dengan membiasakan diri menunggang kuda dengan tangkas untuk menyerbu musuh. Mereka juga diperintahkan agar selalu siap siaga untuk terjun ke medan pertempuran bila genderang perang memanggil mereka untuk menghancurkan musuh yang menyerang, sebagaimana Allah berfirman:\n\nDan persiapkanlah dengan segala kemampuan untuk menghadapi mereka dengan kekuatan yang kamu miliki dan dari pasukan berkuda yang dapat menggentarkan musuh Allah dan musuhmu. (al-Anfal/8: 60).\n\nAllah bersumpah dengan kuda perang yang dalam keadaan berlari kencang, hilir-mudik, memancarkan percikan bunga api dari kakinya karena berlari kencang, dan dengan penyergapan di waktu subuh, menunjukkan bahwa kuda-kuda yang dipelihara itu bukan untuk kebanggaan. Hendaknya kuda yang dipuji adalah yang digunakan untuk memadamkan keganasan musuh, melumpuhkan kekuatan mereka, atau menghadang serangan mereka.\n\nMaksudnya, dalam ketangkasan berkuda terkandung faedah yang tidak terkira banyaknya. Di antaranya adalah dapat dipergunakan untuk mencari nafkah, cepat bergerak untuk suatu keperluan yang mendadak, digunakan untuk menyergap musuh, dan dapat mencapai tempat yang jauh dalam waktu yang singkat.",
+          "10": "Dalam ayat-ayat berikut ini, Allah menerangkan ancaman-Nya kepada orang-orang yang ingkar terhadap nikmat-nikmat-Nya dengan menyatakan apakah mereka tidak sadar bahwa Allah mengetahui isi hatinya. Allah juga menyatakan bahwa Dia akan membalas keingkaran mereka itu pada hari dikeluarkan apa yang ada di dalam dada dan dibangkitkan apa yang ada di dalam kubur.",
+          "11": "Dalam ayat-ayat berikut ini, Allah menerangkan ancaman-Nya kepada orang-orang yang ingkar terhadap nikmat-nikmat-Nya dengan menyatakan apakah mereka tidak sadar bahwa Allah mengetahui isi hatinya. Allah juga menyatakan bahwa Dia akan membalas keingkaran mereka itu pada hari dikeluarkan apa yang ada di dalam dada dan dibangkitkan apa yang ada di dalam kubur.",
+          "2": "Allah bersumpah dengan kuda perang yang memperdengarkan suaranya yang gemuruh. Kuda-kuda yang memancarkan bunga api dari kuku kakinya karena berlari kencang. Kuda-kuda yang menyerang di waktu subuh untuk menyergap musuh di waktu mereka tidak siap siaga. Karena kencangnya lari kuda itu, debu-debu jadi beterbangan. Allah menyatakan bahwa kuda yang menyerang itu tiba-tiba berada di tengah-tengah musuh sehingga menyebabkan mereka panik.\n\nAllah bersumpah dengan kuda dan sifat-sifatnya dalam suasana perang bertujuan untuk membangkitkan semangat perjuangan di kalangan orang-orang Mukmin. Sudah selayaknya mereka bersifat demikian dengan membiasakan diri menunggang kuda dengan tangkas untuk menyerbu musuh. Mereka juga diperintahkan agar selalu siap siaga untuk terjun ke medan pertempuran bila genderang perang memanggil mereka untuk menghancurkan musuh yang menyerang, sebagaimana Allah berfirman:\n\nDan persiapkanlah dengan segala kemampuan untuk menghadapi mereka dengan kekuatan yang kamu miliki dan dari pasukan berkuda yang dapat menggentarkan musuh Allah dan musuhmu. (al-Anfal/8: 60).\n\nAllah bersumpah dengan kuda perang yang dalam keadaan berlari kencang, hilir-mudik, memancarkan percikan bunga api dari kakinya karena berlari kencang, dan dengan penyergapan di waktu subuh, menunjukkan bahwa kuda-kuda yang dipelihara itu bukan untuk kebanggaan. Hendaknya kuda yang dipuji adalah yang digunakan untuk memadamkan keganasan musuh, melumpuhkan kekuatan mereka, atau menghadang serangan mereka.\n\nMaksudnya, dalam ketangkasan berkuda terkandung faedah yang tidak terkira banyaknya. Di antaranya adalah dapat dipergunakan untuk mencari nafkah, cepat bergerak untuk suatu keperluan yang mendadak, digunakan untuk menyergap musuh, dan dapat mencapai tempat yang jauh dalam waktu yang singkat.",
+          "3": "Allah bersumpah dengan kuda perang yang memperdengarkan suaranya yang gemuruh. Kuda-kuda yang memancarkan bunga api dari kuku kakinya karena berlari kencang. Kuda-kuda yang menyerang di waktu subuh untuk menyergap musuh di waktu mereka tidak siap siaga. Karena kencangnya lari kuda itu, debu-debu jadi beterbangan. Allah menyatakan bahwa kuda yang menyerang itu tiba-tiba berada di tengah-tengah musuh sehingga menyebabkan mereka panik.\n\nAllah bersumpah dengan kuda dan sifat-sifatnya dalam suasana perang bertujuan untuk membangkitkan semangat perjuangan di kalangan orang-orang Mukmin. Sudah selayaknya mereka bersifat demikian dengan membiasakan diri menunggang kuda dengan tangkas untuk menyerbu musuh. Mereka juga diperintahkan agar selalu siap siaga untuk terjun ke medan pertempuran bila genderang perang memanggil mereka untuk menghancurkan musuh yang menyerang, sebagaimana Allah berfirman:\n\nDan persiapkanlah dengan segala kemampuan untuk menghadapi mereka dengan kekuatan yang kamu miliki dan dari pasukan berkuda yang dapat menggentarkan musuh Allah dan musuhmu. (al-Anfal/8: 60).\n\nAllah bersumpah dengan kuda perang yang dalam keadaan berlari kencang, hilir-mudik, memancarkan percikan bunga api dari kakinya karena berlari kencang, dan dengan penyergapan di waktu subuh, menunjukkan bahwa kuda-kuda yang dipelihara itu bukan untuk kebanggaan. Hendaknya kuda yang dipuji adalah yang digunakan untuk memadamkan keganasan musuh, melumpuhkan kekuatan mereka, atau menghadang serangan mereka.\n\nMaksudnya, dalam ketangkasan berkuda terkandung faedah yang tidak terkira banyaknya. Di antaranya adalah dapat dipergunakan untuk mencari nafkah, cepat bergerak untuk suatu keperluan yang mendadak, digunakan untuk menyergap musuh, dan dapat mencapai tempat yang jauh dalam waktu yang singkat.",
+          "4": "Allah bersumpah dengan kuda perang yang memperdengarkan suaranya yang gemuruh. Kuda-kuda yang memancarkan bunga api dari kuku kakinya karena berlari kencang. Kuda-kuda yang menyerang di waktu subuh untuk menyergap musuh di waktu mereka tidak siap siaga. Karena kencangnya lari kuda itu, debu-debu jadi beterbangan. Allah menyatakan bahwa kuda yang menyerang itu tiba-tiba berada di tengah-tengah musuh sehingga menyebabkan mereka panik.\n\nAllah bersumpah dengan kuda dan sifat-sifatnya dalam suasana perang bertujuan untuk membangkitkan semangat perjuangan di kalangan orang-orang Mukmin. Sudah selayaknya mereka bersifat demikian dengan membiasakan diri menunggang kuda dengan tangkas untuk menyerbu musuh. Mereka juga diperintahkan agar selalu siap siaga untuk terjun ke medan pertempuran bila genderang perang memanggil mereka untuk menghancurkan musuh yang menyerang, sebagaimana Allah berfirman:\n\nDan persiapkanlah dengan segala kemampuan untuk menghadapi mereka dengan kekuatan yang kamu miliki dan dari pasukan berkuda yang dapat menggentarkan musuh Allah dan musuhmu. (al-Anfal/8: 60).\n\nAllah bersumpah dengan kuda perang yang dalam keadaan berlari kencang, hilir-mudik, memancarkan percikan bunga api dari kakinya karena berlari kencang, dan dengan penyergapan di waktu subuh, menunjukkan bahwa kuda-kuda yang dipelihara itu bukan untuk kebanggaan. Hendaknya kuda yang dipuji adalah yang digunakan untuk memadamkan keganasan musuh, melumpuhkan kekuatan mereka, atau menghadang serangan mereka.\n\nMaksudnya, dalam ketangkasan berkuda terkandung faedah yang tidak terkira banyaknya. Di antaranya adalah dapat dipergunakan untuk mencari nafkah, cepat bergerak untuk suatu keperluan yang mendadak, digunakan untuk menyergap musuh, dan dapat mencapai tempat yang jauh dalam waktu yang singkat.",
+          "5": "Allah bersumpah dengan kuda perang yang memperdengarkan suaranya yang gemuruh. Kuda-kuda yang memancarkan bunga api dari kuku kakinya karena berlari kencang. Kuda-kuda yang menyerang di waktu subuh untuk menyergap musuh di waktu mereka tidak siap siaga. Karena kencangnya lari kuda itu, debu-debu jadi beterbangan. Allah menyatakan bahwa kuda yang menyerang itu tiba-tiba berada di tengah-tengah musuh sehingga menyebabkan mereka panik.\n\nAllah bersumpah dengan kuda dan sifat-sifatnya dalam suasana perang bertujuan untuk membangkitkan semangat perjuangan di kalangan orang-orang Mukmin. Sudah selayaknya mereka bersifat demikian dengan membiasakan diri menunggang kuda dengan tangkas untuk menyerbu musuh. Mereka juga diperintahkan agar selalu siap siaga untuk terjun ke medan pertempuran bila genderang perang memanggil mereka untuk menghancurkan musuh yang menyerang, sebagaimana Allah berfirman:\n\nDan persiapkanlah dengan segala kemampuan untuk menghadapi mereka dengan kekuatan yang kamu miliki dan dari pasukan berkuda yang dapat menggentarkan musuh Allah dan musuhmu. (al-Anfal/8: 60).\n\nAllah bersumpah dengan kuda perang yang dalam keadaan berlari kencang, hilir-mudik, memancarkan percikan bunga api dari kakinya karena berlari kencang, dan dengan penyergapan di waktu subuh, menunjukkan bahwa kuda-kuda yang dipelihara itu bukan untuk kebanggaan. Hendaknya kuda yang dipuji adalah yang digunakan untuk memadamkan keganasan musuh, melumpuhkan kekuatan mereka, atau menghadang serangan mereka.\n\nMaksudnya, dalam ketangkasan berkuda terkandung faedah yang tidak terkira banyaknya. Di antaranya adalah dapat dipergunakan untuk mencari nafkah, cepat bergerak untuk suatu keperluan yang mendadak, digunakan untuk menyergap musuh, dan dapat mencapai tempat yang jauh dalam waktu yang singkat.",
+          "6": "Dalam ayat ini, Allah menerangkan isi sumpah-Nya, yaitu: watak manusia adalah mengingkari kebenaran dan tidak mengakui hal-hal yang menyebabkan mereka harus bersyukur kepada penciptanya, kecuali orang-orang yang mendapat taufik, membiasakan diri berbuat kebajikan dan menjauhkan diri dari kemungkaran.\n\nHubungan antara ayat 5 yang menggambarkan persoalan kuda dan ayat 6 yang memberi informasi tentang sifat dasar manusia adalah bahwa manusia itu mempunyai potensi menjadi liar seperti kuda yang tidak terkendali, sehingga menyebabkannya ingkar kepada Allah.\n\nSifat yang terpendam dalam jiwa manusia ini menyebabkan ia tidak mementingkan apa yang terdapat di sekelilingnya, tidak menghiraukan apa yang akan datang, dan lupa apa yang telah lalu. Bila Allah memberikan kepadanya sesuatu nikmat, dia menjadi bingung, hatinya menjadi bengis, dan sikapnya menjadi kasar terhadap hamba-hamba Allah.",
+          "7": "Dalam ayat ini, Allah menjelaskan bahwa seorang manusia meskipun ingkar, aniaya, dan tetap dalam keingkaran serta kebohongan, bila ia mawas diri, seharusnya ia akan kembali kepada yang benar. \n\nDia mengaku bahwa dia tidak mensyukuri nikmat-nikmat Allah yang dianugerahkan kepadanya. Dia juga mengakui bahwa semua tindakannya merupakan penentangan dan pengingkaran terhadap nikmat tersebut. Ini adalah kesaksian sendiri atas keingkarannya, pengakuan tersebut lebih kuat daripada pengakuan yang timbul dari diri sendiri dengan lisan.",
+          "8": "Allah menyatakan bahwa karena sangat sayang dan cinta kepada harta serta keinginan untuk mengumpulkan dan menyimpannya menyebabkan manusia menjadi sangat kikir, tamak, serta melampaui batas. Allah berfirman:\n\nDan kamu mencintai harta dengan kecintaan yang berlebihan. (al-Fajr/89: 20)",
+          "9": "Dalam ayat-ayat berikut ini, Allah menerangkan ancaman-Nya kepada orang-orang yang ingkar terhadap nikmat-nikmat-Nya dengan menyatakan apakah mereka tidak sadar bahwa Allah mengetahui isi hatinya. Allah juga menyatakan bahwa Dia akan membalas keingkaran mereka itu pada hari dikeluarkan apa yang ada di dalam dada dan dibangkitkan apa yang ada di dalam kubur."
+        }
+      }
+    },
+    "tajweed": {
+      "1": [
+        {
+          "class": "qalqalah",
+          "end": 17,
+          "start": 16
+        }
+      ],
+      "10": [
+        {
+          "class": "madd-arid-lissukun",
+          "end": 27,
+          "start": 25
+        }
+      ],
+      "11": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        },
+        {
+          "class": "ikhfa-syafawi",
+          "end": 18,
+          "start": 13
+        },
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 37,
+          "start": 32
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 44,
+          "start": 42
+        }
+      ],
+      "2": [
+        {
+          "class": "qalqalah",
+          "end": 19,
+          "start": 18
+        }
+      ],
+      "3": [
+        {
+          "class": "qalqalah",
+          "end": 19,
+          "start": 18
+        }
+      ],
+      "4": [
+        {
+          "class": "qalqalah",
+          "end": 19,
+          "start": 18
+        }
+      ],
+      "5": [
+        {
+          "class": "qalqalah",
+          "end": 7,
+          "start": 6
+        }
+      ],
+      "6": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        },
+        {
+          "class": "ikhfa",
+          "end": 15,
+          "start": 11
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 37,
+          "start": 35
+        }
+      ],
+      "7": [
+        {
+          "class": "ghunnah",
+          "end": 6,
+          "start": 4
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 31,
+          "start": 29
+        }
+      ],
+      "8": [
+        {
+          "class": "ghunnah",
+          "end": 6,
+          "start": 4
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 36,
+          "start": 34
+        }
+      ],
+      "9": [
+        {
+          "class": "madd-arid-lissukun",
+          "end": 51,
+          "start": 49
+        }
+      ]
+    },
+    "tajweed_basic": {
+      "1": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "a259c7d53472072334a30347484b4978260c86d24d8e0a38f0d6475cc819402d",
+          "ayah": 1,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 100
+        },
+        "payload_sha256": "5a1d5dfda4901dd6d55f6e718ffbbc430db42d5846f00c1a3dc285f7ca40cb1c",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "10": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "3b8b20367b02cf8fd231c79f02de979496ac236fdba1779588a2e2d5b3af498e",
+          "ayah": 10,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 100
+        },
+        "payload_sha256": "dcaf565625fa10ad8edf67f5570d8ce8105ceac1ea1f92f343c3d23d3bba7c4f",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "11": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            },
+            {
+              "end": 15,
+              "rule": "ikhfa-syafawi",
+              "start": 13
+            },
+            {
+              "end": 22,
+              "rule": "izhar-syafawi",
+              "start": 20
+            },
+            {
+              "end": 38,
+              "rule": "idgham-bilaghunnah",
+              "start": 32
+            }
+          ],
+          "arabic_sha256": "f976bd348196607817800cdc534e6b2fae274a1f14aa5da17dc9bf27f4d02e3f",
+          "ayah": 11,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 100
+        },
+        "payload_sha256": "75894a90bc6032fc1160f5afa6c233a1d5ec48849bbdf748045e998aa2045a8e",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "2": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "14e9ff0f598e823b9db0a15c0ca3ae85d5001eae1fa660a95944b371e3665c94",
+          "ayah": 2,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 100
+        },
+        "payload_sha256": "3cfa8596b08911ebd5fa2633c19212d13d00311f336763c7e98bf21bbb559d1b",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "3": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "174586970cb4c9d5b8bff8ecb46055568e9045d5177fe212c5b49ad255a2e38c",
+          "ayah": 3,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 100
+        },
+        "payload_sha256": "b6d6d5d589ea885bc3055da2969582a3fa430a584f0e9692826c83f6ac1f5fc0",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "4": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "2525d4a60c01dc1fd566c238075eefe3d319bc95f96ac01838a6a0f392623500",
+          "ayah": 4,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 100
+        },
+        "payload_sha256": "ef1a50816764f7558179269e03491f1a4b3df7c9686db364f21d53641d22e66b",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "5": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "56a2a1999a5bf71f8ff17074401dcd30acb36e77e84160b37faaeac2cd0efea3",
+          "ayah": 5,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 100
+        },
+        "payload_sha256": "723145c06df1a6169fd5bd7b055028d1319412426a85f211936b7646679e3445",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "6": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            },
+            {
+              "end": 13,
+              "rule": "ikhfa",
+              "start": 11
+            }
+          ],
+          "arabic_sha256": "f5f38b233e5f6e1c8f28d30262af343f66dbe251d71b617015515698153967a4",
+          "ayah": 6,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 100
+        },
+        "payload_sha256": "e48e0811a78c805b43cbb0d3291cb2d58508ea7165b5cdcdfea095b69fb83811",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "7": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 7,
+              "rule": "ghunnah",
+              "start": 4
+            }
+          ],
+          "arabic_sha256": "52abacc75b621c3ad4e5ff7f14981c9114e24c6d30a5f4ba69d4883863265c2a",
+          "ayah": 7,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 100
+        },
+        "payload_sha256": "883b46c052e36e19df5aeb5bfaa2259638ed1e88eb18ad582aa0ea94169428ae",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "8": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 7,
+              "rule": "ghunnah",
+              "start": 4
+            }
+          ],
+          "arabic_sha256": "022f1f78c9046d12bb251de6391d972170db85cc9288214216bc1a4247cbbc89",
+          "ayah": 8,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 100
+        },
+        "payload_sha256": "e571e621b2e0115232b967e1401013b5438831c608823768168963981041c81b",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "9": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "8299a3cc31183511575747f6d86500b12428fb96c79a27ca5cdd5cebcb80ef7c",
+          "ayah": 9,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 100
+        },
+        "payload_sha256": "da0ba65f67731d0ab8cf1a3fdf7b8adb3e96a4f105d39fba7e9a5c179e71659b",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      }
+    },
+    "text": {
+      "1": "وَالْعٰدِيٰتِ ضَبْحًاۙ ",
+      "10": "وَحُصِّلَ مَا فِى الصُّدُوْرِۙ",
+      "11": "اِنَّ رَبَّهُمْ بِهِمْ يَوْمَىِٕذٍ لَّخَبِيْرٌ ࣖ",
+      "2": "فَالْمُوْرِيٰتِ قَدْحًاۙ",
+      "3": "فَالْمُغِيْرٰتِ صُبْحًاۙ",
+      "4": "فَاَثَرْنَ بِهٖ نَقْعًاۙ",
+      "5": "فَوَسَطْنَ بِهٖ جَمْعًاۙ",
+      "6": "اِنَّ الْاِنْسَانَ لِرَبِّهٖ لَكَنُوْدٌ ۚ",
+      "7": "وَاِنَّهٗ عَلٰى ذٰلِكَ لَشَهِيْدٌۚ",
+      "8": "وَاِنَّهٗ لِحُبِّ الْخَيْرِ لَشَدِيْدٌ ۗ",
+      "9": "۞ اَفَلَا يَعْلَمُ اِذَا بُعْثِرَ مَا فِى الْقُبُوْرِۙ"
+    },
+    "translations": {
+      "en": {
+        "name": "al-'Adiyat ",
+        "text": {
+          "1": "By the racers panting.",
+          "10": "And the contents of the hearts are obtained.",
+          "11": "Their Lord, on that Day, is fully informed of them.",
+          "2": "Igniting sparks.",
+          "3": "Raiding at dawn.",
+          "4": "Raising clouds of dust.",
+          "5": "Storming into the midst.",
+          "6": "Indeed, the human being is ungrateful to his Lord.",
+          "7": "And he bears witness to that.",
+          "8": "And he is fierce in his love of wealth.",
+          "9": "Does he not know? When the contents of the graves are scattered around."
+        }
+      },
+      "id": {
+        "name": "Kuda Perang Yang Berlari Kencang",
+        "text": {
+          "1": "Demi kuda-kuda perang yang berlari kencang terengah-engah,",
+          "10": "dan ditampakkan apa yang tersimpan di dalam dada?",
+          "11": "Sesungguhnya Tuhan mereka pada hari itu benar-benar Maha Teliti terhadap (keadaan) mereka.",
+          "2": "yang memercikkan bunga api (dengan entakan kakinya),",
+          "3": "yang menyerang (dengan tiba-tiba) pada waktu pagi",
+          "4": "sehingga menerbangkan debu,",
+          "5": "lalu menyerbu ke tengah-tengah kumpulan musuh,",
+          "6": "sesungguhnya manusia itu sangatlah ingkar kepada Tuhannya. ",
+          "7": "Sesungguhnya dia benar-benar menjadi saksi atas hal itu (keingkarannya).",
+          "8": "Sesungguhnya cintanya pada harta benar-benar berlebihan.",
+          "9": "Maka, tidakkah dia mengetahui (apa yang akan dialaminya) apabila dikeluarkan apa yang ada di dalam kubur"
+        }
+      }
     }
+  }
 }

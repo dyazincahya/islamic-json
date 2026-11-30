@@ -1,136 +1,495 @@
 {
-    "109": {
-        "number": "109",
-        "name": "الكٰفرون",
-        "name_latin": "Al-Kafirun",
-        "number_of_ayah": "6",
-        "text": {
-            "1": "قُلْ يٰٓاَيُّهَا الْكٰفِرُوْنَۙ",
-            "2": "لَآ اَعْبُدُ مَا تَعْبُدُوْنَۙ",
-            "3": "وَلَآ اَنْتُمْ عٰبِدُوْنَ مَآ اَعْبُدُۚ",
-            "4": "وَلَآ اَنَا۠ عَابِدٌ مَّا عَبَدْتُّمْۙ",
-            "5": "وَلَآ اَنْتُمْ عٰبِدُوْنَ مَآ اَعْبُدُۗ",
-            "6": "لَكُمْ دِيْنُكُمْ وَلِيَ دِيْنِ ࣖ"
+  "109": {
+    "kemenag": {
+      "ayah": {
+        "1": {
+          "arabic": "قُلْ يٰٓاَيُّهَا الْكٰفِرُوْنَۙ",
+          "arabic_words": [
+            "قُلْ",
+            "يٰٓاَيُّهَا",
+            "الْكٰفِرُوْنَۙ"
+          ],
+          "ayah": 1,
+          "footnotes": null,
+          "id": 6208,
+          "juz": 30,
+          "kitabah": "قُلْ يٰٓاَيُّهَا الْكٰفِرُوْنَۙ",
+          "latin": "Qul yā ayyuhal-kāfirūn(a).",
+          "manzil": 7,
+          "page": 603,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " الكٰفرون",
+            "id": 109,
+            "latin": "Al-Kāfirūn",
+            "location": "Makkiyah",
+            "num_ayah": 6,
+            "page": 603,
+            "translation": "Orang-Orang kafir",
+            "transliteration": "Al-Kafirun"
+          },
+          "surah_id": 109,
+          "translation": "Katakanlah (Nabi Muhammad), “Wahai orang-orang kafir,",
+          "updated_at": null
         },
-        "translations": {
-            "id": {
-                "name": "Orang-Orang kafir",
-                "text": {
-                    "1": "Katakanlah (Muhammad), “Wahai orang-orang kafir!",
-                    "2": "aku tidak akan menyembah apa yang kamu sembah,",
-                    "3": "dan kamu bukan penyembah apa yang aku sembah,",
-                    "4": "dan aku tidak pernah menjadi penyembah apa yang kamu sembah,",
-                    "5": "dan kamu tidak pernah (pula) menjadi penyembah apa yang aku sembah.",
-                    "6": "Untukmu agamamu, dan untukku agamaku.”"
-                }
-            },
-            "en": {
-                "name": "al-Kafirun",
-                "text": {
-                    "1": "Say, \"O disbelievers.",
-                    "2": "I do not worship what you worship.",
-                    "3": "Nor do you worship what I worship.",
-                    "4": "Nor do I serve what you serve.",
-                    "5": "Nor do you serve what I serve.",
-                    "6": "You have your way, and I have my way.\""
-                }
-            }
+        "2": {
+          "arabic": "لَآ اَعْبُدُ مَا تَعْبُدُوْنَۙ",
+          "arabic_words": [
+            "لَآ",
+            "اَعْبُدُ",
+            "مَا",
+            "تَعْبُدُوْنَۙ"
+          ],
+          "ayah": 2,
+          "footnotes": null,
+          "id": 6209,
+          "juz": 30,
+          "kitabah": "لَآ اَعْبُدُ مَا تَعْبُدُوْنَۙ",
+          "latin": "Lā a‘budu mā ta‘budūn(a).",
+          "manzil": 7,
+          "page": 603,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " الكٰفرون",
+            "id": 109,
+            "latin": "Al-Kāfirūn",
+            "location": "Makkiyah",
+            "num_ayah": 6,
+            "page": 603,
+            "translation": "Orang-Orang kafir",
+            "transliteration": "Al-Kafirun"
+          },
+          "surah_id": 109,
+          "translation": "aku tidak akan menyembah apa yang kamu sembah.",
+          "updated_at": null
         },
-        "tafsir": {
-            "id": {
-                "text": {
-                    "1": "Dalam ayat-ayat ini, Allah memerintahkan Nabi Muhammad agar menyatakan kepada orang-orang kafir bahwa \"Tuhan\" yang mereka sembah bukanlah \"Tuhan\" yang ia sembah, karena mereka menyembah \"Tuhan\" yang memerlukan pembantu dan mempunyai anak atau menjelma dalam suatu bentuk atau dalam sesuatu rupa atau bentuk-bentuk lain yang mereka dakwakan. Sedang Nabi saw menyembah Tuhan yang tidak ada tandingan-Nya dan tidak ada sekutu bagi-Nya; tidak mempunyai anak dan istri. Akal tidak sanggup menerka bagaimana Dia, tidak ditentukan oleh tempat dan tidak terikat oleh masa, tidak memerlukan perantaraan dan tidak pula memerlukan penghubung.\n\nMaksud pernyataan itu adalah terdapat perbedaan sangat besar antara \"Tuhan\" yang disembah orang-orang kafir dengan \"Tuhan\" yang disembah Nabi Muhammad. Mereka menyifati tuhannya dengan sifat-sifat yang tidak layak sama sekali bagi Tuhan yang disembah Nabi.",
-                    "2": "Dalam ayat-ayat ini, Allah memerintahkan Nabi Muhammad agar menyatakan kepada orang-orang kafir bahwa \"Tuhan\" yang mereka sembah bukanlah \"Tuhan\" yang ia sembah, karena mereka menyembah \"Tuhan\" yang memerlukan pembantu dan mempunyai anak atau menjelma dalam suatu bentuk atau dalam sesuatu rupa atau bentuk-bentuk lain yang mereka dakwakan. Sedang Nabi saw menyembah Tuhan yang tidak ada tandingan-Nya dan tidak ada sekutu bagi-Nya; tidak mempunyai anak dan istri. Akal tidak sanggup menerka bagaimana Dia, tidak ditentukan oleh tempat dan tidak terikat oleh masa, tidak memerlukan perantaraan dan tidak pula memerlukan penghubung.\n\nMaksud pernyataan itu adalah terdapat perbedaan sangat besar antara \"Tuhan\" yang disembah orang-orang kafir dengan \"Tuhan\" yang disembah Nabi Muhammad. Mereka menyifati tuhannya dengan sifat-sifat yang tidak layak sama sekali bagi Tuhan yang disembah Nabi.",
-                    "3": "Selanjutnya Allah menambahkan lagi pernyataan yang diperintahkan untuk disampaikan kepada orang-orang kafir dengan menyatakan bahwa mereka tidak menyembah Tuhan yang didakwahkan Nabi Muhammad, karena sifat-sifat-Nya berlainan dengan sifat-sifat \"Tuhan\" yang mereka sembah dan tidak mungkin dipertemukan antara kedua macam sifat tersebut.",
-                    "4": "Sesudah Allah menyatakan tentang tidak mungkin ada persamaan sifat antara Tuhan yang disembah oleh Nabi saw dengan yang disembah oleh orang-orang kafir, maka dengan sendirinya tidak ada pula persamaan dalam hal ibadah. Tuhan yang disembah Nabi Muhammad adalah Tuhan yang Mahasuci dari sekutu dan tandingan, tidak menjelma pada seseorang atau memihak kepada suatu bangsa atau orang tertentu. Sedangkan \"Tuhan\" yang mereka sembah itu berbeda dari Tuhan yang tersebut di atas. Lagi pula ibadah nabi hanya untuk Allah saja, sedang ibadah mereka bercampur dengan syirik dan dicampuri dengan kelalaian dari Allah, maka yang demikian itu tidak dinamakan ibadah.\n\nPengulangan pernyataan yang sama seperti yang terdapat dalam ayat 3 dan 5 adalah untuk memperkuat dan membuat orang yang mengusulkan kepada Nabi saw berputus asa terhadap penolakan Nabi menyembah tuhan mereka selama setahun. Pengulangan seperti ini juga terdapat dalam Surah ar-Rahman/55 dan al-Mursalat/77. Hal ini adalah biasa dalam bahasa Arab.",
-                    "5": "Sesudah Allah menyatakan tentang tidak mungkin ada persamaan sifat antara Tuhan yang disembah oleh Nabi saw dengan yang disembah oleh orang-orang kafir, maka dengan sendirinya tidak ada pula persamaan dalam hal ibadah. Tuhan yang disembah Nabi Muhammad adalah Tuhan yang Mahasuci dari sekutu dan tandingan, tidak menjelma pada seseorang atau memihak kepada suatu bangsa atau orang tertentu. Sedangkan \"Tuhan\" yang mereka sembah itu berbeda dari Tuhan yang tersebut di atas. Lagi pula ibadah nabi hanya untuk Allah saja, sedang ibadah mereka bercampur dengan syirik dan dicampuri dengan kelalaian dari Allah, maka yang demikian itu tidak dinamakan ibadah.\n\nPengulangan pernyataan yang sama seperti yang terdapat dalam ayat 3 dan 5 adalah untuk memperkuat dan membuat orang yang mengusulkan kepada Nabi saw berputus asa terhadap penolakan Nabi menyembah tuhan mereka selama setahun. Pengulangan seperti ini juga terdapat dalam Surah ar-Rahman/55 dan al-Mursalat/77. Hal ini adalah biasa dalam bahasa Arab.",
-                    "6": "Kemudian dalam ayat ini, Allah mengancam orang-orang kafir dengan firman-Nya yaitu, \"Bagi kamu balasan atas amal perbuatanmu dan bagiku balasan atas amal perbuatanku.\" Dalam ayat lain Allah berfirman:\n\nBagi kami amalan kami, bagi kamu amalan kamu. (al-Baqarah/2: 139)"
-                }
-            }
+        "3": {
+          "arabic": "وَلَآ اَنْتُمْ عٰبِدُوْنَ مَآ اَعْبُدُۚ",
+          "arabic_words": [
+            "وَلَآ",
+            "اَنْتُمْ",
+            "عٰبِدُوْنَ",
+            "مَآ",
+            "اَعْبُدُۚ"
+          ],
+          "ayah": 3,
+          "footnotes": null,
+          "id": 6210,
+          "juz": 30,
+          "kitabah": "وَلَآ اَنْتُمْ عٰبِدُوْنَ مَآ اَعْبُدُۚ",
+          "latin": "Wa lā antum ‘ābidūna mā a‘bud(u).",
+          "manzil": 7,
+          "page": 603,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " الكٰفرون",
+            "id": 109,
+            "latin": "Al-Kāfirūn",
+            "location": "Makkiyah",
+            "num_ayah": 6,
+            "page": 603,
+            "translation": "Orang-Orang kafir",
+            "transliteration": "Al-Kafirun"
+          },
+          "surah_id": 109,
+          "translation": "Kamu juga bukan penyembah apa yang aku sembah.",
+          "updated_at": null
         },
-        "tajweed": {
-            "1": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 5,
-                    "end": 8
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 26,
-                    "end": 28
-                }
-            ],
-            "2": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 2,
-                    "end": 5
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 26,
-                    "end": 28
-                }
-            ],
-            "3": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 4,
-                    "end": 7
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 9,
-                    "end": 13
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 29,
-                    "end": 32
-                }
-            ],
-            "4": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 4,
-                    "end": 7
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 19,
-                    "end": 24
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 31,
-                    "end": 32
-                }
-            ],
-            "5": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 4,
-                    "end": 7
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 9,
-                    "end": 13
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 29,
-                    "end": 32
-                }
-            ],
-            "6": [
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 27,
-                    "end": 29
-                }
-            ]
+        "4": {
+          "arabic": "وَلَآ اَنَا۠ عَابِدٌ مَّا عَبَدْتُّمْۙ",
+          "arabic_words": [
+            "وَلَآ",
+            "اَنَا۠",
+            "عَابِدٌ",
+            "مَّا",
+            "عَبَدْتُّمْۙ"
+          ],
+          "ayah": 4,
+          "footnotes": null,
+          "id": 6211,
+          "juz": 30,
+          "kitabah": "وَلَآ اَنَا۠ عَابِدٌ مَّا عَبَدْتُّمْۙ",
+          "latin": "Wa lā ana ‘ābidum mā ‘abattum.",
+          "manzil": 7,
+          "page": 603,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " الكٰفرون",
+            "id": 109,
+            "latin": "Al-Kāfirūn",
+            "location": "Makkiyah",
+            "num_ayah": 6,
+            "page": 603,
+            "translation": "Orang-Orang kafir",
+            "transliteration": "Al-Kafirun"
+          },
+          "surah_id": 109,
+          "translation": "Aku juga tidak pernah menjadi penyembah apa yang kamu sembah.",
+          "updated_at": null
+        },
+        "5": {
+          "arabic": "وَلَآ اَنْتُمْ عٰبِدُوْنَ مَآ اَعْبُدُۗ",
+          "arabic_words": [
+            "وَلَآ",
+            "اَنْتُمْ",
+            "عٰبِدُوْنَ",
+            "مَآ",
+            "اَعْبُدُۗ"
+          ],
+          "ayah": 5,
+          "footnotes": null,
+          "id": 6212,
+          "juz": 30,
+          "kitabah": "وَلَآ اَنْتُمْ عٰبِدُوْنَ مَآ اَعْبُدُۗ",
+          "latin": "Wa lā antum ‘ābidūna mā a‘bud(u).",
+          "manzil": 7,
+          "page": 603,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " الكٰفرون",
+            "id": 109,
+            "latin": "Al-Kāfirūn",
+            "location": "Makkiyah",
+            "num_ayah": 6,
+            "page": 603,
+            "translation": "Orang-Orang kafir",
+            "transliteration": "Al-Kafirun"
+          },
+          "surah_id": 109,
+          "translation": "Kamu tidak pernah (pula) menjadi penyembah apa yang aku sembah.",
+          "updated_at": null
+        },
+        "6": {
+          "arabic": "لَكُمْ دِيْنُكُمْ وَلِيَ دِيْنِ ࣖ",
+          "arabic_words": [
+            "لَكُمْ",
+            "دِيْنُكُمْ",
+            "وَلِيَ",
+            "دِيْنِ ࣖ"
+          ],
+          "ayah": 6,
+          "footnotes": null,
+          "id": 6213,
+          "juz": 30,
+          "kitabah": "لَكُمْ دِيْنُكُمْ وَلِيَ دِيْنِ ࣖ",
+          "latin": "Lakum dīnukum wa liya dīn(i).",
+          "manzil": 7,
+          "page": 603,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " الكٰفرون",
+            "id": 109,
+            "latin": "Al-Kāfirūn",
+            "location": "Makkiyah",
+            "num_ayah": 6,
+            "page": 603,
+            "translation": "Orang-Orang kafir",
+            "transliteration": "Al-Kafirun"
+          },
+          "surah_id": 109,
+          "translation": "Untukmu agamamu dan untukku agamaku.”",
+          "updated_at": null
         }
+      },
+      "surah": {
+        "arabic": " الكٰفرون",
+        "id": 109,
+        "latin": "Al-Kāfirūn",
+        "location": "Makkiyah",
+        "num_ayah": 6,
+        "page": 603,
+        "translation": "Orang-Orang kafir",
+        "transliteration": "Al-Kafirun"
+      }
+    },
+    "name": " الكٰفرون",
+    "name_latin": "Al-Kafirun",
+    "number": "109",
+    "number_of_ayah": "6",
+    "tafsir": {
+      "id": {
+        "text": {
+          "1": "Dalam ayat-ayat ini, Allah memerintahkan Nabi Muhammad agar menyatakan kepada orang-orang kafir bahwa \"Tuhan\" yang mereka sembah bukanlah \"Tuhan\" yang ia sembah, karena mereka menyembah \"Tuhan\" yang memerlukan pembantu dan mempunyai anak atau menjelma dalam suatu bentuk atau dalam sesuatu rupa atau bentuk-bentuk lain yang mereka dakwakan. Sedang Nabi saw menyembah Tuhan yang tidak ada tandingan-Nya dan tidak ada sekutu bagi-Nya; tidak mempunyai anak dan istri. Akal tidak sanggup menerka bagaimana Dia, tidak ditentukan oleh tempat dan tidak terikat oleh masa, tidak memerlukan perantaraan dan tidak pula memerlukan penghubung.\n\nMaksud pernyataan itu adalah terdapat perbedaan sangat besar antara \"Tuhan\" yang disembah orang-orang kafir dengan \"Tuhan\" yang disembah Nabi Muhammad. Mereka menyifati tuhannya dengan sifat-sifat yang tidak layak sama sekali bagi Tuhan yang disembah Nabi.",
+          "2": "Dalam ayat-ayat ini, Allah memerintahkan Nabi Muhammad agar menyatakan kepada orang-orang kafir bahwa \"Tuhan\" yang mereka sembah bukanlah \"Tuhan\" yang ia sembah, karena mereka menyembah \"Tuhan\" yang memerlukan pembantu dan mempunyai anak atau menjelma dalam suatu bentuk atau dalam sesuatu rupa atau bentuk-bentuk lain yang mereka dakwakan. Sedang Nabi saw menyembah Tuhan yang tidak ada tandingan-Nya dan tidak ada sekutu bagi-Nya; tidak mempunyai anak dan istri. Akal tidak sanggup menerka bagaimana Dia, tidak ditentukan oleh tempat dan tidak terikat oleh masa, tidak memerlukan perantaraan dan tidak pula memerlukan penghubung.\n\nMaksud pernyataan itu adalah terdapat perbedaan sangat besar antara \"Tuhan\" yang disembah orang-orang kafir dengan \"Tuhan\" yang disembah Nabi Muhammad. Mereka menyifati tuhannya dengan sifat-sifat yang tidak layak sama sekali bagi Tuhan yang disembah Nabi.",
+          "3": "Selanjutnya Allah menambahkan lagi pernyataan yang diperintahkan untuk disampaikan kepada orang-orang kafir dengan menyatakan bahwa mereka tidak menyembah Tuhan yang didakwahkan Nabi Muhammad, karena sifat-sifat-Nya berlainan dengan sifat-sifat \"Tuhan\" yang mereka sembah dan tidak mungkin dipertemukan antara kedua macam sifat tersebut.",
+          "4": "Sesudah Allah menyatakan tentang tidak mungkin ada persamaan sifat antara Tuhan yang disembah oleh Nabi saw dengan yang disembah oleh orang-orang kafir, maka dengan sendirinya tidak ada pula persamaan dalam hal ibadah. Tuhan yang disembah Nabi Muhammad adalah Tuhan yang Mahasuci dari sekutu dan tandingan, tidak menjelma pada seseorang atau memihak kepada suatu bangsa atau orang tertentu. Sedangkan \"Tuhan\" yang mereka sembah itu berbeda dari Tuhan yang tersebut di atas. Lagi pula ibadah nabi hanya untuk Allah saja, sedang ibadah mereka bercampur dengan syirik dan dicampuri dengan kelalaian dari Allah, maka yang demikian itu tidak dinamakan ibadah.\n\nPengulangan pernyataan yang sama seperti yang terdapat dalam ayat 3 dan 5 adalah untuk memperkuat dan membuat orang yang mengusulkan kepada Nabi saw berputus asa terhadap penolakan Nabi menyembah tuhan mereka selama setahun. Pengulangan seperti ini juga terdapat dalam Surah ar-Rahman/55 dan al-Mursalat/77. Hal ini adalah biasa dalam bahasa Arab.",
+          "5": "Sesudah Allah menyatakan tentang tidak mungkin ada persamaan sifat antara Tuhan yang disembah oleh Nabi saw dengan yang disembah oleh orang-orang kafir, maka dengan sendirinya tidak ada pula persamaan dalam hal ibadah. Tuhan yang disembah Nabi Muhammad adalah Tuhan yang Mahasuci dari sekutu dan tandingan, tidak menjelma pada seseorang atau memihak kepada suatu bangsa atau orang tertentu. Sedangkan \"Tuhan\" yang mereka sembah itu berbeda dari Tuhan yang tersebut di atas. Lagi pula ibadah nabi hanya untuk Allah saja, sedang ibadah mereka bercampur dengan syirik dan dicampuri dengan kelalaian dari Allah, maka yang demikian itu tidak dinamakan ibadah.\n\nPengulangan pernyataan yang sama seperti yang terdapat dalam ayat 3 dan 5 adalah untuk memperkuat dan membuat orang yang mengusulkan kepada Nabi saw berputus asa terhadap penolakan Nabi menyembah tuhan mereka selama setahun. Pengulangan seperti ini juga terdapat dalam Surah ar-Rahman/55 dan al-Mursalat/77. Hal ini adalah biasa dalam bahasa Arab.",
+          "6": "Kemudian dalam ayat ini, Allah mengancam orang-orang kafir dengan firman-Nya yaitu, \"Bagi kamu balasan atas amal perbuatanmu dan bagiku balasan atas amal perbuatanku.\" Dalam ayat lain Allah berfirman:\n\nBagi kami amalan kami, bagi kamu amalan kamu. (al-Baqarah/2: 139)"
+        }
+      }
+    },
+    "tajweed": {
+      "1": [
+        {
+          "class": "madd-jaiz",
+          "end": 8,
+          "start": 5
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 28,
+          "start": 26
+        }
+      ],
+      "2": [
+        {
+          "class": "madd-jaiz",
+          "end": 5,
+          "start": 2
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 28,
+          "start": 26
+        }
+      ],
+      "3": [
+        {
+          "class": "madd-jaiz",
+          "end": 7,
+          "start": 4
+        },
+        {
+          "class": "ikhfa",
+          "end": 13,
+          "start": 9
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 32,
+          "start": 29
+        }
+      ],
+      "4": [
+        {
+          "class": "madd-jaiz",
+          "end": 7,
+          "start": 4
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 24,
+          "start": 19
+        },
+        {
+          "class": "qalqalah",
+          "end": 32,
+          "start": 31
+        }
+      ],
+      "5": [
+        {
+          "class": "madd-jaiz",
+          "end": 7,
+          "start": 4
+        },
+        {
+          "class": "ikhfa",
+          "end": 13,
+          "start": 9
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 32,
+          "start": 29
+        }
+      ],
+      "6": [
+        {
+          "class": "madd-arid-lissukun",
+          "end": 29,
+          "start": 27
+        }
+      ]
+    },
+    "tajweed_basic": {
+      "1": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "ecb09c80af1ca7451a43b9d9322067662c10f944e1c576be7f0006552b0542da",
+          "ayah": 1,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 109
+        },
+        "payload_sha256": "0152d949f69087efa2d8292dcf7851e009cd2c68b27559268a5c091c8865d578",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "2": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "4608afd695797893a224b6f1019cc0aaf32926705caf883749bfb1a4471aebfa",
+          "ayah": 2,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 109
+        },
+        "payload_sha256": "1081be34b1bdf07b5db45d6cf71f40c399a77a41957dd1eb7319b2b82ad46dfe",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "3": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 11,
+              "rule": "ikhfa",
+              "start": 9
+            }
+          ],
+          "arabic_sha256": "c242a7f0b11786cc3445d526890a1a84b783732c2e92c971ea9132a53074d473",
+          "ayah": 3,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 109
+        },
+        "payload_sha256": "7140da8193a9b2e18f1895d1b3c73466fa51aeeb1c2181360cadbb3cbdcd3293",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "4": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 25,
+              "rule": "idgham-bighunnah",
+              "start": 19
+            }
+          ],
+          "arabic_sha256": "396dd72eb896b180e958ce2b0a62292675497d41bfaed85c71396cc550e44f7d",
+          "ayah": 4,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 109
+        },
+        "payload_sha256": "383d74c7704302ce26945b156adc636ce65a0ea03d2147b77aa15ce224c9396d",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "5": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 11,
+              "rule": "ikhfa",
+              "start": 9
+            }
+          ],
+          "arabic_sha256": "d3d3ca8ea2875ecdea81d571b8fc2cacb95293122869bee69500170d483c9946",
+          "ayah": 5,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 109
+        },
+        "payload_sha256": "dfecc7f947ee4bed5af2197fe585a638ef45dd134578b69f09c3e072956fe582",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "6": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 6,
+              "rule": "izhar-syafawi",
+              "start": 4
+            },
+            {
+              "end": 17,
+              "rule": "izhar-syafawi",
+              "start": 15
+            }
+          ],
+          "arabic_sha256": "02be8bc73c1bd45788e36eb2d1fdf941ec1c1c3b398bea7203b9f4ff9c36381f",
+          "ayah": 6,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 109
+        },
+        "payload_sha256": "e204e9cb2433600304e8f8672c8b27dfb91cd26581492dca415c3b465ad4fc61",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      }
+    },
+    "text": {
+      "1": "قُلْ يٰٓاَيُّهَا الْكٰفِرُوْنَۙ",
+      "2": "لَآ اَعْبُدُ مَا تَعْبُدُوْنَۙ",
+      "3": "وَلَآ اَنْتُمْ عٰبِدُوْنَ مَآ اَعْبُدُۚ",
+      "4": "وَلَآ اَنَا۠ عَابِدٌ مَّا عَبَدْتُّمْۙ",
+      "5": "وَلَآ اَنْتُمْ عٰبِدُوْنَ مَآ اَعْبُدُۗ",
+      "6": "لَكُمْ دِيْنُكُمْ وَلِيَ دِيْنِ ࣖ"
+    },
+    "translations": {
+      "en": {
+        "name": "al-Kafirun",
+        "text": {
+          "1": "Say, \"O disbelievers.",
+          "2": "I do not worship what you worship.",
+          "3": "Nor do you worship what I worship.",
+          "4": "Nor do I serve what you serve.",
+          "5": "Nor do you serve what I serve.",
+          "6": "You have your way, and I have my way.\""
+        }
+      },
+      "id": {
+        "name": "Orang-Orang kafir",
+        "text": {
+          "1": "Katakanlah (Nabi Muhammad), “Wahai orang-orang kafir,",
+          "2": "aku tidak akan menyembah apa yang kamu sembah.",
+          "3": "Kamu juga bukan penyembah apa yang aku sembah.",
+          "4": "Aku juga tidak pernah menjadi penyembah apa yang kamu sembah.",
+          "5": "Kamu tidak pernah (pula) menjadi penyembah apa yang aku sembah.",
+          "6": "Untukmu agamamu dan untukku agamaku.”"
+        }
+      }
     }
+  }
 }

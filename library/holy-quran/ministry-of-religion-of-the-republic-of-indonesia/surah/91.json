@@ -1,190 +1,1048 @@
 {
-    "91": {
-        "number": "91",
-        "name": "الشمس",
-        "name_latin": "Asy-Syams",
-        "number_of_ayah": "15",
-        "text": {
-            "1": "وَالشَّمْسِ وَضُحٰىهَاۖ",
-            "2": "وَالْقَمَرِ اِذَا تَلٰىهَاۖ",
-            "3": "وَالنَّهَارِ اِذَا جَلّٰىهَاۖ",
-            "4": "وَالَّيْلِ اِذَا يَغْشٰىهَاۖ",
-            "5": "وَالسَّمَاۤءِ وَمَا بَنٰىهَاۖ",
-            "6": "وَالْاَرْضِ وَمَا طَحٰىهَاۖ",
-            "7": "وَنَفْسٍ وَّمَا سَوّٰىهَاۖ",
-            "8": "فَاَلْهَمَهَا فُجُوْرَهَا وَتَقْوٰىهَاۖ",
-            "9": "قَدْ اَفْلَحَ مَنْ زَكّٰىهَاۖ",
-            "10": "وَقَدْ خَابَ مَنْ دَسّٰىهَاۗ",
-            "11": "كَذَّبَتْ ثَمُوْدُ بِطَغْوٰىهَآ  ۖ",
-            "12": "اِذِ انْۢبَعَثَ اَشْقٰىهَاۖ",
-            "13": "فَقَالَ لَهُمْ رَسُوْلُ اللّٰهِ نَاقَةَ اللّٰهِ وَسُقْيٰهَاۗ",
-            "14": "فَكَذَّبُوْهُ فَعَقَرُوْهَاۖ فَدَمْدَمَ عَلَيْهِمْ رَبُّهُمْ بِذَنْۢبِهِمْ فَسَوّٰىهَاۖ",
-            "15": "وَلَا يَخَافُ عُقْبٰهَا ࣖ"
+  "91": {
+    "kemenag": {
+      "ayah": {
+        "1": {
+          "arabic": "وَالشَّمْسِ وَضُحٰىهَاۖ",
+          "arabic_words": [
+            "وَالشَّمْسِ",
+            "وَضُحٰىهَاۖ"
+          ],
+          "ayah": 1,
+          "footnotes": null,
+          "id": 6044,
+          "juz": 30,
+          "kitabah": "وَالشَّمْسِ وَضُحٰىهَاۖ",
+          "latin": "Wasy-syamsi wa ḍuḥāhā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الشّمس",
+            "id": 91,
+            "latin": "Asy-Syams",
+            "location": "Makkiyah",
+            "num_ayah": 15,
+            "page": 595,
+            "translation": "Matahari",
+            "transliteration": "Asy-Syams"
+          },
+          "surah_id": 91,
+          "translation": "Demi matahari dan sinarnya pada waktu duha (ketika matahari naik sepenggalah),",
+          "updated_at": null
         },
-        "translations": {
-            "id": {
-                "name": "Matahari",
-                "text": {
-                    "1": "Demi matahari dan sinarnya pada pagi hari,",
-                    "2": "demi bulan apabila mengiringinya,",
-                    "3": "demi siang apabila menampakkannya,",
-                    "4": "demi malam apabila menutupinya (gelap gulita),",
-                    "5": "demi langit serta pembinaannya (yang menakjubkan),",
-                    "6": "demi bumi serta penghamparannya,",
-                    "7": "demi jiwa serta penyempurnaan (ciptaan)nya,",
-                    "8": "maka Dia mengilhamkan kepadanya (jalan) kejahatan dan ketakwaannya,",
-                    "9": "sungguh beruntung orang yang menyucikannya (jiwa itu),",
-                    "10": "dan sungguh rugi orang yang mengotorinya.",
-                    "11": "(Kaum) samud telah mendustakan (rasulnya) karena mereka melampaui batas (zalim),",
-                    "12": "ketika bangkit orang yang paling celaka di antara mereka,",
-                    "13": "lalu Rasul Allah (Saleh) berkata kepada mereka, “(Biarkanlah) unta betina dari Allah ini dengan minumannya.”",
-                    "14": "Namun mereka mendustakannya dan menyembelihnya, karena itu Tuhan membinasakan mereka karena dosanya, lalu diratakan-Nya (dengan tanah),",
-                    "15": "dan Dia tidak takut terhadap akibatnya."
-                }
-            },
-            "en": {
-                "name": "asy-Syams",
-                "text": {
-                    "1": "By the sun and its radiance.",
-                    "2": "And the moon as it follows it.",
-                    "3": "And the day as it reveals it.",
-                    "4": "And the night as it conceals it.",
-                    "5": "And the sky and He who built it.",
-                    "6": "And the earth and He who spread it.",
-                    "7": "And the soul and He who proportioned it.",
-                    "8": "And inspired it with its wickedness and its righteousness.",
-                    "9": "Successful is he who purifies it.",
-                    "10": "Failing is he who corrupts it.",
-                    "11": "Thamood denied in its pride.",
-                    "12": "When it followed its most wicked.",
-                    "13": "The messenger of God said to them, \"This is the she-camel of God, so let her drink.\"",
-                    "14": "But they called him a liar, and hamstrung her. So their Lord crushed them for their sin, and leveled it.",
-                    "15": "And He does not fear its sequel."
-                }
-            }
+        "10": {
+          "arabic": "وَقَدْ خَابَ مَنْ دَسّٰىهَاۗ",
+          "arabic_words": [
+            "وَقَدْ",
+            "خَابَ",
+            "مَنْ",
+            "دَسّٰىهَاۗ"
+          ],
+          "ayah": 10,
+          "footnotes": null,
+          "id": 6053,
+          "juz": 30,
+          "kitabah": "وَقَدْ خَابَ مَنْ دَسّٰىهَاۗ",
+          "latin": "Wa qad khāba man dassāhā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الشّمس",
+            "id": 91,
+            "latin": "Asy-Syams",
+            "location": "Makkiyah",
+            "num_ayah": 15,
+            "page": 595,
+            "translation": "Matahari",
+            "transliteration": "Asy-Syams"
+          },
+          "surah_id": 91,
+          "translation": "dan sungguh rugi orang yang mengotorinya.",
+          "updated_at": null
         },
-        "tafsir": {
-            "id": {
-                "text": {
-                    "1": "Allah bersumpah dengan matahari dan cahayanya pada waktu duha yang sangat terang dan kontras dengan sesaat sebelumnya di mana kegelapan menutup alam ini. Kemudian Allah bersumpah dengan bulan yang bertolak belakang dengan matahari, sebab ia bukan sumber cahaya tetapi hanya menerima cahaya dari matahari.\n\nMenurut kajian ilmiah, cahaya di pagi hari adalah yang paling lengkap kekayaan panjang gelombangnya. Oleh karena itu, cahaya matahari pagi paling baik khasiatnya bagi manusia. Matahari adalah sumber energi utama bagi manusia, sedang cahayanya terdiri dari cahaya tampak, inframerah, dan ultraviolet. Cahaya tampak memiliki tujuh spektrum yang berbeda dan masing-masing memiliki kegunaan yang berbeda bagi tubuh manusia. Adapun inframerah bermanfaat untuk mengurangi rasa sakit pada otot-otot, dan ultraviolet berfungsi sebagai fitokatalis yang mempercepat perubahan pro-vitamin D yang ada pada kulit manusia menjadi vitamin D.",
-                    "2": "Allah bersumpah dengan matahari dan cahayanya pada waktu duha yang sangat terang dan kontras dengan sesaat sebelumnya di mana kegelapan menutup alam ini. Kemudian Allah bersumpah dengan bulan yang bertolak belakang dengan matahari, sebab ia bukan sumber cahaya tetapi hanya menerima cahaya dari matahari.\n\nMenurut kajian ilmiah, cahaya di pagi hari adalah yang paling lengkap kekayaan panjang gelombangnya. Oleh karena itu, cahaya matahari pagi paling baik khasiatnya bagi manusia. Matahari adalah sumber energi utama bagi manusia, sedang cahayanya terdiri dari cahaya tampak, inframerah, dan ultraviolet. Cahaya tampak memiliki tujuh spektrum yang berbeda dan masing-masing memiliki kegunaan yang berbeda bagi tubuh manusia. Adapun inframerah bermanfaat untuk mengurangi rasa sakit pada otot-otot, dan ultraviolet berfungsi sebagai fitokatalis yang mempercepat perubahan pro-vitamin D yang ada pada kulit manusia menjadi vitamin D.",
-                    "3": "Selanjutnya Allah bersumpah dengan siang dan malam. Siang menampakkan matahari, sedangkan malam menyembunyikan matahari. Dengan ini, Allah memberikan isyarat tentang sistem perputaran bulan dan bumi terhadap matahari sebagai penanda waktu bagi manusia. Perputaran bumi terhadap matahari menimbulkan sistem penanda waktu syamsiah sedang perputaran bulan terhadap bumi menimbulkan penanda waktu qomariyah. Pergerakan ketiga benda langit ini yang begitu terstruktur tersebut menunjukkan betapa kuasa Allah.",
-                    "4": "Selanjutnya Allah bersumpah dengan siang dan malam. Siang menampakkan matahari, sedangkan malam menyembunyikan matahari. Dengan ini, Allah memberikan isyarat tentang sistem perputaran bulan dan bumi terhadap matahari sebagai penanda waktu bagi manusia. Perputaran bumi terhadap matahari menimbulkan sistem penanda waktu syamsiah sedang perputaran bulan terhadap bumi menimbulkan penanda waktu qomariyah. Pergerakan ketiga benda langit ini yang begitu terstruktur tersebut menunjukkan betapa kuasa Allah.",
-                    "5": "Selanjutnya lagi, Allah bersumpah dengan langit dan bumi. Langit, yaitu kosmos beserta segala isinya, menyangga langit itu sehingga tetap berfungsi sebagai atap bumi. Dan bumi itu terhampar sehingga menyediakan potensi-potensi yang dapat dimanfaatkan manusia untuk hidup di atasnya.",
-                    "6": "Selanjutnya lagi, Allah bersumpah dengan langit dan bumi. Langit, yaitu kosmos beserta segala isinya, menyangga langit itu sehingga tetap berfungsi sebagai atap bumi. Dan bumi itu terhampar sehingga menyediakan potensi-potensi yang dapat dimanfaatkan manusia untuk hidup di atasnya.",
-                    "7": "Terakhir, Allah bersumpah dengan diri manusia yang telah Ia ciptakan dengan kondisi fisik dan psikis yang sempurna. Setelah menciptakannya secara sempurna, Allah memasukkan ke dalam diri manusia potensi jahat dan baik.",
-                    "8": "Terakhir, Allah bersumpah dengan diri manusia yang telah Ia ciptakan dengan kondisi fisik dan psikis yang sempurna. Setelah menciptakannya secara sempurna, Allah memasukkan ke dalam diri manusia potensi jahat dan baik.",
-                    "9": "Dalam ayat-ayat ini, Allah menegaskan pesan yang begitu pentingnya sehingga untuk itu Ia perlu bersumpah. Pesan itu adalah bahwa orang yang membersihkan dirinya, yaitu mengendalikan dirinya sehingga hanya mengerjakan perbuatan-perbuatan baik, akan beruntung, yaitu bahagia di dunia dan terutama di akhirat. Sedangkan orang yang mengotori dirinya, yaitu mengikuti hawa nafsunya sehingga melakukan perbuatan-perbuatan dosa, akan celaka, yaitu tidak bahagia di dunia dan di akhirat masuk neraka.",
-                    "10": "Dalam ayat-ayat ini, Allah menegaskan pesan yang begitu pentingnya sehingga untuk itu Ia perlu bersumpah. Pesan itu adalah bahwa orang yang membersihkan dirinya, yaitu mengendalikan dirinya sehingga hanya mengerjakan perbuatan-perbuatan baik, akan beruntung, yaitu bahagia di dunia dan terutama di akhirat. Sedangkan orang yang mengotori dirinya, yaitu mengikuti hawa nafsunya sehingga melakukan perbuatan-perbuatan dosa, akan celaka, yaitu tidak bahagia di dunia dan di akhirat masuk neraka.",
-                    "11": "Kaum Samud adalah umat Nabi Saleh. Mereka telah mendustakan dan mengingkari kenabian dan ajaran-ajaran yang dibawa Nabi Saleh dari Allah. Nabi Saleh diberi mukjizat oleh Allah sebagai ujian bagi kaumnya, yaitu seekor unta betina yang dijelmakan dari sebuah batu besar, untuk menandingi keahlian kaum itu yang sangat piawai dalam seni patung dari batu. Bila mereka piawai dalam seni patung sehingga patung itu terlihat bagaikan hidup, maka mukjizat Nabi Saleh adalah menjelmakan seekor unta betina yang benar-benar hidup dari sebuah batu. Akan tetapi, mereka tidak mengakuinya, dan berusaha membunuh unta itu.",
-                    "12": "Awal kecelakaan bagi kaum Samud adalah ketika tampil seorang yang paling jahat dari mereka, yaitu Qudar bin Salif. Ia adalah seorang yang sangat berani, perkasa, dan bengis. Ia datang memprovokasi kaumnya untuk membunuh unta betina mukjizat Nabi Saleh.",
-                    "13": "Nabi Saleh memperingatkan kaumnya agar tidak mengganggu unta itu. Ia memperingatkan bahwa unta itu adalah mukjizat dari Allah, dan haknya untuk memperoleh minum berselang hari dengan mereka, harus dihormati. Ia memperingatkan pula bahwa bila mereka mengganggunya, mereka akan mendapat bahaya.",
-                    "14": "Akan tetapi, kaumnya memandang Nabi Saleh bohong, begitu juga unta itu sebagai mukjizat, dan menganggap sepi peringatan Nabi Saleh tersebut. Unta itu mereka tangkap beramai-ramai, lalu Qudar bin Salif membunuhnya dengan cara memotong-motongnya. Akhirnya Allah meratakan negeri mereka dengan tanah, dengan mengirim petir yang menggelegar yang diiringi gempa yang dahsyat, sebagai balasan pembangkangan dan dosa-dosa mereka.",
-                    "15": "Allah tidak peduli bencana yang Ia timpakan kepada mereka dengan korban yang begitu besar. Hal itu karena pembangkangan mereka yang sudah sangat keterlaluan, yaitu membunuh unta betina (mukjizat) yang diturunkan-Nya kepada nabi-Nya."
-                }
-            }
+        "11": {
+          "arabic": "كَذَّبَتْ ثَمُوْدُ بِطَغْوٰىهَآ  ۖ",
+          "arabic_words": [
+            "كَذَّبَتْ",
+            "ثَمُوْدُ",
+            "بِطَغْوٰىهَآ ۖ"
+          ],
+          "ayah": 11,
+          "footnotes": null,
+          "id": 6054,
+          "juz": 30,
+          "kitabah": "كَذَّبَتْ ثَمُوْدُ بِطَغْوٰىهَآ  ۖ",
+          "latin": "Każżabat ṡamūdu biṭagwāhā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الشّمس",
+            "id": 91,
+            "latin": "Asy-Syams",
+            "location": "Makkiyah",
+            "num_ayah": 15,
+            "page": 595,
+            "translation": "Matahari",
+            "transliteration": "Asy-Syams"
+          },
+          "surah_id": 91,
+          "translation": "(Kaum) Samud telah mendustakan (rasulnya) karena mereka melampaui batas ",
+          "updated_at": null
         },
-        "tajweed": {
-            "1": [],
-            "2": [],
-            "3": [
-                {
-                    "class": "ghunnah",
-                    "start": 4,
-                    "end": 6
-                }
-            ],
-            "4": [],
-            "5": [
-                {
-                    "class": "madd-wajib",
-                    "start": 9,
-                    "end": 11
-                }
-            ],
-            "6": [],
-            "7": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 6,
-                    "end": 11
-                }
-            ],
-            "8": [
-                {
-                    "class": "qalqalah",
-                    "start": 30,
-                    "end": 31
-                }
-            ],
-            "9": [
-                {
-                    "class": "qalqalah",
-                    "start": 2,
-                    "end": 3
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 16,
-                    "end": 21
-                }
-            ],
-            "10": [
-                {
-                    "class": "qalqalah",
-                    "start": 4,
-                    "end": 5
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 15,
-                    "end": 20
-                }
-            ],
-            "11": [],
-            "12": [
-                {
-                    "class": "iqlab",
-                    "start": 6,
-                    "end": 8
-                },
-                {
-                    "class": "iqlab",
-                    "start": 8,
-                    "end": 10
-                }
-            ],
-            "13": [
-                {
-                    "class": "qalqalah",
-                    "start": 52,
-                    "end": 53
-                }
-            ],
-            "14": [
-                {
-                    "class": "ikhfa-syafawi",
-                    "start": 58,
-                    "end": 63
-                },
-                {
-                    "class": "iqlab",
-                    "start": 65,
-                    "end": 67
-                },
-                {
-                    "class": "iqlab",
-                    "start": 67,
-                    "end": 69
-                }
-            ],
-            "15": [
-                {
-                    "class": "qalqalah",
-                    "start": 16,
-                    "end": 17
-                }
-            ]
+        "12": {
+          "arabic": "اِذِ انْۢبَعَثَ اَشْقٰىهَاۖ",
+          "arabic_words": [
+            "اِذِ",
+            "انْۢبَعَثَ",
+            "اَشْقٰىهَاۖ"
+          ],
+          "ayah": 12,
+          "footnotes": null,
+          "id": 6055,
+          "juz": 30,
+          "kitabah": "اِذِ انْۢبَعَثَ اَشْقٰىهَاۖ",
+          "latin": "Iżimba‘aṡa asyqāhā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الشّمس",
+            "id": 91,
+            "latin": "Asy-Syams",
+            "location": "Makkiyah",
+            "num_ayah": 15,
+            "page": 595,
+            "translation": "Matahari",
+            "transliteration": "Asy-Syams"
+          },
+          "surah_id": 91,
+          "translation": "ketika orang yang paling celaka di antara mereka bangkit (untuk menyembelih unta betina Allah).",
+          "updated_at": null
+        },
+        "13": {
+          "arabic": "فَقَالَ لَهُمْ رَسُوْلُ اللّٰهِ نَاقَةَ اللّٰهِ وَسُقْيٰهَاۗ",
+          "arabic_words": [
+            "فَقَالَ",
+            "لَهُمْ",
+            "رَسُوْلُ",
+            "اللّٰهِ",
+            "نَاقَةَ",
+            "اللّٰهِ",
+            "وَسُقْيٰهَاۗ"
+          ],
+          "ayah": 13,
+          "footnotes": null,
+          "id": 6056,
+          "juz": 30,
+          "kitabah": "فَقَالَ لَهُمْ رَسُوْلُ اللّٰهِ نَاقَةَ اللّٰهِ وَسُقْيٰهَاۗ",
+          "latin": "Fa qāla lahum rasūlullāhi nāqatallāhi wa suqyāhā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الشّمس",
+            "id": 91,
+            "latin": "Asy-Syams",
+            "location": "Makkiyah",
+            "num_ayah": 15,
+            "page": 595,
+            "translation": "Matahari",
+            "transliteration": "Asy-Syams"
+          },
+          "surah_id": 91,
+          "translation": "Rasul Allah (Saleh) lalu berkata kepada mereka, “(Biarkanlah) unta betina Allah ini beserta minumannya.”",
+          "updated_at": null
+        },
+        "14": {
+          "arabic": "فَكَذَّبُوْهُ فَعَقَرُوْهَاۖ فَدَمْدَمَ عَلَيْهِمْ رَبُّهُمْ بِذَنْۢبِهِمْ فَسَوّٰىهَاۖ",
+          "arabic_words": [
+            "فَكَذَّبُوْهُ",
+            "فَعَقَرُوْهَاۖ",
+            "فَدَمْدَمَ",
+            "عَلَيْهِمْ",
+            "رَبُّهُمْ",
+            "بِذَنْۢبِهِمْ",
+            "فَسَوّٰىهَاۖ"
+          ],
+          "ayah": 14,
+          "footnotes": null,
+          "id": 6057,
+          "juz": 30,
+          "kitabah": "فَكَذَّبُوْهُ فَعَقَرُوْهَاۖ فَدَمْدَمَ عَلَيْهِمْ رَبُّهُمْ بِذَنْۢبِهِمْ فَسَوّٰىهَاۖ",
+          "latin": "Fa każżabūhu fa ‘aqarūhā fa damdama ‘alaihim rabbuhum biżambihim fa sawwāhā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الشّمس",
+            "id": 91,
+            "latin": "Asy-Syams",
+            "location": "Makkiyah",
+            "num_ayah": 15,
+            "page": 595,
+            "translation": "Matahari",
+            "transliteration": "Asy-Syams"
+          },
+          "surah_id": 91,
+          "translation": "Namun, mereka kemudian mendustakannya (Saleh) dan menyembelih (unta betina) itu. Maka, Tuhan membinasakan mereka karena dosa-dosanya, lalu meratakan mereka (dengan tanah).",
+          "updated_at": null
+        },
+        "15": {
+          "arabic": "وَلَا يَخَافُ عُقْبٰهَا ࣖ",
+          "arabic_words": [
+            "وَلَا",
+            "يَخَافُ",
+            "عُقْبٰهَا ࣖ"
+          ],
+          "ayah": 15,
+          "footnotes": null,
+          "id": 6058,
+          "juz": 30,
+          "kitabah": "وَلَا يَخَافُ عُقْبٰهَا ࣖ",
+          "latin": "Wa lā yakhāfu ‘uqbāhā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الشّمس",
+            "id": 91,
+            "latin": "Asy-Syams",
+            "location": "Makkiyah",
+            "num_ayah": 15,
+            "page": 595,
+            "translation": "Matahari",
+            "transliteration": "Asy-Syams"
+          },
+          "surah_id": 91,
+          "translation": "Dia tidak takut terhadap akibatnya.",
+          "updated_at": null
+        },
+        "2": {
+          "arabic": "وَالْقَمَرِ اِذَا تَلٰىهَاۖ",
+          "arabic_words": [
+            "وَالْقَمَرِ",
+            "اِذَا",
+            "تَلٰىهَاۖ"
+          ],
+          "ayah": 2,
+          "footnotes": null,
+          "id": 6045,
+          "juz": 30,
+          "kitabah": "وَالْقَمَرِ اِذَا تَلٰىهَاۖ",
+          "latin": "Wal-qamari iżā talāhā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الشّمس",
+            "id": 91,
+            "latin": "Asy-Syams",
+            "location": "Makkiyah",
+            "num_ayah": 15,
+            "page": 595,
+            "translation": "Matahari",
+            "transliteration": "Asy-Syams"
+          },
+          "surah_id": 91,
+          "translation": "demi bulan saat mengiringinya,",
+          "updated_at": null
+        },
+        "3": {
+          "arabic": "وَالنَّهَارِ اِذَا جَلّٰىهَاۖ",
+          "arabic_words": [
+            "وَالنَّهَارِ",
+            "اِذَا",
+            "جَلّٰىهَاۖ"
+          ],
+          "ayah": 3,
+          "footnotes": null,
+          "id": 6046,
+          "juz": 30,
+          "kitabah": "وَالنَّهَارِ اِذَا جَلّٰىهَاۖ",
+          "latin": "Wan-nahāri iżā jallāhā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الشّمس",
+            "id": 91,
+            "latin": "Asy-Syams",
+            "location": "Makkiyah",
+            "num_ayah": 15,
+            "page": 595,
+            "translation": "Matahari",
+            "transliteration": "Asy-Syams"
+          },
+          "surah_id": 91,
+          "translation": "demi siang saat menampakkannya,",
+          "updated_at": null
+        },
+        "4": {
+          "arabic": "وَالَّيْلِ اِذَا يَغْشٰىهَاۖ",
+          "arabic_words": [
+            "وَالَّيْلِ",
+            "اِذَا",
+            "يَغْشٰىهَاۖ"
+          ],
+          "ayah": 4,
+          "footnotes": null,
+          "id": 6047,
+          "juz": 30,
+          "kitabah": "وَالَّيْلِ اِذَا يَغْشٰىهَاۖ",
+          "latin": "Wal-laili iżā yagsyāhā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الشّمس",
+            "id": 91,
+            "latin": "Asy-Syams",
+            "location": "Makkiyah",
+            "num_ayah": 15,
+            "page": 595,
+            "translation": "Matahari",
+            "transliteration": "Asy-Syams"
+          },
+          "surah_id": 91,
+          "translation": "demi malam saat menutupinya (gelap gulita),",
+          "updated_at": null
+        },
+        "5": {
+          "arabic": "وَالسَّمَاۤءِ وَمَا بَنٰىهَاۖ",
+          "arabic_words": [
+            "وَالسَّمَاۤءِ",
+            "وَمَا",
+            "بَنٰىهَاۖ"
+          ],
+          "ayah": 5,
+          "footnotes": null,
+          "id": 6048,
+          "juz": 30,
+          "kitabah": "وَالسَّمَاۤءِ وَمَا بَنٰىهَاۖ",
+          "latin": "Was-samā'i wa mā banāhā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الشّمس",
+            "id": 91,
+            "latin": "Asy-Syams",
+            "location": "Makkiyah",
+            "num_ayah": 15,
+            "page": 595,
+            "translation": "Matahari",
+            "transliteration": "Asy-Syams"
+          },
+          "surah_id": 91,
+          "translation": "demi langit serta pembuatannya,",
+          "updated_at": null
+        },
+        "6": {
+          "arabic": "وَالْاَرْضِ وَمَا طَحٰىهَاۖ",
+          "arabic_words": [
+            "وَالْاَرْضِ",
+            "وَمَا",
+            "طَحٰىهَاۖ"
+          ],
+          "ayah": 6,
+          "footnotes": null,
+          "id": 6049,
+          "juz": 30,
+          "kitabah": "وَالْاَرْضِ وَمَا طَحٰىهَاۖ",
+          "latin": "Wal-arḍi wa mā ṭaḥāhā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الشّمس",
+            "id": 91,
+            "latin": "Asy-Syams",
+            "location": "Makkiyah",
+            "num_ayah": 15,
+            "page": 595,
+            "translation": "Matahari",
+            "transliteration": "Asy-Syams"
+          },
+          "surah_id": 91,
+          "translation": " demi bumi serta penghamparannya,",
+          "updated_at": null
+        },
+        "7": {
+          "arabic": "وَنَفْسٍ وَّمَا سَوّٰىهَاۖ",
+          "arabic_words": [
+            "وَنَفْسٍ",
+            "وَّمَا",
+            "سَوّٰىهَاۖ"
+          ],
+          "ayah": 7,
+          "footnotes": null,
+          "id": 6050,
+          "juz": 30,
+          "kitabah": "وَنَفْسٍ وَّمَا سَوّٰىهَاۖ",
+          "latin": "Wa nafsiw wa mā sawwāhā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الشّمس",
+            "id": 91,
+            "latin": "Asy-Syams",
+            "location": "Makkiyah",
+            "num_ayah": 15,
+            "page": 595,
+            "translation": "Matahari",
+            "transliteration": "Asy-Syams"
+          },
+          "surah_id": 91,
+          "translation": "dan demi jiwa serta penyempurnaan (ciptaan)-nya,",
+          "updated_at": null
+        },
+        "8": {
+          "arabic": "فَاَلْهَمَهَا فُجُوْرَهَا وَتَقْوٰىهَاۖ",
+          "arabic_words": [
+            "فَاَلْهَمَهَا",
+            "فُجُوْرَهَا",
+            "وَتَقْوٰىهَاۖ"
+          ],
+          "ayah": 8,
+          "footnotes": null,
+          "id": 6051,
+          "juz": 30,
+          "kitabah": "فَاَلْهَمَهَا فُجُوْرَهَا وَتَقْوٰىهَاۖ",
+          "latin": "Fa alhamahā fujūrahā wa taqwāhā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الشّمس",
+            "id": 91,
+            "latin": "Asy-Syams",
+            "location": "Makkiyah",
+            "num_ayah": 15,
+            "page": 595,
+            "translation": "Matahari",
+            "transliteration": "Asy-Syams"
+          },
+          "surah_id": 91,
+          "translation": "lalu Dia mengilhamkan kepadanya (jalan) kejahatan dan ketakwaannya,",
+          "updated_at": null
+        },
+        "9": {
+          "arabic": "قَدْ اَفْلَحَ مَنْ زَكّٰىهَاۖ",
+          "arabic_words": [
+            "قَدْ",
+            "اَفْلَحَ",
+            "مَنْ",
+            "زَكّٰىهَاۖ"
+          ],
+          "ayah": 9,
+          "footnotes": null,
+          "id": 6052,
+          "juz": 30,
+          "kitabah": "قَدْ اَفْلَحَ مَنْ زَكّٰىهَاۖ",
+          "latin": "Qad aflaḥa man zakkāhā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": "الشّمس",
+            "id": 91,
+            "latin": "Asy-Syams",
+            "location": "Makkiyah",
+            "num_ayah": 15,
+            "page": 595,
+            "translation": "Matahari",
+            "transliteration": "Asy-Syams"
+          },
+          "surah_id": 91,
+          "translation": "sungguh beruntung orang yang menyucikannya (jiwa itu)",
+          "updated_at": null
         }
+      },
+      "surah": {
+        "arabic": "الشّمس",
+        "id": 91,
+        "latin": "Asy-Syams",
+        "location": "Makkiyah",
+        "num_ayah": 15,
+        "page": 595,
+        "translation": "Matahari",
+        "transliteration": "Asy-Syams"
+      }
+    },
+    "name": "الشّمس",
+    "name_latin": "Asy-Syams",
+    "number": "91",
+    "number_of_ayah": "15",
+    "tafsir": {
+      "id": {
+        "text": {
+          "1": "Allah bersumpah dengan matahari dan cahayanya pada waktu duha yang sangat terang dan kontras dengan sesaat sebelumnya di mana kegelapan menutup alam ini. Kemudian Allah bersumpah dengan bulan yang bertolak belakang dengan matahari, sebab ia bukan sumber cahaya tetapi hanya menerima cahaya dari matahari.\n\nMenurut kajian ilmiah, cahaya di pagi hari adalah yang paling lengkap kekayaan panjang gelombangnya. Oleh karena itu, cahaya matahari pagi paling baik khasiatnya bagi manusia. Matahari adalah sumber energi utama bagi manusia, sedang cahayanya terdiri dari cahaya tampak, inframerah, dan ultraviolet. Cahaya tampak memiliki tujuh spektrum yang berbeda dan masing-masing memiliki kegunaan yang berbeda bagi tubuh manusia. Adapun inframerah bermanfaat untuk mengurangi rasa sakit pada otot-otot, dan ultraviolet berfungsi sebagai fitokatalis yang mempercepat perubahan pro-vitamin D yang ada pada kulit manusia menjadi vitamin D.",
+          "10": "Dalam ayat-ayat ini, Allah menegaskan pesan yang begitu pentingnya sehingga untuk itu Ia perlu bersumpah. Pesan itu adalah bahwa orang yang membersihkan dirinya, yaitu mengendalikan dirinya sehingga hanya mengerjakan perbuatan-perbuatan baik, akan beruntung, yaitu bahagia di dunia dan terutama di akhirat. Sedangkan orang yang mengotori dirinya, yaitu mengikuti hawa nafsunya sehingga melakukan perbuatan-perbuatan dosa, akan celaka, yaitu tidak bahagia di dunia dan di akhirat masuk neraka.",
+          "11": "Kaum Samud adalah umat Nabi Saleh. Mereka telah mendustakan dan mengingkari kenabian dan ajaran-ajaran yang dibawa Nabi Saleh dari Allah. Nabi Saleh diberi mukjizat oleh Allah sebagai ujian bagi kaumnya, yaitu seekor unta betina yang dijelmakan dari sebuah batu besar, untuk menandingi keahlian kaum itu yang sangat piawai dalam seni patung dari batu. Bila mereka piawai dalam seni patung sehingga patung itu terlihat bagaikan hidup, maka mukjizat Nabi Saleh adalah menjelmakan seekor unta betina yang benar-benar hidup dari sebuah batu. Akan tetapi, mereka tidak mengakuinya, dan berusaha membunuh unta itu.",
+          "12": "Awal kecelakaan bagi kaum Samud adalah ketika tampil seorang yang paling jahat dari mereka, yaitu Qudar bin Salif. Ia adalah seorang yang sangat berani, perkasa, dan bengis. Ia datang memprovokasi kaumnya untuk membunuh unta betina mukjizat Nabi Saleh.",
+          "13": "Nabi Saleh memperingatkan kaumnya agar tidak mengganggu unta itu. Ia memperingatkan bahwa unta itu adalah mukjizat dari Allah, dan haknya untuk memperoleh minum berselang hari dengan mereka, harus dihormati. Ia memperingatkan pula bahwa bila mereka mengganggunya, mereka akan mendapat bahaya.",
+          "14": "Akan tetapi, kaumnya memandang Nabi Saleh bohong, begitu juga unta itu sebagai mukjizat, dan menganggap sepi peringatan Nabi Saleh tersebut. Unta itu mereka tangkap beramai-ramai, lalu Qudar bin Salif membunuhnya dengan cara memotong-motongnya. Akhirnya Allah meratakan negeri mereka dengan tanah, dengan mengirim petir yang menggelegar yang diiringi gempa yang dahsyat, sebagai balasan pembangkangan dan dosa-dosa mereka.",
+          "15": "Allah tidak peduli bencana yang Ia timpakan kepada mereka dengan korban yang begitu besar. Hal itu karena pembangkangan mereka yang sudah sangat keterlaluan, yaitu membunuh unta betina (mukjizat) yang diturunkan-Nya kepada nabi-Nya.",
+          "2": "Allah bersumpah dengan matahari dan cahayanya pada waktu duha yang sangat terang dan kontras dengan sesaat sebelumnya di mana kegelapan menutup alam ini. Kemudian Allah bersumpah dengan bulan yang bertolak belakang dengan matahari, sebab ia bukan sumber cahaya tetapi hanya menerima cahaya dari matahari.\n\nMenurut kajian ilmiah, cahaya di pagi hari adalah yang paling lengkap kekayaan panjang gelombangnya. Oleh karena itu, cahaya matahari pagi paling baik khasiatnya bagi manusia. Matahari adalah sumber energi utama bagi manusia, sedang cahayanya terdiri dari cahaya tampak, inframerah, dan ultraviolet. Cahaya tampak memiliki tujuh spektrum yang berbeda dan masing-masing memiliki kegunaan yang berbeda bagi tubuh manusia. Adapun inframerah bermanfaat untuk mengurangi rasa sakit pada otot-otot, dan ultraviolet berfungsi sebagai fitokatalis yang mempercepat perubahan pro-vitamin D yang ada pada kulit manusia menjadi vitamin D.",
+          "3": "Selanjutnya Allah bersumpah dengan siang dan malam. Siang menampakkan matahari, sedangkan malam menyembunyikan matahari. Dengan ini, Allah memberikan isyarat tentang sistem perputaran bulan dan bumi terhadap matahari sebagai penanda waktu bagi manusia. Perputaran bumi terhadap matahari menimbulkan sistem penanda waktu syamsiah sedang perputaran bulan terhadap bumi menimbulkan penanda waktu qomariyah. Pergerakan ketiga benda langit ini yang begitu terstruktur tersebut menunjukkan betapa kuasa Allah.",
+          "4": "Selanjutnya Allah bersumpah dengan siang dan malam. Siang menampakkan matahari, sedangkan malam menyembunyikan matahari. Dengan ini, Allah memberikan isyarat tentang sistem perputaran bulan dan bumi terhadap matahari sebagai penanda waktu bagi manusia. Perputaran bumi terhadap matahari menimbulkan sistem penanda waktu syamsiah sedang perputaran bulan terhadap bumi menimbulkan penanda waktu qomariyah. Pergerakan ketiga benda langit ini yang begitu terstruktur tersebut menunjukkan betapa kuasa Allah.",
+          "5": "Selanjutnya lagi, Allah bersumpah dengan langit dan bumi. Langit, yaitu kosmos beserta segala isinya, menyangga langit itu sehingga tetap berfungsi sebagai atap bumi. Dan bumi itu terhampar sehingga menyediakan potensi-potensi yang dapat dimanfaatkan manusia untuk hidup di atasnya.",
+          "6": "Selanjutnya lagi, Allah bersumpah dengan langit dan bumi. Langit, yaitu kosmos beserta segala isinya, menyangga langit itu sehingga tetap berfungsi sebagai atap bumi. Dan bumi itu terhampar sehingga menyediakan potensi-potensi yang dapat dimanfaatkan manusia untuk hidup di atasnya.",
+          "7": "Terakhir, Allah bersumpah dengan diri manusia yang telah Ia ciptakan dengan kondisi fisik dan psikis yang sempurna. Setelah menciptakannya secara sempurna, Allah memasukkan ke dalam diri manusia potensi jahat dan baik.",
+          "8": "Terakhir, Allah bersumpah dengan diri manusia yang telah Ia ciptakan dengan kondisi fisik dan psikis yang sempurna. Setelah menciptakannya secara sempurna, Allah memasukkan ke dalam diri manusia potensi jahat dan baik.",
+          "9": "Dalam ayat-ayat ini, Allah menegaskan pesan yang begitu pentingnya sehingga untuk itu Ia perlu bersumpah. Pesan itu adalah bahwa orang yang membersihkan dirinya, yaitu mengendalikan dirinya sehingga hanya mengerjakan perbuatan-perbuatan baik, akan beruntung, yaitu bahagia di dunia dan terutama di akhirat. Sedangkan orang yang mengotori dirinya, yaitu mengikuti hawa nafsunya sehingga melakukan perbuatan-perbuatan dosa, akan celaka, yaitu tidak bahagia di dunia dan di akhirat masuk neraka."
+        }
+      }
+    },
+    "tajweed": {
+      "1": [],
+      "10": [
+        {
+          "class": "qalqalah",
+          "end": 5,
+          "start": 4
+        },
+        {
+          "class": "ikhfa",
+          "end": 20,
+          "start": 15
+        }
+      ],
+      "11": [],
+      "12": [
+        {
+          "class": "iqlab",
+          "end": 8,
+          "start": 6
+        },
+        {
+          "class": "iqlab",
+          "end": 10,
+          "start": 8
+        }
+      ],
+      "13": [
+        {
+          "class": "qalqalah",
+          "end": 53,
+          "start": 52
+        }
+      ],
+      "14": [
+        {
+          "class": "ikhfa-syafawi",
+          "end": 63,
+          "start": 58
+        },
+        {
+          "class": "iqlab",
+          "end": 67,
+          "start": 65
+        },
+        {
+          "class": "iqlab",
+          "end": 69,
+          "start": 67
+        }
+      ],
+      "15": [
+        {
+          "class": "qalqalah",
+          "end": 17,
+          "start": 16
+        }
+      ],
+      "2": [],
+      "3": [
+        {
+          "class": "ghunnah",
+          "end": 6,
+          "start": 4
+        }
+      ],
+      "4": [],
+      "5": [
+        {
+          "class": "madd-wajib",
+          "end": 11,
+          "start": 9
+        }
+      ],
+      "6": [],
+      "7": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 11,
+          "start": 6
+        }
+      ],
+      "8": [
+        {
+          "class": "qalqalah",
+          "end": 31,
+          "start": 30
+        }
+      ],
+      "9": [
+        {
+          "class": "qalqalah",
+          "end": 3,
+          "start": 2
+        },
+        {
+          "class": "ikhfa",
+          "end": 21,
+          "start": 16
+        }
+      ]
+    },
+    "tajweed_basic": {
+      "1": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 9,
+              "rule": "izhar-syafawi",
+              "start": 7
+            }
+          ],
+          "arabic_sha256": "e9d344476071d7b95e3206f2c66bf1f0bdf8ecf6907aabfc70c61c8fce1a6d15",
+          "ayah": 1,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 91
+        },
+        "payload_sha256": "e5611662cc0ba8ca1f66f1afa46243dbf643e9c2554832853940472841e2f995",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "10": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 17,
+              "rule": "ikhfa",
+              "start": 15
+            }
+          ],
+          "arabic_sha256": "af11e529b8d7d1d0cdb3228cc21cc0b381ee0095c56a65f91a11cc72bd4354a6",
+          "ayah": 10,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 91
+        },
+        "payload_sha256": "ee3e00c14cd2850a195d4cb7db55391b3c89933e634ba20a872abd3bc7bfb3f6",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "11": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "a79d12c99696c4c43b274e89b555bad3625b28e3267773f8b02a45ea85fe57eb",
+          "ayah": 11,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 91
+        },
+        "payload_sha256": "dd89dcae578e6677a0756cbf044e63f52a339d0332bc7ba1f4dc8aa991dcf1ad",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "12": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 9,
+              "rule": "iqlab",
+              "start": 6
+            }
+          ],
+          "arabic_sha256": "2b8b3126fab872aecdaa347c1964fc58a4046cbffd019c9ef62cfd96fbedfd41",
+          "ayah": 12,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 91
+        },
+        "payload_sha256": "83966f70eb3ff9dd214df1f14905ed1f329cc09375d3c01aa443d8499afe6b28",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "13": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 14,
+              "rule": "izhar-syafawi",
+              "start": 12
+            }
+          ],
+          "arabic_sha256": "1ab4454aec61e6db268d7f9b28c6bf70c5c453538d117d60ddef1700372d07ee",
+          "ayah": 13,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 91
+        },
+        "payload_sha256": "800ae12f57e953bcadda67481cc547f959dd60c67adb93885e9a94b172c59038",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "14": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 35,
+              "rule": "izhar-syafawi",
+              "start": 33
+            },
+            {
+              "end": 50,
+              "rule": "izhar-syafawi",
+              "start": 48
+            },
+            {
+              "end": 60,
+              "rule": "ikhfa-syafawi",
+              "start": 58
+            },
+            {
+              "end": 68,
+              "rule": "iqlab",
+              "start": 65
+            },
+            {
+              "end": 74,
+              "rule": "izhar-syafawi",
+              "start": 72
+            }
+          ],
+          "arabic_sha256": "8584179c85f7d22567eea3d8479847e7213c27e9179b90555a4911c7e37e3bcd",
+          "ayah": 14,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 91
+        },
+        "payload_sha256": "05bd38db707b19e8a8eb6675716d1aa38fd018b8d5116cea2ba23789d3bf6544",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "15": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "821d82147ca4f5e2e5cb74c10ff63ad608bd3b1eafb6ae7365e04dd3c78083fa",
+          "ayah": 15,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 91
+        },
+        "payload_sha256": "2625a6610779f46a1ad139fe6580fadcf825dc5eff4feeeb5ad17de8a11426fb",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "2": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "bff628c943b69ede820c6b31f810017e14d0ad6b53e54382af1bfd904b4a078d",
+          "ayah": 2,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 91
+        },
+        "payload_sha256": "b05cf15fc65e9af761d1dd868494fdeaeef1d779a459e5293565e229f24bf0bc",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "3": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 7,
+              "rule": "ghunnah",
+              "start": 4
+            }
+          ],
+          "arabic_sha256": "d9d5e3c20e2379c7ce3a5ba11773991156df5b97e9383b306a1894747225c933",
+          "ayah": 3,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 91
+        },
+        "payload_sha256": "f08fbea4b5c5297df6bb0e9c2d154d0078c4b56b70813064eb1e80e428b798b3",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "4": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "0539b734af5e1dead94c0d7ee28f59b63482f415c23003f6f9ab73a66c123ae3",
+          "ayah": 4,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 91
+        },
+        "payload_sha256": "4749e4a5c8f363c3a527ca6f212526a6b258bfe26dc04a964e63340d2bb29d94",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "5": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "81cb24476b8535d7018f3f29e3de30ed60087a337143320050ad7ae1ad1342db",
+          "ayah": 5,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 91
+        },
+        "payload_sha256": "5011a20acc6255695c0b08db6304803964251ae2be8325ab7a12586249389e96",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "6": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "86fabc3d46173d10c8da0cc80d77593b73c75d180704bfb31cdaf0c13461cc6c",
+          "ayah": 6,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 91
+        },
+        "payload_sha256": "8339cd062b9a57fcb12b39905756682d79aaf7bdbfb7ac0211b3afe1fd66603c",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "7": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 12,
+              "rule": "idgham-bighunnah",
+              "start": 6
+            }
+          ],
+          "arabic_sha256": "23935bc273b5a0b2024322aa03eb23e92f09fe4b08896490b73f5628cc4bf81a",
+          "ayah": 7,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 91
+        },
+        "payload_sha256": "4fbe42c5e1bc748dbe013c9d2956cedfac036fa832814d4407635e5f73938566",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "8": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "9812d5d4d69a33e0ecbb2a0856ea9582583a72c087799890fb2269ba00890953",
+          "ayah": 8,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 91
+        },
+        "payload_sha256": "ab995a9f08be1b86c4b6e07312f806a3ef8dc5cec25d4b885f7228065685f2f1",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "9": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 18,
+              "rule": "ikhfa",
+              "start": 16
+            }
+          ],
+          "arabic_sha256": "df103cd7607b9268bad5329a83d4e743782c2588a8f9e4f93344e53bd9b207fd",
+          "ayah": 9,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 91
+        },
+        "payload_sha256": "d7b20b788b2cd1694823d4f8ec935ba800e33dc2a2d35406edb4e0de3d3776e8",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      }
+    },
+    "text": {
+      "1": "وَالشَّمْسِ وَضُحٰىهَاۖ",
+      "10": "وَقَدْ خَابَ مَنْ دَسّٰىهَاۗ",
+      "11": "كَذَّبَتْ ثَمُوْدُ بِطَغْوٰىهَآ  ۖ",
+      "12": "اِذِ انْۢبَعَثَ اَشْقٰىهَاۖ",
+      "13": "فَقَالَ لَهُمْ رَسُوْلُ اللّٰهِ نَاقَةَ اللّٰهِ وَسُقْيٰهَاۗ",
+      "14": "فَكَذَّبُوْهُ فَعَقَرُوْهَاۖ فَدَمْدَمَ عَلَيْهِمْ رَبُّهُمْ بِذَنْۢبِهِمْ فَسَوّٰىهَاۖ",
+      "15": "وَلَا يَخَافُ عُقْبٰهَا ࣖ",
+      "2": "وَالْقَمَرِ اِذَا تَلٰىهَاۖ",
+      "3": "وَالنَّهَارِ اِذَا جَلّٰىهَاۖ",
+      "4": "وَالَّيْلِ اِذَا يَغْشٰىهَاۖ",
+      "5": "وَالسَّمَاۤءِ وَمَا بَنٰىهَاۖ",
+      "6": "وَالْاَرْضِ وَمَا طَحٰىهَاۖ",
+      "7": "وَنَفْسٍ وَّمَا سَوّٰىهَاۖ",
+      "8": "فَاَلْهَمَهَا فُجُوْرَهَا وَتَقْوٰىهَاۖ",
+      "9": "قَدْ اَفْلَحَ مَنْ زَكّٰىهَاۖ"
+    },
+    "translations": {
+      "en": {
+        "name": "asy-Syams",
+        "text": {
+          "1": "By the sun and its radiance.",
+          "10": "Failing is he who corrupts it.",
+          "11": "Thamood denied in its pride.",
+          "12": "When it followed its most wicked.",
+          "13": "The messenger of God said to them, \"This is the she-camel of God, so let her drink.\"",
+          "14": "But they called him a liar, and hamstrung her. So their Lord crushed them for their sin, and leveled it.",
+          "15": "And He does not fear its sequel.",
+          "2": "And the moon as it follows it.",
+          "3": "And the day as it reveals it.",
+          "4": "And the night as it conceals it.",
+          "5": "And the sky and He who built it.",
+          "6": "And the earth and He who spread it.",
+          "7": "And the soul and He who proportioned it.",
+          "8": "And inspired it with its wickedness and its righteousness.",
+          "9": "Successful is he who purifies it."
+        }
+      },
+      "id": {
+        "name": "Matahari",
+        "text": {
+          "1": "Demi matahari dan sinarnya pada waktu duha (ketika matahari naik sepenggalah),",
+          "10": "dan sungguh rugi orang yang mengotorinya.",
+          "11": "(Kaum) Samud telah mendustakan (rasulnya) karena mereka melampaui batas ",
+          "12": "ketika orang yang paling celaka di antara mereka bangkit (untuk menyembelih unta betina Allah).",
+          "13": "Rasul Allah (Saleh) lalu berkata kepada mereka, “(Biarkanlah) unta betina Allah ini beserta minumannya.”",
+          "14": "Namun, mereka kemudian mendustakannya (Saleh) dan menyembelih (unta betina) itu. Maka, Tuhan membinasakan mereka karena dosa-dosanya, lalu meratakan mereka (dengan tanah).",
+          "15": "Dia tidak takut terhadap akibatnya.",
+          "2": "demi bulan saat mengiringinya,",
+          "3": "demi siang saat menampakkannya,",
+          "4": "demi malam saat menutupinya (gelap gulita),",
+          "5": "demi langit serta pembuatannya,",
+          "6": " demi bumi serta penghamparannya,",
+          "7": "dan demi jiwa serta penyempurnaan (ciptaan)-nya,",
+          "8": "lalu Dia mengilhamkan kepadanya (jalan) kejahatan dan ketakwaannya,",
+          "9": "sungguh beruntung orang yang menyucikannya (jiwa itu)"
+        }
+      }
     }
+  }
 }

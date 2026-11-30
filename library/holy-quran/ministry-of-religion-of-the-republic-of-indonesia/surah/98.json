@@ -1,203 +1,800 @@
 {
-    "98": {
-        "number": "98",
-        "name": "البيّنة",
-        "name_latin": "Al-Bayyinah",
-        "number_of_ayah": "8",
-        "text": {
-            "1": "لَمْ يَكُنِ الَّذِيْنَ كَفَرُوْا مِنْ اَهْلِ الْكِتٰبِ وَالْمُشْرِكِيْنَ مُنْفَكِّيْنَ حَتّٰى تَأْتِيَهُمُ الْبَيِّنَةُۙ",
-            "2": "رَسُوْلٌ مِّنَ اللّٰهِ يَتْلُوْا صُحُفًا مُّطَهَّرَةًۙ",
-            "3": "فِيْهَا كُتُبٌ قَيِّمَةٌ  ۗ",
-            "4": "وَمَا تَفَرَّقَ الَّذِيْنَ اُوْتُوا الْكِتٰبَ اِلَّا مِنْۢ بَعْدِ مَا جَاۤءَتْهُمُ الْبَيِّنَةُ ۗ",
-            "5": "وَمَآ اُمِرُوْٓا اِلَّا لِيَعْبُدُوا اللّٰهَ مُخْلِصِيْنَ لَهُ الدِّيْنَ ەۙ حُنَفَاۤءَ وَيُقِيْمُوا الصَّلٰوةَ وَيُؤْتُوا الزَّكٰوةَ وَذٰلِكَ دِيْنُ الْقَيِّمَةِۗ",
-            "6": "اِنَّ الَّذِيْنَ كَفَرُوْا مِنْ اَهْلِ الْكِتٰبِ وَالْمُشْرِكِيْنَ فِيْ نَارِ جَهَنَّمَ خٰلِدِيْنَ فِيْهَاۗ اُولٰۤىِٕكَ هُمْ شَرُّ الْبَرِيَّةِۗ",
-            "7": "اِنَّ الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ اُولٰۤىِٕكَ هُمْ خَيْرُ الْبَرِيَّةِۗ",
-            "8": "جَزَاۤؤُهُمْ عِنْدَ رَبِّهِمْ جَنّٰتُ عَدْنٍ تَجْرِيْ مِنْ تَحْتِهَا الْاَنْهٰرُ خٰلِدِيْنَ فِيْهَآ اَبَدًا ۗرَضِيَ اللّٰهُ عَنْهُمْ وَرَضُوْا عَنْهُ ۗ ذٰلِكَ لِمَنْ خَشِيَ رَبَّهٗ ࣖ"
+  "98": {
+    "kemenag": {
+      "ayah": {
+        "1": {
+          "arabic": "لَمْ يَكُنِ الَّذِيْنَ كَفَرُوْا مِنْ اَهْلِ الْكِتٰبِ وَالْمُشْرِكِيْنَ مُنْفَكِّيْنَ حَتّٰى تَأْتِيَهُمُ الْبَيِّنَةُۙ",
+          "arabic_words": [
+            "لَمْ",
+            "يَكُنِ",
+            "الَّذِيْنَ",
+            "كَفَرُوْا",
+            "مِنْ",
+            "اَهْلِ",
+            "الْكِتٰبِ",
+            "وَالْمُشْرِكِيْنَ",
+            "مُنْفَكِّيْنَ",
+            "حَتّٰى",
+            "تَأْتِيَهُمُ",
+            "الْبَيِّنَةُۙ"
+          ],
+          "ayah": 1,
+          "footnotes": null,
+          "id": 6131,
+          "juz": 30,
+          "kitabah": "لَمْ يَكُنِ الَّذِيْنَ كَفَرُوْا مِنْ اَهْلِ الْكِتٰبِ وَالْمُشْرِكِيْنَ مُنْفَكِّيْنَ حَتّٰى تَأْتِيَهُمُ الْبَيِّنَةُۙ",
+          "latin": "Lam yakunil-lażīna kafarū min ahlil-kitābi wal-musyrikīna munfakkīna ḥattā ta'tiyahumul-bayyinah(tu).",
+          "manzil": 7,
+          "page": 598,
+          "quarter_hizb": 60.5,
+          "surah": {
+            "arabic": " البيّنة",
+            "id": 98,
+            "latin": "Al-Bayyinah",
+            "location": "Madaniyah",
+            "num_ayah": 8,
+            "page": 598,
+            "translation": "Bukti Nyata",
+            "transliteration": "Al-Bayyinah"
+          },
+          "surah_id": 98,
+          "translation": "Orang-orang yang kufur dari golongan Ahlulkitab dan orang-orang musyrik tidak akan meninggalkan (kekufuran mereka) sampai datang kepada mereka bukti yang nyata,",
+          "updated_at": null
         },
-        "translations": {
-            "id": {
-                "name": "Bukti Nyata",
-                "text": {
-                    "1": "Orang-orang yang kafir dari golongan Ahli Kitab dan orang-orang musyrik tidak akan meninggalkan (agama mereka) sampai datang kepada mereka bukti yang nyata,",
-                    "2": "(yaitu) seorang Rasul dari Allah (Muhammad) yang membacakan lembaran-lembaran yang suci (Al-Qur'an),",
-                    "3": "di dalamnya terdapat (isi) kitab-kitab yang lurus (benar).",
-                    "4": "Dan tidaklah terpecah-belah orang-orang Ahli Kitab melainkan setelah datang kepada mereka bukti yang nyata.",
-                    "5": "Padahal mereka hanya diperintah menyembah Allah dengan ikhlas menaati-Nya semata-mata karena (menjalankan) agama, dan juga agar melaksanakan salat dan menunaikan zakat; dan yang demikian itulah agama yang lurus (benar).",
-                    "6": "Sungguh, orang-orang yang kafir dari golongan Ahli Kitab dan orang-orang musyrik (akan masuk) ke neraka Jahanam; mereka kekal di dalamnya selama-lamanya. Mereka itu adalah sejahat-jahat makhluk.",
-                    "7": "Sungguh, orang-orang yang beriman dan mengerjakan kebajikan, mereka itu adalah sebaik-baik makhluk.",
-                    "8": "Balasan mereka di sisi Tuhan mereka ialah surga ’Adn yang mengalir di bawahnya sungai-sungai; mereka kekal di dalamnya selama-lamanya. Allah rida terhadap mereka dan mereka pun rida kepada-Nya. Yang demikian itu adalah (balasan) bagi orang yang takut kepada Tuhannya. "
-                }
-            },
-            "en": {
-                "name": "al-Bayyinah",
-                "text": {
-                    "1": "Those who disbelieved among the People of the Scripture, and the Polytheists, were not apart, until the Clear Evidence came to them.",
-                    "2": "A messenger from God reciting purified scripts.",
-                    "3": "In them are valuable writings.",
-                    "4": "Those who were given the Scripture did not splinter, except after the Clear Evidence came to them.",
-                    "5": "They were commanded only to worship God, devoting their faith to Him alone, and to practice regular prayer, and to give alms. That is the upright religion.",
-                    "6": "Those who disbelieve among the People of the Scripture, and the Polytheists, will be in the Fire of Hell, where they will abide forever. These are the worst of creatures.",
-                    "7": "As for those who believe and lead a righteous life-these are the best of creatures.",
-                    "8": "Their reward is with their Lord: Gardens of Eternity beneath which rivers flow, where they will abide forever. God is pleased with them, and they are pleased with Him. That is for whoever fears His Lord."
-                }
-            }
+        "2": {
+          "arabic": "رَسُوْلٌ مِّنَ اللّٰهِ يَتْلُوْا صُحُفًا مُّطَهَّرَةًۙ",
+          "arabic_words": [
+            "رَسُوْلٌ",
+            "مِّنَ",
+            "اللّٰهِ",
+            "يَتْلُوْا",
+            "صُحُفًا",
+            "مُّطَهَّرَةًۙ"
+          ],
+          "ayah": 2,
+          "footnotes": null,
+          "id": 6132,
+          "juz": 30,
+          "kitabah": "رَسُوْلٌ مِّنَ اللّٰهِ يَتْلُوْا صُحُفًا مُّطَهَّرَةًۙ",
+          "latin": "Rasūlum minallāhi yatlū ṣuḥufam muṭahharah(tan).",
+          "manzil": 7,
+          "page": 598,
+          "quarter_hizb": 60.5,
+          "surah": {
+            "arabic": " البيّنة",
+            "id": 98,
+            "latin": "Al-Bayyinah",
+            "location": "Madaniyah",
+            "num_ayah": 8,
+            "page": 598,
+            "translation": "Bukti Nyata",
+            "transliteration": "Al-Bayyinah"
+          },
+          "surah_id": 98,
+          "translation": "(yaitu) seorang Rasul dari Allah (Nabi Muhammad) yang membacakan lembaran-lembaran suci (Al-Qur’an)",
+          "updated_at": null
         },
-        "tafsir": {
-            "id": {
-                "text": {
-                    "1": "Dalam ayat ini, Allah mengungkapkan bahwa orang-orang yang mengingkari kerasulan Nabi Muhammad, yang terdiri dari orang-orang Yahudi, Nasrani, dan orang-orang musyrik, tidak akan melepaskan kekufuran mereka, dan tidak mau meninggalkan tradisi nenek moyang mereka, sampai datang bukti nyata, yaitu diutusnya Nabi Muhammad.\n\nKedatangan Nabi saw menimbulkan keguncangan dalam akidah dan adat istiadat yang telah berurat dan berakar dalam diri mereka. Mereka menyatakan bahwa apa yang dibawa oleh Nabi saw tidak ada beda atau lebihnya dari apa yang terdapat dalam agama mereka. Dengan demikian, menurut mereka, tidak ada kebaikan mengikuti yang baru dengan meninggalkan yang lama, bahkan mengikuti yang lama lebih menenteramkan jiwa karena tidak bertentangan dengan sikap nenek moyang mereka.",
-                    "2": "Dalam ayat-ayat ini, Allah menjelaskan bahwa yang dimaksud bukti itu adalah hati pribadi Nabi saw yang membacakan untuk orang kafir halaman-halaman Al-Qur'an yang bersih dari campur tangan manusia, dari segala macam kesalahan, dan dari penambahan, yaitu bukti yang memancarkan kebenaran. Allah berfirman:\n\n(Yang) tidak akan didatangi oleh kebatilan baik dari depan maupun dari belakang (pada masa lalu dan yang akan datang). (Fussilat/41: 42)\n\nDi dalam Al-Qur'an itu tersimpul ajaran-ajaran yang benar yang terdapat dalam kitab-kitab para nabi yang terdahulu, seperti Nabi Musa, Nabi Isa, dan Nabi Ibrahim. Dalam ayat lain yang hampir sama maksudnya, Allah berfirman:\n\nDan sungguh, (Al-Qur'an) itu (disebut) dalam kitab-kitab orang yang terdahulu. (asy-Syu'ara'/26: 196)\n\nSesungguhnya ini terdapat dalam kitab-kitab yang dahulu, (yaitu) kitab-kitab Ibrahim dan Musa. (al-A'la/87: 18-19)\n\nSebagian ulama berpendapat bahwa yang dimaksud dengan al-kitab ialah surah dan ayat Al-Qur'an, karena setiap surah itu adalah kitab yang kokoh. Ada juga yang memahami sebagai hukum dan peraturan yang terkandung dalam firman-firman Allah yang tidak ada kebatilannya. Dalam ayat lain, Allah berfirman:\n\nSegala puji bagi Allah yang telah menurunkan Kitab (Al-Qur'an) kepada hamba-Nya dan Dia tidak menjadikannya bengkok; sebagai bimbingan yang lurus, untuk memperingatkan akan siksa yang sangat pedih dari sisi-Nya dan memberikan kabar gembira kepada orang-orang mukmin yang mengerjakan kebajikan bahwa mereka akan mendapat balasan yang baik. (al-Kahf/18: 1-2)",
-                    "3": "Dalam ayat-ayat ini, Allah menjelaskan bahwa yang dimaksud bukti itu adalah hati pribadi Nabi saw yang membacakan untuk orang kafir halaman-halaman Al-Qur'an yang bersih dari campur tangan manusia, dari segala macam kesalahan, dan dari penambahan, yaitu bukti yang memancarkan kebenaran. Allah berfirman:\n\n(Yang) tidak akan didatangi oleh kebatilan baik dari depan maupun dari belakang (pada masa lalu dan yang akan datang). (Fussilat/41: 42)\n\nDi dalam Al-Qur'an itu tersimpul ajaran-ajaran yang benar yang terdapat dalam kitab-kitab para nabi yang terdahulu, seperti Nabi Musa, Nabi Isa, dan Nabi Ibrahim. Dalam ayat lain yang hampir sama maksudnya, Allah berfirman:\n\nDan sungguh, (Al-Qur'an) itu (disebut) dalam kitab-kitab orang yang terdahulu. (asy-Syu'ara'/26: 196)\n\nSesungguhnya ini terdapat dalam kitab-kitab yang dahulu, (yaitu) kitab-kitab Ibrahim dan Musa. (al-A'la/87: 18-19)\n\nSebagian ulama berpendapat bahwa yang dimaksud dengan al-kitab ialah surah dan ayat Al-Qur'an, karena setiap surah itu adalah kitab yang kokoh. Ada juga yang memahami sebagai hukum dan peraturan yang terkandung dalam firman-firman Allah yang tidak ada kebatilannya. Dalam ayat lain, Allah berfirman:\n\nSegala puji bagi Allah yang telah menurunkan Kitab (Al-Qur'an) kepada hamba-Nya dan Dia tidak menjadikannya bengkok; sebagai bimbingan yang lurus, untuk memperingatkan akan siksa yang sangat pedih dari sisi-Nya dan memberikan kabar gembira kepada orang-orang mukmin yang mengerjakan kebajikan bahwa mereka akan mendapat balasan yang baik. (al-Kahf/18: 1-2)",
-                    "4": "Keadaan orang-orang kafir Yahudi, Nasrani, dan musyrikin sesudah Nabi saw datang berlainan dengan keadaan mereka sebelumnya. Mereka sebelum Nabi saw datang dalam keadaan kufur, terbenam dalam kejahilan dan hawa nafsu, tetapi setelah Nabi saw datang, segolongan dari mereka beriman. Dengan demikian, keadaan mereka tidak seperti dahulu. Golongan yang tidak beriman malah meragukan kebenaran yang dibawa Nabi saw, bahkan ada yang mempercayai kebenarannya sama sekali.\n\nPerbantahan dan perselisihan hebat terkadang terjadi antara orang-orang musyrik dengan orang-orang Nasrani. Orang Yahudi berkata kepada orang musyrik, \"Sesungguhnya Allah akan mengutus nabi dari kalangan bangsa Arab penduduk Mekah.\" Mereka menerangkan sifat-sifat nabi serta mengancam orang-orang seraya mengatakan bahwa bila nabi itu lahir, mereka akan membantunya dengan menyokong semua tindakannya dan bekerja sama untuk menghancurkan orang-orang musyrik.\n\nDalam keadaan yang demikianlah Nabi Muhammad diutus. Lalu orang-orang musyrik memusuhi dan menentang Nabi habis-habisan. Mereka juga mengajak orang-orang Arab lainnya untuk memusuhi beliau dan menyakiti pengikut-pengikutnya yang hatinya telah disinari dengan keimanan dan melapangkan dadanya untuk mengenal kebenaran.\n\nKemudian Allah dalam ayat ini menghibur Nabi-Nya dengan mengatakan bahwa beliau tidak perlu susah atau gundah karena sikap dan tantangan mereka terhadap dirinya. Hal itu juga merupakan sikap mereka terhadap para nabi terdahulu sehingga mereka berpecah-belah.",
-                    "5": "Karena adanya perpecahan di kalangan mereka, maka pada ayat ini dengan nada mencerca Allah menegaskan bahwa mereka tidak diperintahkan kecuali untuk menyembah-Nya. Perintah yang ditujukan kepada mereka adalah untuk kebaikan dunia dan agama mereka, dan untuk mencapai kebahagiaan dunia dan akhirat. Mereka juga diperintahkan untuk mengikhlaskan diri lahir dan batin dalam beribadah kepada Allah dan membersihkan amal perbuatan dari syirik sebagaimana agama yang dibawa oleh Nabi Ibrahim yang menjauhkan dirinya dari kekufuran kaumnya kepada agama tauhid dengan mengikhlaskan ibadah kepada Allah. Ikhlas adalah salah satu dari dua syarat diterimanya amal, dan itu merupakan pekerjaan hati. Sedang yang kedua adalah mengikuti sunah Rasulullah. Allah berfirman:\n\nKemudian Kami wahyukan kepadamu (Muhammad), \"Ikutilah agama Ibrahim yang lurus.\" (an-Nahl/16: 123)\n\nFirman-Nya yang lain:\n\nIbrahim bukanlah seorang Yahudi dan bukan (pula) seorang Nasrani, tetapi dia adalah seorang yang lurus dan muslim. (Ali 'Imran/3: 67)\n\nMendirikan salat dalam ayat ini maksudnya adalah mengerjakannya terus-menerus setiap waktu dengan memusatkan jiwa kepada kebesaran Allah, untuk membiasakan diri tunduk kepada-Nya. Sedangkan yang dimaksud dengan mengeluarkan zakat yaitu membagi-bagikannya kepada yang berhak menerimanya sebagaimana yang telah ditentukan oleh Al-Qur'anul Karim.\n\nKeterangan ayat di atas tentang keikhlasan beribadah, menjauhkan diri dari syirik, mendirikan salat, dan mengeluarkan zakat, adalah maksud dari agama yang lurus yang tersebut dalam kitab-kitab suci lainnya.",
-                    "6": "Dalam ayat ini, Allah menjelaskan bahwa orang-orang kafir dari kalangan Ahli Kitab dan orang musyrik telah mengotori jiwanya dengan syirik dan maksiat-maksiat serta mengingkari kebenaran nyata kenabian Muhammad saw. Mereka akan disiksa Allah dengan siksaan yang tidak memungkinkan mereka untuk melepaskan diri darinya untuk selama-lamanya, yaitu api neraka yang menyala-nyala. Siksaan itu sebagai balasan atas perbuatan mereka. Mereka itu tergolong makhluk yang paling buruk.",
-                    "7": "Dalam ayat ini, Allah menerangkan ganjaran bagi orang-orang yang beriman. Jiwa mereka telah disinari oleh cahaya petunjuk dan membenarkan apa yang dibawa oleh Nabi saw. Mereka juga mengamalkannya dengan mengorbankan jiwa, harta, dan apa saja yang dimilikinya pada jalan Allah, serta bertingkah laku baik dengan seluruh hamba Allah. Mereka itu tergolong makhluk yang paling baik.",
-                    "8": "Kemudian dalam ayat ini, Allah menerangkan bahwa yang akan mereka terima dari Tuhan mereka adalah surga 'Adn yang di dalamnya terdapat bermacam-macam kesenangan dan kelezatan, lebih lengkap dan sempurna dari kesenangan dan kelezatan dunia, dan di bawahnya mengalir sungai-sungai. Mereka kekal di dalamnya selama-lamanya. Mereka berhak menerima balasan tersebut karena mereka berada dalam keridaan Allah dan tetap dalam ketentuan-ketentuan-Nya.\n\nMereka mendapat pujian dan mencapai apa yang mereka inginkan dari kebahagiaan hidup di dunia dan di akhirat. Mereka diridai Allah dan mereka pun rida kepadanya. Ganjaran-ganjaran yang merupakan kebahagiaan dunia dan akhirat hanya diperoleh orang-orang yang jiwanya penuh dengan takwa kepada Allah."
-                }
-            }
+        "3": {
+          "arabic": "فِيْهَا كُتُبٌ قَيِّمَةٌ  ۗ",
+          "arabic_words": [
+            "فِيْهَا",
+            "كُتُبٌ",
+            "قَيِّمَةٌ ۗ"
+          ],
+          "ayah": 3,
+          "footnotes": null,
+          "id": 6133,
+          "juz": 30,
+          "kitabah": "فِيْهَا كُتُبٌ قَيِّمَةٌ  ۗ",
+          "latin": "Fīhā kutubun qayyimah(tun).",
+          "manzil": 7,
+          "page": 598,
+          "quarter_hizb": 60.5,
+          "surah": {
+            "arabic": " البيّنة",
+            "id": 98,
+            "latin": "Al-Bayyinah",
+            "location": "Madaniyah",
+            "num_ayah": 8,
+            "page": 598,
+            "translation": "Bukti Nyata",
+            "transliteration": "Al-Bayyinah"
+          },
+          "surah_id": 98,
+          "translation": "yang di dalamnya terdapat (isi) kitab-kitab yang lurus (benar).",
+          "updated_at": null
         },
-        "tajweed": {
-            "1": [
-                {
-                    "class": "ikhfa",
-                    "start": 75,
-                    "end": 79
-                }
-            ],
-            "2": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 6,
-                    "end": 11
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 37,
-                    "end": 39
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 40,
-                    "end": 42
-                }
-            ],
-            "3": [
-                {
-                    "class": "ikhfa",
-                    "start": 12,
-                    "end": 17
-                }
-            ],
-            "4": [
-                {
-                    "class": "iqlab",
-                    "start": 55,
-                    "end": 57
-                },
-                {
-                    "class": "iqlab",
-                    "start": 58,
-                    "end": 60
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 72,
-                    "end": 74
-                }
-            ],
-            "5": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 4,
-                    "end": 7
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 13,
-                    "end": 16
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 83,
-                    "end": 85
-                }
-            ],
-            "6": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 82,
-                    "end": 84
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 111,
-                    "end": 115
-                }
-            ],
-            "7": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 53,
-                    "end": 57
-                }
-            ],
-            "8": [
-                {
-                    "class": "ikhfa",
-                    "start": 15,
-                    "end": 19
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 32,
-                    "end": 34
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 40,
-                    "end": 41
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 42,
-                    "end": 47
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 47,
-                    "end": 48
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 56,
-                    "end": 61
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 98,
-                    "end": 101
-                },
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 105,
-                    "end": 107
-                },
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 109,
-                    "end": 111
-                }
-            ]
+        "4": {
+          "arabic": "وَمَا تَفَرَّقَ الَّذِيْنَ اُوْتُوا الْكِتٰبَ اِلَّا مِنْۢ بَعْدِ مَا جَاۤءَتْهُمُ الْبَيِّنَةُ ۗ",
+          "arabic_words": [
+            "وَمَا",
+            "تَفَرَّقَ",
+            "الَّذِيْنَ",
+            "اُوْتُوا",
+            "الْكِتٰبَ",
+            "اِلَّا",
+            "مِنْۢ",
+            "بَعْدِ",
+            "مَا",
+            "جَاۤءَتْهُمُ",
+            "الْبَيِّنَةُ ۗ"
+          ],
+          "ayah": 4,
+          "footnotes": null,
+          "id": 6134,
+          "juz": 30,
+          "kitabah": "وَمَا تَفَرَّقَ الَّذِيْنَ اُوْتُوا الْكِتٰبَ اِلَّا مِنْۢ بَعْدِ مَا جَاۤءَتْهُمُ الْبَيِّنَةُ ۗ",
+          "latin": "Wa mā tafarraqal-lażīna ūtul-kitāba illā mim ba‘di mā jā'athumul-bayyinah(tu).",
+          "manzil": 7,
+          "page": 598,
+          "quarter_hizb": 60.5,
+          "surah": {
+            "arabic": " البيّنة",
+            "id": 98,
+            "latin": "Al-Bayyinah",
+            "location": "Madaniyah",
+            "num_ayah": 8,
+            "page": 598,
+            "translation": "Bukti Nyata",
+            "transliteration": "Al-Bayyinah"
+          },
+          "surah_id": 98,
+          "translation": "Tidaklah terpecah-belah orang-orang Ahlulkitab, melainkan setelah datang kepada mereka bukti yang nyata. ",
+          "updated_at": null
+        },
+        "5": {
+          "arabic": "وَمَآ اُمِرُوْٓا اِلَّا لِيَعْبُدُوا اللّٰهَ مُخْلِصِيْنَ لَهُ الدِّيْنَ ەۙ حُنَفَاۤءَ وَيُقِيْمُوا الصَّلٰوةَ وَيُؤْتُوا الزَّكٰوةَ وَذٰلِكَ دِيْنُ الْقَيِّمَةِۗ",
+          "arabic_words": [
+            "وَمَآ",
+            "اُمِرُوْٓا",
+            "اِلَّا",
+            "لِيَعْبُدُوا",
+            "اللّٰهَ",
+            "مُخْلِصِيْنَ",
+            "الصَّلٰوةَ",
+            "وَيُؤْتُوا",
+            "الزَّكٰوةَ",
+            "وَذٰلِكَ",
+            "دِيْنُ",
+            "الْقَيِّمَةِۗ"
+          ],
+          "ayah": 5,
+          "footnotes": null,
+          "id": 6135,
+          "juz": 30,
+          "kitabah": "وَمَآ اُمِرُوْٓا اِلَّا لِيَعْبُدُوا اللّٰهَ مُخْلِصِيْنَ لَهُ الدِّيْنَ ەۙ حُنَفَاۤءَ وَيُقِيْمُوا الصَّلٰوةَ وَيُؤْتُوا الزَّكٰوةَ وَذٰلِكَ دِيْنُ الْقَيِّمَةِۗ",
+          "latin": "Wa mā umirū illā liya‘budullāha mukhliṣīna lahud-dīn(a), ḥunafā'a wa yuqīmuṣ-ṣalāta wa yu'tuz-zakāta  wa żālika dīnul-qayyimah(ti).",
+          "manzil": 7,
+          "page": 598,
+          "quarter_hizb": 60.5,
+          "surah": {
+            "arabic": " البيّنة",
+            "id": 98,
+            "latin": "Al-Bayyinah",
+            "location": "Madaniyah",
+            "num_ayah": 8,
+            "page": 598,
+            "translation": "Bukti Nyata",
+            "transliteration": "Al-Bayyinah"
+          },
+          "surah_id": 98,
+          "translation": "Mereka tidak diperintah, kecuali untuk menyembah Allah dengan mengikhlaskan ketaatan kepada-Nya lagi hanif (istikamah), melaksanakan salat, dan menunaikan zakat. Itulah agama yang lurus (benar).",
+          "updated_at": null
+        },
+        "6": {
+          "arabic": "اِنَّ الَّذِيْنَ كَفَرُوْا مِنْ اَهْلِ الْكِتٰبِ وَالْمُشْرِكِيْنَ فِيْ نَارِ جَهَنَّمَ خٰلِدِيْنَ فِيْهَاۗ اُولٰۤىِٕكَ هُمْ شَرُّ الْبَرِيَّةِۗ",
+          "arabic_words": [
+            "اِنَّ",
+            "الَّذِيْنَ",
+            "كَفَرُوْا",
+            "مِنْ",
+            "اَهْلِ",
+            "الْكِتٰبِ",
+            "وَالْمُشْرِكِيْنَ",
+            "فِيْ",
+            "نَارِ",
+            "جَهَنَّمَ",
+            "خٰلِدِيْنَ",
+            "فِيْهَاۗ",
+            "اُولٰۤىِٕكَ",
+            "هُمْ",
+            "شَرُّ",
+            "الْبَرِيَّةِۗ"
+          ],
+          "ayah": 6,
+          "footnotes": null,
+          "id": 6136,
+          "juz": 30,
+          "kitabah": "اِنَّ الَّذِيْنَ كَفَرُوْا مِنْ اَهْلِ الْكِتٰبِ وَالْمُشْرِكِيْنَ فِيْ نَارِ جَهَنَّمَ خٰلِدِيْنَ فِيْهَاۗ اُولٰۤىِٕكَ هُمْ شَرُّ الْبَرِيَّةِۗ",
+          "latin": "Innal-lażīna kafarū min ahlil-kitābi wal-musyrikīna fī nāri jahannama khālidīna fīhā, ulā'ika hum syarrul-bariyyah(ti).",
+          "manzil": 7,
+          "page": 598,
+          "quarter_hizb": 60.5,
+          "surah": {
+            "arabic": " البيّنة",
+            "id": 98,
+            "latin": "Al-Bayyinah",
+            "location": "Madaniyah",
+            "num_ayah": 8,
+            "page": 598,
+            "translation": "Bukti Nyata",
+            "transliteration": "Al-Bayyinah"
+          },
+          "surah_id": 98,
+          "translation": "Sesungguhnya orang-orang yang kufur dari golongan Ahlulkitab dan orang-orang musyrik (akan masuk) neraka Jahanam. Mereka kekal di dalamnya. Mereka itulah seburuk-buruk makhluk.",
+          "updated_at": null
+        },
+        "7": {
+          "arabic": "اِنَّ الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ اُولٰۤىِٕكَ هُمْ خَيْرُ الْبَرِيَّةِۗ",
+          "arabic_words": [
+            "اِنَّ",
+            "الَّذِيْنَ",
+            "اٰمَنُوْا",
+            "وَعَمِلُوا",
+            "الصّٰلِحٰتِ",
+            "اُولٰۤىِٕكَ",
+            "هُمْ",
+            "خَيْرُ",
+            "الْبَرِيَّةِۗ"
+          ],
+          "ayah": 7,
+          "footnotes": null,
+          "id": 6137,
+          "juz": 30,
+          "kitabah": "اِنَّ الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ اُولٰۤىِٕكَ هُمْ خَيْرُ الْبَرِيَّةِۗ",
+          "latin": "Innal-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti ulā'ika hum khairul-bariyyah(ti).",
+          "manzil": 7,
+          "page": 598,
+          "quarter_hizb": 60.5,
+          "surah": {
+            "arabic": " البيّنة",
+            "id": 98,
+            "latin": "Al-Bayyinah",
+            "location": "Madaniyah",
+            "num_ayah": 8,
+            "page": 598,
+            "translation": "Bukti Nyata",
+            "transliteration": "Al-Bayyinah"
+          },
+          "surah_id": 98,
+          "translation": "Sesungguhnya orang-orang yang beriman dan mengerjakan kebajikan, mereka itulah sebaik-baik makhluk.",
+          "updated_at": null
+        },
+        "8": {
+          "arabic": "جَزَاۤؤُهُمْ عِنْدَ رَبِّهِمْ جَنّٰتُ عَدْنٍ تَجْرِيْ مِنْ تَحْتِهَا الْاَنْهٰرُ خٰلِدِيْنَ فِيْهَآ اَبَدًا ۗرَضِيَ اللّٰهُ عَنْهُمْ وَرَضُوْا عَنْهُ ۗ ذٰلِكَ لِمَنْ خَشِيَ رَبَّهٗ ࣖ",
+          "arabic_words": [
+            "جَزَاۤؤُهُمْ",
+            "عِنْدَ",
+            "رَبِّهِمْ",
+            "جَنّٰتُ",
+            "عَدْنٍ",
+            "تَجْرِيْ",
+            "مِنْ",
+            "تَحْتِهَا",
+            "الْاَنْهٰرُ",
+            "خٰلِدِيْنَ",
+            "فِيْهَآ",
+            "اَبَدًا ۗ",
+            "رَضِيَ",
+            "اللّٰهُ",
+            "عَنْهُمْ",
+            "وَرَضُوْا",
+            "عَنْهُ ۗ",
+            "ذٰلِكَ",
+            "لِمَنْ",
+            "خَشِيَ",
+            "رَبَّهٗ ࣖ"
+          ],
+          "ayah": 8,
+          "footnotes": null,
+          "id": 6138,
+          "juz": 30,
+          "kitabah": "جَزَاۤؤُهُمْ عِنْدَ رَبِّهِمْ جَنّٰتُ عَدْنٍ تَجْرِيْ مِنْ تَحْتِهَا الْاَنْهٰرُ خٰلِدِيْنَ فِيْهَآ اَبَدًا ۗرَضِيَ اللّٰهُ عَنْهُمْ وَرَضُوْا عَنْهُ ۗ ذٰلِكَ لِمَنْ خَشِيَ رَبَّهٗ ࣖ",
+          "latin": "Jazā'uhum ‘inda rabbihim jannātu ‘adnin tajrī min taḥtihal-anhāru khālidīna fīhā abadā(n), raḍiyallāhu ‘anhum wa raḍū ‘anh(u), żālika liman khasyiya rabbah(ū).",
+          "manzil": 7,
+          "page": 599,
+          "quarter_hizb": 60.5,
+          "surah": {
+            "arabic": " البيّنة",
+            "id": 98,
+            "latin": "Al-Bayyinah",
+            "location": "Madaniyah",
+            "num_ayah": 8,
+            "page": 598,
+            "translation": "Bukti Nyata",
+            "transliteration": "Al-Bayyinah"
+          },
+          "surah_id": 98,
+          "translation": "Balasan mereka di sisi Tuhannya adalah surga ‘Adn yang mengalir di bawahnya sungai-sungai. Mereka kekal di dalamnya selama-lamanya. Allah rida terhadap mereka dan mereka pun rida kepada-Nya. Itu adalah (balasan) bagi orang yang takut kepada Tuhannya.",
+          "updated_at": null
         }
+      },
+      "surah": {
+        "arabic": " البيّنة",
+        "id": 98,
+        "latin": "Al-Bayyinah",
+        "location": "Madaniyah",
+        "num_ayah": 8,
+        "page": 598,
+        "translation": "Bukti Nyata",
+        "transliteration": "Al-Bayyinah"
+      }
+    },
+    "name": " البيّنة",
+    "name_latin": "Al-Bayyinah",
+    "number": "98",
+    "number_of_ayah": "8",
+    "tafsir": {
+      "id": {
+        "text": {
+          "1": "Dalam ayat ini, Allah mengungkapkan bahwa orang-orang yang mengingkari kerasulan Nabi Muhammad, yang terdiri dari orang-orang Yahudi, Nasrani, dan orang-orang musyrik, tidak akan melepaskan kekufuran mereka, dan tidak mau meninggalkan tradisi nenek moyang mereka, sampai datang bukti nyata, yaitu diutusnya Nabi Muhammad.\n\nKedatangan Nabi saw menimbulkan keguncangan dalam akidah dan adat istiadat yang telah berurat dan berakar dalam diri mereka. Mereka menyatakan bahwa apa yang dibawa oleh Nabi saw tidak ada beda atau lebihnya dari apa yang terdapat dalam agama mereka. Dengan demikian, menurut mereka, tidak ada kebaikan mengikuti yang baru dengan meninggalkan yang lama, bahkan mengikuti yang lama lebih menenteramkan jiwa karena tidak bertentangan dengan sikap nenek moyang mereka.",
+          "2": "Dalam ayat-ayat ini, Allah menjelaskan bahwa yang dimaksud bukti itu adalah hati pribadi Nabi saw yang membacakan untuk orang kafir halaman-halaman Al-Qur'an yang bersih dari campur tangan manusia, dari segala macam kesalahan, dan dari penambahan, yaitu bukti yang memancarkan kebenaran. Allah berfirman:\n\n(Yang) tidak akan didatangi oleh kebatilan baik dari depan maupun dari belakang (pada masa lalu dan yang akan datang). (Fussilat/41: 42)\n\nDi dalam Al-Qur'an itu tersimpul ajaran-ajaran yang benar yang terdapat dalam kitab-kitab para nabi yang terdahulu, seperti Nabi Musa, Nabi Isa, dan Nabi Ibrahim. Dalam ayat lain yang hampir sama maksudnya, Allah berfirman:\n\nDan sungguh, (Al-Qur'an) itu (disebut) dalam kitab-kitab orang yang terdahulu. (asy-Syu'ara'/26: 196)\n\nSesungguhnya ini terdapat dalam kitab-kitab yang dahulu, (yaitu) kitab-kitab Ibrahim dan Musa. (al-A'la/87: 18-19)\n\nSebagian ulama berpendapat bahwa yang dimaksud dengan al-kitab ialah surah dan ayat Al-Qur'an, karena setiap surah itu adalah kitab yang kokoh. Ada juga yang memahami sebagai hukum dan peraturan yang terkandung dalam firman-firman Allah yang tidak ada kebatilannya. Dalam ayat lain, Allah berfirman:\n\nSegala puji bagi Allah yang telah menurunkan Kitab (Al-Qur'an) kepada hamba-Nya dan Dia tidak menjadikannya bengkok; sebagai bimbingan yang lurus, untuk memperingatkan akan siksa yang sangat pedih dari sisi-Nya dan memberikan kabar gembira kepada orang-orang mukmin yang mengerjakan kebajikan bahwa mereka akan mendapat balasan yang baik. (al-Kahf/18: 1-2)",
+          "3": "Dalam ayat-ayat ini, Allah menjelaskan bahwa yang dimaksud bukti itu adalah hati pribadi Nabi saw yang membacakan untuk orang kafir halaman-halaman Al-Qur'an yang bersih dari campur tangan manusia, dari segala macam kesalahan, dan dari penambahan, yaitu bukti yang memancarkan kebenaran. Allah berfirman:\n\n(Yang) tidak akan didatangi oleh kebatilan baik dari depan maupun dari belakang (pada masa lalu dan yang akan datang). (Fussilat/41: 42)\n\nDi dalam Al-Qur'an itu tersimpul ajaran-ajaran yang benar yang terdapat dalam kitab-kitab para nabi yang terdahulu, seperti Nabi Musa, Nabi Isa, dan Nabi Ibrahim. Dalam ayat lain yang hampir sama maksudnya, Allah berfirman:\n\nDan sungguh, (Al-Qur'an) itu (disebut) dalam kitab-kitab orang yang terdahulu. (asy-Syu'ara'/26: 196)\n\nSesungguhnya ini terdapat dalam kitab-kitab yang dahulu, (yaitu) kitab-kitab Ibrahim dan Musa. (al-A'la/87: 18-19)\n\nSebagian ulama berpendapat bahwa yang dimaksud dengan al-kitab ialah surah dan ayat Al-Qur'an, karena setiap surah itu adalah kitab yang kokoh. Ada juga yang memahami sebagai hukum dan peraturan yang terkandung dalam firman-firman Allah yang tidak ada kebatilannya. Dalam ayat lain, Allah berfirman:\n\nSegala puji bagi Allah yang telah menurunkan Kitab (Al-Qur'an) kepada hamba-Nya dan Dia tidak menjadikannya bengkok; sebagai bimbingan yang lurus, untuk memperingatkan akan siksa yang sangat pedih dari sisi-Nya dan memberikan kabar gembira kepada orang-orang mukmin yang mengerjakan kebajikan bahwa mereka akan mendapat balasan yang baik. (al-Kahf/18: 1-2)",
+          "4": "Keadaan orang-orang kafir Yahudi, Nasrani, dan musyrikin sesudah Nabi saw datang berlainan dengan keadaan mereka sebelumnya. Mereka sebelum Nabi saw datang dalam keadaan kufur, terbenam dalam kejahilan dan hawa nafsu, tetapi setelah Nabi saw datang, segolongan dari mereka beriman. Dengan demikian, keadaan mereka tidak seperti dahulu. Golongan yang tidak beriman malah meragukan kebenaran yang dibawa Nabi saw, bahkan ada yang mempercayai kebenarannya sama sekali.\n\nPerbantahan dan perselisihan hebat terkadang terjadi antara orang-orang musyrik dengan orang-orang Nasrani. Orang Yahudi berkata kepada orang musyrik, \"Sesungguhnya Allah akan mengutus nabi dari kalangan bangsa Arab penduduk Mekah.\" Mereka menerangkan sifat-sifat nabi serta mengancam orang-orang seraya mengatakan bahwa bila nabi itu lahir, mereka akan membantunya dengan menyokong semua tindakannya dan bekerja sama untuk menghancurkan orang-orang musyrik.\n\nDalam keadaan yang demikianlah Nabi Muhammad diutus. Lalu orang-orang musyrik memusuhi dan menentang Nabi habis-habisan. Mereka juga mengajak orang-orang Arab lainnya untuk memusuhi beliau dan menyakiti pengikut-pengikutnya yang hatinya telah disinari dengan keimanan dan melapangkan dadanya untuk mengenal kebenaran.\n\nKemudian Allah dalam ayat ini menghibur Nabi-Nya dengan mengatakan bahwa beliau tidak perlu susah atau gundah karena sikap dan tantangan mereka terhadap dirinya. Hal itu juga merupakan sikap mereka terhadap para nabi terdahulu sehingga mereka berpecah-belah.",
+          "5": "Karena adanya perpecahan di kalangan mereka, maka pada ayat ini dengan nada mencerca Allah menegaskan bahwa mereka tidak diperintahkan kecuali untuk menyembah-Nya. Perintah yang ditujukan kepada mereka adalah untuk kebaikan dunia dan agama mereka, dan untuk mencapai kebahagiaan dunia dan akhirat. Mereka juga diperintahkan untuk mengikhlaskan diri lahir dan batin dalam beribadah kepada Allah dan membersihkan amal perbuatan dari syirik sebagaimana agama yang dibawa oleh Nabi Ibrahim yang menjauhkan dirinya dari kekufuran kaumnya kepada agama tauhid dengan mengikhlaskan ibadah kepada Allah. Ikhlas adalah salah satu dari dua syarat diterimanya amal, dan itu merupakan pekerjaan hati. Sedang yang kedua adalah mengikuti sunah Rasulullah. Allah berfirman:\n\nKemudian Kami wahyukan kepadamu (Muhammad), \"Ikutilah agama Ibrahim yang lurus.\" (an-Nahl/16: 123)\n\nFirman-Nya yang lain:\n\nIbrahim bukanlah seorang Yahudi dan bukan (pula) seorang Nasrani, tetapi dia adalah seorang yang lurus dan muslim. (Ali 'Imran/3: 67)\n\nMendirikan salat dalam ayat ini maksudnya adalah mengerjakannya terus-menerus setiap waktu dengan memusatkan jiwa kepada kebesaran Allah, untuk membiasakan diri tunduk kepada-Nya. Sedangkan yang dimaksud dengan mengeluarkan zakat yaitu membagi-bagikannya kepada yang berhak menerimanya sebagaimana yang telah ditentukan oleh Al-Qur'anul Karim.\n\nKeterangan ayat di atas tentang keikhlasan beribadah, menjauhkan diri dari syirik, mendirikan salat, dan mengeluarkan zakat, adalah maksud dari agama yang lurus yang tersebut dalam kitab-kitab suci lainnya.",
+          "6": "Dalam ayat ini, Allah menjelaskan bahwa orang-orang kafir dari kalangan Ahli Kitab dan orang musyrik telah mengotori jiwanya dengan syirik dan maksiat-maksiat serta mengingkari kebenaran nyata kenabian Muhammad saw. Mereka akan disiksa Allah dengan siksaan yang tidak memungkinkan mereka untuk melepaskan diri darinya untuk selama-lamanya, yaitu api neraka yang menyala-nyala. Siksaan itu sebagai balasan atas perbuatan mereka. Mereka itu tergolong makhluk yang paling buruk.",
+          "7": "Dalam ayat ini, Allah menerangkan ganjaran bagi orang-orang yang beriman. Jiwa mereka telah disinari oleh cahaya petunjuk dan membenarkan apa yang dibawa oleh Nabi saw. Mereka juga mengamalkannya dengan mengorbankan jiwa, harta, dan apa saja yang dimilikinya pada jalan Allah, serta bertingkah laku baik dengan seluruh hamba Allah. Mereka itu tergolong makhluk yang paling baik.",
+          "8": "Kemudian dalam ayat ini, Allah menerangkan bahwa yang akan mereka terima dari Tuhan mereka adalah surga 'Adn yang di dalamnya terdapat bermacam-macam kesenangan dan kelezatan, lebih lengkap dan sempurna dari kesenangan dan kelezatan dunia, dan di bawahnya mengalir sungai-sungai. Mereka kekal di dalamnya selama-lamanya. Mereka berhak menerima balasan tersebut karena mereka berada dalam keridaan Allah dan tetap dalam ketentuan-ketentuan-Nya.\n\nMereka mendapat pujian dan mencapai apa yang mereka inginkan dari kebahagiaan hidup di dunia dan di akhirat. Mereka diridai Allah dan mereka pun rida kepadanya. Ganjaran-ganjaran yang merupakan kebahagiaan dunia dan akhirat hanya diperoleh orang-orang yang jiwanya penuh dengan takwa kepada Allah."
+        }
+      }
+    },
+    "tajweed": {
+      "1": [
+        {
+          "class": "ikhfa",
+          "end": 79,
+          "start": 75
+        }
+      ],
+      "2": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 11,
+          "start": 6
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 39,
+          "start": 37
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 42,
+          "start": 40
+        }
+      ],
+      "3": [
+        {
+          "class": "ikhfa",
+          "end": 17,
+          "start": 12
+        }
+      ],
+      "4": [
+        {
+          "class": "iqlab",
+          "end": 57,
+          "start": 55
+        },
+        {
+          "class": "iqlab",
+          "end": 60,
+          "start": 58
+        },
+        {
+          "class": "madd-wajib",
+          "end": 74,
+          "start": 72
+        }
+      ],
+      "5": [
+        {
+          "class": "madd-jaiz",
+          "end": 7,
+          "start": 4
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 16,
+          "start": 13
+        },
+        {
+          "class": "madd-wajib",
+          "end": 85,
+          "start": 83
+        }
+      ],
+      "6": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        },
+        {
+          "class": "ghunnah",
+          "end": 84,
+          "start": 82
+        },
+        {
+          "class": "madd-wajib",
+          "end": 115,
+          "start": 111
+        }
+      ],
+      "7": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        },
+        {
+          "class": "madd-wajib",
+          "end": 57,
+          "start": 53
+        }
+      ],
+      "8": [
+        {
+          "class": "ikhfa",
+          "end": 19,
+          "start": 15
+        },
+        {
+          "class": "ghunnah",
+          "end": 34,
+          "start": 32
+        },
+        {
+          "class": "qalqalah",
+          "end": 41,
+          "start": 40
+        },
+        {
+          "class": "ikhfa",
+          "end": 47,
+          "start": 42
+        },
+        {
+          "class": "qalqalah",
+          "end": 48,
+          "start": 47
+        },
+        {
+          "class": "ikhfa",
+          "end": 61,
+          "start": 56
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 101,
+          "start": 98
+        },
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 107,
+          "start": 105
+        },
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 111,
+          "start": 109
+        }
+      ]
+    },
+    "tajweed_basic": {
+      "1": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 4,
+              "rule": "izhar-syafawi",
+              "start": 2
+            },
+            {
+              "end": 77,
+              "rule": "ikhfa",
+              "start": 75
+            }
+          ],
+          "arabic_sha256": "b29f41ab4d7240e9cb95fe1ffb1c1999e454e645716b49e8cf93d481d030c1bc",
+          "ayah": 1,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 98
+        },
+        "payload_sha256": "a28570e05a026946d66e9aac25d003319deeadb31a4a9fab1580246a629f97f2",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "2": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 12,
+              "rule": "idgham-bighunnah",
+              "start": 6
+            },
+            {
+              "end": 44,
+              "rule": "ghunnah",
+              "start": 41
+            }
+          ],
+          "arabic_sha256": "870b74528f2767481dc3025d60564fbf8b0066c460b7bfc42b3f1d6f2dc6d73b",
+          "ayah": 2,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 98
+        },
+        "payload_sha256": "0fbed09c34a7e82a6a858713cd14e905856aba4e308e7c329bb6c844db128b1c",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "3": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 14,
+              "rule": "ikhfa",
+              "start": 12
+            }
+          ],
+          "arabic_sha256": "42705f8b38eb4957c46e98685deac22a55c12d2841bc7ae89a8662f9f1a9d4e1",
+          "ayah": 3,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 98
+        },
+        "payload_sha256": "3edd7c40000504b9b064c9e161464087732ae6de5bbc6a4011c6d7ae38250432",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "4": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 58,
+              "rule": "iqlab",
+              "start": 55
+            }
+          ],
+          "arabic_sha256": "4df1a069c0223b717b2e1d1ce71086b8a165d53d91bbb8846f6963f80f5bf197",
+          "ayah": 4,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 98
+        },
+        "payload_sha256": "8960fd544aee1482418e98dd6321f63474276876a231826773badec6a4c0c9b4",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "5": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "8f1bef79ac01e837f7d4502414a0f7af1d7d7b30b54dd72fa19425207ecb85e7",
+          "ayah": 5,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 98
+        },
+        "payload_sha256": "55551aa3085105dd4311e42d7eae814599681d3f25b430fdd4c5e5da8fe93692",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "6": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            },
+            {
+              "end": 85,
+              "rule": "ghunnah",
+              "start": 82
+            },
+            {
+              "end": 124,
+              "rule": "izhar-syafawi",
+              "start": 122
+            }
+          ],
+          "arabic_sha256": "28b564fb72d977b2d103edcb2ac6b3a0e9c04ddb421929725e15598d5e7fd42c",
+          "ayah": 6,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 98
+        },
+        "payload_sha256": "8e10d2bfd5bc3fcc6b47d5f98fe49d236d83e1c2b176de6ae0a170dbdbb1f05f",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "7": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            },
+            {
+              "end": 66,
+              "rule": "izhar-syafawi",
+              "start": 64
+            }
+          ],
+          "arabic_sha256": "f210e3f21d6d552bfbfb0688e0f091f388684ad6d7e6fa5a1232de487258cb0e",
+          "ayah": 7,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 98
+        },
+        "payload_sha256": "91ca406f263dfba1f67a7cf3ac53fba002bc5b458ff2108fffc31ea91e1a6c22",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "8": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 12,
+              "rule": "izhar-syafawi",
+              "start": 10
+            },
+            {
+              "end": 17,
+              "rule": "ikhfa",
+              "start": 15
+            },
+            {
+              "end": 29,
+              "rule": "izhar-syafawi",
+              "start": 27
+            },
+            {
+              "end": 44,
+              "rule": "ikhfa",
+              "start": 42
+            },
+            {
+              "end": 58,
+              "rule": "ikhfa",
+              "start": 56
+            },
+            {
+              "end": 129,
+              "rule": "izhar-halqi",
+              "start": 127
+            },
+            {
+              "end": 133,
+              "rule": "izhar-syafawi",
+              "start": 131
+            },
+            {
+              "end": 148,
+              "rule": "izhar-halqi",
+              "start": 146
+            },
+            {
+              "end": 166,
+              "rule": "izhar-halqi",
+              "start": 164
+            }
+          ],
+          "arabic_sha256": "e2c565edacc65b60bcc3b30c9d456e3c52b8a6c9743a62e339c9ae96e0fd17a0",
+          "ayah": 8,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 98
+        },
+        "payload_sha256": "dbfa926af690c369fd01ec5ef72433a8a6250d6df8db4d1ba2173cea4c27e288",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      }
+    },
+    "text": {
+      "1": "لَمْ يَكُنِ الَّذِيْنَ كَفَرُوْا مِنْ اَهْلِ الْكِتٰبِ وَالْمُشْرِكِيْنَ مُنْفَكِّيْنَ حَتّٰى تَأْتِيَهُمُ الْبَيِّنَةُۙ",
+      "2": "رَسُوْلٌ مِّنَ اللّٰهِ يَتْلُوْا صُحُفًا مُّطَهَّرَةًۙ",
+      "3": "فِيْهَا كُتُبٌ قَيِّمَةٌ  ۗ",
+      "4": "وَمَا تَفَرَّقَ الَّذِيْنَ اُوْتُوا الْكِتٰبَ اِلَّا مِنْۢ بَعْدِ مَا جَاۤءَتْهُمُ الْبَيِّنَةُ ۗ",
+      "5": "وَمَآ اُمِرُوْٓا اِلَّا لِيَعْبُدُوا اللّٰهَ مُخْلِصِيْنَ لَهُ الدِّيْنَ ەۙ حُنَفَاۤءَ وَيُقِيْمُوا الصَّلٰوةَ وَيُؤْتُوا الزَّكٰوةَ وَذٰلِكَ دِيْنُ الْقَيِّمَةِۗ",
+      "6": "اِنَّ الَّذِيْنَ كَفَرُوْا مِنْ اَهْلِ الْكِتٰبِ وَالْمُشْرِكِيْنَ فِيْ نَارِ جَهَنَّمَ خٰلِدِيْنَ فِيْهَاۗ اُولٰۤىِٕكَ هُمْ شَرُّ الْبَرِيَّةِۗ",
+      "7": "اِنَّ الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ اُولٰۤىِٕكَ هُمْ خَيْرُ الْبَرِيَّةِۗ",
+      "8": "جَزَاۤؤُهُمْ عِنْدَ رَبِّهِمْ جَنّٰتُ عَدْنٍ تَجْرِيْ مِنْ تَحْتِهَا الْاَنْهٰرُ خٰلِدِيْنَ فِيْهَآ اَبَدًا ۗرَضِيَ اللّٰهُ عَنْهُمْ وَرَضُوْا عَنْهُ ۗ ذٰلِكَ لِمَنْ خَشِيَ رَبَّهٗ ࣖ"
+    },
+    "translations": {
+      "en": {
+        "name": "al-Bayyinah",
+        "text": {
+          "1": "Those who disbelieved among the People of the Scripture, and the Polytheists, were not apart, until the Clear Evidence came to them.",
+          "2": "A messenger from God reciting purified scripts.",
+          "3": "In them are valuable writings.",
+          "4": "Those who were given the Scripture did not splinter, except after the Clear Evidence came to them.",
+          "5": "They were commanded only to worship God, devoting their faith to Him alone, and to practice regular prayer, and to give alms. That is the upright religion.",
+          "6": "Those who disbelieve among the People of the Scripture, and the Polytheists, will be in the Fire of Hell, where they will abide forever. These are the worst of creatures.",
+          "7": "As for those who believe and lead a righteous life-these are the best of creatures.",
+          "8": "Their reward is with their Lord: Gardens of Eternity beneath which rivers flow, where they will abide forever. God is pleased with them, and they are pleased with Him. That is for whoever fears His Lord."
+        }
+      },
+      "id": {
+        "name": "Bukti Nyata",
+        "text": {
+          "1": "Orang-orang yang kufur dari golongan Ahlulkitab dan orang-orang musyrik tidak akan meninggalkan (kekufuran mereka) sampai datang kepada mereka bukti yang nyata,",
+          "2": "(yaitu) seorang Rasul dari Allah (Nabi Muhammad) yang membacakan lembaran-lembaran suci (Al-Qur’an)",
+          "3": "yang di dalamnya terdapat (isi) kitab-kitab yang lurus (benar).",
+          "4": "Tidaklah terpecah-belah orang-orang Ahlulkitab, melainkan setelah datang kepada mereka bukti yang nyata. ",
+          "5": "Mereka tidak diperintah, kecuali untuk menyembah Allah dengan mengikhlaskan ketaatan kepada-Nya lagi hanif (istikamah), melaksanakan salat, dan menunaikan zakat. Itulah agama yang lurus (benar).",
+          "6": "Sesungguhnya orang-orang yang kufur dari golongan Ahlulkitab dan orang-orang musyrik (akan masuk) neraka Jahanam. Mereka kekal di dalamnya. Mereka itulah seburuk-buruk makhluk.",
+          "7": "Sesungguhnya orang-orang yang beriman dan mengerjakan kebajikan, mereka itulah sebaik-baik makhluk.",
+          "8": "Balasan mereka di sisi Tuhannya adalah surga ‘Adn yang mengalir di bawahnya sungai-sungai. Mereka kekal di dalamnya selama-lamanya. Allah rida terhadap mereka dan mereka pun rida kepada-Nya. Itu adalah (balasan) bagi orang yang takut kepada Tuhannya."
+        }
+      }
     }
+  }
 }

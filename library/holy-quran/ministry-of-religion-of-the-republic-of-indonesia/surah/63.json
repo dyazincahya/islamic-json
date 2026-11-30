@@ -1,431 +1,1240 @@
 {
-    "63": {
-        "number": "63",
-        "name": "المنٰفقون",
-        "name_latin": "Al-Munafiqun",
-        "number_of_ayah": "11",
-        "text": {
-            "1": "اِذَا جَاۤءَكَ الْمُنٰفِقُوْنَ قَالُوْا نَشْهَدُ اِنَّكَ لَرَسُوْلُ اللّٰهِ ۘوَاللّٰهُ يَعْلَمُ اِنَّكَ لَرَسُوْلُهٗ ۗوَاللّٰهُ يَشْهَدُ اِنَّ الْمُنٰفِقِيْنَ لَكٰذِبُوْنَۚ ",
-            "2": "اِتَّخَذُوْٓا اَيْمَانَهُمْ جُنَّةً فَصَدُّوْا عَنْ سَبِيْلِ اللّٰهِ ۗاِنَّهُمْ سَاۤءَ مَا كَانُوْا يَعْمَلُوْنَ ",
-            "3": "ذٰلِكَ بِاَنَّهُمْ اٰمَنُوْا ثُمَّ كَفَرُوْا فَطُبِعَ عَلٰى قُلُوْبِهِمْ فَهُمْ لَا يَفْقَهُوْنَ ",
-            "4": "۞ وَاِذَا رَاَيْتَهُمْ تُعْجِبُكَ اَجْسَامُهُمْۗ وَاِنْ يَّقُوْلُوْا تَسْمَعْ لِقَوْلِهِمْۗ  كَاَنَّهُمْ خُشُبٌ مُّسَنَّدَةٌ  ۗيَحْسَبُوْنَ كُلَّ صَيْحَةٍ عَلَيْهِمْۗ هُمُ الْعَدُوُّ فَاحْذَرْهُمْۗ قَاتَلَهُمُ اللّٰهُ ۖاَنّٰى يُؤْفَكُوْنَ",
-            "5": "وَاِذَا قِيْلَ لَهُمْ تَعَالَوْا يَسْتَغْفِرْ لَكُمْ رَسُوْلُ اللّٰهِ لَوَّوْا رُءُوْسَهُمْ وَرَاَيْتَهُمْ يَصُدُّوْنَ وَهُمْ مُّسْتَكْبِرُوْنَ ",
-            "6": "سَوَاۤءٌ عَلَيْهِمْ اَسْتَغْفَرْتَ لَهُمْ اَمْ لَمْ تَسْتَغْفِرْ لَهُمْۗ  لَنْ يَّغْفِرَ اللّٰهُ لَهُمْۗ اِنَّ اللّٰهَ لَا يَهْدِى الْقَوْمَ الْفٰسِقِيْنَ ",
-            "7": "هُمُ الَّذِيْنَ يَقُوْلُوْنَ لَا تُنْفِقُوْا عَلٰى مَنْ عِنْدَ رَسُوْلِ اللّٰهِ حَتّٰى يَنْفَضُّوْاۗ وَلِلّٰهِ خَزَاۤىِٕنُ السَّمٰوٰتِ وَالْاَرْضِۙ وَلٰكِنَّ الْمُنٰفِقِيْنَ لَا يَفْقَهُوْنَ ",
-            "8": "يَقُوْلُوْنَ لَىِٕنْ رَّجَعْنَآ اِلَى الْمَدِيْنَةِ لَيُخْرِجَنَّ الْاَعَزُّ مِنْهَا الْاَذَلَّ ۗوَلِلّٰهِ الْعِزَّةُ وَلِرَسُوْلِهٖ وَلِلْمُؤْمِنِيْنَ وَلٰكِنَّ الْمُنٰفِقِيْنَ لَا يَعْلَمُوْنَ ࣖ ",
-            "9": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْا لَا تُلْهِكُمْ اَمْوَالُكُمْ وَلَآ اَوْلَادُكُمْ عَنْ ذِكْرِ اللّٰهِ ۚوَمَنْ يَّفْعَلْ ذٰلِكَ فَاُولٰۤىِٕكَ هُمُ الْخٰسِرُوْنَ ",
-            "10": "وَاَنْفِقُوْا مِنْ مَّا رَزَقْنٰكُمْ مِّنْ قَبْلِ اَنْ يَّأْتِيَ اَحَدَكُمُ الْمَوْتُ فَيَقُوْلَ رَبِّ لَوْلَآ اَخَّرْتَنِيْٓ اِلٰٓى اَجَلٍ قَرِيْبٍۚ فَاَصَّدَّقَ وَاَكُنْ مِّنَ الصّٰلِحِيْنَ ",
-            "11": "وَلَنْ يُّؤَخِّرَ اللّٰهُ نَفْسًا اِذَا جَاۤءَ اَجَلُهَاۗ وَاللّٰهُ خَبِيْرٌۢ بِمَا تَعْمَلُوْنَ ࣖ "
+  "63": {
+    "kemenag": {
+      "ayah": {
+        "1": {
+          "arabic": "اِذَا جَاۤءَكَ الْمُنٰفِقُوْنَ قَالُوْا نَشْهَدُ اِنَّكَ لَرَسُوْلُ اللّٰهِ ۘوَاللّٰهُ يَعْلَمُ اِنَّكَ لَرَسُوْلُهٗ ۗوَاللّٰهُ يَشْهَدُ اِنَّ الْمُنٰفِقِيْنَ لَكٰذِبُوْنَۚ ",
+          "arabic_words": null,
+          "ayah": 1,
+          "footnotes": null,
+          "id": 5189,
+          "juz": 28,
+          "kitabah": "اِذَا جَاۤءَكَ الْمُنٰفِقُوْنَ قَالُوْا نَشْهَدُ اِنَّكَ لَرَسُوْلُ اللّٰهِ ۘوَاللّٰهُ يَعْلَمُ اِنَّكَ لَرَسُوْلُهٗ ۗوَاللّٰهُ يَشْهَدُ اِنَّ الْمُنٰفِقِيْنَ لَكٰذِبُوْنَۚ ",
+          "latin": "Iżā jā'akal-munāfiqūna qālū nasyhadu innaka larasūlullāh(i), wallāhu ya‘lamu innaka larasūluh(ū), wallāhu yasyhadu innal-munāfiqīna lakāżibūn(a).",
+          "manzil": 7,
+          "page": 554,
+          "quarter_hizb": 56,
+          "surah": {
+            "arabic": " المنٰفقون",
+            "id": 63,
+            "latin": "Al-Munāfiqūn",
+            "location": "Madaniyah",
+            "num_ayah": 11,
+            "page": 554,
+            "translation": "Orang-Orang Munafik",
+            "transliteration": "Al-Munafiqun"
+          },
+          "surah_id": 63,
+          "translation": "Apabila orang-orang munafik datang kepadamu (Nabi Muhammad), mereka berkata, “Kami bersaksi bahwa engkau adalah benar-benar utusan Allah.” Allah mengetahui bahwa engkau benar-benar utusan-Nya. Allah pun bersaksi bahwa orang-orang munafik itu benar-benar para pendusta.",
+          "updated_at": null
         },
-        "translations": {
-            "id": {
-                "name": "Orang-Orang Munafik",
-                "text": {
-                    "1": "Apabila orang-orang munafik datang kepadamu (Muhammad), mereka berkata, “Kami mengakui, bahwa engkau adalah Rasul Allah.” Dan Allah mengetahui bahwa engkau benar-benar Rasul-Nya; dan Allah menyaksikan bahwa orang-orang munafik itu benar-benar pendusta.",
-                    "2": "Mereka menjadikan sumpah-sumpah mereka sebagai perisai, lalu mereka menghalang-halangi (manusia) dari jalan Allah. Sungguh, betapa buruknya apa yang telah mereka kerjakan.",
-                    "3": "Yang demikian itu karena sesungguhnya mereka telah beriman, kemudian menjadi kafir, maka hati mereka dikunci, sehingga mereka tidak dapat mengerti. ",
-                    "4": "Dan apabila engkau melihat mereka, tubuh mereka mengagumkanmu. Dan jika mereka berkata, engkau mendengarkan tutur-katanya. Mereka seakan-akan kayu yang tersandar. Mereka mengira bahwa setiap teriakan ditujukan kepada mereka. Mereka itulah musuh (yang sebenarnya), maka waspadalah terhadap mereka; Allah membinasakan mereka. Bagaimanakah mereka dapat dipalingkan (dari kebenaran)?",
-                    "5": "Dan apabila dikatakan kepada mereka, “Marilah (beriman), agar Rasulullah memohonkan ampunan bagimu,” mereka membuang muka dan engkau lihat mereka berpaling dengan menyombongkan diri. ",
-                    "6": "Sama saja bagi mereka, engkau (Muhammad) mohonkan ampunan untuk mereka atau tidak engkau mohonkan ampunan bagi mereka, Allah tidak akan mengampuni mereka; sesungguhnya Allah tidak akan memberi petunjuk kepada orang-orang yang fasik.",
-                    "7": "Mereka yang berkata (kepada orang-orang Ansar), “Janganlah kamu bersedekah kepada orang-orang (Muhajirin) yang ada di sisi Rasulullah sampai mereka bubar (meninggalkan Rasulullah).” Padahal milik Allah-lah perbendaharaan langit dan bumi, tetapi orang-orang munafik itu tidak memahami.",
-                    "8": "Mereka berkata, “Sungguh, jika kita kembali ke Madinah (kembali dari perang Bani Mustalik), pastilah orang yang kuat akan mengusir orang-orang yang lemah dari sana.” Padahal kekuatan itu hanyalah bagi Allah, Rasul-Nya dan bagi orang-orang mukmin, tetapi orang-orang munafik itu tidak mengetahui.",
-                    "9": "Wahai orang-orang yang beriman! Janganlah harta bendamu dan anak-anakmu melalaikan kamu dari mengingat Allah. Dan barangsiapa berbuat demikian, maka mereka itulah orang-orang yang rugi.",
-                    "10": "Dan infakkanlah sebagian dari apa yang telah Kami berikan kepadamu sebelum kematian datang kepada salah seorang di antara kamu; lalu dia berkata (menyesali), “Ya Tuhanku, sekiranya Engkau berkenan menunda (kematian)ku sedikit waktu lagi, maka aku dapat bersedekah dan aku akan termasuk orang-orang yang saleh.”",
-                    "11": "Dan Allah tidak akan menunda (kematian) seseorang apabila waktu kematiannya telah datang. Dan Allah Mahateliti apa yang kamu kerjakan."
-                }
-            },
-            "en": {
-                "name": "al-Munafiqqun",
-                "text": {
-                    "1": "When the hypocrites come to you, they say, \"We bear witness that you are God's Messenger.\" God knows that you are His Messenger, and God bears witness that the hypocrites are liars.",
-                    "2": "They treat their oaths as a cover, and so they repel others from God's path. Evil is what they do.",
-                    "3": "That is because they believed, and then disbelieved; so their hearts were sealed, and they cannot understand.",
-                    "4": "When you see them, their appearance impresses you. And when they speak, you listen to what they say. They are like propped-up timber. They think every shout is aimed at them. They are the enemy, so beware of them. God condemns them; how deluded they are!",
-                    "5": "And when it is said to them, \"Come, the Messenger of God will ask forgiveness for you,\" they bend their heads, and you see them turning away arrogantly.",
-                    "6": "It is the same for them, whether you ask forgiveness for them, or do not ask forgiveness for them; God will not forgive them. God does not guide the sinful people.",
-                    "7": "It is they who say: \"Do not spend anything on those who side with God's Messenger, unless they have dispersed.\" To God belong the treasures of the heavens and the earth, but the hypocrites do not understand.",
-                    "8": "They say, \"If we return to the City, the more powerful therein will evict the weak.\" But power belongs to God, and His Messenger, and the believers; but the hypocrites do not know.",
-                    "9": "O you who believe! Let neither your possessions nor your children distract you from the remembrance of God. Whoever does that-these are the losers.",
-                    "10": "And give from what We have provided for you, before death approaches one of you, and he says, \"My Lord, if only You would delay me for a short while, so that I may be charitable, and be one of the righteous.\"",
-                    "11": "But God will not delay a soul when its time has come. God is Informed of what you do."
-                }
-            }
+        "10": {
+          "arabic": "وَاَنْفِقُوْا مِنْ مَّا رَزَقْنٰكُمْ مِّنْ قَبْلِ اَنْ يَّأْتِيَ اَحَدَكُمُ الْمَوْتُ فَيَقُوْلَ رَبِّ لَوْلَآ اَخَّرْتَنِيْٓ اِلٰٓى اَجَلٍ قَرِيْبٍۚ فَاَصَّدَّقَ وَاَكُنْ مِّنَ الصّٰلِحِيْنَ ",
+          "arabic_words": null,
+          "ayah": 10,
+          "footnotes": null,
+          "id": 5198,
+          "juz": 28,
+          "kitabah": "وَاَنْفِقُوْا مِنْ مَّا رَزَقْنٰكُمْ مِّنْ قَبْلِ اَنْ يَّأْتِيَ اَحَدَكُمُ الْمَوْتُ فَيَقُوْلَ رَبِّ لَوْلَآ اَخَّرْتَنِيْٓ اِلٰٓى اَجَلٍ قَرِيْبٍۚ فَاَصَّدَّقَ وَاَكُنْ مِّنَ الصّٰلِحِيْنَ ",
+          "latin": "Wa anfiqū mimmā razaqnākum min qabli ay ya'tiya aḥadakumul-mautu fa yaqūla rabbi lau lā akhkhartanī ilā ajalin qarīb(in), fa aṣṣaddaqa wa akum minaṣ-ṣāliḥīn(a).",
+          "manzil": 7,
+          "page": 555,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": " المنٰفقون",
+            "id": 63,
+            "latin": "Al-Munāfiqūn",
+            "location": "Madaniyah",
+            "num_ayah": 11,
+            "page": 554,
+            "translation": "Orang-Orang Munafik",
+            "transliteration": "Al-Munafiqun"
+          },
+          "surah_id": 63,
+          "translation": "Infakkanlah sebagian dari apa yang telah Kami anugerahkan kepadamu sebelum kematian datang kepada salah seorang di antaramu. Dia lalu berkata (sambil menyesal), “Ya Tuhanku, sekiranya Engkau berkenan menunda (kematian)-ku sedikit waktu lagi, aku akan dapat bersedekah dan aku akan termasuk orang-orang saleh.”",
+          "updated_at": null
         },
-        "tafsir": {
-            "id": {
-                "text": {
-                    "1": "Allah menerangkan bahwa apabila orang-orang munafik hadir pada majelis Nabi saw, di antaranya 'Abdullah bin Ubay, mereka mengakui dengan pengakuan yang tidak mengandung keraguan sedikit pun bahwa Muhammad saw itu benar-benar rasul dari sisi Allah, telah diberi wahyu, dan diturunkan kepadanya kitab Al-Qur'an sebagai rahmat kepada hamba-hamba Allah. Allah sebelumnya telah menandaskan bahwa Muhammad itu adalah rasul atau utusan-Nya kepada manusia seluruhnya, memberi kabar gembira dan ancaman untuk menyelamatkan mereka dari kesesatan, dan membawa mereka kepada petunjuk yang benar. Allah mengetahui kebohongan orang-orang munafik itu di dalam pengakuannya. Mereka itu benar-benar lain di mulut lain di hati. Orang munafik adalah orang yang beriman secara lahiriah, tetapi tidak secara batiniah.",
-                    "2": "Pada ayat ini, Allah menerangkan bahwa dalam menguatkan pengakuannya yang palsu itu, orang-orang munafik itu berani bersumpah, tetapi hal itu hanya sebagai perisai untuk menyelamatkan diri dari hukuman bunuh, penahanan, atau pengambilan harta benda mereka sebagai ganimah, sebagaimana hukuman yang dijatuhkan kepada orang-orang kafir. Qatadah berkata, \"Setiap akan dijatuhi hukuman terhadap orang-orang munafik atas perbuatannya, mereka mengemukakan sumpah palsu untuk menyelamatkan jiwa, darah, dan harta benda mereka.\" Tindakan mereka tidak terbatas dengan hal itu saja. Mereka juga menghalang-halangi manusia untuk masuk dan menganut agama Islam. \n\nAyat ini ditutup dengan satu ketegasan bahwa perbuatan orang-orang munafik itu adalah perbuatan yang paling jahat. Mereka lebih suka memilih kekafiran daripada iman, dan menampakkan apa yang berbeda dalam hatinya. Di dunia mereka akan kecewa dan di akhirat akan menyesal. Mereka akan dihina di depan khalayak ramai dengan menyatakan kemunafikan mereka kepada orang-orang mukmin di dunia ini. Sedangkan di akhirat, mereka akan dimasukkan ke dalam neraka Jahanam. Sejalan dengan ayat ini firman Allah:\n\nSungguh, orang-orang munafik itu (ditempatkan) pada tingkatan yang paling bawah dari neraka. Dan kamu tidak akan mendapat seorang penolong pun bagi mereka. (an-Nisa'/4: 145)\n\nFirman Allah:\n\nAllah menjanjikan (mengancam) orang-orang munafik laki-laki dan perempuan dan orang-orang kafir dengan neraka Jahanam. Mereka kekal di dalamnya. Cukuplah (neraka) itu bagi mereka. Allah melaknat mereka; dan mereka mendapat azab yang kekal. (at-Taubah/9: 68)",
-                    "3": "Pada ayat ini, Allah menerangkan bahwa perbuatan jahat dan hina orang-orang munafik itu adalah karena mereka itu menampakkan iman pada lahiriahnya, kemudian mereka kafir dan ingkar dalam batinnya. Mereka itu tadinya memang beriman, lalu mereka kafir dan menyembunyikan kekafirannya yang menyebabkan hati mereka dikunci mati sehingga tidak dapat lagi memahami dan mengetahui mana yang baik, mana yang buruk, dan sebagainya. Akhirnya mereka itu tidak ada bedanya dengan orang-orang yang bisu, tuli, dan buta, sebagaimana disebutkan di dalam firman Allah:\n\nDan perumpamaan bagi (penyeru) orang yang kafir adalah seperti (penggembala) yang meneriaki (binatang) yang tidak mendengar selain panggilan dan teriakan. (Mereka) tuli, bisu, dan buta, maka mereka tidak mengerti. (al-Baqarah/2: 171)",
-                    "4": "Pada ayat ini, Allah menerangkan bahwa orang-orang munafik itu terlihat sangat menakjubkan. Tubuh mereka tegap-tegap, simpatik, dan lancar berbicara serta mengasyikkan. Apabila mereka berkata, orang senang mendengarnya karena tutur bahasanya yang teratur, menarik, dan tidak membosankan. Mereka tidak ubahnya seperti kayu yang tersandar, benda yang mempunyai bentuk, tetapi tidak bernyawa. Ini biasa dipakai sebagai perumpamaan bagi orang yang kelihatannya bagus, tetapi amal perbuatannya jelek. Lahiriahnya elok, tetapi hatinya busuk, tidak ubahnya dengan kayu yang di dalamnya kosong melompong, kelihatannya indah, tetapi tidak dapat digunakan, tidak dapat diharapkan daripadanya hal yang baik dan bermanfaat. \n\nSetiap ada kata-kata yang sifatnya amar ma'ruf nahi mungkar, mereka menyangka bahwa kata-kata itu ditujukan kepadanya. Mereka takut kalau-kalau kedudukan dan pangkatnya terancam dan rahasianya terbongkar. Cercaan dan cemoohan terhadap mereka akan datang dan mereka akan menjadi bulan-bulanan. Allah berfirman:\n\nMereka kikir terhadapmu. Apabila datang ketakutan (bahaya), kamu lihat mereka itu memandang kepadamu dengan mata yang terbalik-balik seperti orang yang pingsan karena akan mati, dan apabila ketakutan telah hilang, mereka mencaci kamu dengan lidah yang tajam. (al-Ahzab/33: 19)\n\nMereka itu sebenarnya adalah musuh, karena itu berhati-hatilah menghadapinya, jangan terpengaruh dengan keramah-tamahan mereka, dan jangan termakan dengan bujuk rayu mereka. Mereka kelihatan tersenyum, tetapi di dalam hatinya terpendam dendam yang mendalam, iktikad jahat yang membawa maut. Mereka itu dilaknat Allah dan jauh dari rahmat-Nya, karena perbuatan mereka yang sangat jahat. Penerangan dan penjelasan tentang kebenaran telah cukup diberikan kepada mereka, tetapi mereka itu membuang kebenaran itu, dan melaksanakan kebatilan yang dilarang oleh Allah",
-                    "5": "Orang-orang munafik itu apabila diajak mendatangi Rasulullah saw agar beliau memintakan ampunan kepada Allah atas dosa-dosa yang telah diperbuat, mereka itu menolak mentah-mentah ajakan itu. Mereka memalingkan mukanya dengan gaya yang menunjukkan keangkuhan dan kesombongan. Hal ini disebutkan pula dalam firman Allah:\n\nDan apabila dikatakan kepada mereka, “Marilah (patuh) kepada apa yang telah diturunkan Allah dan (patuh) kepada Rasul,” (niscaya) engkau (Muhammad) melihat orang munafik menghalangi dengan keras darimu. (an-Nisa'/4: 61)",
-                    "6": "Allah menerangkan bahwa bagi orang-orang munafik, dimintakan ampunan atau tidak, sama saja. Allah tidak akan mengampuni mereka. Dia telah menetapkan mereka termasuk orang-orang yang celaka karena perbuatan mereka yang bergelimang dosa dan menunjukkan dengan jelas kemunafikan serta keingkaran di dalam hati mereka yang disembunyikan. Allah tidak akan memberi petunjuk kepada orang-orang fasik yang kerjanya hanya berbuat jahat, tidak memperhatikan nasihat-nasihat yang baik, dan tidak akan menyadari peringatan yang diberikan kepadanya. Perkataannya penuh kebohongan dan keingkaran yang keterlaluan, sebagaimana Allah berfirman:\n\nSungguh, Allah tidak memberi petunjuk kepada pendusta dan orang yang sangat ingkar. (az-Zumar/39: 3)\n\nFirman Allah:\n\nSesungguhnya Allah tidak memberi petunjuk kepada orang yang melampaui batas dan pendusta. (Gafir/40: 28)\n\nDan firman Allah:\n\n(Sama saja) engkau (Muhammad) memohonkan ampunan bagi mereka atau tidak memohonkan ampunan bagi mereka. Walaupun engkau memohonkan ampunan bagi mereka tujuh puluh kali, Allah tidak akan memberi ampunan kepada mereka. Yang demikian itu karena mereka ingkar (kafir) kepada Allah dan rasul-Nya. Dan Allah tidak memberi petunjuk kepada orang-orang yang fasik. (at-Taubah/9: 80)",
-                    "7": "Allah menjelaskan bahwa orang-orang munafik itu selalu menganjurkan agar orang-orang Ansar tidak memberi nafkah kepada orang-orang Muhajirin yang datang bersama-sama Muhammad saw dari Mekah dan membiarkan mereka menderita kelaparan, sehingga mereka akan meninggalkan Nabi saw. Anjuran dan anggapan orang-orang munafik itu keliru. Mereka tidak mengetahui bahwa semua yang ada di langit dan di bumi adalah kepunyaan Allah. Di tangan-Nya-lah kunci perbendaharaan rezeki manusia. Tidak seorang pun yang dapat memberikan sesuatu kepada yang lain kecuali dengan kehendak-Nya. Mereka tidak mau memahami sunatullah yang berlaku bagi makhluk-makhluk-Nya. Allah telah menjamin rezeki hamba-hamba-Nya di mana pun mereka berada. Setiap mereka bekerja dan berusaha, mereka akan memperoleh rezekinya.",
-                    "8": "Pada ayat ini, Allah menerangkan bahwa 'Abdullah bin Ubay dan pengikut-pengikutnya merencanakan apabila kembali ke Medinah dari peperangan Bani Musthaliq, mereka akan mengusir orang-orang mukmin dari Medinah. Mereka merasa dan menganggap bahwa merekalah yang kuat, perkasa, dan mulia, sedangkan orang-orang mukmin itu lemah dan hina. Mereka tidak menyadari bahwa kekuatan, keperkasaan, dan kemuliaan berada di tangan Allah dan rasul-Nya, serta orang-orang mukmin yang telah dimuliakan-Nya. \n\nDiriwayatkan bahwa 'Abdullah putra 'Abdullah bin Ubay adalah orang yang benar-benar beriman. Ia pernah mencabut pedang mengancam ayahnya, 'Abdullah bin Ubay, ketika mereka sudah dekat di Medinah dan berkata, \"Demi Allah, saya tidak akan memasukkan pedangku ini ke dalam sarungnya, sehingga engkau mengucapkan, 'Bahwa Muhammad itulah yang mulia dan sayalah yang hina.\" 'Abdullah putra 'Abdullah bin Ubay tetap pada sikapnya, sehingga ayahnya mengucapkan pengakuan tersebut yaitu Muhammadlah yang mulia dan dia yang hina. \n\nOrang-orang munafik tidak mengetahui bahwa sesungguhnya kemuliaan itu ada pada Allah, rasul-Nya, dan orang-orang mukmin. Kemenangan terakhir ada pada orang-orang yang bertakwa dan Allah akan memberi pertolongan kepada orang-orang yang menegakkan agama-Nya, sebagaimana diterangkan dalam ayat lain:\n\nAllah telah menetapkan, \"Aku dan rasul-rasul-Ku pasti menang.\" Sungguh, Allah Mahakuat, Mahaperkasa. (al-Mujadalah/58: 21)",
-                    "9": "Allah mengingatkan bahwa kesibukan mengurus harta benda dan memperhatikan persoalan anak-anak jangan membuat manusia lalai dari kewajibannya kepada Allah atau bahkan tidak menunaikannya. Hendaknya perhatian mereka terhadap dunia dan akhirat seimbang, sebagaimana tertuang dalam sebuah riwayat:\n\nBeramallah (amalan duniawi) seperti amalan seseorang yang mengira bahwa ia tidak akan meninggal selama-lamanya. Namun, waspadalah seperti kewaspadaan seseorang yang akan meninggal besok. (Riwayat al-Baihaqi dari Abdullah bin Ibnu 'Amru bin al-'As)\n\nDalam hadis lain, Nabi bersabda:\n\nBukanlah orang yang terbaik di antara kamu seseorang yang meninggalkan (kepentingan) dunianya karena akhirat, dan sebaliknya meninggalkan (kepentingan) akhiratnya karena urusan dunianya, sehingga ia mendapatkan (bagian) keduanya sekaligus, ini dikarenakan kehidupan dunia merupakan wasilah yang menyampaikan ke kehidupan akhirat dan janganlah kamu menjadi beban terhadap orang lain. (Riwayat Ibnu 'Asakir dari Anas bin Malik) \n\nDi sinilah letak keistimewaan dan keunggulan agama yang dibawa oleh junjungan kita Nabi Muhammad saw yaitu agama Islam. Agama yang tidak menghendaki umatnya bersifat materialistis, yang semua pikiran dan usahanya hanya ditujukan untuk mengumpulkan kekayaan dan kenikmatan dunia, seperti halnya orang-orang Yahudi. Islam juga agama yang tidak membenarkan umatnya hanya mementingkan akhirat saja, tenggelam dalam kerohanian, menjauhkan diri dari kelezatan hidup, membujang terus dan tidak kawin, sebagaimana halnya orang-orang Nasrani. Allah berfirman:\n\nWahai anak cucu Adam! Pakailah pakaianmu yang bagus pada setiap (memasuki) masjid, makan dan minumlah, tetapi jangan berlebihan. (al-A'raf/7: 31)\n\nFirman Allah:\n\nKatakanlah (Muhammad), \"Siapakah yang mengharamkan perhiasan dari Allah yang telah disediakan untuk hamba-hamba-Nya dan rezeki yang baik-baik? (al-A'raf/7: 32)\n\nAllah menegaskan pada akhir ayat 9 ini bahwa orang-orang yang sangat mementingkan urusan dunia dan meninggalkan kebahagiaan akhirat, berarti telah mengundang murka Allah. Mereka akan merugi karena menukar sesuatu yang kekal abadi dengan sesuatu yang fana dan hilang lenyap.",
-                    "10": "Pada ayat ini, Allah menganjurkan agar orang-orang mukmin membelanjakan sebagian rezeki yang telah dikaruniakan kepadanya, sebagai tanda syukur atas nikmat-Nya. Hal itu bisa berupa menyantuni anak-anak yatim, orang-orang fakir miskin, dan sebagainya. Hal ini merupakan bekal untuk akhirat untuk dinikmati di hari kemudian. Janganlah kekayaan itu hanya ditumpuk untuk diwarisi oleh para ahli waris yang belum tentu akan memanfaatkannya dengan sebaik-baiknya serta mendatangkan kegembiraan, atau untuk disia-siakan yang akan mengakibatkan kekecewaan. Kekayaan yang ada pada seseorang, bagaimanapun banyaknya, hanya tiga macam yang menjadi miliknya, sebagaimana diriwayatkan bahwa Nabi saw bersabda: \n\nMutharrif bin Syu'bah meriwayatkan dari ayahnya berkata, \"Aku mendatangi Nabi saw, sedangkan beliau sedang membaca ayat 'alhakumut-takatsur.\" Lalu Nabi saw bersabda, \"(Ada seorang) manusia mengatakan 'hartaku-hartaku.\" Nabi saw bersabda lagi, \"Wahai manusia, kamu tidaklah memiliki harta (yang kamu kumpulkan), melainkan apa yang kamu makan maka telah habis, apa yang kamu pakai maka telah lusuh, dan apa yang kamu sedekahkan maka telah berlalu.\" (Riwayat Muslim)\n\nMembelanjakan harta benda untuk kemanfaataan dunia dan akhirat, janganlah ditunda-tunda sampai datang sakaratul maut. Dan jangan berandai-andai kalau-kalau umurnya masih bisa diperpanjang atau kematiannya masih bisa ditunda. Ia harus membelanjakan harta bendanya kepada yang diridai Allah, dan beramal baik sehingga ia dapat digolongkan bersama orang-orang yang saleh sebelum ajal tiba, karena apabila ajal telah sampai pada batasnya, tak dapat lagi diubah, dimajukan, atau ditangguhkan.",
-                    "11": "Ayat ini menegaskan bahwa Allah tidak akan menunda kematian seseorang apabila telah sampai ajalnya. Oleh karena itu, bersiap-siaplah untuk menghadapi maut itu. Kumpulkanlah sebanyak-banyaknya bekal berupa amal saleh yang akan dibawa dan yang bermanfaat di akhirat nanti. \n\n\n\nFirman Allah:\n\nMaka adapun orang yang berat timbangan (kebaikan)nya, maka dia berada dalam kehidupan yang memuaskan (senang). Dan adapun orang yang ringan timbangan (kebaikan)nya, maka tempat kembalinya adalah neraka Hawiyah. Dan tahukah kamu apakah neraka Hawiyah itu? (Yaitu) api yang sangat panas. (al-Qari'ah/101: 6-11)\n\nAyat yang kesebelas ini ditutup dengan penegasan bahwa Allah itu Maha Mengetahui apa yang diperbuat hamba-Nya. Semua itu akan dibalas di hari kemudian, sesuai dengan amal perbuatannya. Kalau baik dimasukkan ke dalam surga, dan kalau jahat akan dimasukkan ke dalam neraka."
-                }
-            }
+        "11": {
+          "arabic": "وَلَنْ يُّؤَخِّرَ اللّٰهُ نَفْسًا اِذَا جَاۤءَ اَجَلُهَاۗ وَاللّٰهُ خَبِيْرٌۢ بِمَا تَعْمَلُوْنَ ࣖ ",
+          "arabic_words": null,
+          "ayah": 11,
+          "footnotes": null,
+          "id": 5199,
+          "juz": 28,
+          "kitabah": "وَلَنْ يُّؤَخِّرَ اللّٰهُ نَفْسًا اِذَا جَاۤءَ اَجَلُهَاۗ وَاللّٰهُ خَبِيْرٌۢ بِمَا تَعْمَلُوْنَ ࣖ ",
+          "latin": "Wa lay yu'akhkhirallāhu nafsan iżā jā'a ajaluhā, wallāhu khabīrum bimā ta‘malūn(a).",
+          "manzil": 7,
+          "page": 555,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": " المنٰفقون",
+            "id": 63,
+            "latin": "Al-Munāfiqūn",
+            "location": "Madaniyah",
+            "num_ayah": 11,
+            "page": 554,
+            "translation": "Orang-Orang Munafik",
+            "transliteration": "Al-Munafiqun"
+          },
+          "surah_id": 63,
+          "translation": "Allah tidak akan menunda (kematian) seseorang apabila waktu kematiannya telah datang. Allah Maha Teliti terhadap apa yang kamu kerjakan.",
+          "updated_at": null
         },
-        "tajweed": {
-            "1": [
-                {
-                    "class": "madd-wajib",
-                    "start": 8,
-                    "end": 10
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 51,
-                    "end": 53
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 98,
-                    "end": 100
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 139,
-                    "end": 141
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 167,
-                    "end": 169
-                }
-            ],
-            "2": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 9,
-                    "end": 12
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 30,
-                    "end": 32
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 33,
-                    "end": 38
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 49,
-                    "end": 54
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 72,
-                    "end": 74
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 82,
-                    "end": 84
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 108,
-                    "end": 110
-                }
-            ],
-            "3": [
-                {
-                    "class": "ghunnah",
-                    "start": 11,
-                    "end": 13
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 31,
-                    "end": 33
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 92,
-                    "end": 94
-                }
-            ],
-            "4": [
-                {
-                    "class": "qalqalah",
-                    "start": 36,
-                    "end": 37
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 53,
-                    "end": 58
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 97,
-                    "end": 99
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 109,
-                    "end": 114
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 117,
-                    "end": 119
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 122,
-                    "end": 124
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 126,
-                    "end": 128
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 221,
-                    "end": 223
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 234,
-                    "end": 236
-                }
-            ],
-            "5": [
-                {
-                    "class": "idgham-mimi",
-                    "start": 123,
-                    "end": 128
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 139,
-                    "end": 141
-                }
-            ],
-            "6": [
-                {
-                    "class": "madd-wajib",
-                    "start": 4,
-                    "end": 6
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 76,
-                    "end": 81
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 107,
-                    "end": 109
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 150,
-                    "end": 152
-                }
-            ],
-            "7": [
-                {
-                    "class": "ikhfa",
-                    "start": 35,
-                    "end": 39
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 58,
-                    "end": 62
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 89,
-                    "end": 93
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 115,
-                    "end": 118
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 154,
-                    "end": 156
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 186,
-                    "end": 188
-                }
-            ],
-            "8": [
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 18,
-                    "end": 23
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 30,
-                    "end": 33
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 63,
-                    "end": 65
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 159,
-                    "end": 161
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 191,
-                    "end": 193
-                }
-            ],
-            "9": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 0,
-                    "end": 3
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 66,
-                    "end": 69
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 85,
-                    "end": 90
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 108,
-                    "end": 113
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 133,
-                    "end": 137
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 156,
-                    "end": 158
-                }
-            ],
-            "10": [
-                {
-                    "class": "ikhfa",
-                    "start": 4,
-                    "end": 8
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 16,
-                    "end": 21
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 28,
-                    "end": 29
-                },
-                {
-                    "class": "idgham-mimi",
-                    "start": 34,
-                    "end": 39
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 40,
-                    "end": 45
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 45,
-                    "end": 46
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 52,
-                    "end": 57
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 109,
-                    "end": 112
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 123,
-                    "end": 127
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 129,
-                    "end": 134
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 138,
-                    "end": 143
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 147,
-                    "end": 149
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 150,
-                    "end": 152
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 170,
-                    "end": 175
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 188,
-                    "end": 190
-                }
-            ],
-            "11": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 4,
-                    "end": 9
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 42,
-                    "end": 44
-                },
-                {
-                    "class": "iqlab",
-                    "start": 74,
-                    "end": 76
-                },
-                {
-                    "class": "iqlab",
-                    "start": 77,
-                    "end": 79
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 92,
-                    "end": 94
-                }
-            ]
+        "2": {
+          "arabic": "اِتَّخَذُوْٓا اَيْمَانَهُمْ جُنَّةً فَصَدُّوْا عَنْ سَبِيْلِ اللّٰهِ ۗاِنَّهُمْ سَاۤءَ مَا كَانُوْا يَعْمَلُوْنَ ",
+          "arabic_words": null,
+          "ayah": 2,
+          "footnotes": "717) Mereka bersumpah telah beriman agar tidak ditawan atau dibunuh dan harta mereka tidak dirampas.",
+          "id": 5190,
+          "juz": 28,
+          "kitabah": "اِتَّخَذُوْٓا اَيْمَانَهُمْ جُنَّةً فَصَدُّوْا عَنْ سَبِيْلِ اللّٰهِ ۗاِنَّهُمْ سَاۤءَ مَا كَانُوْا يَعْمَلُوْنَ ",
+          "latin": "Ittakhażū aimānahum junnatan faṣaddū ‘an sabīlillāh(i), innahum sā'a mā kānū ya‘malūn(a).",
+          "manzil": 7,
+          "page": 554,
+          "quarter_hizb": 56,
+          "surah": {
+            "arabic": " المنٰفقون",
+            "id": 63,
+            "latin": "Al-Munāfiqūn",
+            "location": "Madaniyah",
+            "num_ayah": 11,
+            "page": 554,
+            "translation": "Orang-Orang Munafik",
+            "transliteration": "Al-Munafiqun"
+          },
+          "surah_id": 63,
+          "translation": "Mereka menjadikan sumpah-sumpah mereka sebagai perisai717) lalu mereka menghalang-halangi (orang lain) dari jalan Allah. Sesungguhnya apa yang selalu mereka kerjakan itu sangatlah buruk.",
+          "updated_at": null
+        },
+        "3": {
+          "arabic": "ذٰلِكَ بِاَنَّهُمْ اٰمَنُوْا ثُمَّ كَفَرُوْا فَطُبِعَ عَلٰى قُلُوْبِهِمْ فَهُمْ لَا يَفْقَهُوْنَ ",
+          "arabic_words": null,
+          "ayah": 3,
+          "footnotes": null,
+          "id": 5191,
+          "juz": 28,
+          "kitabah": "ذٰلِكَ بِاَنَّهُمْ اٰمَنُوْا ثُمَّ كَفَرُوْا فَطُبِعَ عَلٰى قُلُوْبِهِمْ فَهُمْ لَا يَفْقَهُوْنَ ",
+          "latin": "Żālika bi'annahum āmanū ṡumma kafarū faṭubi‘a ‘alā qulūbihim fahum lā yafqahūn(a).",
+          "manzil": 7,
+          "page": 554,
+          "quarter_hizb": 56,
+          "surah": {
+            "arabic": " المنٰفقون",
+            "id": 63,
+            "latin": "Al-Munāfiqūn",
+            "location": "Madaniyah",
+            "num_ayah": 11,
+            "page": 554,
+            "translation": "Orang-Orang Munafik",
+            "transliteration": "Al-Munafiqun"
+          },
+          "surah_id": 63,
+          "translation": "Yang demikian itu karena sesungguhnya mereka telah beriman, kemudian kufur. Maka, hati mereka dikunci sehingga tidak dapat mengerti.",
+          "updated_at": null
+        },
+        "4": {
+          "arabic": "۞ وَاِذَا رَاَيْتَهُمْ تُعْجِبُكَ اَجْسَامُهُمْۗ وَاِنْ يَّقُوْلُوْا تَسْمَعْ لِقَوْلِهِمْۗ  كَاَنَّهُمْ خُشُبٌ مُّسَنَّدَةٌ  ۗيَحْسَبُوْنَ كُلَّ صَيْحَةٍ عَلَيْهِمْۗ هُمُ الْعَدُوُّ فَاحْذَرْهُمْۗ قَاتَلَهُمُ اللّٰهُ ۖاَنّٰى يُؤْفَكُوْنَ",
+          "arabic_words": null,
+          "ayah": 4,
+          "footnotes": "718) Orang-orang munafik bagaikan seonggok kayu yang tersandar tanpa daya hidup, tanpa pijakan yang kukuh, dan tanpa buah yang bisa dimanfaatkan.",
+          "id": 5192,
+          "juz": 28,
+          "kitabah": "۞ وَاِذَا رَاَيْتَهُمْ تُعْجِبُكَ اَجْسَامُهُمْۗ وَاِنْ يَّقُوْلُوْا تَسْمَعْ لِقَوْلِهِمْۗ  كَاَنَّهُمْ خُشُبٌ مُّسَنَّدَةٌ  ۗيَحْسَبُوْنَ كُلَّ صَيْحَةٍ عَلَيْهِمْۗ هُمُ الْعَدُوُّ فَاحْذَرْهُمْۗ قَاتَلَهُمُ اللّٰهُ ۖاَنّٰى يُؤْفَكُوْنَ",
+          "latin": "Wa iżā ra'aitahum tu‘jibuka ajsāmuhum, wa iy yaqūlū tasma‘ liqaulihim, ka'annahum khusyubum musannadah(tun), yaḥsabūna kulla ṣaiḥatin ‘alaihim, humul-‘aduwwu faḥżarhum, qātalahumullāh(u), annā yu'fakūn(a).",
+          "manzil": 7,
+          "page": 554,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": " المنٰفقون",
+            "id": 63,
+            "latin": "Al-Munāfiqūn",
+            "location": "Madaniyah",
+            "num_ayah": 11,
+            "page": 554,
+            "translation": "Orang-Orang Munafik",
+            "transliteration": "Al-Munafiqun"
+          },
+          "surah_id": 63,
+          "translation": "Apabila engkau melihat mereka, tubuhnya mengagumkanmu. Jika mereka bertutur kata, engkau mendengarkan tutur katanya (dengan saksama karena kefasihannya). Mereka bagaikan (seonggok) kayu yang tersandar.718) Mereka mengira bahwa setiap teriakan (kutukan) ditujukan kepada mereka. Mereka itulah musuh (yang sebenarnya). Maka, waspadalah terhadap mereka. Semoga Allah membinasakan mereka. Bagaimanakah mereka dapat dipalingkan (dari kebenaran)?",
+          "updated_at": null
+        },
+        "5": {
+          "arabic": "وَاِذَا قِيْلَ لَهُمْ تَعَالَوْا يَسْتَغْفِرْ لَكُمْ رَسُوْلُ اللّٰهِ لَوَّوْا رُءُوْسَهُمْ وَرَاَيْتَهُمْ يَصُدُّوْنَ وَهُمْ مُّسْتَكْبِرُوْنَ ",
+          "arabic_words": null,
+          "ayah": 5,
+          "footnotes": null,
+          "id": 5193,
+          "juz": 28,
+          "kitabah": "وَاِذَا قِيْلَ لَهُمْ تَعَالَوْا يَسْتَغْفِرْ لَكُمْ رَسُوْلُ اللّٰهِ لَوَّوْا رُءُوْسَهُمْ وَرَاَيْتَهُمْ يَصُدُّوْنَ وَهُمْ مُّسْتَكْبِرُوْنَ ",
+          "latin": "Wa iżā qīla lahum ta‘ālau yastagfir lakum rasūlullāhi lawwau ru'ūsahum wa ra'aitahum yaṣuddūna wa hum mustakbirūn(a).",
+          "manzil": 7,
+          "page": 555,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": " المنٰفقون",
+            "id": 63,
+            "latin": "Al-Munāfiqūn",
+            "location": "Madaniyah",
+            "num_ayah": 11,
+            "page": 554,
+            "translation": "Orang-Orang Munafik",
+            "transliteration": "Al-Munafiqun"
+          },
+          "surah_id": 63,
+          "translation": "Apabila dikatakan kepada mereka, “Marilah (beriman) agar Rasulullah memohonkan ampunan bagimu,” mereka membuang muka dan engkau melihat mereka menolak (ajakan itu) sambil menyombongkan diri. ",
+          "updated_at": null
+        },
+        "6": {
+          "arabic": "سَوَاۤءٌ عَلَيْهِمْ اَسْتَغْفَرْتَ لَهُمْ اَمْ لَمْ تَسْتَغْفِرْ لَهُمْۗ  لَنْ يَّغْفِرَ اللّٰهُ لَهُمْۗ اِنَّ اللّٰهَ لَا يَهْدِى الْقَوْمَ الْفٰسِقِيْنَ ",
+          "arabic_words": null,
+          "ayah": 6,
+          "footnotes": null,
+          "id": 5194,
+          "juz": 28,
+          "kitabah": "سَوَاۤءٌ عَلَيْهِمْ اَسْتَغْفَرْتَ لَهُمْ اَمْ لَمْ تَسْتَغْفِرْ لَهُمْۗ  لَنْ يَّغْفِرَ اللّٰهُ لَهُمْۗ اِنَّ اللّٰهَ لَا يَهْدِى الْقَوْمَ الْفٰسِقِيْنَ ",
+          "latin": "Sawā'un ‘alaihim astagfarta lahum am lam tastagfir lahum, lay yagfirallāhu lahum, innallāha lā yahdil-qaumal-fāsiqīn(a).",
+          "manzil": 7,
+          "page": 555,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": " المنٰفقون",
+            "id": 63,
+            "latin": "Al-Munāfiqūn",
+            "location": "Madaniyah",
+            "num_ayah": 11,
+            "page": 554,
+            "translation": "Orang-Orang Munafik",
+            "transliteration": "Al-Munafiqun"
+          },
+          "surah_id": 63,
+          "translation": "Sama saja bagi mereka apakah engkau (Nabi Muhammad) memohonkan ampunan untuk mereka atau tidak, Allah tidak akan mengampuni mereka. Sesungguhnya Allah tidak akan memberi petunjuk kepada kaum fasik.",
+          "updated_at": null
+        },
+        "7": {
+          "arabic": "هُمُ الَّذِيْنَ يَقُوْلُوْنَ لَا تُنْفِقُوْا عَلٰى مَنْ عِنْدَ رَسُوْلِ اللّٰهِ حَتّٰى يَنْفَضُّوْاۗ وَلِلّٰهِ خَزَاۤىِٕنُ السَّمٰوٰتِ وَالْاَرْضِۙ وَلٰكِنَّ الْمُنٰفِقِيْنَ لَا يَفْقَهُوْنَ ",
+          "arabic_words": null,
+          "ayah": 7,
+          "footnotes": null,
+          "id": 5195,
+          "juz": 28,
+          "kitabah": "هُمُ الَّذِيْنَ يَقُوْلُوْنَ لَا تُنْفِقُوْا عَلٰى مَنْ عِنْدَ رَسُوْلِ اللّٰهِ حَتّٰى يَنْفَضُّوْاۗ وَلِلّٰهِ خَزَاۤىِٕنُ السَّمٰوٰتِ وَالْاَرْضِۙ وَلٰكِنَّ الْمُنٰفِقِيْنَ لَا يَفْقَهُوْنَ ",
+          "latin": "Humul-lażīna yaqūlūna lā tunfiqū ‘alā man ‘inda rasūlillāhi ḥattā yanfaḍḍū, wa lillāhi khazā'inus-samāwāti wal-arḍ(i), wa lākinnal-munāfiqīna lā yafqahūn(a).",
+          "manzil": 7,
+          "page": 555,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": " المنٰفقون",
+            "id": 63,
+            "latin": "Al-Munāfiqūn",
+            "location": "Madaniyah",
+            "num_ayah": 11,
+            "page": 554,
+            "translation": "Orang-Orang Munafik",
+            "transliteration": "Al-Munafiqun"
+          },
+          "surah_id": 63,
+          "translation": "Merekalah orang-orang yang berkata (kepada kaum Ansar), “Janganlah bersedekah kepada orang-orang (Muhajirin) yang ada di sisi Rasulullah sampai mereka bubar (meninggalkan Rasulullah),” padahal milik Allahlah perbendaharaan langit dan bumi. Akan tetapi, orang-orang munafik itu tidak mengerti.",
+          "updated_at": null
+        },
+        "8": {
+          "arabic": "يَقُوْلُوْنَ لَىِٕنْ رَّجَعْنَآ اِلَى الْمَدِيْنَةِ لَيُخْرِجَنَّ الْاَعَزُّ مِنْهَا الْاَذَلَّ ۗوَلِلّٰهِ الْعِزَّةُ وَلِرَسُوْلِهٖ وَلِلْمُؤْمِنِيْنَ وَلٰكِنَّ الْمُنٰفِقِيْنَ لَا يَعْلَمُوْنَ ࣖ ",
+          "arabic_words": null,
+          "ayah": 8,
+          "footnotes": null,
+          "id": 5196,
+          "juz": 28,
+          "kitabah": "يَقُوْلُوْنَ لَىِٕنْ رَّجَعْنَآ اِلَى الْمَدِيْنَةِ لَيُخْرِجَنَّ الْاَعَزُّ مِنْهَا الْاَذَلَّ ۗوَلِلّٰهِ الْعِزَّةُ وَلِرَسُوْلِهٖ وَلِلْمُؤْمِنِيْنَ وَلٰكِنَّ الْمُنٰفِقِيْنَ لَا يَعْلَمُوْنَ ࣖ ",
+          "latin": "Yaqūlūna la'ir raja‘nā ilal-madīnati layukhrijannal-a‘azzu minhal-ażall(a), wa lillāhil-‘izzatu wa lirasūlihī wa lil-mu'minīna wa lākinnal-munāfiqīna lā ya‘lamūn(a).",
+          "manzil": 7,
+          "page": 555,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": " المنٰفقون",
+            "id": 63,
+            "latin": "Al-Munāfiqūn",
+            "location": "Madaniyah",
+            "num_ayah": 11,
+            "page": 554,
+            "translation": "Orang-Orang Munafik",
+            "transliteration": "Al-Munafiqun"
+          },
+          "surah_id": 63,
+          "translation": "Mereka berkata, “Sungguh, jika kita kembali ke Madinah (dari perang Bani Mustaliq), pastilah orang yang kuat akan mengusir orang-orang yang lemah dari sana,” padahal kekuatan itu hanyalah milik Allah, Rasul-Nya, dan orang-orang mukmin. Akan tetapi, orang-orang munafik itu tidak mengetahui.",
+          "updated_at": null
+        },
+        "9": {
+          "arabic": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْا لَا تُلْهِكُمْ اَمْوَالُكُمْ وَلَآ اَوْلَادُكُمْ عَنْ ذِكْرِ اللّٰهِ ۚوَمَنْ يَّفْعَلْ ذٰلِكَ فَاُولٰۤىِٕكَ هُمُ الْخٰسِرُوْنَ ",
+          "arabic_words": null,
+          "ayah": 9,
+          "footnotes": null,
+          "id": 5197,
+          "juz": 28,
+          "kitabah": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْا لَا تُلْهِكُمْ اَمْوَالُكُمْ وَلَآ اَوْلَادُكُمْ عَنْ ذِكْرِ اللّٰهِ ۚوَمَنْ يَّفْعَلْ ذٰلِكَ فَاُولٰۤىِٕكَ هُمُ الْخٰسِرُوْنَ ",
+          "latin": "Yā ayyuhal-lażīna āmanū lā tulhikum amwālukum wa lā aulādukum ‘an żikrillāh(i), wa may yaf‘al żālika fa ulā'ika humul-khāsirūn(a).",
+          "manzil": 7,
+          "page": 555,
+          "quarter_hizb": 56.25,
+          "surah": {
+            "arabic": " المنٰفقون",
+            "id": 63,
+            "latin": "Al-Munāfiqūn",
+            "location": "Madaniyah",
+            "num_ayah": 11,
+            "page": 554,
+            "translation": "Orang-Orang Munafik",
+            "transliteration": "Al-Munafiqun"
+          },
+          "surah_id": 63,
+          "translation": "Wahai orang-orang yang beriman, janganlah harta bendamu dan anak-anakmu membuatmu lalai dari mengingat Allah. Siapa yang berbuat demikian, mereka itulah orang-orang yang merugi.",
+          "updated_at": null
         }
+      },
+      "surah": {
+        "arabic": " المنٰفقون",
+        "id": 63,
+        "latin": "Al-Munāfiqūn",
+        "location": "Madaniyah",
+        "num_ayah": 11,
+        "page": 554,
+        "translation": "Orang-Orang Munafik",
+        "transliteration": "Al-Munafiqun"
+      }
+    },
+    "name": " المنٰفقون",
+    "name_latin": "Al-Munafiqun",
+    "number": "63",
+    "number_of_ayah": "11",
+    "tafsir": {
+      "id": {
+        "text": {
+          "1": "Allah menerangkan bahwa apabila orang-orang munafik hadir pada majelis Nabi saw, di antaranya 'Abdullah bin Ubay, mereka mengakui dengan pengakuan yang tidak mengandung keraguan sedikit pun bahwa Muhammad saw itu benar-benar rasul dari sisi Allah, telah diberi wahyu, dan diturunkan kepadanya kitab Al-Qur'an sebagai rahmat kepada hamba-hamba Allah. Allah sebelumnya telah menandaskan bahwa Muhammad itu adalah rasul atau utusan-Nya kepada manusia seluruhnya, memberi kabar gembira dan ancaman untuk menyelamatkan mereka dari kesesatan, dan membawa mereka kepada petunjuk yang benar. Allah mengetahui kebohongan orang-orang munafik itu di dalam pengakuannya. Mereka itu benar-benar lain di mulut lain di hati. Orang munafik adalah orang yang beriman secara lahiriah, tetapi tidak secara batiniah.",
+          "10": "Pada ayat ini, Allah menganjurkan agar orang-orang mukmin membelanjakan sebagian rezeki yang telah dikaruniakan kepadanya, sebagai tanda syukur atas nikmat-Nya. Hal itu bisa berupa menyantuni anak-anak yatim, orang-orang fakir miskin, dan sebagainya. Hal ini merupakan bekal untuk akhirat untuk dinikmati di hari kemudian. Janganlah kekayaan itu hanya ditumpuk untuk diwarisi oleh para ahli waris yang belum tentu akan memanfaatkannya dengan sebaik-baiknya serta mendatangkan kegembiraan, atau untuk disia-siakan yang akan mengakibatkan kekecewaan. Kekayaan yang ada pada seseorang, bagaimanapun banyaknya, hanya tiga macam yang menjadi miliknya, sebagaimana diriwayatkan bahwa Nabi saw bersabda: \n\nMutharrif bin Syu'bah meriwayatkan dari ayahnya berkata, \"Aku mendatangi Nabi saw, sedangkan beliau sedang membaca ayat 'alhakumut-takatsur.\" Lalu Nabi saw bersabda, \"(Ada seorang) manusia mengatakan 'hartaku-hartaku.\" Nabi saw bersabda lagi, \"Wahai manusia, kamu tidaklah memiliki harta (yang kamu kumpulkan), melainkan apa yang kamu makan maka telah habis, apa yang kamu pakai maka telah lusuh, dan apa yang kamu sedekahkan maka telah berlalu.\" (Riwayat Muslim)\n\nMembelanjakan harta benda untuk kemanfaataan dunia dan akhirat, janganlah ditunda-tunda sampai datang sakaratul maut. Dan jangan berandai-andai kalau-kalau umurnya masih bisa diperpanjang atau kematiannya masih bisa ditunda. Ia harus membelanjakan harta bendanya kepada yang diridai Allah, dan beramal baik sehingga ia dapat digolongkan bersama orang-orang yang saleh sebelum ajal tiba, karena apabila ajal telah sampai pada batasnya, tak dapat lagi diubah, dimajukan, atau ditangguhkan.",
+          "11": "Ayat ini menegaskan bahwa Allah tidak akan menunda kematian seseorang apabila telah sampai ajalnya. Oleh karena itu, bersiap-siaplah untuk menghadapi maut itu. Kumpulkanlah sebanyak-banyaknya bekal berupa amal saleh yang akan dibawa dan yang bermanfaat di akhirat nanti. \n\n\n\nFirman Allah:\n\nMaka adapun orang yang berat timbangan (kebaikan)nya, maka dia berada dalam kehidupan yang memuaskan (senang). Dan adapun orang yang ringan timbangan (kebaikan)nya, maka tempat kembalinya adalah neraka Hawiyah. Dan tahukah kamu apakah neraka Hawiyah itu? (Yaitu) api yang sangat panas. (al-Qari'ah/101: 6-11)\n\nAyat yang kesebelas ini ditutup dengan penegasan bahwa Allah itu Maha Mengetahui apa yang diperbuat hamba-Nya. Semua itu akan dibalas di hari kemudian, sesuai dengan amal perbuatannya. Kalau baik dimasukkan ke dalam surga, dan kalau jahat akan dimasukkan ke dalam neraka.",
+          "2": "Pada ayat ini, Allah menerangkan bahwa dalam menguatkan pengakuannya yang palsu itu, orang-orang munafik itu berani bersumpah, tetapi hal itu hanya sebagai perisai untuk menyelamatkan diri dari hukuman bunuh, penahanan, atau pengambilan harta benda mereka sebagai ganimah, sebagaimana hukuman yang dijatuhkan kepada orang-orang kafir. Qatadah berkata, \"Setiap akan dijatuhi hukuman terhadap orang-orang munafik atas perbuatannya, mereka mengemukakan sumpah palsu untuk menyelamatkan jiwa, darah, dan harta benda mereka.\" Tindakan mereka tidak terbatas dengan hal itu saja. Mereka juga menghalang-halangi manusia untuk masuk dan menganut agama Islam. \n\nAyat ini ditutup dengan satu ketegasan bahwa perbuatan orang-orang munafik itu adalah perbuatan yang paling jahat. Mereka lebih suka memilih kekafiran daripada iman, dan menampakkan apa yang berbeda dalam hatinya. Di dunia mereka akan kecewa dan di akhirat akan menyesal. Mereka akan dihina di depan khalayak ramai dengan menyatakan kemunafikan mereka kepada orang-orang mukmin di dunia ini. Sedangkan di akhirat, mereka akan dimasukkan ke dalam neraka Jahanam. Sejalan dengan ayat ini firman Allah:\n\nSungguh, orang-orang munafik itu (ditempatkan) pada tingkatan yang paling bawah dari neraka. Dan kamu tidak akan mendapat seorang penolong pun bagi mereka. (an-Nisa'/4: 145)\n\nFirman Allah:\n\nAllah menjanjikan (mengancam) orang-orang munafik laki-laki dan perempuan dan orang-orang kafir dengan neraka Jahanam. Mereka kekal di dalamnya. Cukuplah (neraka) itu bagi mereka. Allah melaknat mereka; dan mereka mendapat azab yang kekal. (at-Taubah/9: 68)",
+          "3": "Pada ayat ini, Allah menerangkan bahwa perbuatan jahat dan hina orang-orang munafik itu adalah karena mereka itu menampakkan iman pada lahiriahnya, kemudian mereka kafir dan ingkar dalam batinnya. Mereka itu tadinya memang beriman, lalu mereka kafir dan menyembunyikan kekafirannya yang menyebabkan hati mereka dikunci mati sehingga tidak dapat lagi memahami dan mengetahui mana yang baik, mana yang buruk, dan sebagainya. Akhirnya mereka itu tidak ada bedanya dengan orang-orang yang bisu, tuli, dan buta, sebagaimana disebutkan di dalam firman Allah:\n\nDan perumpamaan bagi (penyeru) orang yang kafir adalah seperti (penggembala) yang meneriaki (binatang) yang tidak mendengar selain panggilan dan teriakan. (Mereka) tuli, bisu, dan buta, maka mereka tidak mengerti. (al-Baqarah/2: 171)",
+          "4": "Pada ayat ini, Allah menerangkan bahwa orang-orang munafik itu terlihat sangat menakjubkan. Tubuh mereka tegap-tegap, simpatik, dan lancar berbicara serta mengasyikkan. Apabila mereka berkata, orang senang mendengarnya karena tutur bahasanya yang teratur, menarik, dan tidak membosankan. Mereka tidak ubahnya seperti kayu yang tersandar, benda yang mempunyai bentuk, tetapi tidak bernyawa. Ini biasa dipakai sebagai perumpamaan bagi orang yang kelihatannya bagus, tetapi amal perbuatannya jelek. Lahiriahnya elok, tetapi hatinya busuk, tidak ubahnya dengan kayu yang di dalamnya kosong melompong, kelihatannya indah, tetapi tidak dapat digunakan, tidak dapat diharapkan daripadanya hal yang baik dan bermanfaat. \n\nSetiap ada kata-kata yang sifatnya amar ma'ruf nahi mungkar, mereka menyangka bahwa kata-kata itu ditujukan kepadanya. Mereka takut kalau-kalau kedudukan dan pangkatnya terancam dan rahasianya terbongkar. Cercaan dan cemoohan terhadap mereka akan datang dan mereka akan menjadi bulan-bulanan. Allah berfirman:\n\nMereka kikir terhadapmu. Apabila datang ketakutan (bahaya), kamu lihat mereka itu memandang kepadamu dengan mata yang terbalik-balik seperti orang yang pingsan karena akan mati, dan apabila ketakutan telah hilang, mereka mencaci kamu dengan lidah yang tajam. (al-Ahzab/33: 19)\n\nMereka itu sebenarnya adalah musuh, karena itu berhati-hatilah menghadapinya, jangan terpengaruh dengan keramah-tamahan mereka, dan jangan termakan dengan bujuk rayu mereka. Mereka kelihatan tersenyum, tetapi di dalam hatinya terpendam dendam yang mendalam, iktikad jahat yang membawa maut. Mereka itu dilaknat Allah dan jauh dari rahmat-Nya, karena perbuatan mereka yang sangat jahat. Penerangan dan penjelasan tentang kebenaran telah cukup diberikan kepada mereka, tetapi mereka itu membuang kebenaran itu, dan melaksanakan kebatilan yang dilarang oleh Allah",
+          "5": "Orang-orang munafik itu apabila diajak mendatangi Rasulullah saw agar beliau memintakan ampunan kepada Allah atas dosa-dosa yang telah diperbuat, mereka itu menolak mentah-mentah ajakan itu. Mereka memalingkan mukanya dengan gaya yang menunjukkan keangkuhan dan kesombongan. Hal ini disebutkan pula dalam firman Allah:\n\nDan apabila dikatakan kepada mereka, “Marilah (patuh) kepada apa yang telah diturunkan Allah dan (patuh) kepada Rasul,” (niscaya) engkau (Muhammad) melihat orang munafik menghalangi dengan keras darimu. (an-Nisa'/4: 61)",
+          "6": "Allah menerangkan bahwa bagi orang-orang munafik, dimintakan ampunan atau tidak, sama saja. Allah tidak akan mengampuni mereka. Dia telah menetapkan mereka termasuk orang-orang yang celaka karena perbuatan mereka yang bergelimang dosa dan menunjukkan dengan jelas kemunafikan serta keingkaran di dalam hati mereka yang disembunyikan. Allah tidak akan memberi petunjuk kepada orang-orang fasik yang kerjanya hanya berbuat jahat, tidak memperhatikan nasihat-nasihat yang baik, dan tidak akan menyadari peringatan yang diberikan kepadanya. Perkataannya penuh kebohongan dan keingkaran yang keterlaluan, sebagaimana Allah berfirman:\n\nSungguh, Allah tidak memberi petunjuk kepada pendusta dan orang yang sangat ingkar. (az-Zumar/39: 3)\n\nFirman Allah:\n\nSesungguhnya Allah tidak memberi petunjuk kepada orang yang melampaui batas dan pendusta. (Gafir/40: 28)\n\nDan firman Allah:\n\n(Sama saja) engkau (Muhammad) memohonkan ampunan bagi mereka atau tidak memohonkan ampunan bagi mereka. Walaupun engkau memohonkan ampunan bagi mereka tujuh puluh kali, Allah tidak akan memberi ampunan kepada mereka. Yang demikian itu karena mereka ingkar (kafir) kepada Allah dan rasul-Nya. Dan Allah tidak memberi petunjuk kepada orang-orang yang fasik. (at-Taubah/9: 80)",
+          "7": "Allah menjelaskan bahwa orang-orang munafik itu selalu menganjurkan agar orang-orang Ansar tidak memberi nafkah kepada orang-orang Muhajirin yang datang bersama-sama Muhammad saw dari Mekah dan membiarkan mereka menderita kelaparan, sehingga mereka akan meninggalkan Nabi saw. Anjuran dan anggapan orang-orang munafik itu keliru. Mereka tidak mengetahui bahwa semua yang ada di langit dan di bumi adalah kepunyaan Allah. Di tangan-Nya-lah kunci perbendaharaan rezeki manusia. Tidak seorang pun yang dapat memberikan sesuatu kepada yang lain kecuali dengan kehendak-Nya. Mereka tidak mau memahami sunatullah yang berlaku bagi makhluk-makhluk-Nya. Allah telah menjamin rezeki hamba-hamba-Nya di mana pun mereka berada. Setiap mereka bekerja dan berusaha, mereka akan memperoleh rezekinya.",
+          "8": "Pada ayat ini, Allah menerangkan bahwa 'Abdullah bin Ubay dan pengikut-pengikutnya merencanakan apabila kembali ke Medinah dari peperangan Bani Musthaliq, mereka akan mengusir orang-orang mukmin dari Medinah. Mereka merasa dan menganggap bahwa merekalah yang kuat, perkasa, dan mulia, sedangkan orang-orang mukmin itu lemah dan hina. Mereka tidak menyadari bahwa kekuatan, keperkasaan, dan kemuliaan berada di tangan Allah dan rasul-Nya, serta orang-orang mukmin yang telah dimuliakan-Nya. \n\nDiriwayatkan bahwa 'Abdullah putra 'Abdullah bin Ubay adalah orang yang benar-benar beriman. Ia pernah mencabut pedang mengancam ayahnya, 'Abdullah bin Ubay, ketika mereka sudah dekat di Medinah dan berkata, \"Demi Allah, saya tidak akan memasukkan pedangku ini ke dalam sarungnya, sehingga engkau mengucapkan, 'Bahwa Muhammad itulah yang mulia dan sayalah yang hina.\" 'Abdullah putra 'Abdullah bin Ubay tetap pada sikapnya, sehingga ayahnya mengucapkan pengakuan tersebut yaitu Muhammadlah yang mulia dan dia yang hina. \n\nOrang-orang munafik tidak mengetahui bahwa sesungguhnya kemuliaan itu ada pada Allah, rasul-Nya, dan orang-orang mukmin. Kemenangan terakhir ada pada orang-orang yang bertakwa dan Allah akan memberi pertolongan kepada orang-orang yang menegakkan agama-Nya, sebagaimana diterangkan dalam ayat lain:\n\nAllah telah menetapkan, \"Aku dan rasul-rasul-Ku pasti menang.\" Sungguh, Allah Mahakuat, Mahaperkasa. (al-Mujadalah/58: 21)",
+          "9": "Allah mengingatkan bahwa kesibukan mengurus harta benda dan memperhatikan persoalan anak-anak jangan membuat manusia lalai dari kewajibannya kepada Allah atau bahkan tidak menunaikannya. Hendaknya perhatian mereka terhadap dunia dan akhirat seimbang, sebagaimana tertuang dalam sebuah riwayat:\n\nBeramallah (amalan duniawi) seperti amalan seseorang yang mengira bahwa ia tidak akan meninggal selama-lamanya. Namun, waspadalah seperti kewaspadaan seseorang yang akan meninggal besok. (Riwayat al-Baihaqi dari Abdullah bin Ibnu 'Amru bin al-'As)\n\nDalam hadis lain, Nabi bersabda:\n\nBukanlah orang yang terbaik di antara kamu seseorang yang meninggalkan (kepentingan) dunianya karena akhirat, dan sebaliknya meninggalkan (kepentingan) akhiratnya karena urusan dunianya, sehingga ia mendapatkan (bagian) keduanya sekaligus, ini dikarenakan kehidupan dunia merupakan wasilah yang menyampaikan ke kehidupan akhirat dan janganlah kamu menjadi beban terhadap orang lain. (Riwayat Ibnu 'Asakir dari Anas bin Malik) \n\nDi sinilah letak keistimewaan dan keunggulan agama yang dibawa oleh junjungan kita Nabi Muhammad saw yaitu agama Islam. Agama yang tidak menghendaki umatnya bersifat materialistis, yang semua pikiran dan usahanya hanya ditujukan untuk mengumpulkan kekayaan dan kenikmatan dunia, seperti halnya orang-orang Yahudi. Islam juga agama yang tidak membenarkan umatnya hanya mementingkan akhirat saja, tenggelam dalam kerohanian, menjauhkan diri dari kelezatan hidup, membujang terus dan tidak kawin, sebagaimana halnya orang-orang Nasrani. Allah berfirman:\n\nWahai anak cucu Adam! Pakailah pakaianmu yang bagus pada setiap (memasuki) masjid, makan dan minumlah, tetapi jangan berlebihan. (al-A'raf/7: 31)\n\nFirman Allah:\n\nKatakanlah (Muhammad), \"Siapakah yang mengharamkan perhiasan dari Allah yang telah disediakan untuk hamba-hamba-Nya dan rezeki yang baik-baik? (al-A'raf/7: 32)\n\nAllah menegaskan pada akhir ayat 9 ini bahwa orang-orang yang sangat mementingkan urusan dunia dan meninggalkan kebahagiaan akhirat, berarti telah mengundang murka Allah. Mereka akan merugi karena menukar sesuatu yang kekal abadi dengan sesuatu yang fana dan hilang lenyap."
+        }
+      }
+    },
+    "tajweed": {
+      "1": [
+        {
+          "class": "madd-wajib",
+          "end": 10,
+          "start": 8
+        },
+        {
+          "class": "ghunnah",
+          "end": 53,
+          "start": 51
+        },
+        {
+          "class": "ghunnah",
+          "end": 100,
+          "start": 98
+        },
+        {
+          "class": "ghunnah",
+          "end": 141,
+          "start": 139
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 169,
+          "start": 167
+        }
+      ],
+      "10": [
+        {
+          "class": "ikhfa",
+          "end": 8,
+          "start": 4
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 21,
+          "start": 16
+        },
+        {
+          "class": "qalqalah",
+          "end": 29,
+          "start": 28
+        },
+        {
+          "class": "idgham-mimi",
+          "end": 39,
+          "start": 34
+        },
+        {
+          "class": "ikhfa",
+          "end": 45,
+          "start": 40
+        },
+        {
+          "class": "qalqalah",
+          "end": 46,
+          "start": 45
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 57,
+          "start": 52
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 112,
+          "start": 109
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 127,
+          "start": 123
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 134,
+          "start": 129
+        },
+        {
+          "class": "ikhfa",
+          "end": 143,
+          "start": 138
+        },
+        {
+          "class": "ikhfa",
+          "end": 149,
+          "start": 147
+        },
+        {
+          "class": "ikhfa",
+          "end": 152,
+          "start": 150
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 175,
+          "start": 170
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 190,
+          "start": 188
+        }
+      ],
+      "11": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 9,
+          "start": 4
+        },
+        {
+          "class": "madd-wajib",
+          "end": 44,
+          "start": 42
+        },
+        {
+          "class": "iqlab",
+          "end": 76,
+          "start": 74
+        },
+        {
+          "class": "iqlab",
+          "end": 79,
+          "start": 77
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 94,
+          "start": 92
+        }
+      ],
+      "2": [
+        {
+          "class": "madd-jaiz",
+          "end": 12,
+          "start": 9
+        },
+        {
+          "class": "ghunnah",
+          "end": 32,
+          "start": 30
+        },
+        {
+          "class": "ikhfa",
+          "end": 38,
+          "start": 33
+        },
+        {
+          "class": "ikhfa",
+          "end": 54,
+          "start": 49
+        },
+        {
+          "class": "ghunnah",
+          "end": 74,
+          "start": 72
+        },
+        {
+          "class": "madd-wajib",
+          "end": 84,
+          "start": 82
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 110,
+          "start": 108
+        }
+      ],
+      "3": [
+        {
+          "class": "ghunnah",
+          "end": 13,
+          "start": 11
+        },
+        {
+          "class": "ghunnah",
+          "end": 33,
+          "start": 31
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 94,
+          "start": 92
+        }
+      ],
+      "4": [
+        {
+          "class": "qalqalah",
+          "end": 37,
+          "start": 36
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 58,
+          "start": 53
+        },
+        {
+          "class": "ghunnah",
+          "end": 99,
+          "start": 97
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 114,
+          "start": 109
+        },
+        {
+          "class": "ghunnah",
+          "end": 119,
+          "start": 117
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 124,
+          "start": 122
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 128,
+          "start": 126
+        },
+        {
+          "class": "ghunnah",
+          "end": 223,
+          "start": 221
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 236,
+          "start": 234
+        }
+      ],
+      "5": [
+        {
+          "class": "idgham-mimi",
+          "end": 128,
+          "start": 123
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 141,
+          "start": 139
+        }
+      ],
+      "6": [
+        {
+          "class": "madd-wajib",
+          "end": 6,
+          "start": 4
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 81,
+          "start": 76
+        },
+        {
+          "class": "ghunnah",
+          "end": 109,
+          "start": 107
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 152,
+          "start": 150
+        }
+      ],
+      "7": [
+        {
+          "class": "ikhfa",
+          "end": 39,
+          "start": 35
+        },
+        {
+          "class": "ikhfa",
+          "end": 62,
+          "start": 58
+        },
+        {
+          "class": "ikhfa",
+          "end": 93,
+          "start": 89
+        },
+        {
+          "class": "madd-wajib",
+          "end": 118,
+          "start": 115
+        },
+        {
+          "class": "ghunnah",
+          "end": 156,
+          "start": 154
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 188,
+          "start": 186
+        }
+      ],
+      "8": [
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 23,
+          "start": 18
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 33,
+          "start": 30
+        },
+        {
+          "class": "ghunnah",
+          "end": 65,
+          "start": 63
+        },
+        {
+          "class": "ghunnah",
+          "end": 161,
+          "start": 159
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 193,
+          "start": 191
+        }
+      ],
+      "9": [
+        {
+          "class": "madd-jaiz",
+          "end": 3,
+          "start": 0
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 69,
+          "start": 66
+        },
+        {
+          "class": "ikhfa",
+          "end": 90,
+          "start": 85
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 113,
+          "start": 108
+        },
+        {
+          "class": "madd-wajib",
+          "end": 137,
+          "start": 133
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 158,
+          "start": 156
+        }
+      ]
+    },
+    "tajweed_basic": {
+      "1": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 54,
+              "rule": "ghunnah",
+              "start": 51
+            },
+            {
+              "end": 101,
+              "rule": "ghunnah",
+              "start": 98
+            },
+            {
+              "end": 142,
+              "rule": "ghunnah",
+              "start": 139
+            }
+          ],
+          "arabic_sha256": "f60aa482edcd06e4d9f5dbfc95ecc8b9b44ea56ea7eda755ca0daf9fd8af48a7",
+          "ayah": 1,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 63
+        },
+        "payload_sha256": "8a76f092dc3d9f744f40d5697973aec088c4d2a8c3c4e416563b279a331c1ed0",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "10": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 6,
+              "rule": "ikhfa",
+              "start": 4
+            },
+            {
+              "end": 22,
+              "rule": "idgham-bighunnah",
+              "start": 16
+            },
+            {
+              "end": 40,
+              "rule": "idgham-mimi",
+              "start": 34
+            },
+            {
+              "end": 42,
+              "rule": "ikhfa",
+              "start": 40
+            },
+            {
+              "end": 58,
+              "rule": "idgham-bighunnah",
+              "start": 52
+            },
+            {
+              "end": 140,
+              "rule": "ikhfa",
+              "start": 138
+            },
+            {
+              "end": 176,
+              "rule": "idgham-bighunnah",
+              "start": 170
+            }
+          ],
+          "arabic_sha256": "003429d7fa8ce450c4aa983640d0916696376e287eb8535a5c505e33b077bc11",
+          "ayah": 10,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 63
+        },
+        "payload_sha256": "d6531b5a5a2cd3d9f84e019262a437a3bb5506f02b59ea0c73cb8902ef7b42e1",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "11": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 10,
+              "rule": "idgham-bighunnah",
+              "start": 4
+            },
+            {
+              "end": 77,
+              "rule": "iqlab",
+              "start": 74
+            }
+          ],
+          "arabic_sha256": "d8976411944b3d9404a5456d86ccbdc26e263f6b0b549aca1cf94b462f6938a4",
+          "ayah": 11,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 63
+        },
+        "payload_sha256": "1185cb8dc4b91c0ed44c46703069dd58060a396a6ea75ce1403123efb2e76407",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "2": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 27,
+              "rule": "izhar-syafawi",
+              "start": 25
+            },
+            {
+              "end": 33,
+              "rule": "ghunnah",
+              "start": 30
+            },
+            {
+              "end": 35,
+              "rule": "ikhfa",
+              "start": 33
+            },
+            {
+              "end": 51,
+              "rule": "ikhfa",
+              "start": 49
+            },
+            {
+              "end": 75,
+              "rule": "ghunnah",
+              "start": 72
+            },
+            {
+              "end": 79,
+              "rule": "izhar-syafawi",
+              "start": 77
+            }
+          ],
+          "arabic_sha256": "919132ee0627e46518fff9aa2170cd8ea25fe8635da080ced9829e14d6e8f4e3",
+          "ayah": 2,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 63
+        },
+        "payload_sha256": "687dc215fcbdc5beffd5bbb90134bef880498e3720c3ff3e61a8d184a5f0b18f",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "3": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 14,
+              "rule": "ghunnah",
+              "start": 11
+            },
+            {
+              "end": 34,
+              "rule": "ghunnah",
+              "start": 31
+            },
+            {
+              "end": 72,
+              "rule": "izhar-syafawi",
+              "start": 70
+            },
+            {
+              "end": 79,
+              "rule": "izhar-syafawi",
+              "start": 77
+            }
+          ],
+          "arabic_sha256": "25e1ccd9965d9b4ee69fe594d2d29a069be4d102707c64a685e292cd060895e3",
+          "ayah": 3,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 63
+        },
+        "payload_sha256": "7dc9311a297a36fb05147f781d520921e0959e5fdc87acc047ed6bad5f012efb",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "4": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 22,
+              "rule": "izhar-syafawi",
+              "start": 20
+            },
+            {
+              "end": 59,
+              "rule": "idgham-bighunnah",
+              "start": 53
+            },
+            {
+              "end": 100,
+              "rule": "ghunnah",
+              "start": 97
+            },
+            {
+              "end": 104,
+              "rule": "izhar-syafawi",
+              "start": 102
+            },
+            {
+              "end": 115,
+              "rule": "idgham-bighunnah",
+              "start": 109
+            },
+            {
+              "end": 120,
+              "rule": "ghunnah",
+              "start": 117
+            },
+            {
+              "end": 154,
+              "rule": "izhar-halqi",
+              "start": 152
+            }
+          ],
+          "arabic_sha256": "60195cf2c809eac3c9ebc08c4bb62da82d417d7e0d8f9f484bf52de8a4263d3a",
+          "ayah": 4,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 63
+        },
+        "payload_sha256": "f91b9d72cf69fab9d483206131dfa41fb72822287e984ae92b88ef79527b8c29",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "5": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 21,
+              "rule": "izhar-syafawi",
+              "start": 19
+            },
+            {
+              "end": 52,
+              "rule": "izhar-syafawi",
+              "start": 50
+            },
+            {
+              "end": 91,
+              "rule": "izhar-syafawi",
+              "start": 89
+            },
+            {
+              "end": 106,
+              "rule": "izhar-syafawi",
+              "start": 104
+            },
+            {
+              "end": 129,
+              "rule": "idgham-mimi",
+              "start": 123
+            }
+          ],
+          "arabic_sha256": "3843469c7624aee076f8035b23a37ee6a3c1ceb8be75f5dc477f25a5d8751fc8",
+          "ayah": 5,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 63
+        },
+        "payload_sha256": "7fe9364f087cae6b0c962195caa1f7dfb15de9bffd9c33168e1ee7dcafe36c02",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "6": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 8,
+              "rule": "izhar-halqi",
+              "start": 6
+            },
+            {
+              "end": 46,
+              "rule": "izhar-syafawi",
+              "start": 44
+            },
+            {
+              "end": 51,
+              "rule": "izhar-syafawi",
+              "start": 49
+            },
+            {
+              "end": 82,
+              "rule": "idgham-bighunnah",
+              "start": 76
+            },
+            {
+              "end": 110,
+              "rule": "ghunnah",
+              "start": 107
+            }
+          ],
+          "arabic_sha256": "b89dd31dd88c02dd56610d026b93d6bc5078ff34dd4b277d6b2239088569f4ee",
+          "ayah": 6,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 63
+        },
+        "payload_sha256": "ced5aa4f4621a8281057032deb2a84fb8363caa6a019a427357f4d58172accfa",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "7": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 37,
+              "rule": "ikhfa",
+              "start": 35
+            },
+            {
+              "end": 55,
+              "rule": "izhar-halqi",
+              "start": 53
+            },
+            {
+              "end": 60,
+              "rule": "ikhfa",
+              "start": 58
+            },
+            {
+              "end": 91,
+              "rule": "ikhfa",
+              "start": 89
+            },
+            {
+              "end": 157,
+              "rule": "ghunnah",
+              "start": 154
+            }
+          ],
+          "arabic_sha256": "fa0a27ea9abe66913e14fed28942541fb5420af447e5b2b212e1c1882753388d",
+          "ayah": 7,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 63
+        },
+        "payload_sha256": "a084237c40d93481caf2e3da443c42d383bc576c50a279c5fb7edd66903af4c8",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "8": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 24,
+              "rule": "idgham-bilaghunnah",
+              "start": 18
+            },
+            {
+              "end": 66,
+              "rule": "ghunnah",
+              "start": 63
+            },
+            {
+              "end": 82,
+              "rule": "izhar-halqi",
+              "start": 80
+            },
+            {
+              "end": 162,
+              "rule": "ghunnah",
+              "start": 159
+            }
+          ],
+          "arabic_sha256": "3f4e17b877d2bf8ee1d7dfc4e5b95e6836f59f10c90c18f07c092e8841a4d8b5",
+          "ayah": 8,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 63
+        },
+        "payload_sha256": "ef7b33a649126d502064259c12fc4b1bd5a76eca188c24d674b3e1874562c6ec",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "9": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 52,
+              "rule": "izhar-syafawi",
+              "start": 50
+            },
+            {
+              "end": 61,
+              "rule": "izhar-syafawi",
+              "start": 59
+            },
+            {
+              "end": 82,
+              "rule": "izhar-syafawi",
+              "start": 80
+            },
+            {
+              "end": 87,
+              "rule": "ikhfa",
+              "start": 85
+            },
+            {
+              "end": 114,
+              "rule": "idgham-bighunnah",
+              "start": 108
+            }
+          ],
+          "arabic_sha256": "b153eea23197ca7fd866d575f7381bc5622a2ee5179fad159d6f9956acaaa5d6",
+          "ayah": 9,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 63
+        },
+        "payload_sha256": "bed1a356d7eafa7dc0f13d17ffa17e5783aff6731e0e059ced27f175286f0357",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      }
+    },
+    "text": {
+      "1": "اِذَا جَاۤءَكَ الْمُنٰفِقُوْنَ قَالُوْا نَشْهَدُ اِنَّكَ لَرَسُوْلُ اللّٰهِ ۘوَاللّٰهُ يَعْلَمُ اِنَّكَ لَرَسُوْلُهٗ ۗوَاللّٰهُ يَشْهَدُ اِنَّ الْمُنٰفِقِيْنَ لَكٰذِبُوْنَۚ ",
+      "10": "وَاَنْفِقُوْا مِنْ مَّا رَزَقْنٰكُمْ مِّنْ قَبْلِ اَنْ يَّأْتِيَ اَحَدَكُمُ الْمَوْتُ فَيَقُوْلَ رَبِّ لَوْلَآ اَخَّرْتَنِيْٓ اِلٰٓى اَجَلٍ قَرِيْبٍۚ فَاَصَّدَّقَ وَاَكُنْ مِّنَ الصّٰلِحِيْنَ ",
+      "11": "وَلَنْ يُّؤَخِّرَ اللّٰهُ نَفْسًا اِذَا جَاۤءَ اَجَلُهَاۗ وَاللّٰهُ خَبِيْرٌۢ بِمَا تَعْمَلُوْنَ ࣖ ",
+      "2": "اِتَّخَذُوْٓا اَيْمَانَهُمْ جُنَّةً فَصَدُّوْا عَنْ سَبِيْلِ اللّٰهِ ۗاِنَّهُمْ سَاۤءَ مَا كَانُوْا يَعْمَلُوْنَ ",
+      "3": "ذٰلِكَ بِاَنَّهُمْ اٰمَنُوْا ثُمَّ كَفَرُوْا فَطُبِعَ عَلٰى قُلُوْبِهِمْ فَهُمْ لَا يَفْقَهُوْنَ ",
+      "4": "۞ وَاِذَا رَاَيْتَهُمْ تُعْجِبُكَ اَجْسَامُهُمْۗ وَاِنْ يَّقُوْلُوْا تَسْمَعْ لِقَوْلِهِمْۗ  كَاَنَّهُمْ خُشُبٌ مُّسَنَّدَةٌ  ۗيَحْسَبُوْنَ كُلَّ صَيْحَةٍ عَلَيْهِمْۗ هُمُ الْعَدُوُّ فَاحْذَرْهُمْۗ قَاتَلَهُمُ اللّٰهُ ۖاَنّٰى يُؤْفَكُوْنَ",
+      "5": "وَاِذَا قِيْلَ لَهُمْ تَعَالَوْا يَسْتَغْفِرْ لَكُمْ رَسُوْلُ اللّٰهِ لَوَّوْا رُءُوْسَهُمْ وَرَاَيْتَهُمْ يَصُدُّوْنَ وَهُمْ مُّسْتَكْبِرُوْنَ ",
+      "6": "سَوَاۤءٌ عَلَيْهِمْ اَسْتَغْفَرْتَ لَهُمْ اَمْ لَمْ تَسْتَغْفِرْ لَهُمْۗ  لَنْ يَّغْفِرَ اللّٰهُ لَهُمْۗ اِنَّ اللّٰهَ لَا يَهْدِى الْقَوْمَ الْفٰسِقِيْنَ ",
+      "7": "هُمُ الَّذِيْنَ يَقُوْلُوْنَ لَا تُنْفِقُوْا عَلٰى مَنْ عِنْدَ رَسُوْلِ اللّٰهِ حَتّٰى يَنْفَضُّوْاۗ وَلِلّٰهِ خَزَاۤىِٕنُ السَّمٰوٰتِ وَالْاَرْضِۙ وَلٰكِنَّ الْمُنٰفِقِيْنَ لَا يَفْقَهُوْنَ ",
+      "8": "يَقُوْلُوْنَ لَىِٕنْ رَّجَعْنَآ اِلَى الْمَدِيْنَةِ لَيُخْرِجَنَّ الْاَعَزُّ مِنْهَا الْاَذَلَّ ۗوَلِلّٰهِ الْعِزَّةُ وَلِرَسُوْلِهٖ وَلِلْمُؤْمِنِيْنَ وَلٰكِنَّ الْمُنٰفِقِيْنَ لَا يَعْلَمُوْنَ ࣖ ",
+      "9": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْا لَا تُلْهِكُمْ اَمْوَالُكُمْ وَلَآ اَوْلَادُكُمْ عَنْ ذِكْرِ اللّٰهِ ۚوَمَنْ يَّفْعَلْ ذٰلِكَ فَاُولٰۤىِٕكَ هُمُ الْخٰسِرُوْنَ "
+    },
+    "translations": {
+      "en": {
+        "name": "al-Munafiqqun",
+        "text": {
+          "1": "When the hypocrites come to you, they say, \"We bear witness that you are God's Messenger.\" God knows that you are His Messenger, and God bears witness that the hypocrites are liars.",
+          "10": "And give from what We have provided for you, before death approaches one of you, and he says, \"My Lord, if only You would delay me for a short while, so that I may be charitable, and be one of the righteous.\"",
+          "11": "But God will not delay a soul when its time has come. God is Informed of what you do.",
+          "2": "They treat their oaths as a cover, and so they repel others from God's path. Evil is what they do.",
+          "3": "That is because they believed, and then disbelieved; so their hearts were sealed, and they cannot understand.",
+          "4": "When you see them, their appearance impresses you. And when they speak, you listen to what they say. They are like propped-up timber. They think every shout is aimed at them. They are the enemy, so beware of them. God condemns them; how deluded they are!",
+          "5": "And when it is said to them, \"Come, the Messenger of God will ask forgiveness for you,\" they bend their heads, and you see them turning away arrogantly.",
+          "6": "It is the same for them, whether you ask forgiveness for them, or do not ask forgiveness for them; God will not forgive them. God does not guide the sinful people.",
+          "7": "It is they who say: \"Do not spend anything on those who side with God's Messenger, unless they have dispersed.\" To God belong the treasures of the heavens and the earth, but the hypocrites do not understand.",
+          "8": "They say, \"If we return to the City, the more powerful therein will evict the weak.\" But power belongs to God, and His Messenger, and the believers; but the hypocrites do not know.",
+          "9": "O you who believe! Let neither your possessions nor your children distract you from the remembrance of God. Whoever does that-these are the losers."
+        }
+      },
+      "id": {
+        "name": "Orang-Orang Munafik",
+        "text": {
+          "1": "Apabila orang-orang munafik datang kepadamu (Nabi Muhammad), mereka berkata, “Kami bersaksi bahwa engkau adalah benar-benar utusan Allah.” Allah mengetahui bahwa engkau benar-benar utusan-Nya. Allah pun bersaksi bahwa orang-orang munafik itu benar-benar para pendusta.",
+          "10": "Infakkanlah sebagian dari apa yang telah Kami anugerahkan kepadamu sebelum kematian datang kepada salah seorang di antaramu. Dia lalu berkata (sambil menyesal), “Ya Tuhanku, sekiranya Engkau berkenan menunda (kematian)-ku sedikit waktu lagi, aku akan dapat bersedekah dan aku akan termasuk orang-orang saleh.”",
+          "11": "Allah tidak akan menunda (kematian) seseorang apabila waktu kematiannya telah datang. Allah Maha Teliti terhadap apa yang kamu kerjakan.",
+          "2": "Mereka menjadikan sumpah-sumpah mereka sebagai perisai717) lalu mereka menghalang-halangi (orang lain) dari jalan Allah. Sesungguhnya apa yang selalu mereka kerjakan itu sangatlah buruk.",
+          "3": "Yang demikian itu karena sesungguhnya mereka telah beriman, kemudian kufur. Maka, hati mereka dikunci sehingga tidak dapat mengerti.",
+          "4": "Apabila engkau melihat mereka, tubuhnya mengagumkanmu. Jika mereka bertutur kata, engkau mendengarkan tutur katanya (dengan saksama karena kefasihannya). Mereka bagaikan (seonggok) kayu yang tersandar.718) Mereka mengira bahwa setiap teriakan (kutukan) ditujukan kepada mereka. Mereka itulah musuh (yang sebenarnya). Maka, waspadalah terhadap mereka. Semoga Allah membinasakan mereka. Bagaimanakah mereka dapat dipalingkan (dari kebenaran)?",
+          "5": "Apabila dikatakan kepada mereka, “Marilah (beriman) agar Rasulullah memohonkan ampunan bagimu,” mereka membuang muka dan engkau melihat mereka menolak (ajakan itu) sambil menyombongkan diri. ",
+          "6": "Sama saja bagi mereka apakah engkau (Nabi Muhammad) memohonkan ampunan untuk mereka atau tidak, Allah tidak akan mengampuni mereka. Sesungguhnya Allah tidak akan memberi petunjuk kepada kaum fasik.",
+          "7": "Merekalah orang-orang yang berkata (kepada kaum Ansar), “Janganlah bersedekah kepada orang-orang (Muhajirin) yang ada di sisi Rasulullah sampai mereka bubar (meninggalkan Rasulullah),” padahal milik Allahlah perbendaharaan langit dan bumi. Akan tetapi, orang-orang munafik itu tidak mengerti.",
+          "8": "Mereka berkata, “Sungguh, jika kita kembali ke Madinah (dari perang Bani Mustaliq), pastilah orang yang kuat akan mengusir orang-orang yang lemah dari sana,” padahal kekuatan itu hanyalah milik Allah, Rasul-Nya, dan orang-orang mukmin. Akan tetapi, orang-orang munafik itu tidak mengetahui.",
+          "9": "Wahai orang-orang yang beriman, janganlah harta bendamu dan anak-anakmu membuatmu lalai dari mengingat Allah. Siapa yang berbuat demikian, mereka itulah orang-orang yang merugi."
+        }
+      }
     }
+  }
 }

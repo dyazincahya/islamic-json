@@ -1,328 +1,1471 @@
 {
-    "90": {
-        "number": "90",
-        "name": "البلد",
-        "name_latin": "Al-Balad",
-        "number_of_ayah": "20",
-        "text": {
-            "1": "لَآ اُقْسِمُ بِهٰذَا الْبَلَدِۙ",
-            "2": "وَاَنْتَ حِلٌّۢ بِهٰذَا الْبَلَدِۙ",
-            "3": "وَوَالِدٍ وَّمَا وَلَدَۙ",
-            "4": "لَقَدْ خَلَقْنَا الْاِنْسَانَ فِيْ كَبَدٍۗ",
-            "5": "اَيَحْسَبُ اَنْ لَّنْ يَّقْدِرَ عَلَيْهِ اَحَدٌ ۘ",
-            "6": "يَقُوْلُ اَهْلَكْتُ مَالًا لُّبَدًاۗ",
-            "7": "اَيَحْسَبُ اَنْ لَّمْ يَرَهٗٓ اَحَدٌۗ",
-            "8": "اَلَمْ نَجْعَلْ لَّهٗ عَيْنَيْنِۙ",
-            "9": "وَلِسَانًا وَّشَفَتَيْنِۙ",
-            "10": "وَهَدَيْنٰهُ النَّجْدَيْنِۙ",
-            "11": "فَلَا اقْتَحَمَ الْعَقَبَةَ ۖ",
-            "12": "وَمَآ اَدْرٰىكَ مَا الْعَقَبَةُ ۗ",
-            "13": "فَكُّ رَقَبَةٍۙ",
-            "14": "اَوْ اِطْعَامٌ فِيْ يَوْمٍ ذِيْ مَسْغَبَةٍۙ",
-            "15": "يَّتِيْمًا ذَا مَقْرَبَةٍۙ",
-            "16": "اَوْ مِسْكِيْنًا ذَا مَتْرَبَةٍۗ",
-            "17": "ثُمَّ كَانَ مِنَ الَّذِيْنَ اٰمَنُوْا وَتَوَاصَوْا بِالصَّبْرِ وَتَوَاصَوْا بِالْمَرْحَمَةِۗ",
-            "18": "اُولٰۤىِٕكَ اَصْحٰبُ الْمَيْمَنَةِۗ",
-            "19": "وَالَّذِيْنَ كَفَرُوْا بِاٰيٰتِنَا هُمْ اَصْحٰبُ الْمَشْئَمَةِۗ",
-            "20": "عَلَيْهِمْ نَارٌ مُّؤْصَدَةٌ ࣖ"
+  "90": {
+    "kemenag": {
+      "ayah": {
+        "1": {
+          "arabic": "لَآ اُقْسِمُ بِهٰذَا الْبَلَدِۙ",
+          "arabic_words": [
+            "لَآ",
+            "اُقْسِمُ",
+            "بِهٰذَا",
+            "الْبَلَدِۙ"
+          ],
+          "ayah": 1,
+          "footnotes": null,
+          "id": 6024,
+          "juz": 30,
+          "kitabah": "لَآ اُقْسِمُ بِهٰذَا الْبَلَدِۙ",
+          "latin": "Lā uqsimu bihāżal-balad(i).",
+          "manzil": 7,
+          "page": 594,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " البلد",
+            "id": 90,
+            "latin": "Al-Balad",
+            "location": "Makkiyah",
+            "num_ayah": 20,
+            "page": 594,
+            "translation": "Negeri",
+            "transliteration": "Al-Balad"
+          },
+          "surah_id": 90,
+          "translation": "Aku bersumpah demi negeri ini (Makkah),",
+          "updated_at": null
         },
-        "translations": {
-            "id": {
-                "name": "Negeri",
-                "text": {
-                    "1": "Aku bersumpah dengan negeri ini (Mekah),",
-                    "2": "dan engkau (Muhammad), bertempat di negeri (Mekah) ini,",
-                    "3": "dan demi (pertalian) bapak dan anaknya.",
-                    "4": "Sungguh, Kami telah menciptakan manusia berada dalam susah payah.",
-                    "5": "Apakah dia (manusia) itu mengira bahwa tidak ada sesuatu pun yang berkuasa atasnya?",
-                    "6": "Dia mengatakan, “Aku telah menghabiskan harta yang banyak.” ",
-                    "7": "Apakah dia mengira bahwa tidak ada sesuatu pun yang melihatnya?",
-                    "8": "Bukankah Kami telah menjadikan untuknya sepasang mata,",
-                    "9": "dan lidah dan sepasang bibir?",
-                    "10": "Dan Kami telah menunjukkan kepadanya dua jalan (kebajikan dan kejahatan),",
-                    "11": "tetapi dia tidak menempuh jalan yang mendaki dan sukar?",
-                    "12": "Dan tahukah kamu apakah jalan yang mendaki dan sukar itu?",
-                    "13": "(yaitu) melepaskan perbudakan (hamba sahaya),",
-                    "14": "atau memberi makan pada hari terjadi kelaparan,",
-                    "15": "(kepada) anak yatim yang ada hubungan kerabat,",
-                    "16": "atau orang miskin yang sangat fakir.",
-                    "17": "Kemudian dia termasuk orang-orang yang beriman dan saling berpesan untuk bersabar dan saling berpesan untuk berkasih sayang.",
-                    "18": "Mereka (orang-orang yang beriman dan saling berpesan itu) adalah golongan kanan.",
-                    "19": "Dan orang-orang yang kafir kepada ayat-ayat Kami, mereka itu adalah golongan kiri.",
-                    "20": "Mereka berada dalam neraka yang ditutup rapat."
-                }
-            },
-            "en": {
-                "name": "al-Balad",
-                "text": {
-                    "1": "I swear by this land.",
-                    "2": "And you are a resident of this land.",
-                    "3": "And by a father and what he fathered.",
-                    "4": "We created man in distress.",
-                    "5": "Does he think that no one has power over him?",
-                    "6": "He says, \"I have used up so much money.\"",
-                    "7": "Does he think that no one sees him?",
-                    "8": "Did We not give him two eyes?",
-                    "9": "And a tongue, and two lips?",
-                    "10": "And We showed him the two ways?",
-                    "11": "But he did not brave the ascent.",
-                    "12": "And what will explain to you what the ascent is?",
-                    "13": "The freeing of a slave.",
-                    "14": "Or the feeding on a day of hunger.",
-                    "15": "An orphan near of kin.",
-                    "16": "Or a destitute in the dust.",
-                    "17": "Then he becomes of those who believe, and advise one another to patience, and advise one another to kindness.",
-                    "18": "These are the people of happiness.",
-                    "19": "But as for those who defy Our revelations-these are the people of misery.",
-                    "20": "Upon them is a padlocked Fire."
-                }
-            }
+        "10": {
+          "arabic": "وَهَدَيْنٰهُ النَّجْدَيْنِۙ",
+          "arabic_words": [
+            "وَهَدَيْنٰهُ",
+            "النَّجْدَيْنِۙ"
+          ],
+          "ayah": 10,
+          "footnotes": null,
+          "id": 6033,
+          "juz": 30,
+          "kitabah": "وَهَدَيْنٰهُ النَّجْدَيْنِۙ",
+          "latin": "Wa hadaināhun-najdain(i).",
+          "manzil": 7,
+          "page": 594,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " البلد",
+            "id": 90,
+            "latin": "Al-Balad",
+            "location": "Makkiyah",
+            "num_ayah": 20,
+            "page": 594,
+            "translation": "Negeri",
+            "transliteration": "Al-Balad"
+          },
+          "surah_id": 90,
+          "translation": "serta Kami juga telah menunjukkan kepadanya dua jalan (kebajikan dan kejahatan)?",
+          "updated_at": null
         },
-        "tafsir": {
-            "id": {
-                "text": {
-                    "1": "Ayat ini secara harfiah terjemahannya, \"Aku tidak bersumpah dengan negeri ini.\" Kata \"tidak\" (lA) dalam ayat itu berfungsi menguatkan, karena itu maksudnya, \"Aku benar-benar bersumpah dengan negeri ini.\" Atau ayat itu dibaca, \"Tidak! Aku bersumpah dengan negeri ini,\" yang juga bermakna menekankan. \n\nAllah bersumpah dengan kota Mekah, tempat di mana terdapat Ka'bah yang dituju oleh manusia dari segala penjuru semenjak didirikan oleh Nabi Ibrahim sampai sekarang untuk melaksanakan ibadah haji. Di samping itu, kota ini juga menjadi pusat perdagangan semenjak lama sekali. Karena didatangi setiap tahun dari segenap penjuru itu, maka kota itu dinamai juga Ummul-Qura (Induk Negeri-negeri). Kota itu makmur sekalipun sekelilingnya padang pasir.",
-                    "2": "Kata hill dalam ayat itu berarti \"bertempat\". Maksudnya adalah bahwa kota ini adalah juga tempat lahir Nabi Muhammad yang merupakan nabi terbesar dan terakhir yang membawa agama Islam. Dengan demikian, Allah bersumpah dengan kota Mekah yang agung karena tempat kelahiran manusia agung, yaitu Muhammad saw. Ada pula yang menafsirkan hill dalam ayat itu \"halal\", yaitu halal bagi Nabi berperang dalam kota itu bila diperangi, apa yang tidak dihalalkan bagi orang lain.",
-                    "3": "Allah bersumpah dengan seorang ayah, yaitu Ibrahim, dan anaknya, yaitu Ismail yang nanti menurunkan Nabi Muhammad. Dengan demikian, Allah bersumpah dengan nenek moyang Nabi Muhammad setelah sebelumnya Allah bersumpah dengan beliau dan kota kelahiran beliau, yang menunjukkan pertalian kedua nabi tersebut. Ada pula yang menafsirkan \"ayah\" dengan Adam yang merupakan ayah umat manusia dan anak cucunya yang lahir sesudah itu siapa saja.",
-                    "4": "Setelah bersumpah, Allah menyampaikan pesan penting yang hendak dikemukakan-Nya yang karena itu Ia perlu terlebih dahulu bersumpah. Pesan itu adalah bahwa manusia terlahir dalam kesulitan. Maksudnya, manusia tidak bisa lagi hidup tanpa susah payah sebagaimana dialami oleh nenek moyang mereka, Adam dan Hawa, di surga, karena semuanya tersedia. Tetapi mereka harus hidup dengan terlebih dahulu bersusah payah: berusaha, mencari rezeki, mengatasi berbagai rintangan, dan sebagainya. Berdasarkan perjuangan itulah, Allah menilai manusia tersebut. Semakin besar perjuangan yang dilakukan manusia dan semakin besar manfaat yang diberikan hasil perjuangannya itu bagi umat manusia, semakin tinggi nilai manusia itu dalam pandangan Allah. Begitu pulalah Nabi Muhammad di kota ini, beliau perlu berjuang agar kebenaran menjadi nyata dan kebatilan menjadi sirna. Demikian pula seluruh manusia. Oleh karena itu, manusia mati seharusnya meninggalkan jasa.",
-                    "5": "Dalam ayat ini, Allah bertanya apakah manusia yang selalu berada dalam kesulitan, dan untuk bisa hidup harus mampu mengatasi kesulitan itu, dapat menyombongkan dirinya setelah berhasil dalam perjuangan itu. Menyombongkan diri itu misalnya menyangka dirinya begitu kuasanya sehingga berpandangan bahwa tidak akan ada seorang pun yang akan mampu menyaingi dan mengalahkannya, termasuk Allah sendiri. Ia tidak boleh berpandangan demikian karena bila ada seorang yang hebat, pasti akan ada lagi orang yang lebih hebat darinya. Di atas segala yang hebat itu, Allah adalah yang terhebat dari segala yang hebat, sebagaimana difirmankan-Nya:\n\nDan di atas setiap orang yang berpengetahuan ada yang lebih mengetahui. (Yusuf/12: 76)",
-                    "6": "Kesombongannya itu misalnya berkenaan pengeluarannya untuk membantu orang lain. Pengeluaran itu dalam pandangannya sudah begitu besar, sehingga dianggapnya sia-sia. Ia merasa pengeluaran itu sudah sangat banyak sehingga tidak akan ada seorang pun yang akan mampu menandinginya, karena itu ia menjadi sombong.",
-                    "7": "Allah bertanya mengenai orang yang sombong dengan pengeluarannya itu, \"Apakah ia mengira bahwa tidak seorang pun yang melihat perbuatannya itu?\" Artinya, bila ia sombong dengan pengeluarannya itu, berarti ia mengorbankan kekayaannya hanya untuk mencari nama, maka pengorbanan itu tidak akan diterima-Nya. Jangan ia menyangka bahwa Allah tidak melihat perbuatannya itu dan tidak mengetahui motif di balik perbuatan baiknya itu, yang tidak diketahui oleh manusia.",
-                    "8": "Allah selanjutnya bertanya mengenai orang itu, \"Tidakkah Kami beri ia dua mata?\" Artinya, untuk dapat mencari kekayaan, ia perlu dua mata, lalu siapakah yang memberinya dua mata itu bila bukan Allah? Untuk mencari rezeki ia perlu berbicara, lalu siapakah yang telah memberinya lidah dan dua bibir untuk mampu bicara? Dalam membesarkannya, ia telah menyusu pada kedua susu ibunya, siapakah yang telah menyediakan air susu ibunya itu bila bukan Allah? Dengan demikian, keberhasilannya adalah karena bantuan dan kasih sayang Allah. Oleh karena itu, ia tidak perlu menyombongkan dirinya karena hartanya.\n\nDi samping itu, mata, lidah, dan nafsu adalah nikmat Allah kepadanya yang tiada taranya. Ia akan bertemu dengan dua jalan yang disediakan Allah, yaitu jalan yang benar dan jalan yang salah. Ia perlu menggunakan mata, lidah, dan nafsu itu untuk jalan yang diridai oleh Allah.",
-                    "9": "Allah selanjutnya bertanya mengenai orang itu, \"Tidakkah Kami beri ia dua mata?\" Artinya, untuk dapat mencari kekayaan, ia perlu dua mata, lalu siapakah yang memberinya dua mata itu bila bukan Allah? Untuk mencari rezeki ia perlu berbicara, lalu siapakah yang telah memberinya lidah dan dua bibir untuk mampu bicara? Dalam membesarkannya, ia telah menyusu pada kedua susu ibunya, siapakah yang telah menyediakan air susu ibunya itu bila bukan Allah? Dengan demikian, keberhasilannya adalah karena bantuan dan kasih sayang Allah. Oleh karena itu, ia tidak perlu menyombongkan dirinya karena hartanya.\n\nDi samping itu, mata, lidah, dan nafsu adalah nikmat Allah kepadanya yang tiada taranya. Ia akan bertemu dengan dua jalan yang disediakan Allah, yaitu jalan yang benar dan jalan yang salah. Ia perlu menggunakan mata, lidah, dan nafsu itu untuk jalan yang diridai oleh Allah.",
-                    "10": "Allah selanjutnya bertanya mengenai orang itu, \"Tidakkah Kami beri ia dua mata?\" Artinya, untuk dapat mencari kekayaan, ia perlu dua mata, lalu siapakah yang memberinya dua mata itu bila bukan Allah? Untuk mencari rezeki ia perlu berbicara, lalu siapakah yang telah memberinya lidah dan dua bibir untuk mampu bicara? Dalam membesarkannya, ia telah menyusu pada kedua susu ibunya, siapakah yang telah menyediakan air susu ibunya itu bila bukan Allah? Dengan demikian, keberhasilannya adalah karena bantuan dan kasih sayang Allah. Oleh karena itu, ia tidak perlu menyombongkan dirinya karena hartanya.\n\nDi samping itu, mata, lidah, dan nafsu adalah nikmat Allah kepadanya yang tiada taranya. Ia akan bertemu dengan dua jalan yang disediakan Allah, yaitu jalan yang benar dan jalan yang salah. Ia perlu menggunakan mata, lidah, dan nafsu itu untuk jalan yang diridai oleh Allah.",
-                    "11": "Dalam ayat ini, Allah bertanya, \"Apakah tidak sebaiknya ia merapikan jalan mendaki yang terjal?\" Artinya, manusia seharusnya bekerja keras dan berjuang semaksimal mungkin mengatasi segala rintangan supaya berhasil menyelesaikan pekerjaan-pekerjaan besar dan meninggalkan jasa-jasa besar.",
-                    "12": "Allah bertanya kepada manusia untuk memotivasi mereka, \"Apakah jalan mendaki yang terjal itu?\" Artinya, pekerjaan-pekerjaan besar itu memang sulit dikerjakan tetapi harus diatasi.",
-                    "13": "Allah menegaskan bahwa pekerjaan besar yang sulit dilaksanakan itu adalah memerdekakan budak. Hal itu karena perbudakan pada waktu itu sudah sangat dalam merasuk ke dalam kehidupan masyarakat sehari-hari, baik di dunia Arab maupun di luarnya. Segala aktivitas manusia, seperti perdagangan, pertanian, kemiliteran, bahkan kehidupan sehari-hari, dan sebagainya, tidak akan bisa berjalan dengan baik pada waktu itu tanpa adanya budak yang mengerjakan pekerjaan-pekerjaan berat. Namun Allah meminta umat Islam agar menghapus perbudakan. Pelaksanaannya memang tidak sekaligus, tetapi berangsur-angsur. Seorang tuan seharusnya dapat memerdekakan budaknya, inilah yang dirasakan mereka sangat berat. Pemerdekaan budak juga dilakukan melalui cara-cara lain, misalnya dengan sanksi pelanggaran-pelanggaran yang hukumannya adalah memerdekakan budak. Juga dengan cara memberi kesempatan kepada budak itu untuk menebus dirinya.",
-                    "14": "Pekerjaan besar dan berat lainnya yang sulit dikerjakan adalah memberi makan orang pada musim kelaparan, ekonomi morat-marit, dan sebagainya. Hal itu karena yang memberi juga membutuhkannya. Namun demikian, Allah menguji umat Islam, apakah mereka mau dan mampu mengerjakannya.",
-                    "15": "Memberi makan orang yang lapar pada masa kelaparan pertama sekali ditujukan pada anak-anak yatim yang ada hubungan keluarga dengan pemberi. Siapa lagi yang akan mau memperhatikan mereka bila bukan keluarga sendiri karena orang tuanya sudah tiada? Perhatian pada keluarga memang harus didahulukan sebagaimana sabda Rasulullah saw berikut:\n\nSedekah kepada orang miskin adalah sedekah (satu amal), sedekah kepada orang yang punya hubungan keluarga ada dua amal, sedekah dan silaturrahim. (Riwayat Ahmad, at-Tirmidhi, dan an-Nasa'i).\n\nSelanjutnya yang perlu mendapat perhatian utama adalah orang-orang miskin yang terhempas ke tanah, yaitu orang-orang yang begitu miskinnya sehingga tidak punya tempat untuk berteduh. Mereka misalnya tunawisma, gelandangan, anak jalanan, dan sebagainya.",
-                    "16": "Memberi makan orang yang lapar pada masa kelaparan pertama sekali ditujukan pada anak-anak yatim yang ada hubungan keluarga dengan pemberi. Siapa lagi yang akan mau memperhatikan mereka bila bukan keluarga sendiri karena orang tuanya sudah tiada? Perhatian pada keluarga memang harus didahulukan sebagaimana sabda Rasulullah saw berikut:\n\nSedekah kepada orang miskin adalah sedekah (satu amal), sedekah kepada orang yang punya hubungan keluarga ada dua amal, sedekah dan silaturrahim. (Riwayat Ahmad, at-Tirmidhi, dan an-Nasa'i).\n\nSelanjutnya yang perlu mendapat perhatian utama adalah orang-orang miskin yang terhempas ke tanah, yaitu orang-orang yang begitu miskinnya sehingga tidak punya tempat untuk berteduh. Mereka misalnya tunawisma, gelandangan, anak jalanan, dan sebagainya.",
-                    "17": "Pekerjaan berat lainnya adalah beriman dan saling menasihati untuk sabar dan menyayangi antara sesama Muslim. Sabar adalah kemampuan menahan diri, tabah menghadapi kesulitan, dan usaha keras mengatasi kesulitan tersebut. Kaum Muslimin harus mampu membuktikan imannya dengan melaksanakan sikap sabar itu, dan mendorong kaum Muslimin lainnya untuk melaksanakannya.\n\nJuga yang berat melaksanakannya adalah menyayangi orang lain seperti menyayangi diri sendiri atau keluarga sendiri. Akan tetapi, umat Islam harus mampu membuktikan imannya dengan melaksanakan sikap saling menyayangi itu, sebagaimana juga diperintahkan Rasulullah:\n\nOrang yang penyayang disayang oleh Yang Maha Penyayang. Sayangilah orang yang ada di bumi, maka yang ada di langit akan menyayangi kalian. (Riwayat at-Tirmidhi, Abu Dawud, dan Ahmad dari Abdullah bin 'Amr).",
-                    "18": "Kaum Muslimin yang berhasil melaksanakan pekerjaan-pekerjaan sulit di atas digolongkan sebagai \"golongan kanan\". Balasan bagi \"golongan kanan\" tersebut adalah surga yang penuh nikmat, sebagaimana dinyatakan dalam Surah al-Waqi'ah/56: 27-40.",
-                    "19": "Mereka yang ingkar tidak mau melaksanakan pekerjaan-pekerjaan besar dan sulit itu. Mereka disebut ashabul-masy'amah, yaitu golongan kiri. Tempat mereka adalah neraka yang tertutup rapat, sehingga neraka begitu luar biasa panasnya. Mereka itu tentu akan sangat menderita di dalamnya. Dengan demikian, ia menemukan kesulitan hidup yang tiada taranya di akhirat, tidak sebanding dengan kesulitan mengerjakan perbuat-perbuatan baik waktu di dunia.",
-                    "20": "Mereka yang ingkar tidak mau melaksanakan pekerjaan-pekerjaan besar dan sulit itu. Mereka disebut ashabul-masy'amah, yaitu golongan kiri. Tempat mereka adalah neraka yang tertutup rapat, sehingga neraka begitu luar biasa panasnya. Mereka itu tentu akan sangat menderita di dalamnya. Dengan demikian, ia menemukan kesulitan hidup yang tiada taranya di akhirat, tidak sebanding dengan kesulitan mengerjakan perbuat-perbuatan baik waktu di dunia."
-                }
-            }
+        "11": {
+          "arabic": "فَلَا اقْتَحَمَ الْعَقَبَةَ ۖ",
+          "arabic_words": [
+            "فَلَا",
+            "اقْتَحَمَ",
+            "الْعَقَبَةَ ۖ"
+          ],
+          "ayah": 11,
+          "footnotes": null,
+          "id": 6034,
+          "juz": 30,
+          "kitabah": "فَلَا اقْتَحَمَ الْعَقَبَةَ ۖ",
+          "latin": "Falaqtaḥamal-‘aqabah(ta).",
+          "manzil": 7,
+          "page": 594,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " البلد",
+            "id": 90,
+            "latin": "Al-Balad",
+            "location": "Makkiyah",
+            "num_ayah": 20,
+            "page": 594,
+            "translation": "Negeri",
+            "transliteration": "Al-Balad"
+          },
+          "surah_id": 90,
+          "translation": "Maka, tidakkah sebaiknya dia menempuh jalan (kebajikan) yang mendaki dan sukar?",
+          "updated_at": null
         },
-        "tajweed": {
-            "1": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 2,
-                    "end": 5
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 7,
-                    "end": 8
-                }
-            ],
-            "2": [
-                {
-                    "class": "ikhfa",
-                    "start": 4,
-                    "end": 8
-                },
-                {
-                    "class": "iqlab",
-                    "start": 11,
-                    "end": 14
-                },
-                {
-                    "class": "iqlab",
-                    "start": 15,
-                    "end": 17
-                }
-            ],
-            "3": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 7,
-                    "end": 12
-                }
-            ],
-            "4": [
-                {
-                    "class": "qalqalah",
-                    "start": 4,
-                    "end": 5
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 11,
-                    "end": 12
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 22,
-                    "end": 26
-                }
-            ],
-            "5": [
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 13,
-                    "end": 18
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 19,
-                    "end": 24
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 25,
-                    "end": 26
-                }
-            ],
-            "6": [
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 23,
-                    "end": 25
-                },
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 26,
-                    "end": 28
-                }
-            ],
-            "7": [
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 13,
-                    "end": 18
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 26,
-                    "end": 30
-                }
-            ],
-            "8": [
-                {
-                    "class": "qalqalah",
-                    "start": 9,
-                    "end": 10
-                }
-            ],
-            "9": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 7,
-                    "end": 9
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 10,
-                    "end": 12
-                }
-            ],
-            "10": [
-                {
-                    "class": "ghunnah",
-                    "start": 15,
-                    "end": 17
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 18,
-                    "end": 19
-                }
-            ],
-            "11": [
-                {
-                    "class": "qalqalah",
-                    "start": 7,
-                    "end": 8
-                }
-            ],
-            "12": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 4,
-                    "end": 7
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 9,
-                    "end": 10
-                }
-            ],
-            "13": [],
-            "14": [
-                {
-                    "class": "qalqalah",
-                    "start": 7,
-                    "end": 8
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 12,
-                    "end": 17
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 24,
-                    "end": 29
-                }
-            ],
-            "15": [
-                {
-                    "class": "ikhfa",
-                    "start": 7,
-                    "end": 9
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 10,
-                    "end": 12
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 17,
-                    "end": 18
-                }
-            ],
-            "16": [
-                {
-                    "class": "ikhfa",
-                    "start": 13,
-                    "end": 15
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 16,
-                    "end": 18
-                }
-            ],
-            "17": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 58,
-                    "end": 59
-                }
-            ],
-            "18": [
-                {
-                    "class": "madd-wajib",
-                    "start": 3,
-                    "end": 7
-                }
-            ],
-            "19": [],
-            "20": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 14,
-                    "end": 19
-                }
-            ]
+        "12": {
+          "arabic": "وَمَآ اَدْرٰىكَ مَا الْعَقَبَةُ ۗ",
+          "arabic_words": [
+            "وَمَآ",
+            "اَدْرٰىكَ",
+            "مَا",
+            "الْعَقَبَةُ ۗ"
+          ],
+          "ayah": 12,
+          "footnotes": null,
+          "id": 6035,
+          "juz": 30,
+          "kitabah": "وَمَآ اَدْرٰىكَ مَا الْعَقَبَةُ ۗ",
+          "latin": "Wa mā adrāka mal-‘aqabah(tu).",
+          "manzil": 7,
+          "page": 594,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " البلد",
+            "id": 90,
+            "latin": "Al-Balad",
+            "location": "Makkiyah",
+            "num_ayah": 20,
+            "page": 594,
+            "translation": "Negeri",
+            "transliteration": "Al-Balad"
+          },
+          "surah_id": 90,
+          "translation": "Tahukah kamu apakah jalan yang mendaki dan sukar itu?",
+          "updated_at": null
+        },
+        "13": {
+          "arabic": "فَكُّ رَقَبَةٍۙ",
+          "arabic_words": [
+            "فَكُّ",
+            "رَقَبَةٍۙ"
+          ],
+          "ayah": 13,
+          "footnotes": null,
+          "id": 6036,
+          "juz": 30,
+          "kitabah": "فَكُّ رَقَبَةٍۙ",
+          "latin": "Fakku raqabah(tin).",
+          "manzil": 7,
+          "page": 594,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " البلد",
+            "id": 90,
+            "latin": "Al-Balad",
+            "location": "Makkiyah",
+            "num_ayah": 20,
+            "page": 594,
+            "translation": "Negeri",
+            "transliteration": "Al-Balad"
+          },
+          "surah_id": 90,
+          "translation": "(Itulah upaya) melepaskan perbudakan",
+          "updated_at": null
+        },
+        "14": {
+          "arabic": "اَوْ اِطْعَامٌ فِيْ يَوْمٍ ذِيْ مَسْغَبَةٍۙ",
+          "arabic_words": [
+            "اَوْ",
+            "اِطْعَامٌ",
+            "فِيْ",
+            "يَوْمٍ",
+            "ذِيْ",
+            "مَسْغَبَةٍۙ"
+          ],
+          "ayah": 14,
+          "footnotes": null,
+          "id": 6037,
+          "juz": 30,
+          "kitabah": "اَوْ اِطْعَامٌ فِيْ يَوْمٍ ذِيْ مَسْغَبَةٍۙ",
+          "latin": "Au iṭ‘āmun fī yaumin żī masgabah(tin).",
+          "manzil": 7,
+          "page": 594,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " البلد",
+            "id": 90,
+            "latin": "Al-Balad",
+            "location": "Makkiyah",
+            "num_ayah": 20,
+            "page": 594,
+            "translation": "Negeri",
+            "transliteration": "Al-Balad"
+          },
+          "surah_id": 90,
+          "translation": "atau memberi makan pada hari terjadi kelaparan",
+          "updated_at": null
+        },
+        "15": {
+          "arabic": "يَّتِيْمًا ذَا مَقْرَبَةٍۙ",
+          "arabic_words": [
+            "يَّتِيْمًا",
+            "ذَا",
+            "مَقْرَبَةٍۙ"
+          ],
+          "ayah": 15,
+          "footnotes": null,
+          "id": 6038,
+          "juz": 30,
+          "kitabah": "يَّتِيْمًا ذَا مَقْرَبَةٍۙ",
+          "latin": "Yatīman żā maqrabah(tin).",
+          "manzil": 7,
+          "page": 594,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " البلد",
+            "id": 90,
+            "latin": "Al-Balad",
+            "location": "Makkiyah",
+            "num_ayah": 20,
+            "page": 594,
+            "translation": "Negeri",
+            "transliteration": "Al-Balad"
+          },
+          "surah_id": 90,
+          "translation": "(kepada) anak yatim yang memiliki hubungan kekerabatan",
+          "updated_at": null
+        },
+        "16": {
+          "arabic": "اَوْ مِسْكِيْنًا ذَا مَتْرَبَةٍۗ",
+          "arabic_words": [
+            "اَوْ",
+            "مِسْكِيْنًا",
+            "ذَا",
+            "مَتْرَبَةٍۗ"
+          ],
+          "ayah": 16,
+          "footnotes": null,
+          "id": 6039,
+          "juz": 30,
+          "kitabah": "اَوْ مِسْكِيْنًا ذَا مَتْرَبَةٍۗ",
+          "latin": "Au miskīnan żā matrabah(tin).",
+          "manzil": 7,
+          "page": 594,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " البلد",
+            "id": 90,
+            "latin": "Al-Balad",
+            "location": "Makkiyah",
+            "num_ayah": 20,
+            "page": 594,
+            "translation": "Negeri",
+            "transliteration": "Al-Balad"
+          },
+          "surah_id": 90,
+          "translation": "atau orang miskin yang sangat membutuhkan.",
+          "updated_at": null
+        },
+        "17": {
+          "arabic": "ثُمَّ كَانَ مِنَ الَّذِيْنَ اٰمَنُوْا وَتَوَاصَوْا بِالصَّبْرِ وَتَوَاصَوْا بِالْمَرْحَمَةِۗ",
+          "arabic_words": [
+            "ثُمَّ",
+            "كَانَ",
+            "مِنَ",
+            "الَّذِيْنَ",
+            "اٰمَنُوْا",
+            "وَتَوَاصَوْا",
+            "بِالصَّبْرِ",
+            "وَتَوَاصَوْا",
+            "بِالْمَرْحَمَةِۗ"
+          ],
+          "ayah": 17,
+          "footnotes": null,
+          "id": 6040,
+          "juz": 30,
+          "kitabah": "ثُمَّ كَانَ مِنَ الَّذِيْنَ اٰمَنُوْا وَتَوَاصَوْا بِالصَّبْرِ وَتَوَاصَوْا بِالْمَرْحَمَةِۗ",
+          "latin": "Ṡumma kāna minal-lażīna āmanū wa tawāṣau biṣ-ṣabri wa tawāṣau bil-marḥamah(ti). ",
+          "manzil": 7,
+          "page": 594,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " البلد",
+            "id": 90,
+            "latin": "Al-Balad",
+            "location": "Makkiyah",
+            "num_ayah": 20,
+            "page": 594,
+            "translation": "Negeri",
+            "transliteration": "Al-Balad"
+          },
+          "surah_id": 90,
+          "translation": "Kemudian, dia juga termasuk orang-orang yang beriman dan saling berpesan untuk bersabar serta saling berpesan untuk berkasih sayang.",
+          "updated_at": null
+        },
+        "18": {
+          "arabic": "اُولٰۤىِٕكَ اَصْحٰبُ الْمَيْمَنَةِۗ",
+          "arabic_words": [
+            "اُولٰۤىِٕكَ",
+            "اَصْحٰبُ",
+            "الْمَيْمَنَةِۗ"
+          ],
+          "ayah": 18,
+          "footnotes": null,
+          "id": 6041,
+          "juz": 30,
+          "kitabah": "اُولٰۤىِٕكَ اَصْحٰبُ الْمَيْمَنَةِۗ",
+          "latin": "Ulā'ika aṣḥābul-maimanah(ti).",
+          "manzil": 7,
+          "page": 594,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " البلد",
+            "id": 90,
+            "latin": "Al-Balad",
+            "location": "Makkiyah",
+            "num_ayah": 20,
+            "page": 594,
+            "translation": "Negeri",
+            "transliteration": "Al-Balad"
+          },
+          "surah_id": 90,
+          "translation": "Mereka itulah golongan kanan. ",
+          "updated_at": null
+        },
+        "19": {
+          "arabic": "وَالَّذِيْنَ كَفَرُوْا بِاٰيٰتِنَا هُمْ اَصْحٰبُ الْمَشْـَٔمَةِۗ",
+          "arabic_words": [
+            "وَالَّذِيْنَ",
+            "كَفَرُوْا",
+            "بِاٰيٰتِنَا",
+            "هُمْ",
+            "اَصْحٰبُ",
+            "الْمَشْـَٔمَةِۗ"
+          ],
+          "ayah": 19,
+          "footnotes": null,
+          "id": 6042,
+          "juz": 30,
+          "kitabah": "وَالَّذِيْنَ كَفَرُوْا بِاٰيٰتِنَا هُمْ اَصْحٰبُ الْمَشْـَٔمَةِۗ",
+          "latin": "Wal-lażīna kafarū bi'āyātinā hum aṣḥābul-masy'amah(ti).",
+          "manzil": 7,
+          "page": 594,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " البلد",
+            "id": 90,
+            "latin": "Al-Balad",
+            "location": "Makkiyah",
+            "num_ayah": 20,
+            "page": 594,
+            "translation": "Negeri",
+            "transliteration": "Al-Balad"
+          },
+          "surah_id": 90,
+          "translation": "Adapun orang-orang yang kufur pada ayat-ayat Kami, merekalah golongan kiri.",
+          "updated_at": null
+        },
+        "2": {
+          "arabic": "وَاَنْتَ حِلٌّۢ بِهٰذَا الْبَلَدِۙ",
+          "arabic_words": [
+            "وَاَنْتَ",
+            "حِلٌّۢ",
+            "بِهٰذَا",
+            "الْبَلَدِۙ"
+          ],
+          "ayah": 2,
+          "footnotes": null,
+          "id": 6025,
+          "juz": 30,
+          "kitabah": "وَاَنْتَ حِلٌّۢ بِهٰذَا الْبَلَدِۙ",
+          "latin": "Wa anta ḥillum bihāżal-balad(i).",
+          "manzil": 7,
+          "page": 594,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " البلد",
+            "id": 90,
+            "latin": "Al-Balad",
+            "location": "Makkiyah",
+            "num_ayah": 20,
+            "page": 594,
+            "translation": "Negeri",
+            "transliteration": "Al-Balad"
+          },
+          "surah_id": 90,
+          "translation": "sedangkan engkau (Nabi Muhammad) bertempat tinggal di negeri (Makkah) ini.",
+          "updated_at": null
+        },
+        "20": {
+          "arabic": "عَلَيْهِمْ نَارٌ مُّؤْصَدَةٌ ࣖ",
+          "arabic_words": [
+            "عَلَيْهِمْ",
+            "نَارٌ",
+            "مُّؤْصَدَةٌ ࣖ"
+          ],
+          "ayah": 20,
+          "footnotes": null,
+          "id": 6043,
+          "juz": 30,
+          "kitabah": "عَلَيْهِمْ نَارٌ مُّؤْصَدَةٌ ࣖ",
+          "latin": "‘Alaihim nārum mu'ṣadah(tun).",
+          "manzil": 7,
+          "page": 594,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " البلد",
+            "id": 90,
+            "latin": "Al-Balad",
+            "location": "Makkiyah",
+            "num_ayah": 20,
+            "page": 594,
+            "translation": "Negeri",
+            "transliteration": "Al-Balad"
+          },
+          "surah_id": 90,
+          "translation": "Mereka berada dalam neraka yang ditutup rapat.",
+          "updated_at": null
+        },
+        "3": {
+          "arabic": "وَوَالِدٍ وَّمَا وَلَدَۙ",
+          "arabic_words": [
+            "وَوَالِدٍ",
+            "وَّمَا",
+            "وَلَدَۙ"
+          ],
+          "ayah": 3,
+          "footnotes": null,
+          "id": 6026,
+          "juz": 30,
+          "kitabah": "وَوَالِدٍ وَّمَا وَلَدَۙ",
+          "latin": "Wa wālidiw wa mā walad(a).",
+          "manzil": 7,
+          "page": 594,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " البلد",
+            "id": 90,
+            "latin": "Al-Balad",
+            "location": "Makkiyah",
+            "num_ayah": 20,
+            "page": 594,
+            "translation": "Negeri",
+            "transliteration": "Al-Balad"
+          },
+          "surah_id": 90,
+          "translation": "(Aku juga bersumpah) demi bapak dan anaknya,",
+          "updated_at": null
+        },
+        "4": {
+          "arabic": "لَقَدْ خَلَقْنَا الْاِنْسَانَ فِيْ كَبَدٍۗ",
+          "arabic_words": [
+            "لَقَدْ",
+            "خَلَقْنَا",
+            "الْاِنْسَانَ",
+            "فِيْ",
+            "كَبَدٍۗ"
+          ],
+          "ayah": 4,
+          "footnotes": null,
+          "id": 6027,
+          "juz": 30,
+          "kitabah": "لَقَدْ خَلَقْنَا الْاِنْسَانَ فِيْ كَبَدٍۗ",
+          "latin": "Laqad khalaqnal-insāna fī kabad(in).",
+          "manzil": 7,
+          "page": 594,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " البلد",
+            "id": 90,
+            "latin": "Al-Balad",
+            "location": "Makkiyah",
+            "num_ayah": 20,
+            "page": 594,
+            "translation": "Negeri",
+            "transliteration": "Al-Balad"
+          },
+          "surah_id": 90,
+          "translation": "sungguh, Kami benar-benar telah menciptakan manusia dalam keadaan susah payah.",
+          "updated_at": null
+        },
+        "5": {
+          "arabic": "اَيَحْسَبُ اَنْ لَّنْ يَّقْدِرَ عَلَيْهِ اَحَدٌ ۘ",
+          "arabic_words": [
+            "اَيَحْسَبُ",
+            "اَنْ",
+            "لَّنْ",
+            "يَّقْدِرَ",
+            "عَلَيْهِ",
+            "اَحَدٌ ۘ"
+          ],
+          "ayah": 5,
+          "footnotes": null,
+          "id": 6028,
+          "juz": 30,
+          "kitabah": "اَيَحْسَبُ اَنْ لَّنْ يَّقْدِرَ عَلَيْهِ اَحَدٌ ۘ",
+          "latin": "Ayaḥsabu allay yaqdira ‘alaihi  aḥad(un).",
+          "manzil": 7,
+          "page": 594,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " البلد",
+            "id": 90,
+            "latin": "Al-Balad",
+            "location": "Makkiyah",
+            "num_ayah": 20,
+            "page": 594,
+            "translation": "Negeri",
+            "transliteration": "Al-Balad"
+          },
+          "surah_id": 90,
+          "translation": "Apakah dia (manusia) itu mengira bahwa tidak ada seorang pun yang berkuasa atasnya?",
+          "updated_at": null
+        },
+        "6": {
+          "arabic": "يَقُوْلُ اَهْلَكْتُ مَالًا لُّبَدًاۗ",
+          "arabic_words": [
+            "يَقُوْلُ",
+            "اَهْلَكْتُ",
+            "مَالًا",
+            "لُّبَدًاۗ"
+          ],
+          "ayah": 6,
+          "footnotes": null,
+          "id": 6029,
+          "juz": 30,
+          "kitabah": "يَقُوْلُ اَهْلَكْتُ مَالًا لُّبَدًاۗ",
+          "latin": "Yaqūlu ahlaktu mālal lubadā(n).",
+          "manzil": 7,
+          "page": 594,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " البلد",
+            "id": 90,
+            "latin": "Al-Balad",
+            "location": "Makkiyah",
+            "num_ayah": 20,
+            "page": 594,
+            "translation": "Negeri",
+            "transliteration": "Al-Balad"
+          },
+          "surah_id": 90,
+          "translation": "Dia mengatakan, “Aku telah menghabiskan harta yang banyak.”",
+          "updated_at": null
+        },
+        "7": {
+          "arabic": "اَيَحْسَبُ اَنْ لَّمْ يَرَهٗٓ اَحَدٌۗ",
+          "arabic_words": [
+            "اَيَحْسَبُ",
+            "اَنْ",
+            "لَّمْ",
+            "يَرَهٗٓ",
+            "اَحَدٌۗ"
+          ],
+          "ayah": 7,
+          "footnotes": null,
+          "id": 6030,
+          "juz": 30,
+          "kitabah": "اَيَحْسَبُ اَنْ لَّمْ يَرَهٗٓ اَحَدٌۗ",
+          "latin": "Ayaḥsabu allam yarahū aḥad(un).",
+          "manzil": 7,
+          "page": 594,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " البلد",
+            "id": 90,
+            "latin": "Al-Balad",
+            "location": "Makkiyah",
+            "num_ayah": 20,
+            "page": 594,
+            "translation": "Negeri",
+            "transliteration": "Al-Balad"
+          },
+          "surah_id": 90,
+          "translation": "Apakah dia mengira bahwa tidak ada seorang pun yang melihatnya?",
+          "updated_at": null
+        },
+        "8": {
+          "arabic": "اَلَمْ نَجْعَلْ لَّهٗ عَيْنَيْنِۙ",
+          "arabic_words": [
+            "اَلَمْ",
+            "نَجْعَلْ",
+            "لَّهٗ",
+            "عَيْنَيْنِۙ"
+          ],
+          "ayah": 8,
+          "footnotes": null,
+          "id": 6031,
+          "juz": 30,
+          "kitabah": "اَلَمْ نَجْعَلْ لَّهٗ عَيْنَيْنِۙ",
+          "latin": "Alam naj‘al lahū ‘ainain(i).",
+          "manzil": 7,
+          "page": 594,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " البلد",
+            "id": 90,
+            "latin": "Al-Balad",
+            "location": "Makkiyah",
+            "num_ayah": 20,
+            "page": 594,
+            "translation": "Negeri",
+            "transliteration": "Al-Balad"
+          },
+          "surah_id": 90,
+          "translation": "Bukankah Kami telah menjadikan untuknya sepasang mata,",
+          "updated_at": null
+        },
+        "9": {
+          "arabic": "وَلِسَانًا وَّشَفَتَيْنِۙ",
+          "arabic_words": [
+            "وَلِسَانًا",
+            "وَّشَفَتَيْنِۙ"
+          ],
+          "ayah": 9,
+          "footnotes": null,
+          "id": 6032,
+          "juz": 30,
+          "kitabah": "وَلِسَانًا وَّشَفَتَيْنِۙ",
+          "latin": "Wa lisānaw wa syafatain(i).",
+          "manzil": 7,
+          "page": 594,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " البلد",
+            "id": 90,
+            "latin": "Al-Balad",
+            "location": "Makkiyah",
+            "num_ayah": 20,
+            "page": 594,
+            "translation": "Negeri",
+            "transliteration": "Al-Balad"
+          },
+          "surah_id": 90,
+          "translation": "lidah, dan sepasang bibir,",
+          "updated_at": null
         }
+      },
+      "surah": {
+        "arabic": " البلد",
+        "id": 90,
+        "latin": "Al-Balad",
+        "location": "Makkiyah",
+        "num_ayah": 20,
+        "page": 594,
+        "translation": "Negeri",
+        "transliteration": "Al-Balad"
+      }
+    },
+    "name": " البلد",
+    "name_latin": "Al-Balad",
+    "number": "90",
+    "number_of_ayah": "20",
+    "tafsir": {
+      "id": {
+        "text": {
+          "1": "Ayat ini secara harfiah terjemahannya, \"Aku tidak bersumpah dengan negeri ini.\" Kata \"tidak\" (lA) dalam ayat itu berfungsi menguatkan, karena itu maksudnya, \"Aku benar-benar bersumpah dengan negeri ini.\" Atau ayat itu dibaca, \"Tidak! Aku bersumpah dengan negeri ini,\" yang juga bermakna menekankan. \n\nAllah bersumpah dengan kota Mekah, tempat di mana terdapat Ka'bah yang dituju oleh manusia dari segala penjuru semenjak didirikan oleh Nabi Ibrahim sampai sekarang untuk melaksanakan ibadah haji. Di samping itu, kota ini juga menjadi pusat perdagangan semenjak lama sekali. Karena didatangi setiap tahun dari segenap penjuru itu, maka kota itu dinamai juga Ummul-Qura (Induk Negeri-negeri). Kota itu makmur sekalipun sekelilingnya padang pasir.",
+          "10": "Allah selanjutnya bertanya mengenai orang itu, \"Tidakkah Kami beri ia dua mata?\" Artinya, untuk dapat mencari kekayaan, ia perlu dua mata, lalu siapakah yang memberinya dua mata itu bila bukan Allah? Untuk mencari rezeki ia perlu berbicara, lalu siapakah yang telah memberinya lidah dan dua bibir untuk mampu bicara? Dalam membesarkannya, ia telah menyusu pada kedua susu ibunya, siapakah yang telah menyediakan air susu ibunya itu bila bukan Allah? Dengan demikian, keberhasilannya adalah karena bantuan dan kasih sayang Allah. Oleh karena itu, ia tidak perlu menyombongkan dirinya karena hartanya.\n\nDi samping itu, mata, lidah, dan nafsu adalah nikmat Allah kepadanya yang tiada taranya. Ia akan bertemu dengan dua jalan yang disediakan Allah, yaitu jalan yang benar dan jalan yang salah. Ia perlu menggunakan mata, lidah, dan nafsu itu untuk jalan yang diridai oleh Allah.",
+          "11": "Dalam ayat ini, Allah bertanya, \"Apakah tidak sebaiknya ia merapikan jalan mendaki yang terjal?\" Artinya, manusia seharusnya bekerja keras dan berjuang semaksimal mungkin mengatasi segala rintangan supaya berhasil menyelesaikan pekerjaan-pekerjaan besar dan meninggalkan jasa-jasa besar.",
+          "12": "Allah bertanya kepada manusia untuk memotivasi mereka, \"Apakah jalan mendaki yang terjal itu?\" Artinya, pekerjaan-pekerjaan besar itu memang sulit dikerjakan tetapi harus diatasi.",
+          "13": "Allah menegaskan bahwa pekerjaan besar yang sulit dilaksanakan itu adalah memerdekakan budak. Hal itu karena perbudakan pada waktu itu sudah sangat dalam merasuk ke dalam kehidupan masyarakat sehari-hari, baik di dunia Arab maupun di luarnya. Segala aktivitas manusia, seperti perdagangan, pertanian, kemiliteran, bahkan kehidupan sehari-hari, dan sebagainya, tidak akan bisa berjalan dengan baik pada waktu itu tanpa adanya budak yang mengerjakan pekerjaan-pekerjaan berat. Namun Allah meminta umat Islam agar menghapus perbudakan. Pelaksanaannya memang tidak sekaligus, tetapi berangsur-angsur. Seorang tuan seharusnya dapat memerdekakan budaknya, inilah yang dirasakan mereka sangat berat. Pemerdekaan budak juga dilakukan melalui cara-cara lain, misalnya dengan sanksi pelanggaran-pelanggaran yang hukumannya adalah memerdekakan budak. Juga dengan cara memberi kesempatan kepada budak itu untuk menebus dirinya.",
+          "14": "Pekerjaan besar dan berat lainnya yang sulit dikerjakan adalah memberi makan orang pada musim kelaparan, ekonomi morat-marit, dan sebagainya. Hal itu karena yang memberi juga membutuhkannya. Namun demikian, Allah menguji umat Islam, apakah mereka mau dan mampu mengerjakannya.",
+          "15": "Memberi makan orang yang lapar pada masa kelaparan pertama sekali ditujukan pada anak-anak yatim yang ada hubungan keluarga dengan pemberi. Siapa lagi yang akan mau memperhatikan mereka bila bukan keluarga sendiri karena orang tuanya sudah tiada? Perhatian pada keluarga memang harus didahulukan sebagaimana sabda Rasulullah saw berikut:\n\nSedekah kepada orang miskin adalah sedekah (satu amal), sedekah kepada orang yang punya hubungan keluarga ada dua amal, sedekah dan silaturrahim. (Riwayat Ahmad, at-Tirmidhi, dan an-Nasa'i).\n\nSelanjutnya yang perlu mendapat perhatian utama adalah orang-orang miskin yang terhempas ke tanah, yaitu orang-orang yang begitu miskinnya sehingga tidak punya tempat untuk berteduh. Mereka misalnya tunawisma, gelandangan, anak jalanan, dan sebagainya.",
+          "16": "Memberi makan orang yang lapar pada masa kelaparan pertama sekali ditujukan pada anak-anak yatim yang ada hubungan keluarga dengan pemberi. Siapa lagi yang akan mau memperhatikan mereka bila bukan keluarga sendiri karena orang tuanya sudah tiada? Perhatian pada keluarga memang harus didahulukan sebagaimana sabda Rasulullah saw berikut:\n\nSedekah kepada orang miskin adalah sedekah (satu amal), sedekah kepada orang yang punya hubungan keluarga ada dua amal, sedekah dan silaturrahim. (Riwayat Ahmad, at-Tirmidhi, dan an-Nasa'i).\n\nSelanjutnya yang perlu mendapat perhatian utama adalah orang-orang miskin yang terhempas ke tanah, yaitu orang-orang yang begitu miskinnya sehingga tidak punya tempat untuk berteduh. Mereka misalnya tunawisma, gelandangan, anak jalanan, dan sebagainya.",
+          "17": "Pekerjaan berat lainnya adalah beriman dan saling menasihati untuk sabar dan menyayangi antara sesama Muslim. Sabar adalah kemampuan menahan diri, tabah menghadapi kesulitan, dan usaha keras mengatasi kesulitan tersebut. Kaum Muslimin harus mampu membuktikan imannya dengan melaksanakan sikap sabar itu, dan mendorong kaum Muslimin lainnya untuk melaksanakannya.\n\nJuga yang berat melaksanakannya adalah menyayangi orang lain seperti menyayangi diri sendiri atau keluarga sendiri. Akan tetapi, umat Islam harus mampu membuktikan imannya dengan melaksanakan sikap saling menyayangi itu, sebagaimana juga diperintahkan Rasulullah:\n\nOrang yang penyayang disayang oleh Yang Maha Penyayang. Sayangilah orang yang ada di bumi, maka yang ada di langit akan menyayangi kalian. (Riwayat at-Tirmidhi, Abu Dawud, dan Ahmad dari Abdullah bin 'Amr).",
+          "18": "Kaum Muslimin yang berhasil melaksanakan pekerjaan-pekerjaan sulit di atas digolongkan sebagai \"golongan kanan\". Balasan bagi \"golongan kanan\" tersebut adalah surga yang penuh nikmat, sebagaimana dinyatakan dalam Surah al-Waqi'ah/56: 27-40.",
+          "19": "Mereka yang ingkar tidak mau melaksanakan pekerjaan-pekerjaan besar dan sulit itu. Mereka disebut ashabul-masy'amah, yaitu golongan kiri. Tempat mereka adalah neraka yang tertutup rapat, sehingga neraka begitu luar biasa panasnya. Mereka itu tentu akan sangat menderita di dalamnya. Dengan demikian, ia menemukan kesulitan hidup yang tiada taranya di akhirat, tidak sebanding dengan kesulitan mengerjakan perbuat-perbuatan baik waktu di dunia.",
+          "2": "Kata hill dalam ayat itu berarti \"bertempat\". Maksudnya adalah bahwa kota ini adalah juga tempat lahir Nabi Muhammad yang merupakan nabi terbesar dan terakhir yang membawa agama Islam. Dengan demikian, Allah bersumpah dengan kota Mekah yang agung karena tempat kelahiran manusia agung, yaitu Muhammad saw. Ada pula yang menafsirkan hill dalam ayat itu \"halal\", yaitu halal bagi Nabi berperang dalam kota itu bila diperangi, apa yang tidak dihalalkan bagi orang lain.",
+          "20": "Mereka yang ingkar tidak mau melaksanakan pekerjaan-pekerjaan besar dan sulit itu. Mereka disebut ashabul-masy'amah, yaitu golongan kiri. Tempat mereka adalah neraka yang tertutup rapat, sehingga neraka begitu luar biasa panasnya. Mereka itu tentu akan sangat menderita di dalamnya. Dengan demikian, ia menemukan kesulitan hidup yang tiada taranya di akhirat, tidak sebanding dengan kesulitan mengerjakan perbuat-perbuatan baik waktu di dunia.",
+          "3": "Allah bersumpah dengan seorang ayah, yaitu Ibrahim, dan anaknya, yaitu Ismail yang nanti menurunkan Nabi Muhammad. Dengan demikian, Allah bersumpah dengan nenek moyang Nabi Muhammad setelah sebelumnya Allah bersumpah dengan beliau dan kota kelahiran beliau, yang menunjukkan pertalian kedua nabi tersebut. Ada pula yang menafsirkan \"ayah\" dengan Adam yang merupakan ayah umat manusia dan anak cucunya yang lahir sesudah itu siapa saja.",
+          "4": "Setelah bersumpah, Allah menyampaikan pesan penting yang hendak dikemukakan-Nya yang karena itu Ia perlu terlebih dahulu bersumpah. Pesan itu adalah bahwa manusia terlahir dalam kesulitan. Maksudnya, manusia tidak bisa lagi hidup tanpa susah payah sebagaimana dialami oleh nenek moyang mereka, Adam dan Hawa, di surga, karena semuanya tersedia. Tetapi mereka harus hidup dengan terlebih dahulu bersusah payah: berusaha, mencari rezeki, mengatasi berbagai rintangan, dan sebagainya. Berdasarkan perjuangan itulah, Allah menilai manusia tersebut. Semakin besar perjuangan yang dilakukan manusia dan semakin besar manfaat yang diberikan hasil perjuangannya itu bagi umat manusia, semakin tinggi nilai manusia itu dalam pandangan Allah. Begitu pulalah Nabi Muhammad di kota ini, beliau perlu berjuang agar kebenaran menjadi nyata dan kebatilan menjadi sirna. Demikian pula seluruh manusia. Oleh karena itu, manusia mati seharusnya meninggalkan jasa.",
+          "5": "Dalam ayat ini, Allah bertanya apakah manusia yang selalu berada dalam kesulitan, dan untuk bisa hidup harus mampu mengatasi kesulitan itu, dapat menyombongkan dirinya setelah berhasil dalam perjuangan itu. Menyombongkan diri itu misalnya menyangka dirinya begitu kuasanya sehingga berpandangan bahwa tidak akan ada seorang pun yang akan mampu menyaingi dan mengalahkannya, termasuk Allah sendiri. Ia tidak boleh berpandangan demikian karena bila ada seorang yang hebat, pasti akan ada lagi orang yang lebih hebat darinya. Di atas segala yang hebat itu, Allah adalah yang terhebat dari segala yang hebat, sebagaimana difirmankan-Nya:\n\nDan di atas setiap orang yang berpengetahuan ada yang lebih mengetahui. (Yusuf/12: 76)",
+          "6": "Kesombongannya itu misalnya berkenaan pengeluarannya untuk membantu orang lain. Pengeluaran itu dalam pandangannya sudah begitu besar, sehingga dianggapnya sia-sia. Ia merasa pengeluaran itu sudah sangat banyak sehingga tidak akan ada seorang pun yang akan mampu menandinginya, karena itu ia menjadi sombong.",
+          "7": "Allah bertanya mengenai orang yang sombong dengan pengeluarannya itu, \"Apakah ia mengira bahwa tidak seorang pun yang melihat perbuatannya itu?\" Artinya, bila ia sombong dengan pengeluarannya itu, berarti ia mengorbankan kekayaannya hanya untuk mencari nama, maka pengorbanan itu tidak akan diterima-Nya. Jangan ia menyangka bahwa Allah tidak melihat perbuatannya itu dan tidak mengetahui motif di balik perbuatan baiknya itu, yang tidak diketahui oleh manusia.",
+          "8": "Allah selanjutnya bertanya mengenai orang itu, \"Tidakkah Kami beri ia dua mata?\" Artinya, untuk dapat mencari kekayaan, ia perlu dua mata, lalu siapakah yang memberinya dua mata itu bila bukan Allah? Untuk mencari rezeki ia perlu berbicara, lalu siapakah yang telah memberinya lidah dan dua bibir untuk mampu bicara? Dalam membesarkannya, ia telah menyusu pada kedua susu ibunya, siapakah yang telah menyediakan air susu ibunya itu bila bukan Allah? Dengan demikian, keberhasilannya adalah karena bantuan dan kasih sayang Allah. Oleh karena itu, ia tidak perlu menyombongkan dirinya karena hartanya.\n\nDi samping itu, mata, lidah, dan nafsu adalah nikmat Allah kepadanya yang tiada taranya. Ia akan bertemu dengan dua jalan yang disediakan Allah, yaitu jalan yang benar dan jalan yang salah. Ia perlu menggunakan mata, lidah, dan nafsu itu untuk jalan yang diridai oleh Allah.",
+          "9": "Allah selanjutnya bertanya mengenai orang itu, \"Tidakkah Kami beri ia dua mata?\" Artinya, untuk dapat mencari kekayaan, ia perlu dua mata, lalu siapakah yang memberinya dua mata itu bila bukan Allah? Untuk mencari rezeki ia perlu berbicara, lalu siapakah yang telah memberinya lidah dan dua bibir untuk mampu bicara? Dalam membesarkannya, ia telah menyusu pada kedua susu ibunya, siapakah yang telah menyediakan air susu ibunya itu bila bukan Allah? Dengan demikian, keberhasilannya adalah karena bantuan dan kasih sayang Allah. Oleh karena itu, ia tidak perlu menyombongkan dirinya karena hartanya.\n\nDi samping itu, mata, lidah, dan nafsu adalah nikmat Allah kepadanya yang tiada taranya. Ia akan bertemu dengan dua jalan yang disediakan Allah, yaitu jalan yang benar dan jalan yang salah. Ia perlu menggunakan mata, lidah, dan nafsu itu untuk jalan yang diridai oleh Allah."
+        }
+      }
+    },
+    "tajweed": {
+      "1": [
+        {
+          "class": "madd-jaiz",
+          "end": 5,
+          "start": 2
+        },
+        {
+          "class": "qalqalah",
+          "end": 8,
+          "start": 7
+        }
+      ],
+      "10": [
+        {
+          "class": "ghunnah",
+          "end": 17,
+          "start": 15
+        },
+        {
+          "class": "qalqalah",
+          "end": 19,
+          "start": 18
+        }
+      ],
+      "11": [
+        {
+          "class": "qalqalah",
+          "end": 8,
+          "start": 7
+        }
+      ],
+      "12": [
+        {
+          "class": "madd-jaiz",
+          "end": 7,
+          "start": 4
+        },
+        {
+          "class": "qalqalah",
+          "end": 10,
+          "start": 9
+        }
+      ],
+      "13": [],
+      "14": [
+        {
+          "class": "qalqalah",
+          "end": 8,
+          "start": 7
+        },
+        {
+          "class": "ikhfa",
+          "end": 17,
+          "start": 12
+        },
+        {
+          "class": "ikhfa",
+          "end": 29,
+          "start": 24
+        }
+      ],
+      "15": [
+        {
+          "class": "ikhfa",
+          "end": 9,
+          "start": 7
+        },
+        {
+          "class": "ikhfa",
+          "end": 12,
+          "start": 10
+        },
+        {
+          "class": "qalqalah",
+          "end": 18,
+          "start": 17
+        }
+      ],
+      "16": [
+        {
+          "class": "ikhfa",
+          "end": 15,
+          "start": 13
+        },
+        {
+          "class": "ikhfa",
+          "end": 18,
+          "start": 16
+        }
+      ],
+      "17": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        },
+        {
+          "class": "qalqalah",
+          "end": 59,
+          "start": 58
+        }
+      ],
+      "18": [
+        {
+          "class": "madd-wajib",
+          "end": 7,
+          "start": 3
+        }
+      ],
+      "19": [],
+      "2": [
+        {
+          "class": "ikhfa",
+          "end": 8,
+          "start": 4
+        },
+        {
+          "class": "iqlab",
+          "end": 14,
+          "start": 11
+        },
+        {
+          "class": "iqlab",
+          "end": 17,
+          "start": 15
+        }
+      ],
+      "20": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 19,
+          "start": 14
+        }
+      ],
+      "3": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 12,
+          "start": 7
+        }
+      ],
+      "4": [
+        {
+          "class": "qalqalah",
+          "end": 5,
+          "start": 4
+        },
+        {
+          "class": "qalqalah",
+          "end": 12,
+          "start": 11
+        },
+        {
+          "class": "ikhfa",
+          "end": 26,
+          "start": 22
+        }
+      ],
+      "5": [
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 18,
+          "start": 13
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 24,
+          "start": 19
+        },
+        {
+          "class": "qalqalah",
+          "end": 26,
+          "start": 25
+        }
+      ],
+      "6": [
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 25,
+          "start": 23
+        },
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 28,
+          "start": 26
+        }
+      ],
+      "7": [
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 18,
+          "start": 13
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 30,
+          "start": 26
+        }
+      ],
+      "8": [
+        {
+          "class": "qalqalah",
+          "end": 10,
+          "start": 9
+        }
+      ],
+      "9": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 9,
+          "start": 7
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 12,
+          "start": 10
+        }
+      ]
+    },
+    "tajweed_basic": {
+      "1": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "4929b789fee9f58595e67fa97f0b148a758ef71662d35aafba39aee58c50ce40",
+          "ayah": 1,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 90
+        },
+        "payload_sha256": "983b45a11192296522892eda5fbf36d2b4c9ee2c223c7f77c96af7945a275e68",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "10": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 18,
+              "rule": "ghunnah",
+              "start": 15
+            }
+          ],
+          "arabic_sha256": "38c44a36980deab8ee8fe52ebd3cc733aa03c1f454cb7cbad506209b2bc6542b",
+          "ayah": 10,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 90
+        },
+        "payload_sha256": "5b5310ccaa38593ccbdf9922bb37c02de488d0f3c984a52a458c38166985c4b7",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "11": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "1cc6562d9de4a33be47090c6cb291b8179c43c71775cb2e522944bc9f0b1715d",
+          "ayah": 11,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 90
+        },
+        "payload_sha256": "24aaecf527b57df64efefd679738f4b8182acd2386154a6cfdac2bc0cb23f2ce",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "12": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "e20d926572d3ed0795079898c437af9d82e2197446df883d706df47be89c0732",
+          "ayah": 12,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 90
+        },
+        "payload_sha256": "a0e749d5365f1104224db90ddd2721d7131f0b9c2d28025df2550d01263eb929",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "13": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "2c4a6c76b4d0eb3d94392b593269fedc44009abd27f84329cf69a55da65a5bf2",
+          "ayah": 13,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 90
+        },
+        "payload_sha256": "60e096d0ec162f7d6ec2464dbf65647e4e43b657dcfa8e23acf9e102cfb00c1c",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "14": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 14,
+              "rule": "ikhfa",
+              "start": 12
+            },
+            {
+              "end": 26,
+              "rule": "ikhfa",
+              "start": 24
+            }
+          ],
+          "arabic_sha256": "e7969219886272fe1ad9fd1afb6f287d7959eb419efc53bae23976d6fb9bc19e",
+          "ayah": 14,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 90
+        },
+        "payload_sha256": "6a77f40463356ec7bb657ef855fb99d811f42dab056cb7e45e87a2a178cb2fd3",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "15": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "514779d89c77d0ba81769f6118e9f3344548c81db16a99f637fe5b24082d6acc",
+          "ayah": 15,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 90
+        },
+        "payload_sha256": "d06ff743a1dfefb2484e4e95f4b888d0cb9b2482f1784ea048765a97d54e9a6c",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "16": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "b47002c5f26d3ff211ddfe1afe2599b329f542af2f5c685eefa54661c86af2bf",
+          "ayah": 16,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 90
+        },
+        "payload_sha256": "39cd5aa2a76810842759035495dc426661d97ebff4a8057a09159a3ac93c2b6e",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "17": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            }
+          ],
+          "arabic_sha256": "6beab4c1777630a747e7856580c376d54388deaf6f8a9ea5cf51efd56e7f5aa8",
+          "ayah": 17,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 90
+        },
+        "payload_sha256": "9d24ad622f621ca683f1cc518d8c9c4c21254ecb3d301402c40c60e3a53b32c2",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "18": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "bece04ee1ff6b7e4deb7c0c77d0cb283298f7fd39f617e34101cd69388d4d474",
+          "ayah": 18,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 90
+        },
+        "payload_sha256": "e713564a02c7bc657ad147d8ef98ce1cbc2bb909040d846ac9755c051048e91c",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "19": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "3975c3c77cd27c3544da4e28b1569ea60159f46aad426d5393502f560541980e",
+          "ayah": 19,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 90
+        },
+        "payload_sha256": "a78292dcbe1df28ffd61fde8dfa4c579286688b4de1a79ffa65b6301c8b886d7",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "2": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 6,
+              "rule": "ikhfa",
+              "start": 4
+            },
+            {
+              "end": 15,
+              "rule": "iqlab",
+              "start": 11
+            }
+          ],
+          "arabic_sha256": "9f8e5a7a1953eb5083b8d23e772ddb9aa34fdb01f22ce40028b72f4e7bc7579b",
+          "ayah": 2,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 90
+        },
+        "payload_sha256": "ffcd428495dc21cb992359d0dd8de451d81ca47b36450f5a23c79be4c42084a6",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "20": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 10,
+              "rule": "izhar-syafawi",
+              "start": 8
+            },
+            {
+              "end": 20,
+              "rule": "idgham-bighunnah",
+              "start": 14
+            }
+          ],
+          "arabic_sha256": "03ae047d0a069bb43a6e395e5834c8df5de7a9e852e3afa2d3cce2b070a56ea8",
+          "ayah": 20,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 90
+        },
+        "payload_sha256": "283b80c11900a09a1bcffc6e4ce495d75143a5fe7359ac2cc97419fa82da5120",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "3": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 13,
+              "rule": "idgham-bighunnah",
+              "start": 7
+            }
+          ],
+          "arabic_sha256": "7ff5f0dc1cb3d022083a410425b01b1c749fd7473baba8a602101d6ffcfce916",
+          "ayah": 3,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 90
+        },
+        "payload_sha256": "e839ef64514fb34f2a6150168503e1a51b0882debc200cfc8c3ad509f1662e03",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "4": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 24,
+              "rule": "ikhfa",
+              "start": 22
+            }
+          ],
+          "arabic_sha256": "469f220c013dbe0234a262398fadbd64e2e2b457518d636a8ecfb4890f42efc0",
+          "ayah": 4,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 90
+        },
+        "payload_sha256": "359ad2d3bee189a22bcbfc4bd6f263bd2cf5127124b2a9d10518d8873c96b6bc",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "5": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 19,
+              "rule": "idgham-bilaghunnah",
+              "start": 13
+            },
+            {
+              "end": 25,
+              "rule": "idgham-bighunnah",
+              "start": 19
+            }
+          ],
+          "arabic_sha256": "f04b3348b72c50317dd13297d4fe996a53b48874c0b935ba3c8a97d80fa1157c",
+          "ayah": 5,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 90
+        },
+        "payload_sha256": "8f0d92b33719183825cb8961ec3f6e66b4ccf2007fbaf9d8ca32d9831fcc3330",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "6": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "0190e746615c7fd332768d7b74c8a2b7d5158b9f6dff93a9c201ca650bebcc59",
+          "ayah": 6,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 90
+        },
+        "payload_sha256": "4e8191f2002fe7d290680caf73dbcc772769766445fbf50f716f29370445c9b4",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "7": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 19,
+              "rule": "idgham-bilaghunnah",
+              "start": 13
+            },
+            {
+              "end": 21,
+              "rule": "izhar-syafawi",
+              "start": 19
+            }
+          ],
+          "arabic_sha256": "f15bb64a26c87406008199daf564d92ed80c1572edbee30080851a47bb1f9563",
+          "ayah": 7,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 90
+        },
+        "payload_sha256": "b420b3cab477caa905459716b0f2e99140dafabef327b5a8b092bb9fc0a846af",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "8": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 6,
+              "rule": "izhar-syafawi",
+              "start": 4
+            }
+          ],
+          "arabic_sha256": "f9ebaa6d84e71ce968441d402a235851c1259f64a34141ddc22943595a1d6859",
+          "ayah": 8,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 90
+        },
+        "payload_sha256": "a8abc6f0d7b50d730aed2077b4c9c4db3ad1979a35a05c805df896c8de954678",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "9": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "e90e0b540f052060c3c0f10530ef752dc8163782f78a08674b9c742ebced11e2",
+          "ayah": 9,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 90
+        },
+        "payload_sha256": "71d502c8f878f9f24d3e9e25f13220f634db995c5e9ea7a4597c4b9798e3e2e8",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      }
+    },
+    "text": {
+      "1": "لَآ اُقْسِمُ بِهٰذَا الْبَلَدِۙ",
+      "10": "وَهَدَيْنٰهُ النَّجْدَيْنِۙ",
+      "11": "فَلَا اقْتَحَمَ الْعَقَبَةَ ۖ",
+      "12": "وَمَآ اَدْرٰىكَ مَا الْعَقَبَةُ ۗ",
+      "13": "فَكُّ رَقَبَةٍۙ",
+      "14": "اَوْ اِطْعَامٌ فِيْ يَوْمٍ ذِيْ مَسْغَبَةٍۙ",
+      "15": "يَّتِيْمًا ذَا مَقْرَبَةٍۙ",
+      "16": "اَوْ مِسْكِيْنًا ذَا مَتْرَبَةٍۗ",
+      "17": "ثُمَّ كَانَ مِنَ الَّذِيْنَ اٰمَنُوْا وَتَوَاصَوْا بِالصَّبْرِ وَتَوَاصَوْا بِالْمَرْحَمَةِۗ",
+      "18": "اُولٰۤىِٕكَ اَصْحٰبُ الْمَيْمَنَةِۗ",
+      "19": "وَالَّذِيْنَ كَفَرُوْا بِاٰيٰتِنَا هُمْ اَصْحٰبُ الْمَشْـَٔمَةِۗ",
+      "2": "وَاَنْتَ حِلٌّۢ بِهٰذَا الْبَلَدِۙ",
+      "20": "عَلَيْهِمْ نَارٌ مُّؤْصَدَةٌ ࣖ",
+      "3": "وَوَالِدٍ وَّمَا وَلَدَۙ",
+      "4": "لَقَدْ خَلَقْنَا الْاِنْسَانَ فِيْ كَبَدٍۗ",
+      "5": "اَيَحْسَبُ اَنْ لَّنْ يَّقْدِرَ عَلَيْهِ اَحَدٌ ۘ",
+      "6": "يَقُوْلُ اَهْلَكْتُ مَالًا لُّبَدًاۗ",
+      "7": "اَيَحْسَبُ اَنْ لَّمْ يَرَهٗٓ اَحَدٌۗ",
+      "8": "اَلَمْ نَجْعَلْ لَّهٗ عَيْنَيْنِۙ",
+      "9": "وَلِسَانًا وَّشَفَتَيْنِۙ"
+    },
+    "translations": {
+      "en": {
+        "name": "al-Balad",
+        "text": {
+          "1": "I swear by this land.",
+          "10": "And We showed him the two ways?",
+          "11": "But he did not brave the ascent.",
+          "12": "And what will explain to you what the ascent is?",
+          "13": "The freeing of a slave.",
+          "14": "Or the feeding on a day of hunger.",
+          "15": "An orphan near of kin.",
+          "16": "Or a destitute in the dust.",
+          "17": "Then he becomes of those who believe, and advise one another to patience, and advise one another to kindness.",
+          "18": "These are the people of happiness.",
+          "19": "But as for those who defy Our revelations-these are the people of misery.",
+          "2": "And you are a resident of this land.",
+          "20": "Upon them is a padlocked Fire.",
+          "3": "And by a father and what he fathered.",
+          "4": "We created man in distress.",
+          "5": "Does he think that no one has power over him?",
+          "6": "He says, \"I have used up so much money.\"",
+          "7": "Does he think that no one sees him?",
+          "8": "Did We not give him two eyes?",
+          "9": "And a tongue, and two lips?"
+        }
+      },
+      "id": {
+        "name": "Negeri",
+        "text": {
+          "1": "Aku bersumpah demi negeri ini (Makkah),",
+          "10": "serta Kami juga telah menunjukkan kepadanya dua jalan (kebajikan dan kejahatan)?",
+          "11": "Maka, tidakkah sebaiknya dia menempuh jalan (kebajikan) yang mendaki dan sukar?",
+          "12": "Tahukah kamu apakah jalan yang mendaki dan sukar itu?",
+          "13": "(Itulah upaya) melepaskan perbudakan",
+          "14": "atau memberi makan pada hari terjadi kelaparan",
+          "15": "(kepada) anak yatim yang memiliki hubungan kekerabatan",
+          "16": "atau orang miskin yang sangat membutuhkan.",
+          "17": "Kemudian, dia juga termasuk orang-orang yang beriman dan saling berpesan untuk bersabar serta saling berpesan untuk berkasih sayang.",
+          "18": "Mereka itulah golongan kanan. ",
+          "19": "Adapun orang-orang yang kufur pada ayat-ayat Kami, merekalah golongan kiri.",
+          "2": "sedangkan engkau (Nabi Muhammad) bertempat tinggal di negeri (Makkah) ini.",
+          "20": "Mereka berada dalam neraka yang ditutup rapat.",
+          "3": "(Aku juga bersumpah) demi bapak dan anaknya,",
+          "4": "sungguh, Kami benar-benar telah menciptakan manusia dalam keadaan susah payah.",
+          "5": "Apakah dia (manusia) itu mengira bahwa tidak ada seorang pun yang berkuasa atasnya?",
+          "6": "Dia mengatakan, “Aku telah menghabiskan harta yang banyak.”",
+          "7": "Apakah dia mengira bahwa tidak ada seorang pun yang melihatnya?",
+          "8": "Bukankah Kami telah menjadikan untuknya sepasang mata,",
+          "9": "lidah, dan sepasang bibir,"
+        }
+      }
     }
+  }
 }

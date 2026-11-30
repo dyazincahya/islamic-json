@@ -1,67 +1,312 @@
 {
-    "112": {
-        "number": "112",
-        "name": "الاخلاص",
-        "name_latin": "Al-Ikhlas",
-        "number_of_ayah": "4",
-        "text": {
-            "1": "قُلْ هُوَ اللّٰهُ اَحَدٌۚ",
-            "2": "اَللّٰهُ الصَّمَدُۚ",
-            "3": "لَمْ يَلِدْ وَلَمْ يُوْلَدْۙ",
-            "4": "وَلَمْ يَكُنْ لَّهٗ كُفُوًا اَحَدٌ ࣖ"
+  "112": {
+    "kemenag": {
+      "ayah": {
+        "1": {
+          "arabic": "قُلْ هُوَ اللّٰهُ اَحَدٌۚ",
+          "arabic_words": [
+            "قُلْ",
+            "هُوَ",
+            "اللّٰهُ",
+            "اَحَدٌۚ"
+          ],
+          "ayah": 1,
+          "footnotes": null,
+          "id": 6222,
+          "juz": 30,
+          "kitabah": "قُلْ هُوَ اللّٰهُ اَحَدٌۚ",
+          "latin": "Qul huwallāhu aḥad(un).",
+          "manzil": 7,
+          "page": 604,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " الاخلاص",
+            "id": 112,
+            "latin": "Al-Ikhlāṣ",
+            "location": "Makkiyah",
+            "num_ayah": 4,
+            "page": 604,
+            "translation": "Ikhlas",
+            "transliteration": "Al-Ikhlas"
+          },
+          "surah_id": 112,
+          "translation": "Katakanlah (Nabi Muhammad), “Dialah Allah Yang Maha Esa.",
+          "updated_at": null
         },
-        "translations": {
-            "id": {
-                "name": "Ikhlas",
-                "text": {
-                    "1": "Katakanlah (Muhammad), “Dialah Allah, Yang Maha Esa.",
-                    "2": "Allah tempat meminta segala sesuatu.",
-                    "3": "(Allah) tidak beranak dan tidak pula diperanakkan.",
-                    "4": "Dan tidak ada sesuatu yang setara dengan Dia.”"
-                }
-            },
-            "en": {
-                "name": "al-Ikhlash",
-                "text": {
-                    "1": "Say, \"He is God, the One.",
-                    "2": "God, the Absolute.",
-                    "3": "He begets not, nor was He begotten.",
-                    "4": "And there is nothing comparable to Him.\""
-                }
-            }
+        "2": {
+          "arabic": "اَللّٰهُ الصَّمَدُۚ",
+          "arabic_words": [
+            "اَللّٰهُ",
+            "الصَّمَدُۚ"
+          ],
+          "ayah": 2,
+          "footnotes": null,
+          "id": 6223,
+          "juz": 30,
+          "kitabah": "اَللّٰهُ الصَّمَدُۚ",
+          "latin": "Allāhuṣ-ṣamad(u).",
+          "manzil": 7,
+          "page": 604,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " الاخلاص",
+            "id": 112,
+            "latin": "Al-Ikhlāṣ",
+            "location": "Makkiyah",
+            "num_ayah": 4,
+            "page": 604,
+            "translation": "Ikhlas",
+            "transliteration": "Al-Ikhlas"
+          },
+          "surah_id": 112,
+          "translation": "Allah tempat meminta segala sesuatu.",
+          "updated_at": null
         },
-        "tafsir": {
-            "id": {
-                "text": {
-                    "1": "Pada ayat ini, Allah menyuruh Nabi Muhammad menjawab pertanyaan orang-orang yang menanyakan tentang sifat Tuhannya, bahwa Dia adalah Allah Yang Maha Esa, tidak tersusun dan tidak berbilang, karena berbilang dalam susunan zat berarti bahwa bagian kumpulan itu memerlukan bagian yang lain, sedang Allah sama sekali tidak memerlukan suatu apa pun. Keesaan Allah itu meliputi tiga hal: Dia Maha Esa pada Zat-Nya, Maha Esa pada sifat-Nya dan Maha Esa pada perbuatan-Nya.\n\nMaha Esa pada zat-Nya berarti zat-Nya tidak tersusun dari beberapa zat atau bagian. Maha Esa pada sifat-Nya berarti tidak ada satu sifat makhluk pun yang menyamai-Nya dan Maha Esa pada perbuatan-Nya berarti Dialah yang membuat semua perbuatan sesuai dengan firman-Nya:\n\nSesungguhnya urusan-Nya apabila Dia menghendaki sesuatu Dia hanya berkata kepadanya, \"Jadilah!\" Maka jadilah sesuatu itu. (Yasin/36 : 82)",
-                    "2": "Allah menambahkan dalam ayat ini penjelasan tentang sifat Tuhan Yang Maha Esa itu, yaitu Dia adalah Tuhan tempat meminta dan memohon.",
-                    "3": "Allah lalu menegaskan bahwa Mahasuci Ia dari mempunyai anak. Ayat ini juga menentang dakwaan orang-orang musyrik Arab yang mengatakan bahwa malaikat-malaikat adalah anak perempuan Allah dan dakwaan orang Nasrani bahwa Isa anak laki-laki Allah. Dalam ayat lain, Allah berfirman:\n\nMaka tanyakanlah (Muhammad) kepada mereka (orang-orang kafir Mekah), \"Apakah anak-anak perempuan itu untuk Tuhanmu sedangkan untuk mereka anak-anak laki-laki?\" Atau apakah Kami menciptakan malaikat-malaikat berupa perempuan sedangkan mereka menyaksikan(nya)? Ingatlah, sesungguhnya di antara kebohongannya mereka benar-benar mengatakan, \"Allah mempunyai anak.\" Dan sungguh, mereka benar-benar pendusta. (as-saffat/37: 149-152)\n\nAllah tidak beranak, dan tidak pula diperanakkan. Dengan demikian, Dia tidak sama dengan makhluk. Dia berada tidak didahului oleh tidak ada. Mahasuci Allah dari apa yang mereka sebutkan.\n\nIbnu 'Abbas berkata, \"Dia tidak beranak sebagaimana Maryam melahirkan Isa dan tidak pula diperanakkan. Ini adalah bantahan terhadap orang-orang Nasrani yang mengatakan Isa al-Masih adalah anak Allah dan bantahan terhadap orang-orang Yahudi yang mengatakan Uzair adalah anak Allah.",
-                    "4": "Dalam ayat ini, Allah menjelaskan lagi bahwa tidak ada yang setara dan sebanding dengan Dia dalam zat, sifat, dan perbuatan-Nya. Ini adalah tantangan terhadap orang-orang yang beritikad bahwa ada yang setara dan menyerupai Allah dalam perbuatannya, sebagaimana pendirian orang-orang musyrik Arab yang menyatakan bahwa malaikat itu adalah sekutu Allah."
-                }
-            }
+        "3": {
+          "arabic": "لَمْ يَلِدْ وَلَمْ يُوْلَدْۙ",
+          "arabic_words": [
+            "لَمْ",
+            "يَلِدْ",
+            "وَلَمْ",
+            "يُوْلَدْۙ"
+          ],
+          "ayah": 3,
+          "footnotes": null,
+          "id": 6224,
+          "juz": 30,
+          "kitabah": "لَمْ يَلِدْ وَلَمْ يُوْلَدْۙ",
+          "latin": "Lam yalid wa lam yūlad.",
+          "manzil": 7,
+          "page": 604,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " الاخلاص",
+            "id": 112,
+            "latin": "Al-Ikhlāṣ",
+            "location": "Makkiyah",
+            "num_ayah": 4,
+            "page": 604,
+            "translation": "Ikhlas",
+            "transliteration": "Al-Ikhlas"
+          },
+          "surah_id": 112,
+          "translation": "Dia tidak beranak dan tidak pula diperanakkan",
+          "updated_at": null
         },
-        "tajweed": {
-            "1": [],
-            "2": [],
-            "3": [
-                {
-                    "class": "qalqalah",
-                    "start": 9,
-                    "end": 10
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 25,
-                    "end": 26
-                }
-            ],
-            "4": [
-                {
-                    "class": "idgham-bilaghunnah",
-                    "start": 11,
-                    "end": 16
-                }
-            ]
+        "4": {
+          "arabic": "وَلَمْ يَكُنْ لَّهٗ كُفُوًا اَحَدٌ ࣖ",
+          "arabic_words": [
+            "وَلَمْ",
+            "يَكُنْ",
+            "لَّهٗ",
+            "كُفُوًا",
+            "اَحَدٌ ࣖ"
+          ],
+          "ayah": 4,
+          "footnotes": null,
+          "id": 6225,
+          "juz": 30,
+          "kitabah": "وَلَمْ يَكُنْ لَّهٗ كُفُوًا اَحَدٌ ࣖ",
+          "latin": "Wa lam yakul lahū kufuwan aḥad(un).",
+          "manzil": 7,
+          "page": 604,
+          "quarter_hizb": 60.75,
+          "surah": {
+            "arabic": " الاخلاص",
+            "id": 112,
+            "latin": "Al-Ikhlāṣ",
+            "location": "Makkiyah",
+            "num_ayah": 4,
+            "page": 604,
+            "translation": "Ikhlas",
+            "transliteration": "Al-Ikhlas"
+          },
+          "surah_id": 112,
+          "translation": "serta tidak ada sesuatu pun yang setara dengan-Nya.”",
+          "updated_at": null
         }
+      },
+      "surah": {
+        "arabic": " الاخلاص",
+        "id": 112,
+        "latin": "Al-Ikhlāṣ",
+        "location": "Makkiyah",
+        "num_ayah": 4,
+        "page": 604,
+        "translation": "Ikhlas",
+        "transliteration": "Al-Ikhlas"
+      }
+    },
+    "name": " الاخلاص",
+    "name_latin": "Al-Ikhlas",
+    "number": "112",
+    "number_of_ayah": "4",
+    "tafsir": {
+      "id": {
+        "text": {
+          "1": "Pada ayat ini, Allah menyuruh Nabi Muhammad menjawab pertanyaan orang-orang yang menanyakan tentang sifat Tuhannya, bahwa Dia adalah Allah Yang Maha Esa, tidak tersusun dan tidak berbilang, karena berbilang dalam susunan zat berarti bahwa bagian kumpulan itu memerlukan bagian yang lain, sedang Allah sama sekali tidak memerlukan suatu apa pun. Keesaan Allah itu meliputi tiga hal: Dia Maha Esa pada Zat-Nya, Maha Esa pada sifat-Nya dan Maha Esa pada perbuatan-Nya.\n\nMaha Esa pada zat-Nya berarti zat-Nya tidak tersusun dari beberapa zat atau bagian. Maha Esa pada sifat-Nya berarti tidak ada satu sifat makhluk pun yang menyamai-Nya dan Maha Esa pada perbuatan-Nya berarti Dialah yang membuat semua perbuatan sesuai dengan firman-Nya:\n\nSesungguhnya urusan-Nya apabila Dia menghendaki sesuatu Dia hanya berkata kepadanya, \"Jadilah!\" Maka jadilah sesuatu itu. (Yasin/36 : 82)",
+          "2": "Allah menambahkan dalam ayat ini penjelasan tentang sifat Tuhan Yang Maha Esa itu, yaitu Dia adalah Tuhan tempat meminta dan memohon.",
+          "3": "Allah lalu menegaskan bahwa Mahasuci Ia dari mempunyai anak. Ayat ini juga menentang dakwaan orang-orang musyrik Arab yang mengatakan bahwa malaikat-malaikat adalah anak perempuan Allah dan dakwaan orang Nasrani bahwa Isa anak laki-laki Allah. Dalam ayat lain, Allah berfirman:\n\nMaka tanyakanlah (Muhammad) kepada mereka (orang-orang kafir Mekah), \"Apakah anak-anak perempuan itu untuk Tuhanmu sedangkan untuk mereka anak-anak laki-laki?\" Atau apakah Kami menciptakan malaikat-malaikat berupa perempuan sedangkan mereka menyaksikan(nya)? Ingatlah, sesungguhnya di antara kebohongannya mereka benar-benar mengatakan, \"Allah mempunyai anak.\" Dan sungguh, mereka benar-benar pendusta. (as-saffat/37: 149-152)\n\nAllah tidak beranak, dan tidak pula diperanakkan. Dengan demikian, Dia tidak sama dengan makhluk. Dia berada tidak didahului oleh tidak ada. Mahasuci Allah dari apa yang mereka sebutkan.\n\nIbnu 'Abbas berkata, \"Dia tidak beranak sebagaimana Maryam melahirkan Isa dan tidak pula diperanakkan. Ini adalah bantahan terhadap orang-orang Nasrani yang mengatakan Isa al-Masih adalah anak Allah dan bantahan terhadap orang-orang Yahudi yang mengatakan Uzair adalah anak Allah.",
+          "4": "Dalam ayat ini, Allah menjelaskan lagi bahwa tidak ada yang setara dan sebanding dengan Dia dalam zat, sifat, dan perbuatan-Nya. Ini adalah tantangan terhadap orang-orang yang beritikad bahwa ada yang setara dan menyerupai Allah dalam perbuatannya, sebagaimana pendirian orang-orang musyrik Arab yang menyatakan bahwa malaikat itu adalah sekutu Allah."
+        }
+      }
+    },
+    "tajweed": {
+      "1": [],
+      "2": [],
+      "3": [
+        {
+          "class": "qalqalah",
+          "end": 10,
+          "start": 9
+        },
+        {
+          "class": "qalqalah",
+          "end": 26,
+          "start": 25
+        }
+      ],
+      "4": [
+        {
+          "class": "idgham-bilaghunnah",
+          "end": 16,
+          "start": 11
+        }
+      ]
+    },
+    "tajweed_basic": {
+      "1": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "4c75382d7c59029c3da7010d249233dd79be76b8c72086a20fd1c40788664c59",
+          "ayah": 1,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 112
+        },
+        "payload_sha256": "7ea75a5411e50124d1d6ca4f0ad1db242a422f3a20752c9b90aafdd4c38d013a",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "2": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "72c4c1d4e5e8e129a855c1dfedbc8cb97968a9771e7904b4c408c5068abbd172",
+          "ayah": 2,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 112
+        },
+        "payload_sha256": "1aa7c94469821149728e97d149e3ee8937d395be449862cb82f0d6691af972c6",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "3": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 4,
+              "rule": "izhar-syafawi",
+              "start": 2
+            },
+            {
+              "end": 18,
+              "rule": "izhar-syafawi",
+              "start": 16
+            }
+          ],
+          "arabic_sha256": "cf993afbc5bb8c53db28c464364abedafe5fe1d46904c2cf87f3f03576dab192",
+          "ayah": 3,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 112
+        },
+        "payload_sha256": "c384947a31d94a2df839678a2030c19d374c5b46d7fbdfce081b6bdbe153223b",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "4": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 6,
+              "rule": "izhar-syafawi",
+              "start": 4
+            },
+            {
+              "end": 17,
+              "rule": "idgham-bilaghunnah",
+              "start": 11
+            }
+          ],
+          "arabic_sha256": "353900e623b9694e0b1cd10f197604650d2c2ae47206a86cb52109118c5739e1",
+          "ayah": 4,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 112
+        },
+        "payload_sha256": "b6aa90aaf220e6d0aa31bda12d49635053951dc21e1454221eda0fc76908b36a",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      }
+    },
+    "text": {
+      "1": "قُلْ هُوَ اللّٰهُ اَحَدٌۚ",
+      "2": "اَللّٰهُ الصَّمَدُۚ",
+      "3": "لَمْ يَلِدْ وَلَمْ يُوْلَدْۙ",
+      "4": "وَلَمْ يَكُنْ لَّهٗ كُفُوًا اَحَدٌ ࣖ"
+    },
+    "translations": {
+      "en": {
+        "name": "al-Ikhlash",
+        "text": {
+          "1": "Say, \"He is God, the One.",
+          "2": "God, the Absolute.",
+          "3": "He begets not, nor was He begotten.",
+          "4": "And there is nothing comparable to Him.\""
+        }
+      },
+      "id": {
+        "name": "Ikhlas",
+        "text": {
+          "1": "Katakanlah (Nabi Muhammad), “Dialah Allah Yang Maha Esa.",
+          "2": "Allah tempat meminta segala sesuatu.",
+          "3": "Dia tidak beranak dan tidak pula diperanakkan",
+          "4": "serta tidak ada sesuatu pun yang setara dengan-Nya.”"
+        }
+      }
     }
+  }
 }

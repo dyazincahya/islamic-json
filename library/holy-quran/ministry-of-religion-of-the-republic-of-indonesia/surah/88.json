@@ -1,318 +1,1800 @@
 {
-    "88": {
-        "number": "88",
-        "name": "الغاشية",
-        "name_latin": "Al-Gasyiyah",
-        "number_of_ayah": "26",
-        "text": {
-            "1": "هَلْ اَتٰىكَ حَدِيْثُ الْغَاشِيَةِۗ",
-            "2": "وُجُوْهٌ يَّوْمَىِٕذٍ خَاشِعَةٌ  ۙ",
-            "3": "عَامِلَةٌ نَّاصِبَةٌ  ۙ",
-            "4": "تَصْلٰى نَارًا حَامِيَةً  ۙ",
-            "5": "تُسْقٰى مِنْ عَيْنٍ اٰنِيَةٍ ۗ",
-            "6": "لَيْسَ لَهُمْ طَعَامٌ اِلَّا مِنْ ضَرِيْعٍۙ",
-            "7": "لَّا يُسْمِنُ وَلَا يُغْنِيْ مِنْ جُوْعٍۗ",
-            "8": "وُجُوْهٌ يَّوْمَىِٕذٍ نَّاعِمَةٌ  ۙ",
-            "9": "لِّسَعْيِهَا رَاضِيَةٌ  ۙ ",
-            "10": "فِيْ جَنَّةٍ عَالِيَةٍۙ",
-            "11": "لَّا تَسْمَعُ فِيْهَا لَاغِيَةً ۗ",
-            "12": "فِيْهَا عَيْنٌ جَارِيَةٌ  ۘ",
-            "13": "فِيْهَا سُرُرٌ مَّرْفُوْعَةٌ  ۙ",
-            "14": "وَّاَكْوَابٌ مَّوْضُوْعَةٌ  ۙ",
-            "15": "وَّنَمَارِقُ مَصْفُوْفَةٌ  ۙ ",
-            "16": "وَّزَرَابِيُّ مَبْثُوْثَةٌ  ۗ",
-            "17": "اَفَلَا يَنْظُرُوْنَ اِلَى الْاِبِلِ كَيْفَ خُلِقَتْۗ",
-            "18": "وَاِلَى السَّمَاۤءِ كَيْفَ رُفِعَتْۗ",
-            "19": "وَاِلَى الْجِبَالِ كَيْفَ نُصِبَتْۗ",
-            "20": "وَاِلَى الْاَرْضِ كَيْفَ سُطِحَتْۗ ",
-            "21": "فَذَكِّرْۗ اِنَّمَآ اَنْتَ مُذَكِّرٌۙ",
-            "22": "لَّسْتَ عَلَيْهِمْ بِمُصَيْطِرٍۙ",
-            "23": "اِلَّا مَنْ تَوَلّٰى وَكَفَرَۙ",
-            "24": "فَيُعَذِّبُهُ اللّٰهُ الْعَذَابَ الْاَكْبَرَۗ",
-            "25": "اِنَّ اِلَيْنَآ اِيَابَهُمْ",
-            "26": "ثُمَّ اِنَّ عَلَيْنَا حِسَابَهُمْ ࣖ"
+  "88": {
+    "kemenag": {
+      "ayah": {
+        "1": {
+          "arabic": "هَلْ اَتٰىكَ حَدِيْثُ الْغَاشِيَةِۗ",
+          "arabic_words": [
+            "هَلْ",
+            "اَتٰىكَ",
+            "حَدِيْثُ",
+            "الْغَاشِيَةِۗ"
+          ],
+          "ayah": 1,
+          "footnotes": null,
+          "id": 5968,
+          "juz": 30,
+          "kitabah": "هَلْ اَتٰىكَ حَدِيْثُ الْغَاشِيَةِۗ",
+          "latin": "Hal atāka ḥadīṡul-gāsyiyah(ti).",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "Sudahkah sampai kepadamu berita tentang al-Gāsyiyah (hari Kiamat yang menutupi kesadaran manusia dengan kedahsyatannya)?",
+          "updated_at": null
         },
-        "translations": {
-            "id": {
-                "name": "Hari Kiamat",
-                "text": {
-                    "1": "Sudahkah sampai kepadamu berita tentang (hari Kiamat)?",
-                    "2": "Pada hari itu banyak wajah yang tertunduk terhina,",
-                    "3": "(karena) bekerja keras lagi kepayahan,",
-                    "4": "mereka memasuki api yang sangat panas (neraka),",
-                    "5": "diberi minum dari sumber mata air yang sangat panas.",
-                    "6": "Tidak ada makanan bagi mereka selain dari pohon yang berduri,",
-                    "7": "yang tidak menggemukkan dan tidak menghilangkan lapar.",
-                    "8": "Pada hari itu banyak (pula) wajah yang berseri-seri,",
-                    "9": "merasa senang karena usahanya (sendiri),",
-                    "10": "(mereka) dalam surga yang tinggi, ",
-                    "11": "di sana (kamu) tidak mendengar perkataan yang tidak berguna.",
-                    "12": "Di sana ada mata air yang mengalir.",
-                    "13": "Di sana ada dipan-dipan yang ditinggikan,",
-                    "14": "dan gelas-gelas yang tersedia (di dekatnya),",
-                    "15": "dan bantal-bantal sandaran yang tersusun,",
-                    "16": "dan permadani-permadani yang terhampar.",
-                    "17": "Maka tidakkah mereka memperhatikan unta, bagaimana diciptakan?",
-                    "18": "dan langit, bagaimana ditinggikan?",
-                    "19": "Dan gunung-gunung bagaimana ditegakkan?",
-                    "20": "Dan bumi bagaimana dihamparkan?",
-                    "21": "Maka berilah peringatan, karena sesungguhnya engkau (Muhammad) hanyalah pemberi peringatan.",
-                    "22": "Engkau bukanlah orang yang berkuasa atas mereka,",
-                    "23": "kecuali (jika ada) orang yang berpaling dan kafir,",
-                    "24": "maka Allah akan mengazabnya dengan azab yang besar.",
-                    "25": "Sungguh, kepada Kamilah mereka kembali,",
-                    "26": "kemudian sesungguhnya (kewajiban) Kamilah membuat perhitungan atas mereka."
-                }
-            },
-            "en": {
-                "name": "al-Ghasyiyah",
-                "text": {
-                    "1": "Has there come to you the news of the overwhelming?",
-                    "2": "Faces on that Day will be shamed.",
-                    "3": "Laboring and exhausted.",
-                    "4": "Roasting in a scorching Fire.",
-                    "5": "Given to drink from a flaming spring.",
-                    "6": "They will have no food except thorns.",
-                    "7": "That neither nourishes, nor satisfies hunger.",
-                    "8": "Faces on that Day will be joyful.",
-                    "9": "Satisfied with their endeavor.",
-                    "10": "In a lofty Garden.",
-                    "11": "In it you will hear no nonsense.",
-                    "12": "In it is a flowing spring.",
-                    "13": "In it are raised beds.",
-                    "14": "And cups set in place.",
-                    "15": "And cushions set in rows.",
-                    "16": "And carpets spread around.",
-                    "17": "Do they not look at the camels-how they are created?",
-                    "18": "And at the sky-how it is raised?",
-                    "19": "And at the mountains-how they are installed?",
-                    "20": "And at the earth-how it is spread out?",
-                    "21": "So remind. You are only a reminder.",
-                    "22": "You have no control over them.",
-                    "23": "But whoever turns away and disbelieves.",
-                    "24": "God will punish him with the greatest punishment.",
-                    "25": "To Us is their return.",
-                    "26": "Then upon Us rests their reckoning."
-                }
-            }
+        "10": {
+          "arabic": "فِيْ جَنَّةٍ عَالِيَةٍۙ",
+          "arabic_words": [
+            "فِيْ",
+            "جَنَّةٍ",
+            "عَالِيَةٍۙ"
+          ],
+          "ayah": 10,
+          "footnotes": null,
+          "id": 5977,
+          "juz": 30,
+          "kitabah": "فِيْ جَنَّةٍ عَالِيَةٍۙ",
+          "latin": "Fī jannatin ‘āliyah(tin).",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "(Mereka) dalam surga yang tinggi. ",
+          "updated_at": null
         },
-        "tafsir": {
-            "id": {
-                "text": {
-                    "1": "Allah menyindir penduduk neraka dengan mengatakan, \"Sudahkah sampai kepada kamu berita tentang hari Kiamat.\"",
-                    "2": "Kemudian Allah menjelaskan bahwa manusia ketika itu terbagi dua, yaitu golongan orang kafir dan golongan orang mukmin.\n\nGolongan orang kafir ketika melihat kedahsyatan yang terjadi ketika itu, menjadi tertunduk dan merasa terhina. Allah berfirman:\n\nDan (alangkah ngerinya), jika sekiranya kamu melihat orang-orang yang berdosa itu menundukkan kepalanya di hadapan Tuhannya, (mereka berkata), \"Ya Tuhan kami, kami telah melihat dan mendengar, maka kembalikanlah kami (ke dunia), niscaya kami akan mengerjakan kebajikan. Sungguh, kami adalah orang-orang yang yakin.\" (as-Sajdah/32: 12)\n\nDan firman Allah:\n\nDan kamu akan melihat mereka dihadapkan ke neraka dalam keadaan tertunduk karena (merasa) hina, mereka melihat dengan pandangan yang lesu. Dan orang-orang yang beriman berkata, \"Sesungguhnya orang-orang yang rugi ialah orang-orang yang merugikan diri mereka sendiri dan keluarganya pada hari Kiamat.\" Ingatlah, sesungguhnya orang-orang zalim itu berada dalam azab yang kekal. (asy-Syura/42: 45)",
-                    "3": "Allah menerangkan bahwa orang-orang kafir itu semasa hidup di dunia bekerja dengan rajin dan sungguh-sungguh. Akan tetapi, perbuatan mereka itu tidak diterima karena mereka tidak beriman kepada Allah dan Rasul-Nya, yang merupakan syarat utama untuk diterimanya perbuatan dan mendapat ganjaran-Nya.",
-                    "4": "Dalam ayat-ayat ini, Allah menerangkan bahwa orang-orang kafir akan dimasukkan ke dalam neraka. Bila mereka meminta air karena haus, maka mereka diberi air bersumber dari mata air yang sangat panas. Bila mereka meminta makan, maka diberi makanan yang jelek, yang tidak ada artinya. Allah berfirman:\n\nDan tidak ada makanan (baginya) kecuali dari darah dan nanah. (al-haqqah/69: 36)\n\nDan firman Allah:\n\nKemudian sesungguhnya kamu, wahai orang-orang yang sesat lagi mendustakan! pasti akan memakan pohon zaqqum. (al-Waqi'ah/56: 51-52)\n\nDalam ayat lain Allah berfirman:\n\nSungguh pohon zaqqum itu, makanan bagi orang yang banyak dosa. (ad-Dukhan/44: 43-44)",
-                    "5": "Dalam ayat-ayat ini, Allah menerangkan bahwa orang-orang kafir akan dimasukkan ke dalam neraka. Bila mereka meminta air karena haus, maka mereka diberi air bersumber dari mata air yang sangat panas. Bila mereka meminta makan, maka diberi makanan yang jelek, yang tidak ada artinya. Allah berfirman:\n\nDan tidak ada makanan (baginya) kecuali dari darah dan nanah. (al-haqqah/69: 36)\n\nDan firman Allah:\n\nKemudian sesungguhnya kamu, wahai orang-orang yang sesat lagi mendustakan! pasti akan memakan pohon zaqqum. (al-Waqi'ah/56: 51-52)\n\nDalam ayat lain Allah berfirman:\n\nSungguh pohon zaqqum itu, makanan bagi orang yang banyak dosa. (ad-Dukhan/44: 43-44)",
-                    "6": "Dalam ayat-ayat ini, Allah menerangkan bahwa orang-orang kafir akan dimasukkan ke dalam neraka. Bila mereka meminta air karena haus, maka mereka diberi air bersumber dari mata air yang sangat panas. Bila mereka meminta makan, maka diberi makanan yang jelek, yang tidak ada artinya. Allah berfirman:\n\nDan tidak ada makanan (baginya) kecuali dari darah dan nanah. (al-haqqah/69: 36)\n\nDan firman Allah:\n\nKemudian sesungguhnya kamu, wahai orang-orang yang sesat lagi mendustakan! pasti akan memakan pohon zaqqum. (al-Waqi'ah/56: 51-52)\n\nDalam ayat lain Allah berfirman:\n\nSungguh pohon zaqqum itu, makanan bagi orang yang banyak dosa. (ad-Dukhan/44: 43-44)",
-                    "7": "Dalam ayat-ayat ini, Allah menerangkan bahwa orang-orang kafir akan dimasukkan ke dalam neraka. Bila mereka meminta air karena haus, maka mereka diberi air bersumber dari mata air yang sangat panas. Bila mereka meminta makan, maka diberi makanan yang jelek, yang tidak ada artinya. Allah berfirman:\n\nDan tidak ada makanan (baginya) kecuali dari darah dan nanah. (al-haqqah/69: 36)\n\nDan firman Allah:\n\nKemudian sesungguhnya kamu, wahai orang-orang yang sesat lagi mendustakan! pasti akan memakan pohon zaqqum. (al-Waqi'ah/56: 51-52)\n\nDalam ayat lain Allah berfirman:\n\nSungguh pohon zaqqum itu, makanan bagi orang yang banyak dosa. (ad-Dukhan/44: 43-44)",
-                    "8": "Allah menerangkan bahwa di dalam surga, muka orang mukmin berseri penuh kegembiraan. Mereka merasa senang melihat hasil usaha mereka yang mendapat keridaan Allah yang kemudian mendapat imbalan surga yang diidam-idamkan.\n\n(10-16) Dalam ayat-ayat berikut ini, Allah menerangkan keadaan surga:\n\n1.Surga tempatnya bernilai tinggi, lebih tinggi dari nilai tempat-tempat yang lain.\n\n2.Di dalamnya tidak terdengar perkataan yang tidak berguna, sebab tempat itu adalah tempat orang-orang yang dikasihi Allah.\n\n3.Di dalamnya terdapat mata air yang mengalirkan air bersih yang menarik pandangan bagi siapa saja yang melihatnya.\n\n4.Di dalamnya terdapat mahligai yang tinggi.\n\n5.Di dekat mereka tersedia gelas-gelas yang berisi minuman yang sudah siap diminum.\n\n6.Di dalamnya terdapat bantal-bantal tersusun yang dapat dipergunakan menurut selera mereka, duduk di atasnya atau dipakai untuk bersandar dan sebagainya.\n\n7.Di sana terdapat pula permadani yang indah dan terhampar pada setiap tempat.\n\n8.Terdapat segala macam kenikmatan rohani dan jasmani yang jauh dari yang dapat kita bayangkan.",
-                    "9": "Allah menerangkan bahwa di dalam surga, muka orang mukmin berseri penuh kegembiraan. Mereka merasa senang melihat hasil usaha mereka yang mendapat keridaan Allah yang kemudian mendapat imbalan surga yang diidam-idamkan.\n\n(10-16) Dalam ayat-ayat berikut ini, Allah menerangkan keadaan surga:\n\n1.Surga tempatnya bernilai tinggi, lebih tinggi dari nilai tempat-tempat yang lain.\n\n2.Di dalamnya tidak terdengar perkataan yang tidak berguna, sebab tempat itu adalah tempat orang-orang yang dikasihi Allah.\n\n3.Di dalamnya terdapat mata air yang mengalirkan air bersih yang menarik pandangan bagi siapa saja yang melihatnya.\n\n4.Di dalamnya terdapat mahligai yang tinggi.\n\n5.Di dekat mereka tersedia gelas-gelas yang berisi minuman yang sudah siap diminum.\n\n6.Di dalamnya terdapat bantal-bantal tersusun yang dapat dipergunakan menurut selera mereka, duduk di atasnya atau dipakai untuk bersandar dan sebagainya.\n\n7.Di sana terdapat pula permadani yang indah dan terhampar pada setiap tempat.\n\n8.Terdapat segala macam kenikmatan rohani dan jasmani yang jauh dari yang dapat kita bayangkan.",
-                    "10": "Dalam ayat-ayat berikut ini, Allah menerangkan keadaan surga:\n\n1.Surga tempatnya bernilai tinggi, lebih tinggi dari nilai tempat-tempat yang lain.\n\n2.Di dalamnya tidak terdengar perkataan yang tidak berguna, sebab tempat itu adalah tempat orang-orang yang dikasihi Allah.\n\n3.Di dalamnya terdapat mata air yang mengalirkan air bersih yang menarik pandangan bagi siapa saja yang melihatnya.\n\n4.Di dalamnya terdapat mahligai yang tinggi.\n\n5.Di dekat mereka tersedia gelas-gelas yang berisi minuman yang sudah siap diminum.\n\n6.Di dalamnya terdapat bantal-bantal tersusun yang dapat dipergunakan menurut selera mereka, duduk di atasnya atau dipakai untuk bersandar dan sebagainya.\n\n7.Di sana terdapat pula permadani yang indah dan terhampar pada setiap tempat.\n\n8.Terdapat segala macam kenikmatan rohani dan jasmani yang jauh dari yang dapat kita bayangkan.",
-                    "11": "Dalam ayat-ayat berikut ini, Allah menerangkan keadaan surga:\n\n1.Surga tempatnya bernilai tinggi, lebih tinggi dari nilai tempat-tempat yang lain.\n\n2.Di dalamnya tidak terdengar perkataan yang tidak berguna, sebab tempat itu adalah tempat orang-orang yang dikasihi Allah.\n\n3.Di dalamnya terdapat mata air yang mengalirkan air bersih yang menarik pandangan bagi siapa saja yang melihatnya.\n\n4.Di dalamnya terdapat mahligai yang tinggi.\n\n5.Di dekat mereka tersedia gelas-gelas yang berisi minuman yang sudah siap diminum.\n\n6.Di dalamnya terdapat bantal-bantal tersusun yang dapat dipergunakan menurut selera mereka, duduk di atasnya atau dipakai untuk bersandar dan sebagainya.\n\n7.Di sana terdapat pula permadani yang indah dan terhampar pada setiap tempat.\n\n8.Terdapat segala macam kenikmatan rohani dan jasmani yang jauh dari yang dapat kita bayangkan.",
-                    "12": "Dalam ayat-ayat berikut ini, Allah menerangkan keadaan surga:\n\n1.Surga tempatnya bernilai tinggi, lebih tinggi dari nilai tempat-tempat yang lain.\n\n2.Di dalamnya tidak terdengar perkataan yang tidak berguna, sebab tempat itu adalah tempat orang-orang yang dikasihi Allah.\n\n3.Di dalamnya terdapat mata air yang mengalirkan air bersih yang menarik pandangan bagi siapa saja yang melihatnya.\n\n4.Di dalamnya terdapat mahligai yang tinggi.\n\n5.Di dekat mereka tersedia gelas-gelas yang berisi minuman yang sudah siap diminum.\n\n6.Di dalamnya terdapat bantal-bantal tersusun yang dapat dipergunakan menurut selera mereka, duduk di atasnya atau dipakai untuk bersandar dan sebagainya.\n\n7.Di sana terdapat pula permadani yang indah dan terhampar pada setiap tempat.\n\n8.Terdapat segala macam kenikmatan rohani dan jasmani yang jauh dari yang dapat kita bayangkan.",
-                    "13": "Dalam ayat-ayat berikut ini, Allah menerangkan keadaan surga:\n\n1.Surga tempatnya bernilai tinggi, lebih tinggi dari nilai tempat-tempat yang lain.\n\n2.Di dalamnya tidak terdengar perkataan yang tidak berguna, sebab tempat itu adalah tempat orang-orang yang dikasihi Allah.\n\n3.Di dalamnya terdapat mata air yang mengalirkan air bersih yang menarik pandangan bagi siapa saja yang melihatnya.\n\n4.Di dalamnya terdapat mahligai yang tinggi.\n\n5.Di dekat mereka tersedia gelas-gelas yang berisi minuman yang sudah siap diminum.\n\n6.Di dalamnya terdapat bantal-bantal tersusun yang dapat dipergunakan menurut selera mereka, duduk di atasnya atau dipakai untuk bersandar dan sebagainya.\n\n7.Di sana terdapat pula permadani yang indah dan terhampar pada setiap tempat.\n\n8.Terdapat segala macam kenikmatan rohani dan jasmani yang jauh dari yang dapat kita bayangkan.",
-                    "14": "Dalam ayat-ayat berikut ini, Allah menerangkan keadaan surga:\n\n1.Surga tempatnya bernilai tinggi, lebih tinggi dari nilai tempat-tempat yang lain.\n\n2.Di dalamnya tidak terdengar perkataan yang tidak berguna, sebab tempat itu adalah tempat orang-orang yang dikasihi Allah.\n\n3.Di dalamnya terdapat mata air yang mengalirkan air bersih yang menarik pandangan bagi siapa saja yang melihatnya.\n\n4.Di dalamnya terdapat mahligai yang tinggi.\n\n5.Di dekat mereka tersedia gelas-gelas yang berisi minuman yang sudah siap diminum.\n\n6.Di dalamnya terdapat bantal-bantal tersusun yang dapat dipergunakan menurut selera mereka, duduk di atasnya atau dipakai untuk bersandar dan sebagainya.\n\n7.Di sana terdapat pula permadani yang indah dan terhampar pada setiap tempat.\n\n8.Terdapat segala macam kenikmatan rohani dan jasmani yang jauh dari yang dapat kita bayangkan.",
-                    "15": "Dalam ayat-ayat berikut ini, Allah menerangkan keadaan surga:\n\n1.Surga tempatnya bernilai tinggi, lebih tinggi dari nilai tempat-tempat yang lain.\n\n2.Di dalamnya tidak terdengar perkataan yang tidak berguna, sebab tempat itu adalah tempat orang-orang yang dikasihi Allah.\n\n3.Di dalamnya terdapat mata air yang mengalirkan air bersih yang menarik pandangan bagi siapa saja yang melihatnya.\n\n4.Di dalamnya terdapat mahligai yang tinggi.\n\n5.Di dekat mereka tersedia gelas-gelas yang berisi minuman yang sudah siap diminum.\n\n6.Di dalamnya terdapat bantal-bantal tersusun yang dapat dipergunakan menurut selera mereka, duduk di atasnya atau dipakai untuk bersandar dan sebagainya.\n\n7.Di sana terdapat pula permadani yang indah dan terhampar pada setiap tempat.\n\n8.Terdapat segala macam kenikmatan rohani dan jasmani yang jauh dari yang dapat kita bayangkan.",
-                    "16": "Dalam ayat-ayat berikut ini, Allah menerangkan keadaan surga:\n\n1.Surga tempatnya bernilai tinggi, lebih tinggi dari nilai tempat-tempat yang lain.\n\n2.Di dalamnya tidak terdengar perkataan yang tidak berguna, sebab tempat itu adalah tempat orang-orang yang dikasihi Allah.\n\n3.Di dalamnya terdapat mata air yang mengalirkan air bersih yang menarik pandangan bagi siapa saja yang melihatnya.\n\n4.Di dalamnya terdapat mahligai yang tinggi.\n\n5.Di dekat mereka tersedia gelas-gelas yang berisi minuman yang sudah siap diminum.\n\n6.Di dalamnya terdapat bantal-bantal tersusun yang dapat dipergunakan menurut selera mereka, duduk di atasnya atau dipakai untuk bersandar dan sebagainya.\n\n7.Di sana terdapat pula permadani yang indah dan terhampar pada setiap tempat.\n\n8.Terdapat segala macam kenikmatan rohani dan jasmani yang jauh dari yang dapat kita bayangkan.",
-                    "17": "Dalam ayat-ayat ini, Allah mempertanyakan apakah mereka tidak memperhatikan bagaimana unta, yang ada di depan mata mereka dan dipergunakan setiap waktu, diciptakan. Bagaimana pula langit yang berada di tempat yang tinggi tanpa tiang; bagaimana gunung-gunung dipancangkan dengan kukuh, tidak bergoyang dan dijadikan petunjuk bagi orang yang dalam perjalanan. Di atasnya terdapat danau dan mata air yang dapat dipergunakan untuk keperluan manusia, mengairi tumbuh-tumbuhan, dan memberi minum binatang ternak. Bagaimana pula bumi dihamparkan sebagai tempat tinggal bagi manusia.\n\nApabila mereka telah memperhatikan semua itu dengan seksama, tentu mereka akan mengakui bahwa penciptanya dapat membangkitkan manusia kembali pada hari Kiamat.",
-                    "18": "Dalam ayat-ayat ini, Allah mempertanyakan apakah mereka tidak memperhatikan bagaimana unta, yang ada di depan mata mereka dan dipergunakan setiap waktu, diciptakan. Bagaimana pula langit yang berada di tempat yang tinggi tanpa tiang; bagaimana gunung-gunung dipancangkan dengan kukuh, tidak bergoyang dan dijadikan petunjuk bagi orang yang dalam perjalanan. Di atasnya terdapat danau dan mata air yang dapat dipergunakan untuk keperluan manusia, mengairi tumbuh-tumbuhan, dan memberi minum binatang ternak. Bagaimana pula bumi dihamparkan sebagai tempat tinggal bagi manusia.\n\nApabila mereka telah memperhatikan semua itu dengan seksama, tentu mereka akan mengakui bahwa penciptanya dapat membangkitkan manusia kembali pada hari Kiamat.",
-                    "19": "Dalam ayat-ayat ini, Allah mempertanyakan apakah mereka tidak memperhatikan bagaimana unta, yang ada di depan mata mereka dan dipergunakan setiap waktu, diciptakan. Bagaimana pula langit yang berada di tempat yang tinggi tanpa tiang; bagaimana gunung-gunung dipancangkan dengan kukuh, tidak bergoyang dan dijadikan petunjuk bagi orang yang dalam perjalanan. Di atasnya terdapat danau dan mata air yang dapat dipergunakan untuk keperluan manusia, mengairi tumbuh-tumbuhan, dan memberi minum binatang ternak. Bagaimana pula bumi dihamparkan sebagai tempat tinggal bagi manusia.\n\nApabila mereka telah memperhatikan semua itu dengan seksama, tentu mereka akan mengakui bahwa penciptanya dapat membangkitkan manusia kembali pada hari Kiamat.",
-                    "20": "Dalam ayat-ayat ini, Allah mempertanyakan apakah mereka tidak memperhatikan bagaimana unta, yang ada di depan mata mereka dan dipergunakan setiap waktu, diciptakan. Bagaimana pula langit yang berada di tempat yang tinggi tanpa tiang; bagaimana gunung-gunung dipancangkan dengan kukuh, tidak bergoyang dan dijadikan petunjuk bagi orang yang dalam perjalanan. Di atasnya terdapat danau dan mata air yang dapat dipergunakan untuk keperluan manusia, mengairi tumbuh-tumbuhan, dan memberi minum binatang ternak. Bagaimana pula bumi dihamparkan sebagai tempat tinggal bagi manusia.\n\nApabila mereka telah memperhatikan semua itu dengan seksama, tentu mereka akan mengakui bahwa penciptanya dapat membangkitkan manusia kembali pada hari Kiamat.",
-                    "21": "Dalam ayat ini, Allah memerintahkan Nabi Muhammad agar memberi peringatan dan petunjuk serta menyampaikan agama-Nya kepada umat manusia, karena tugasnya tidak lain hanyalah memberi peringatan dengan menyampaikan kabar gembira dan kabar yang menakutkan.",
-                    "22": "Dalam ayat-ayat ini, Allah menerangkan bahwa Nabi Muhammad tidak berkuasa menjadikan seseorang beriman. Akan tetapi, Allah-lah yang berkuasa menjadikan manusia beriman. Sementara itu, barang siapa yang berpaling dengan mengingkari kebenaran petunjuk Nabi-Nya, niscaya Allah menghukumnya. Allah berfirman:\n\nDan jika Tuhanmu menghendaki, tentulah beriman semua orang di bumi seluruhnya. Tetapi apakah kamu (hendak) memaksa manusia agar mereka menjadi orang-orang yang beriman? (Yunus/10: 99)\n\nDan Allah berfirman:\n\nKami lebih mengetahui tentang apa yang mereka katakan, dan engkau (Muhammad) bukanlah seorang pemaksa terhadap mereka. Maka berilah peringatan dengan Al-Qur'an kepada siapa pun yang takut kepada ancaman-Ku. (Qaf/50: 45)\n\nBerkaitan dengan hal itu, para juru dakwah cukup menyampaikan pesan-pesan Al-Qur'an dan hadis Nabi sambil mengajak setiap manusia untuk beriman dan beramal saleh, serta masuk ke dalam agama Islam secara keseluruhan (kaffah). Penampilan dan metode dakwah perlu dengan cara yang baik dan tidak boleh bersikap memaksa, sebagaimana firman Allah:\n\nTidak ada paksaan dalam (menganut) agama (Islam), sesungguhnya telah jelas (perbedaan) antara jalan yang benar dengan jalan yang sesat. (al-Baqarah/2: 256)\n\nDan Allah berfirman:\n\nSerulah (manusia) kepada jalan Tuhanmu dengan hikmah dan pengajaran yang baik, dan berdebatlah dengan mereka dengan cara yang baik. Sesungguhnya Tuhanmu, Dialah yang lebih mengetahui siapa yang sesat dari jalan-Nya dan Dialah yang lebih mengetahui siapa yang mendapat petunjuk. (an-Nahl/16: 125)",
-                    "23": "Dalam ayat-ayat ini, Allah menerangkan bahwa Nabi Muhammad tidak berkuasa menjadikan seseorang beriman. Akan tetapi, Allah-lah yang berkuasa menjadikan manusia beriman. Sementara itu, barang siapa yang berpaling dengan mengingkari kebenaran petunjuk Nabi-Nya, niscaya Allah menghukumnya. Allah berfirman:\n\nDan jika Tuhanmu menghendaki, tentulah beriman semua orang di bumi seluruhnya. Tetapi apakah kamu (hendak) memaksa manusia agar mereka menjadi orang-orang yang beriman? (Yunus/10: 99)\n\nDan Allah berfirman:\n\nKami lebih mengetahui tentang apa yang mereka katakan, dan engkau (Muhammad) bukanlah seorang pemaksa terhadap mereka. Maka berilah peringatan dengan Al-Qur'an kepada siapa pun yang takut kepada ancaman-Ku. (Qaf/50: 45)\n\nBerkaitan dengan hal itu, para juru dakwah cukup menyampaikan pesan-pesan Al-Qur'an dan hadis Nabi sambil mengajak setiap manusia untuk beriman dan beramal saleh, serta masuk ke dalam agama Islam secara keseluruhan (kaffah). Penampilan dan metode dakwah perlu dengan cara yang baik dan tidak boleh bersikap memaksa, sebagaimana firman Allah:\n\nTidak ada paksaan dalam (menganut) agama (Islam), sesungguhnya telah jelas (perbedaan) antara jalan yang benar dengan jalan yang sesat. (al-Baqarah/2: 256)\n\nDan Allah berfirman:\n\nSerulah (manusia) kepada jalan Tuhanmu dengan hikmah dan pengajaran yang baik, dan berdebatlah dengan mereka dengan cara yang baik. Sesungguhnya Tuhanmu, Dialah yang lebih mengetahui siapa yang sesat dari jalan-Nya dan Dialah yang lebih mengetahui siapa yang mendapat petunjuk. (an-Nahl/16: 125)",
-                    "24": "Dalam ayat-ayat ini, Allah menerangkan bahwa Nabi Muhammad tidak berkuasa menjadikan seseorang beriman. Akan tetapi, Allah-lah yang berkuasa menjadikan manusia beriman. Sementara itu, barang siapa yang berpaling dengan mengingkari kebenaran petunjuk Nabi-Nya, niscaya Allah menghukumnya. Allah berfirman:\n\nDan jika Tuhanmu menghendaki, tentulah beriman semua orang di bumi seluruhnya. Tetapi apakah kamu (hendak) memaksa manusia agar mereka menjadi orang-orang yang beriman? (Yunus/10: 99)\n\nDan Allah berfirman:\n\nKami lebih mengetahui tentang apa yang mereka katakan, dan engkau (Muhammad) bukanlah seorang pemaksa terhadap mereka. Maka berilah peringatan dengan Al-Qur'an kepada siapa pun yang takut kepada ancaman-Ku. (Qaf/50: 45)\n\nBerkaitan dengan hal itu, para juru dakwah cukup menyampaikan pesan-pesan Al-Qur'an dan hadis Nabi sambil mengajak setiap manusia untuk beriman dan beramal saleh, serta masuk ke dalam agama Islam secara keseluruhan (kaffah). Penampilan dan metode dakwah perlu dengan cara yang baik dan tidak boleh bersikap memaksa, sebagaimana firman Allah:\n\nTidak ada paksaan dalam (menganut) agama (Islam), sesungguhnya telah jelas (perbedaan) antara jalan yang benar dengan jalan yang sesat. (al-Baqarah/2: 256)\n\nDan Allah berfirman:\n\nSerulah (manusia) kepada jalan Tuhanmu dengan hikmah dan pengajaran yang baik, dan berdebatlah dengan mereka dengan cara yang baik. Sesungguhnya Tuhanmu, Dialah yang lebih mengetahui siapa yang sesat dari jalan-Nya dan Dialah yang lebih mengetahui siapa yang mendapat petunjuk. (an-Nahl/16: 125)",
-                    "25": "Dalam ayat-ayat ini, Allah menerangkan bahwa mereka akan kembali kepada-Nya. Tidak ada jalan bagi mereka untuk lari daripada-Nya. Dialah yang akan menghisab mereka atas perbuatan yang telah mereka perbuat di dunia dan kemudian menjatuhkan hukuman-Nya. Ayat-ayat ini adalah penghibur hati bagi Nabi Muhammad dan sebagai obat bagi kesedihan dan kepedihan hatinya atas keingkaran orang-orang kafir itu.",
-                    "26": "Dalam ayat-ayat ini, Allah menerangkan bahwa mereka akan kembali kepada-Nya. Tidak ada jalan bagi mereka untuk lari daripada-Nya. Dialah yang akan menghisab mereka atas perbuatan yang telah mereka perbuat di dunia dan kemudian menjatuhkan hukuman-Nya. Ayat-ayat ini adalah penghibur hati bagi Nabi Muhammad dan sebagai obat bagi kesedihan dan kepedihan hatinya atas keingkaran orang-orang kafir itu."
-                }
-            }
+        "11": {
+          "arabic": "لَّا تَسْمَعُ فِيْهَا لَاغِيَةً ۗ",
+          "arabic_words": [
+            "لَّا",
+            "تَسْمَعُ",
+            "فِيْهَا",
+            "لَاغِيَةً ۗ"
+          ],
+          "ayah": 11,
+          "footnotes": null,
+          "id": 5978,
+          "juz": 30,
+          "kitabah": "لَّا تَسْمَعُ فِيْهَا لَاغِيَةً ۗ",
+          "latin": "Lā tasama‘u fīhā lāgiyah(tan).",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "Di sana kamu tidak mendengar (perkataan) yang tidak berguna.",
+          "updated_at": null
         },
-        "tajweed": {
-            "1": [],
-            "2": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 6,
-                    "end": 11
-                }
-            ],
-            "3": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 7,
-                    "end": 12
-                }
-            ],
-            "4": [],
-            "5": [],
-            "6": [
-                {
-                    "class": "ikhfa",
-                    "start": 31,
-                    "end": 36
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 38,
-                    "end": 40
-                }
-            ],
-            "7": [
-                {
-                    "class": "ikhfa",
-                    "start": 31,
-                    "end": 36
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 36,
-                    "end": 38
-                }
-            ],
-            "8": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 6,
-                    "end": 11
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 19,
-                    "end": 24
-                }
-            ],
-            "9": [],
-            "10": [
-                {
-                    "class": "ghunnah",
-                    "start": 7,
-                    "end": 9
-                }
-            ],
-            "11": [],
-            "12": [
-                {
-                    "class": "ikhfa",
-                    "start": 12,
-                    "end": 17
-                }
-            ],
-            "13": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 12,
-                    "end": 17
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 22,
-                    "end": 24
-                }
-            ],
-            "14": [
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 10,
-                    "end": 15
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 20,
-                    "end": 22
-                }
-            ],
-            "15": [
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 19,
-                    "end": 21
-                }
-            ],
-            "16": [
-                {
-                    "class": "qalqalah",
-                    "start": 16,
-                    "end": 17
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 20,
-                    "end": 22
-                }
-            ],
-            "17": [
-                {
-                    "class": "ikhfa",
-                    "start": 10,
-                    "end": 14
-                }
-            ],
-            "18": [
-                {
-                    "class": "madd-wajib",
-                    "start": 15,
-                    "end": 17
-                }
-            ],
-            "19": [],
-            "20": [],
-            "21": [
-                {
-                    "class": "ghunnah",
-                    "start": 13,
-                    "end": 15
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 18,
-                    "end": 21
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 23,
-                    "end": 27
-                }
-            ],
-            "22": [
-                {
-                    "class": "ikhfa-syafawi",
-                    "start": 16,
-                    "end": 21
-                }
-            ],
-            "23": [
-                {
-                    "class": "ikhfa",
-                    "start": 9,
-                    "end": 14
-                }
-            ],
-            "24": [],
-            "25": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                },
-                {
-                    "class": "madd-jaiz",
-                    "start": 14,
-                    "end": 17
-                }
-            ],
-            "26": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                },
-                {
-                    "class": "ghunnah",
-                    "start": 8,
-                    "end": 10
-                }
-            ]
+        "12": {
+          "arabic": "فِيْهَا عَيْنٌ جَارِيَةٌ  ۘ",
+          "arabic_words": [
+            "فِيْهَا",
+            "عَيْنٌ",
+            "جَارِيَةٌ ۘ"
+          ],
+          "ayah": 12,
+          "footnotes": null,
+          "id": 5979,
+          "juz": 30,
+          "kitabah": "فِيْهَا عَيْنٌ جَارِيَةٌ  ۘ",
+          "latin": "Fīhā ‘ainun jāriyah(tun).",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "Di sana ada mata air yang mengalir.",
+          "updated_at": null
+        },
+        "13": {
+          "arabic": "فِيْهَا سُرُرٌ مَّرْفُوْعَةٌ  ۙ",
+          "arabic_words": [
+            "فِيْهَا",
+            "سُرُرٌ",
+            "مَّرْفُوْعَةٌ ۙ"
+          ],
+          "ayah": 13,
+          "footnotes": null,
+          "id": 5980,
+          "juz": 30,
+          "kitabah": "فِيْهَا سُرُرٌ مَّرْفُوْعَةٌ  ۙ",
+          "latin": "Fīhā sururum marfū‘ah(tun).",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "Di sana ada (pula) dipan-dipan yang ditinggikan,",
+          "updated_at": null
+        },
+        "14": {
+          "arabic": "وَّاَكْوَابٌ مَّوْضُوْعَةٌ  ۙ",
+          "arabic_words": [
+            "وَّاَكْوَابٌ",
+            "مَّوْضُوْعَةٌ ۙ"
+          ],
+          "ayah": 14,
+          "footnotes": null,
+          "id": 5981,
+          "juz": 30,
+          "kitabah": "وَّاَكْوَابٌ مَّوْضُوْعَةٌ  ۙ",
+          "latin": "Wa akwābum mauḍū‘ah(tun).",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "gelas-gelas yang tersedia (di dekatnya),",
+          "updated_at": null
+        },
+        "15": {
+          "arabic": "وَّنَمَارِقُ مَصْفُوْفَةٌ  ۙ ",
+          "arabic_words": [
+            "وَّنَمَارِقُ",
+            "مَصْفُوْفَةٌ ۙ"
+          ],
+          "ayah": 15,
+          "footnotes": null,
+          "id": 5982,
+          "juz": 30,
+          "kitabah": "وَّنَمَارِقُ مَصْفُوْفَةٌ  ۙ ",
+          "latin": "Wa namāriqu maṣfūfah(tun).",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "bantal-bantal sandaran yang tersusun,",
+          "updated_at": null
+        },
+        "16": {
+          "arabic": "وَّزَرَابِيُّ مَبْثُوْثَةٌ  ۗ",
+          "arabic_words": [
+            "وَّزَرَابِيُّ",
+            "مَبْثُوْثَةٌ ۗ"
+          ],
+          "ayah": 16,
+          "footnotes": null,
+          "id": 5983,
+          "juz": 30,
+          "kitabah": "وَّزَرَابِيُّ مَبْثُوْثَةٌ  ۗ",
+          "latin": "Wa zarābiyyu mabṡūṡah(tun).",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "dan permadani-permadani yang terhampar.",
+          "updated_at": null
+        },
+        "17": {
+          "arabic": "اَفَلَا يَنْظُرُوْنَ اِلَى الْاِبِلِ كَيْفَ خُلِقَتْۗ",
+          "arabic_words": [
+            "اَفَلَا",
+            "يَنْظُرُوْنَ",
+            "اِلَى",
+            "الْاِبِلِ",
+            "كَيْفَ",
+            "خُلِقَتْۗ"
+          ],
+          "ayah": 17,
+          "footnotes": null,
+          "id": 5984,
+          "juz": 30,
+          "kitabah": "اَفَلَا يَنْظُرُوْنَ اِلَى الْاِبِلِ كَيْفَ خُلِقَتْۗ",
+          "latin": "Afalā yanẓurūna ilal-ibili kaifa khuliqat.",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "Tidakkah mereka memperhatikan unta, bagaimana ia diciptakan?",
+          "updated_at": null
+        },
+        "18": {
+          "arabic": "وَاِلَى السَّمَاۤءِ كَيْفَ رُفِعَتْۗ",
+          "arabic_words": [
+            "وَاِلَى",
+            "السَّمَاۤءِ",
+            "كَيْفَ",
+            "رُفِعَتْۗ"
+          ],
+          "ayah": 18,
+          "footnotes": null,
+          "id": 5985,
+          "juz": 30,
+          "kitabah": "وَاِلَى السَّمَاۤءِ كَيْفَ رُفِعَتْۗ",
+          "latin": "Wa ilas-samā'i kaifa rufi‘at.",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "Bagaimana langit ditinggikan?",
+          "updated_at": null
+        },
+        "19": {
+          "arabic": "وَاِلَى الْجِبَالِ كَيْفَ نُصِبَتْۗ",
+          "arabic_words": [
+            "وَاِلَى",
+            "الْجِبَالِ",
+            "كَيْفَ",
+            "نُصِبَتْۗ"
+          ],
+          "ayah": 19,
+          "footnotes": null,
+          "id": 5986,
+          "juz": 30,
+          "kitabah": "وَاِلَى الْجِبَالِ كَيْفَ نُصِبَتْۗ",
+          "latin": "Wa ilal-jibāli kaifa nuṣibat.",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "Bagaimana gunung-gunung ditegakkan?",
+          "updated_at": null
+        },
+        "2": {
+          "arabic": "وُجُوْهٌ يَّوْمَىِٕذٍ خَاشِعَةٌ  ۙ",
+          "arabic_words": [
+            "وُجُوْهٌ",
+            "يَّوْمَىِٕذٍ",
+            "خَاشِعَةٌ ۙ"
+          ],
+          "ayah": 2,
+          "footnotes": null,
+          "id": 5969,
+          "juz": 30,
+          "kitabah": "وُجُوْهٌ يَّوْمَىِٕذٍ خَاشِعَةٌ  ۙ",
+          "latin": "Wujūhuy yauma'iżin khāsyi‘ah(tun).",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "Pada hari itu banyak wajah yang tertunduk hina",
+          "updated_at": null
+        },
+        "20": {
+          "arabic": "وَاِلَى الْاَرْضِ كَيْفَ سُطِحَتْۗ ",
+          "arabic_words": [
+            "وَاِلَى",
+            "الْاَرْضِ",
+            "كَيْفَ",
+            "سُطِحَتْۗ"
+          ],
+          "ayah": 20,
+          "footnotes": null,
+          "id": 5987,
+          "juz": 30,
+          "kitabah": "وَاِلَى الْاَرْضِ كَيْفَ سُطِحَتْۗ ",
+          "latin": "Wa ilal-arḍi kaifa suṭiḥat.",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "Bagaimana pula bumi dihamparkan?",
+          "updated_at": null
+        },
+        "21": {
+          "arabic": "فَذَكِّرْۗ اِنَّمَآ اَنْتَ مُذَكِّرٌۙ",
+          "arabic_words": [
+            "فَذَكِّرْۗ",
+            "اِنَّمَآ",
+            "اَنْتَ",
+            "مُذَكِّرٌۙ"
+          ],
+          "ayah": 21,
+          "footnotes": null,
+          "id": 5988,
+          "juz": 30,
+          "kitabah": "فَذَكِّرْۗ اِنَّمَآ اَنْتَ مُذَكِّرٌۙ",
+          "latin": "Fa żakkir, innamā anta mużakkir(un).",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "Maka, berilah peringatan karena sesungguhnya engkau (Nabi Muhammad) hanyalah pemberi peringatan.",
+          "updated_at": null
+        },
+        "22": {
+          "arabic": "لَّسْتَ عَلَيْهِمْ بِمُصَيْطِرٍۙ",
+          "arabic_words": [
+            "لَّسْتَ",
+            "عَلَيْهِمْ",
+            "بِمُصَيْطِرٍۙ"
+          ],
+          "ayah": 22,
+          "footnotes": null,
+          "id": 5989,
+          "juz": 30,
+          "kitabah": "لَّسْتَ عَلَيْهِمْ بِمُصَيْطِرٍۙ",
+          "latin": "Lasta ‘alaihim bimusaiṭir(in). ",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "Engkau bukanlah orang yang berkuasa atas mereka.",
+          "updated_at": null
+        },
+        "23": {
+          "arabic": "اِلَّا مَنْ تَوَلّٰى وَكَفَرَۙ",
+          "arabic_words": [
+            "اِلَّا",
+            "مَنْ",
+            "تَوَلّٰى",
+            "وَكَفَرَۙ"
+          ],
+          "ayah": 23,
+          "footnotes": null,
+          "id": 5990,
+          "juz": 30,
+          "kitabah": "اِلَّا مَنْ تَوَلّٰى وَكَفَرَۙ",
+          "latin": "Illā man tawallā wa kafar(a).",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "Akan tetapi, orang yang berpaling dan kufur,",
+          "updated_at": null
+        },
+        "24": {
+          "arabic": "فَيُعَذِّبُهُ اللّٰهُ الْعَذَابَ الْاَكْبَرَۗ",
+          "arabic_words": [
+            "فَيُعَذِّبُهُ",
+            "اللّٰهُ",
+            "الْعَذَابَ",
+            "الْاَكْبَرَۗ"
+          ],
+          "ayah": 24,
+          "footnotes": null,
+          "id": 5991,
+          "juz": 30,
+          "kitabah": "فَيُعَذِّبُهُ اللّٰهُ الْعَذَابَ الْاَكْبَرَۗ",
+          "latin": "Fa yu‘ażżibuhullāhul-‘ażābal-akbar(a).",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "Allah akan mengazabnya dengan azab yang paling besar.",
+          "updated_at": null
+        },
+        "25": {
+          "arabic": "اِنَّ اِلَيْنَآ اِيَابَهُمْ",
+          "arabic_words": [
+            "اِنَّ",
+            "اِلَيْنَآ",
+            "اِيَابَهُمْ"
+          ],
+          "ayah": 25,
+          "footnotes": null,
+          "id": 5992,
+          "juz": 30,
+          "kitabah": "اِنَّ اِلَيْنَآ اِيَابَهُمْ",
+          "latin": "Inna ilainā iyābahum.",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "Sesungguhnya kepada Kamilah mereka kembali.",
+          "updated_at": null
+        },
+        "26": {
+          "arabic": "ثُمَّ اِنَّ عَلَيْنَا حِسَابَهُمْ ࣖ",
+          "arabic_words": [
+            "ثُمَّ",
+            "اِنَّ",
+            "عَلَيْنَا",
+            "حِسَابَهُمْ ࣖ"
+          ],
+          "ayah": 26,
+          "footnotes": null,
+          "id": 5993,
+          "juz": 30,
+          "kitabah": "ثُمَّ اِنَّ عَلَيْنَا حِسَابَهُمْ ࣖ",
+          "latin": "Ṡumma inna ‘alainā ḥisābahum.",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "Kemudian, sesungguhnya Kamilah yang berhak melakukan hisab (perhitungan) atas mereka.",
+          "updated_at": null
+        },
+        "3": {
+          "arabic": "عَامِلَةٌ نَّاصِبَةٌ  ۙ",
+          "arabic_words": [
+            "عَامِلَةٌ",
+            "نَّاصِبَةٌ ۙ"
+          ],
+          "ayah": 3,
+          "footnotes": null,
+          "id": 5970,
+          "juz": 30,
+          "kitabah": "عَامِلَةٌ نَّاصِبَةٌ  ۙ",
+          "latin": "‘Amilatun nāṣibah(tun).",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "(karena) berusaha keras (menghindari azab neraka) lagi kepayahan (karena dibelenggu).",
+          "updated_at": null
+        },
+        "4": {
+          "arabic": "تَصْلٰى نَارًا حَامِيَةً  ۙ",
+          "arabic_words": [
+            "تَصْلٰى",
+            "نَارًا",
+            "حَامِيَةً ۙ"
+          ],
+          "ayah": 4,
+          "footnotes": null,
+          "id": 5971,
+          "juz": 30,
+          "kitabah": "تَصْلٰى نَارًا حَامِيَةً  ۙ",
+          "latin": "Taṣlā nāran ḥāmiyah(tan).",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "Mereka memasuki api (neraka) yang sangat panas.",
+          "updated_at": null
+        },
+        "5": {
+          "arabic": "تُسْقٰى مِنْ عَيْنٍ اٰنِيَةٍ ۗ",
+          "arabic_words": [
+            "تُسْقٰى",
+            "مِنْ",
+            "عَيْنٍ",
+            "اٰنِيَةٍ ۗ"
+          ],
+          "ayah": 5,
+          "footnotes": null,
+          "id": 5972,
+          "juz": 30,
+          "kitabah": "تُسْقٰى مِنْ عَيْنٍ اٰنِيَةٍ ۗ",
+          "latin": "Tusqā min ‘ainin āniyah(tin).",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "(Mereka) diberi minum dari sumber mata air yang sangat panas.",
+          "updated_at": null
+        },
+        "6": {
+          "arabic": "لَيْسَ لَهُمْ طَعَامٌ اِلَّا مِنْ ضَرِيْعٍۙ",
+          "arabic_words": [
+            "لَيْسَ",
+            "لَهُمْ",
+            "طَعَامٌ",
+            "اِلَّا",
+            "مِنْ",
+            "ضَرِيْعٍۙ"
+          ],
+          "ayah": 6,
+          "footnotes": null,
+          "id": 5973,
+          "juz": 30,
+          "kitabah": "لَيْسَ لَهُمْ طَعَامٌ اِلَّا مِنْ ضَرِيْعٍۙ",
+          "latin": "Laisa lahum ṭa‘āmun illā min ḍarī‘(in).",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "Tidak ada makanan bagi mereka selain dari pohon yang berduri,",
+          "updated_at": null
+        },
+        "7": {
+          "arabic": "لَّا يُسْمِنُ وَلَا يُغْنِيْ مِنْ جُوْعٍۗ",
+          "arabic_words": [
+            "لَّا",
+            "يُسْمِنُ",
+            "وَلَا",
+            "يُغْنِيْ",
+            "مِنْ",
+            "جُوْعٍۗ"
+          ],
+          "ayah": 7,
+          "footnotes": null,
+          "id": 5974,
+          "juz": 30,
+          "kitabah": "لَّا يُسْمِنُ وَلَا يُغْنِيْ مِنْ جُوْعٍۗ",
+          "latin": "Lā yusminu wa lā yugnī min jū‘(in).",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "yang tidak menggemukkan dan tidak pula menghilangkan lapar.",
+          "updated_at": null
+        },
+        "8": {
+          "arabic": "وُجُوْهٌ يَّوْمَىِٕذٍ نَّاعِمَةٌ  ۙ",
+          "arabic_words": [
+            "وُجُوْهٌ",
+            "يَّوْمَىِٕذٍ",
+            "نَّاعِمَةٌ ۙ"
+          ],
+          "ayah": 8,
+          "footnotes": null,
+          "id": 5975,
+          "juz": 30,
+          "kitabah": "وُجُوْهٌ يَّوْمَىِٕذٍ نَّاعِمَةٌ  ۙ",
+          "latin": "Wujūhuy yauma'iżin nā‘imah(tun).",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "Pada hari itu banyak (pula) wajah yang berseri-seri,",
+          "updated_at": null
+        },
+        "9": {
+          "arabic": "لِّسَعْيِهَا رَاضِيَةٌ  ۙ ",
+          "arabic_words": [
+            "لِّسَعْيِهَا",
+            "رَاضِيَةٌ ۙ"
+          ],
+          "ayah": 9,
+          "footnotes": null,
+          "id": 5976,
+          "juz": 30,
+          "kitabah": "لِّسَعْيِهَا رَاضِيَةٌ  ۙ ",
+          "latin": "Lisa‘yihā rāḍiyah(tun).",
+          "manzil": 7,
+          "page": 592,
+          "quarter_hizb": 60,
+          "surah": {
+            "arabic": " الغاشية",
+            "id": 88,
+            "latin": "Al-Gāsyiyah",
+            "location": "Makkiyah",
+            "num_ayah": 26,
+            "page": 592,
+            "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+            "transliteration": "Al-Gasyiyah"
+          },
+          "surah_id": 88,
+          "translation": "merasa puas karena usahanya.",
+          "updated_at": null
         }
+      },
+      "surah": {
+        "arabic": " الغاشية",
+        "id": 88,
+        "latin": "Al-Gāsyiyah",
+        "location": "Makkiyah",
+        "num_ayah": 26,
+        "page": 592,
+        "translation": "Hari Kiamat Yang Menghilangkan Kesadaran",
+        "transliteration": "Al-Gasyiyah"
+      }
+    },
+    "name": " الغاشية",
+    "name_latin": "Al-Gasyiyah",
+    "number": "88",
+    "number_of_ayah": "26",
+    "tafsir": {
+      "id": {
+        "text": {
+          "1": "Allah menyindir penduduk neraka dengan mengatakan, \"Sudahkah sampai kepada kamu berita tentang hari Kiamat.\"",
+          "10": "Dalam ayat-ayat berikut ini, Allah menerangkan keadaan surga:\n\n1.Surga tempatnya bernilai tinggi, lebih tinggi dari nilai tempat-tempat yang lain.\n\n2.Di dalamnya tidak terdengar perkataan yang tidak berguna, sebab tempat itu adalah tempat orang-orang yang dikasihi Allah.\n\n3.Di dalamnya terdapat mata air yang mengalirkan air bersih yang menarik pandangan bagi siapa saja yang melihatnya.\n\n4.Di dalamnya terdapat mahligai yang tinggi.\n\n5.Di dekat mereka tersedia gelas-gelas yang berisi minuman yang sudah siap diminum.\n\n6.Di dalamnya terdapat bantal-bantal tersusun yang dapat dipergunakan menurut selera mereka, duduk di atasnya atau dipakai untuk bersandar dan sebagainya.\n\n7.Di sana terdapat pula permadani yang indah dan terhampar pada setiap tempat.\n\n8.Terdapat segala macam kenikmatan rohani dan jasmani yang jauh dari yang dapat kita bayangkan.",
+          "11": "Dalam ayat-ayat berikut ini, Allah menerangkan keadaan surga:\n\n1.Surga tempatnya bernilai tinggi, lebih tinggi dari nilai tempat-tempat yang lain.\n\n2.Di dalamnya tidak terdengar perkataan yang tidak berguna, sebab tempat itu adalah tempat orang-orang yang dikasihi Allah.\n\n3.Di dalamnya terdapat mata air yang mengalirkan air bersih yang menarik pandangan bagi siapa saja yang melihatnya.\n\n4.Di dalamnya terdapat mahligai yang tinggi.\n\n5.Di dekat mereka tersedia gelas-gelas yang berisi minuman yang sudah siap diminum.\n\n6.Di dalamnya terdapat bantal-bantal tersusun yang dapat dipergunakan menurut selera mereka, duduk di atasnya atau dipakai untuk bersandar dan sebagainya.\n\n7.Di sana terdapat pula permadani yang indah dan terhampar pada setiap tempat.\n\n8.Terdapat segala macam kenikmatan rohani dan jasmani yang jauh dari yang dapat kita bayangkan.",
+          "12": "Dalam ayat-ayat berikut ini, Allah menerangkan keadaan surga:\n\n1.Surga tempatnya bernilai tinggi, lebih tinggi dari nilai tempat-tempat yang lain.\n\n2.Di dalamnya tidak terdengar perkataan yang tidak berguna, sebab tempat itu adalah tempat orang-orang yang dikasihi Allah.\n\n3.Di dalamnya terdapat mata air yang mengalirkan air bersih yang menarik pandangan bagi siapa saja yang melihatnya.\n\n4.Di dalamnya terdapat mahligai yang tinggi.\n\n5.Di dekat mereka tersedia gelas-gelas yang berisi minuman yang sudah siap diminum.\n\n6.Di dalamnya terdapat bantal-bantal tersusun yang dapat dipergunakan menurut selera mereka, duduk di atasnya atau dipakai untuk bersandar dan sebagainya.\n\n7.Di sana terdapat pula permadani yang indah dan terhampar pada setiap tempat.\n\n8.Terdapat segala macam kenikmatan rohani dan jasmani yang jauh dari yang dapat kita bayangkan.",
+          "13": "Dalam ayat-ayat berikut ini, Allah menerangkan keadaan surga:\n\n1.Surga tempatnya bernilai tinggi, lebih tinggi dari nilai tempat-tempat yang lain.\n\n2.Di dalamnya tidak terdengar perkataan yang tidak berguna, sebab tempat itu adalah tempat orang-orang yang dikasihi Allah.\n\n3.Di dalamnya terdapat mata air yang mengalirkan air bersih yang menarik pandangan bagi siapa saja yang melihatnya.\n\n4.Di dalamnya terdapat mahligai yang tinggi.\n\n5.Di dekat mereka tersedia gelas-gelas yang berisi minuman yang sudah siap diminum.\n\n6.Di dalamnya terdapat bantal-bantal tersusun yang dapat dipergunakan menurut selera mereka, duduk di atasnya atau dipakai untuk bersandar dan sebagainya.\n\n7.Di sana terdapat pula permadani yang indah dan terhampar pada setiap tempat.\n\n8.Terdapat segala macam kenikmatan rohani dan jasmani yang jauh dari yang dapat kita bayangkan.",
+          "14": "Dalam ayat-ayat berikut ini, Allah menerangkan keadaan surga:\n\n1.Surga tempatnya bernilai tinggi, lebih tinggi dari nilai tempat-tempat yang lain.\n\n2.Di dalamnya tidak terdengar perkataan yang tidak berguna, sebab tempat itu adalah tempat orang-orang yang dikasihi Allah.\n\n3.Di dalamnya terdapat mata air yang mengalirkan air bersih yang menarik pandangan bagi siapa saja yang melihatnya.\n\n4.Di dalamnya terdapat mahligai yang tinggi.\n\n5.Di dekat mereka tersedia gelas-gelas yang berisi minuman yang sudah siap diminum.\n\n6.Di dalamnya terdapat bantal-bantal tersusun yang dapat dipergunakan menurut selera mereka, duduk di atasnya atau dipakai untuk bersandar dan sebagainya.\n\n7.Di sana terdapat pula permadani yang indah dan terhampar pada setiap tempat.\n\n8.Terdapat segala macam kenikmatan rohani dan jasmani yang jauh dari yang dapat kita bayangkan.",
+          "15": "Dalam ayat-ayat berikut ini, Allah menerangkan keadaan surga:\n\n1.Surga tempatnya bernilai tinggi, lebih tinggi dari nilai tempat-tempat yang lain.\n\n2.Di dalamnya tidak terdengar perkataan yang tidak berguna, sebab tempat itu adalah tempat orang-orang yang dikasihi Allah.\n\n3.Di dalamnya terdapat mata air yang mengalirkan air bersih yang menarik pandangan bagi siapa saja yang melihatnya.\n\n4.Di dalamnya terdapat mahligai yang tinggi.\n\n5.Di dekat mereka tersedia gelas-gelas yang berisi minuman yang sudah siap diminum.\n\n6.Di dalamnya terdapat bantal-bantal tersusun yang dapat dipergunakan menurut selera mereka, duduk di atasnya atau dipakai untuk bersandar dan sebagainya.\n\n7.Di sana terdapat pula permadani yang indah dan terhampar pada setiap tempat.\n\n8.Terdapat segala macam kenikmatan rohani dan jasmani yang jauh dari yang dapat kita bayangkan.",
+          "16": "Dalam ayat-ayat berikut ini, Allah menerangkan keadaan surga:\n\n1.Surga tempatnya bernilai tinggi, lebih tinggi dari nilai tempat-tempat yang lain.\n\n2.Di dalamnya tidak terdengar perkataan yang tidak berguna, sebab tempat itu adalah tempat orang-orang yang dikasihi Allah.\n\n3.Di dalamnya terdapat mata air yang mengalirkan air bersih yang menarik pandangan bagi siapa saja yang melihatnya.\n\n4.Di dalamnya terdapat mahligai yang tinggi.\n\n5.Di dekat mereka tersedia gelas-gelas yang berisi minuman yang sudah siap diminum.\n\n6.Di dalamnya terdapat bantal-bantal tersusun yang dapat dipergunakan menurut selera mereka, duduk di atasnya atau dipakai untuk bersandar dan sebagainya.\n\n7.Di sana terdapat pula permadani yang indah dan terhampar pada setiap tempat.\n\n8.Terdapat segala macam kenikmatan rohani dan jasmani yang jauh dari yang dapat kita bayangkan.",
+          "17": "Dalam ayat-ayat ini, Allah mempertanyakan apakah mereka tidak memperhatikan bagaimana unta, yang ada di depan mata mereka dan dipergunakan setiap waktu, diciptakan. Bagaimana pula langit yang berada di tempat yang tinggi tanpa tiang; bagaimana gunung-gunung dipancangkan dengan kukuh, tidak bergoyang dan dijadikan petunjuk bagi orang yang dalam perjalanan. Di atasnya terdapat danau dan mata air yang dapat dipergunakan untuk keperluan manusia, mengairi tumbuh-tumbuhan, dan memberi minum binatang ternak. Bagaimana pula bumi dihamparkan sebagai tempat tinggal bagi manusia.\n\nApabila mereka telah memperhatikan semua itu dengan seksama, tentu mereka akan mengakui bahwa penciptanya dapat membangkitkan manusia kembali pada hari Kiamat.",
+          "18": "Dalam ayat-ayat ini, Allah mempertanyakan apakah mereka tidak memperhatikan bagaimana unta, yang ada di depan mata mereka dan dipergunakan setiap waktu, diciptakan. Bagaimana pula langit yang berada di tempat yang tinggi tanpa tiang; bagaimana gunung-gunung dipancangkan dengan kukuh, tidak bergoyang dan dijadikan petunjuk bagi orang yang dalam perjalanan. Di atasnya terdapat danau dan mata air yang dapat dipergunakan untuk keperluan manusia, mengairi tumbuh-tumbuhan, dan memberi minum binatang ternak. Bagaimana pula bumi dihamparkan sebagai tempat tinggal bagi manusia.\n\nApabila mereka telah memperhatikan semua itu dengan seksama, tentu mereka akan mengakui bahwa penciptanya dapat membangkitkan manusia kembali pada hari Kiamat.",
+          "19": "Dalam ayat-ayat ini, Allah mempertanyakan apakah mereka tidak memperhatikan bagaimana unta, yang ada di depan mata mereka dan dipergunakan setiap waktu, diciptakan. Bagaimana pula langit yang berada di tempat yang tinggi tanpa tiang; bagaimana gunung-gunung dipancangkan dengan kukuh, tidak bergoyang dan dijadikan petunjuk bagi orang yang dalam perjalanan. Di atasnya terdapat danau dan mata air yang dapat dipergunakan untuk keperluan manusia, mengairi tumbuh-tumbuhan, dan memberi minum binatang ternak. Bagaimana pula bumi dihamparkan sebagai tempat tinggal bagi manusia.\n\nApabila mereka telah memperhatikan semua itu dengan seksama, tentu mereka akan mengakui bahwa penciptanya dapat membangkitkan manusia kembali pada hari Kiamat.",
+          "2": "Kemudian Allah menjelaskan bahwa manusia ketika itu terbagi dua, yaitu golongan orang kafir dan golongan orang mukmin.\n\nGolongan orang kafir ketika melihat kedahsyatan yang terjadi ketika itu, menjadi tertunduk dan merasa terhina. Allah berfirman:\n\nDan (alangkah ngerinya), jika sekiranya kamu melihat orang-orang yang berdosa itu menundukkan kepalanya di hadapan Tuhannya, (mereka berkata), \"Ya Tuhan kami, kami telah melihat dan mendengar, maka kembalikanlah kami (ke dunia), niscaya kami akan mengerjakan kebajikan. Sungguh, kami adalah orang-orang yang yakin.\" (as-Sajdah/32: 12)\n\nDan firman Allah:\n\nDan kamu akan melihat mereka dihadapkan ke neraka dalam keadaan tertunduk karena (merasa) hina, mereka melihat dengan pandangan yang lesu. Dan orang-orang yang beriman berkata, \"Sesungguhnya orang-orang yang rugi ialah orang-orang yang merugikan diri mereka sendiri dan keluarganya pada hari Kiamat.\" Ingatlah, sesungguhnya orang-orang zalim itu berada dalam azab yang kekal. (asy-Syura/42: 45)",
+          "20": "Dalam ayat-ayat ini, Allah mempertanyakan apakah mereka tidak memperhatikan bagaimana unta, yang ada di depan mata mereka dan dipergunakan setiap waktu, diciptakan. Bagaimana pula langit yang berada di tempat yang tinggi tanpa tiang; bagaimana gunung-gunung dipancangkan dengan kukuh, tidak bergoyang dan dijadikan petunjuk bagi orang yang dalam perjalanan. Di atasnya terdapat danau dan mata air yang dapat dipergunakan untuk keperluan manusia, mengairi tumbuh-tumbuhan, dan memberi minum binatang ternak. Bagaimana pula bumi dihamparkan sebagai tempat tinggal bagi manusia.\n\nApabila mereka telah memperhatikan semua itu dengan seksama, tentu mereka akan mengakui bahwa penciptanya dapat membangkitkan manusia kembali pada hari Kiamat.",
+          "21": "Dalam ayat ini, Allah memerintahkan Nabi Muhammad agar memberi peringatan dan petunjuk serta menyampaikan agama-Nya kepada umat manusia, karena tugasnya tidak lain hanyalah memberi peringatan dengan menyampaikan kabar gembira dan kabar yang menakutkan.",
+          "22": "Dalam ayat-ayat ini, Allah menerangkan bahwa Nabi Muhammad tidak berkuasa menjadikan seseorang beriman. Akan tetapi, Allah-lah yang berkuasa menjadikan manusia beriman. Sementara itu, barang siapa yang berpaling dengan mengingkari kebenaran petunjuk Nabi-Nya, niscaya Allah menghukumnya. Allah berfirman:\n\nDan jika Tuhanmu menghendaki, tentulah beriman semua orang di bumi seluruhnya. Tetapi apakah kamu (hendak) memaksa manusia agar mereka menjadi orang-orang yang beriman? (Yunus/10: 99)\n\nDan Allah berfirman:\n\nKami lebih mengetahui tentang apa yang mereka katakan, dan engkau (Muhammad) bukanlah seorang pemaksa terhadap mereka. Maka berilah peringatan dengan Al-Qur'an kepada siapa pun yang takut kepada ancaman-Ku. (Qaf/50: 45)\n\nBerkaitan dengan hal itu, para juru dakwah cukup menyampaikan pesan-pesan Al-Qur'an dan hadis Nabi sambil mengajak setiap manusia untuk beriman dan beramal saleh, serta masuk ke dalam agama Islam secara keseluruhan (kaffah). Penampilan dan metode dakwah perlu dengan cara yang baik dan tidak boleh bersikap memaksa, sebagaimana firman Allah:\n\nTidak ada paksaan dalam (menganut) agama (Islam), sesungguhnya telah jelas (perbedaan) antara jalan yang benar dengan jalan yang sesat. (al-Baqarah/2: 256)\n\nDan Allah berfirman:\n\nSerulah (manusia) kepada jalan Tuhanmu dengan hikmah dan pengajaran yang baik, dan berdebatlah dengan mereka dengan cara yang baik. Sesungguhnya Tuhanmu, Dialah yang lebih mengetahui siapa yang sesat dari jalan-Nya dan Dialah yang lebih mengetahui siapa yang mendapat petunjuk. (an-Nahl/16: 125)",
+          "23": "Dalam ayat-ayat ini, Allah menerangkan bahwa Nabi Muhammad tidak berkuasa menjadikan seseorang beriman. Akan tetapi, Allah-lah yang berkuasa menjadikan manusia beriman. Sementara itu, barang siapa yang berpaling dengan mengingkari kebenaran petunjuk Nabi-Nya, niscaya Allah menghukumnya. Allah berfirman:\n\nDan jika Tuhanmu menghendaki, tentulah beriman semua orang di bumi seluruhnya. Tetapi apakah kamu (hendak) memaksa manusia agar mereka menjadi orang-orang yang beriman? (Yunus/10: 99)\n\nDan Allah berfirman:\n\nKami lebih mengetahui tentang apa yang mereka katakan, dan engkau (Muhammad) bukanlah seorang pemaksa terhadap mereka. Maka berilah peringatan dengan Al-Qur'an kepada siapa pun yang takut kepada ancaman-Ku. (Qaf/50: 45)\n\nBerkaitan dengan hal itu, para juru dakwah cukup menyampaikan pesan-pesan Al-Qur'an dan hadis Nabi sambil mengajak setiap manusia untuk beriman dan beramal saleh, serta masuk ke dalam agama Islam secara keseluruhan (kaffah). Penampilan dan metode dakwah perlu dengan cara yang baik dan tidak boleh bersikap memaksa, sebagaimana firman Allah:\n\nTidak ada paksaan dalam (menganut) agama (Islam), sesungguhnya telah jelas (perbedaan) antara jalan yang benar dengan jalan yang sesat. (al-Baqarah/2: 256)\n\nDan Allah berfirman:\n\nSerulah (manusia) kepada jalan Tuhanmu dengan hikmah dan pengajaran yang baik, dan berdebatlah dengan mereka dengan cara yang baik. Sesungguhnya Tuhanmu, Dialah yang lebih mengetahui siapa yang sesat dari jalan-Nya dan Dialah yang lebih mengetahui siapa yang mendapat petunjuk. (an-Nahl/16: 125)",
+          "24": "Dalam ayat-ayat ini, Allah menerangkan bahwa Nabi Muhammad tidak berkuasa menjadikan seseorang beriman. Akan tetapi, Allah-lah yang berkuasa menjadikan manusia beriman. Sementara itu, barang siapa yang berpaling dengan mengingkari kebenaran petunjuk Nabi-Nya, niscaya Allah menghukumnya. Allah berfirman:\n\nDan jika Tuhanmu menghendaki, tentulah beriman semua orang di bumi seluruhnya. Tetapi apakah kamu (hendak) memaksa manusia agar mereka menjadi orang-orang yang beriman? (Yunus/10: 99)\n\nDan Allah berfirman:\n\nKami lebih mengetahui tentang apa yang mereka katakan, dan engkau (Muhammad) bukanlah seorang pemaksa terhadap mereka. Maka berilah peringatan dengan Al-Qur'an kepada siapa pun yang takut kepada ancaman-Ku. (Qaf/50: 45)\n\nBerkaitan dengan hal itu, para juru dakwah cukup menyampaikan pesan-pesan Al-Qur'an dan hadis Nabi sambil mengajak setiap manusia untuk beriman dan beramal saleh, serta masuk ke dalam agama Islam secara keseluruhan (kaffah). Penampilan dan metode dakwah perlu dengan cara yang baik dan tidak boleh bersikap memaksa, sebagaimana firman Allah:\n\nTidak ada paksaan dalam (menganut) agama (Islam), sesungguhnya telah jelas (perbedaan) antara jalan yang benar dengan jalan yang sesat. (al-Baqarah/2: 256)\n\nDan Allah berfirman:\n\nSerulah (manusia) kepada jalan Tuhanmu dengan hikmah dan pengajaran yang baik, dan berdebatlah dengan mereka dengan cara yang baik. Sesungguhnya Tuhanmu, Dialah yang lebih mengetahui siapa yang sesat dari jalan-Nya dan Dialah yang lebih mengetahui siapa yang mendapat petunjuk. (an-Nahl/16: 125)",
+          "25": "Dalam ayat-ayat ini, Allah menerangkan bahwa mereka akan kembali kepada-Nya. Tidak ada jalan bagi mereka untuk lari daripada-Nya. Dialah yang akan menghisab mereka atas perbuatan yang telah mereka perbuat di dunia dan kemudian menjatuhkan hukuman-Nya. Ayat-ayat ini adalah penghibur hati bagi Nabi Muhammad dan sebagai obat bagi kesedihan dan kepedihan hatinya atas keingkaran orang-orang kafir itu.",
+          "26": "Dalam ayat-ayat ini, Allah menerangkan bahwa mereka akan kembali kepada-Nya. Tidak ada jalan bagi mereka untuk lari daripada-Nya. Dialah yang akan menghisab mereka atas perbuatan yang telah mereka perbuat di dunia dan kemudian menjatuhkan hukuman-Nya. Ayat-ayat ini adalah penghibur hati bagi Nabi Muhammad dan sebagai obat bagi kesedihan dan kepedihan hatinya atas keingkaran orang-orang kafir itu.",
+          "3": "Allah menerangkan bahwa orang-orang kafir itu semasa hidup di dunia bekerja dengan rajin dan sungguh-sungguh. Akan tetapi, perbuatan mereka itu tidak diterima karena mereka tidak beriman kepada Allah dan Rasul-Nya, yang merupakan syarat utama untuk diterimanya perbuatan dan mendapat ganjaran-Nya.",
+          "4": "Dalam ayat-ayat ini, Allah menerangkan bahwa orang-orang kafir akan dimasukkan ke dalam neraka. Bila mereka meminta air karena haus, maka mereka diberi air bersumber dari mata air yang sangat panas. Bila mereka meminta makan, maka diberi makanan yang jelek, yang tidak ada artinya. Allah berfirman:\n\nDan tidak ada makanan (baginya) kecuali dari darah dan nanah. (al-haqqah/69: 36)\n\nDan firman Allah:\n\nKemudian sesungguhnya kamu, wahai orang-orang yang sesat lagi mendustakan! pasti akan memakan pohon zaqqum. (al-Waqi'ah/56: 51-52)\n\nDalam ayat lain Allah berfirman:\n\nSungguh pohon zaqqum itu, makanan bagi orang yang banyak dosa. (ad-Dukhan/44: 43-44)",
+          "5": "Dalam ayat-ayat ini, Allah menerangkan bahwa orang-orang kafir akan dimasukkan ke dalam neraka. Bila mereka meminta air karena haus, maka mereka diberi air bersumber dari mata air yang sangat panas. Bila mereka meminta makan, maka diberi makanan yang jelek, yang tidak ada artinya. Allah berfirman:\n\nDan tidak ada makanan (baginya) kecuali dari darah dan nanah. (al-haqqah/69: 36)\n\nDan firman Allah:\n\nKemudian sesungguhnya kamu, wahai orang-orang yang sesat lagi mendustakan! pasti akan memakan pohon zaqqum. (al-Waqi'ah/56: 51-52)\n\nDalam ayat lain Allah berfirman:\n\nSungguh pohon zaqqum itu, makanan bagi orang yang banyak dosa. (ad-Dukhan/44: 43-44)",
+          "6": "Dalam ayat-ayat ini, Allah menerangkan bahwa orang-orang kafir akan dimasukkan ke dalam neraka. Bila mereka meminta air karena haus, maka mereka diberi air bersumber dari mata air yang sangat panas. Bila mereka meminta makan, maka diberi makanan yang jelek, yang tidak ada artinya. Allah berfirman:\n\nDan tidak ada makanan (baginya) kecuali dari darah dan nanah. (al-haqqah/69: 36)\n\nDan firman Allah:\n\nKemudian sesungguhnya kamu, wahai orang-orang yang sesat lagi mendustakan! pasti akan memakan pohon zaqqum. (al-Waqi'ah/56: 51-52)\n\nDalam ayat lain Allah berfirman:\n\nSungguh pohon zaqqum itu, makanan bagi orang yang banyak dosa. (ad-Dukhan/44: 43-44)",
+          "7": "Dalam ayat-ayat ini, Allah menerangkan bahwa orang-orang kafir akan dimasukkan ke dalam neraka. Bila mereka meminta air karena haus, maka mereka diberi air bersumber dari mata air yang sangat panas. Bila mereka meminta makan, maka diberi makanan yang jelek, yang tidak ada artinya. Allah berfirman:\n\nDan tidak ada makanan (baginya) kecuali dari darah dan nanah. (al-haqqah/69: 36)\n\nDan firman Allah:\n\nKemudian sesungguhnya kamu, wahai orang-orang yang sesat lagi mendustakan! pasti akan memakan pohon zaqqum. (al-Waqi'ah/56: 51-52)\n\nDalam ayat lain Allah berfirman:\n\nSungguh pohon zaqqum itu, makanan bagi orang yang banyak dosa. (ad-Dukhan/44: 43-44)",
+          "8": "Allah menerangkan bahwa di dalam surga, muka orang mukmin berseri penuh kegembiraan. Mereka merasa senang melihat hasil usaha mereka yang mendapat keridaan Allah yang kemudian mendapat imbalan surga yang diidam-idamkan.\n\n(10-16) Dalam ayat-ayat berikut ini, Allah menerangkan keadaan surga:\n\n1.Surga tempatnya bernilai tinggi, lebih tinggi dari nilai tempat-tempat yang lain.\n\n2.Di dalamnya tidak terdengar perkataan yang tidak berguna, sebab tempat itu adalah tempat orang-orang yang dikasihi Allah.\n\n3.Di dalamnya terdapat mata air yang mengalirkan air bersih yang menarik pandangan bagi siapa saja yang melihatnya.\n\n4.Di dalamnya terdapat mahligai yang tinggi.\n\n5.Di dekat mereka tersedia gelas-gelas yang berisi minuman yang sudah siap diminum.\n\n6.Di dalamnya terdapat bantal-bantal tersusun yang dapat dipergunakan menurut selera mereka, duduk di atasnya atau dipakai untuk bersandar dan sebagainya.\n\n7.Di sana terdapat pula permadani yang indah dan terhampar pada setiap tempat.\n\n8.Terdapat segala macam kenikmatan rohani dan jasmani yang jauh dari yang dapat kita bayangkan.",
+          "9": "Allah menerangkan bahwa di dalam surga, muka orang mukmin berseri penuh kegembiraan. Mereka merasa senang melihat hasil usaha mereka yang mendapat keridaan Allah yang kemudian mendapat imbalan surga yang diidam-idamkan.\n\n(10-16) Dalam ayat-ayat berikut ini, Allah menerangkan keadaan surga:\n\n1.Surga tempatnya bernilai tinggi, lebih tinggi dari nilai tempat-tempat yang lain.\n\n2.Di dalamnya tidak terdengar perkataan yang tidak berguna, sebab tempat itu adalah tempat orang-orang yang dikasihi Allah.\n\n3.Di dalamnya terdapat mata air yang mengalirkan air bersih yang menarik pandangan bagi siapa saja yang melihatnya.\n\n4.Di dalamnya terdapat mahligai yang tinggi.\n\n5.Di dekat mereka tersedia gelas-gelas yang berisi minuman yang sudah siap diminum.\n\n6.Di dalamnya terdapat bantal-bantal tersusun yang dapat dipergunakan menurut selera mereka, duduk di atasnya atau dipakai untuk bersandar dan sebagainya.\n\n7.Di sana terdapat pula permadani yang indah dan terhampar pada setiap tempat.\n\n8.Terdapat segala macam kenikmatan rohani dan jasmani yang jauh dari yang dapat kita bayangkan."
+        }
+      }
+    },
+    "tajweed": {
+      "1": [],
+      "10": [
+        {
+          "class": "ghunnah",
+          "end": 9,
+          "start": 7
+        }
+      ],
+      "11": [],
+      "12": [
+        {
+          "class": "ikhfa",
+          "end": 17,
+          "start": 12
+        }
+      ],
+      "13": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 17,
+          "start": 12
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 24,
+          "start": 22
+        }
+      ],
+      "14": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 15,
+          "start": 10
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 22,
+          "start": 20
+        }
+      ],
+      "15": [
+        {
+          "class": "madd-arid-lissukun",
+          "end": 21,
+          "start": 19
+        }
+      ],
+      "16": [
+        {
+          "class": "qalqalah",
+          "end": 17,
+          "start": 16
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 22,
+          "start": 20
+        }
+      ],
+      "17": [
+        {
+          "class": "ikhfa",
+          "end": 14,
+          "start": 10
+        }
+      ],
+      "18": [
+        {
+          "class": "madd-wajib",
+          "end": 17,
+          "start": 15
+        }
+      ],
+      "19": [],
+      "2": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 11,
+          "start": 6
+        }
+      ],
+      "20": [],
+      "21": [
+        {
+          "class": "ghunnah",
+          "end": 15,
+          "start": 13
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 21,
+          "start": 18
+        },
+        {
+          "class": "ikhfa",
+          "end": 27,
+          "start": 23
+        }
+      ],
+      "22": [
+        {
+          "class": "ikhfa-syafawi",
+          "end": 21,
+          "start": 16
+        }
+      ],
+      "23": [
+        {
+          "class": "ikhfa",
+          "end": 14,
+          "start": 9
+        }
+      ],
+      "24": [],
+      "25": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        },
+        {
+          "class": "madd-jaiz",
+          "end": 17,
+          "start": 14
+        }
+      ],
+      "26": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        },
+        {
+          "class": "ghunnah",
+          "end": 10,
+          "start": 8
+        }
+      ],
+      "3": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 12,
+          "start": 7
+        }
+      ],
+      "4": [],
+      "5": [],
+      "6": [
+        {
+          "class": "ikhfa",
+          "end": 36,
+          "start": 31
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 40,
+          "start": 38
+        }
+      ],
+      "7": [
+        {
+          "class": "ikhfa",
+          "end": 36,
+          "start": 31
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 38,
+          "start": 36
+        }
+      ],
+      "8": [
+        {
+          "class": "idgham-bighunnah",
+          "end": 11,
+          "start": 6
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 24,
+          "start": 19
+        }
+      ],
+      "9": []
+    },
+    "tajweed_basic": {
+      "1": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "fde13269b454a4bbfa4c3255f26f10aab4ab7134ca7517b11f46fc01f0759725",
+          "ayah": 1,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "1d091a58a6fec9ea1ef667cbfefc78472c6ec9414a7d88887b0a05e47739a461",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "10": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 10,
+              "rule": "ghunnah",
+              "start": 7
+            },
+            {
+              "end": 12,
+              "rule": "izhar-halqi",
+              "start": 10
+            }
+          ],
+          "arabic_sha256": "2bfdcc550384356078cafdb50cb33d3f844308f2bdc1e29e9dfc93a8102378b8",
+          "ayah": 10,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "a721619d3a48068d0503d11b02d6181b8f89534d15e2db43845a9c20cc425d50",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "11": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "12ed913e5832327b353d7cbf4ea22dffec629fc36cd550154adffc7a28b84529",
+          "ayah": 11,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "df9aeb29ca5d870cdc31ee9aadcbe8355544a8bf06a18ac9af8836b654648dfd",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "12": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 14,
+              "rule": "ikhfa",
+              "start": 12
+            }
+          ],
+          "arabic_sha256": "02cbf23bfb2e8acb75d858db96e3289b58f2bea38ea32e1aa2148d8c7756f4d5",
+          "ayah": 12,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "895215f6541cc3cffc731f62c8aad326cecc71cd222a9605050bdd8b740d13d1",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "13": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 18,
+              "rule": "idgham-bighunnah",
+              "start": 12
+            }
+          ],
+          "arabic_sha256": "3f49a6effec3517c5e0927350d3d033a997e6f7aae7f4a0da1203a8f8ea84610",
+          "ayah": 13,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "858c3832d8764f03f79d8d437c8bb51954a7eacb5684d5759b16a0bd7d1cef4d",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "14": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 16,
+              "rule": "idgham-bighunnah",
+              "start": 10
+            }
+          ],
+          "arabic_sha256": "a05d632632a14ebdddb8809be7936712c633029486389913a5108b83f296503b",
+          "ayah": 14,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "468096a83c647d8cc6f7f17a5846959ba92c5e3a14cc513589324f84b4b548a2",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "15": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "9d13273b19435f2846341a67c9494ee937a6af94d11ba5f87257bb86b5708b23",
+          "ayah": 15,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "1e5004f55aed9f09d722442c528c137419b80ad64ff9a66ea5806533a69a8d1d",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "16": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "78899862d2d9fba996dedbd7325526d10d1ed76e81fa5e1017bc5a39e1e8e5c2",
+          "ayah": 16,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "b625f2668a15d4a8a2707e58967f819c737e449d34aee20b3f5473b3284b7ba1",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "17": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 12,
+              "rule": "ikhfa",
+              "start": 10
+            }
+          ],
+          "arabic_sha256": "93bf216ffe60d8ab138cfd662ee9e207d724483bf90b7989ef0eade3d501eb1c",
+          "ayah": 17,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "a549fecec87296a7814c1f1dc5c2a72a37648ab9577b3b4735d8e9221b53c8e4",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "18": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "dc9c308f4e45aa795e0794e59ce5bf358d4c356e4a9796b266d8c7eb4f5faff6",
+          "ayah": 18,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "ff297f6a075d18a9a738a027ab00ac9214f52af77cc30b9e5ae306858407b090",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "19": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "ec0c9962045a4e52148f1125c170704e75ec61c3bfd212b0521a848d6e9e1fcd",
+          "ayah": 19,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "fbcf0399e54e09ae93c59052816b557326188fbd6c99bf180ce749c9e0bf6b50",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "2": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 12,
+              "rule": "idgham-bighunnah",
+              "start": 6
+            },
+            {
+              "end": 21,
+              "rule": "izhar-halqi",
+              "start": 19
+            }
+          ],
+          "arabic_sha256": "ef0a26eb6bd28dac70b7dc15c5d214d3fdc7bafc330f117afb7078d236e6a057",
+          "ayah": 2,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "66b20946fe2712966de5fb8baf3ae65bebb76f0d51f2f47b341ba50d837c8c3a",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "20": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "168a87027d346fd48249e161c526ed4dbda9f00cef30d0c7db7b4e5de709350f",
+          "ayah": 20,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "426fd33d3be53e582ba6a492e146ec8431b970952b4af995424a29b6c2b765d6",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "21": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 16,
+              "rule": "ghunnah",
+              "start": 13
+            },
+            {
+              "end": 25,
+              "rule": "ikhfa",
+              "start": 23
+            }
+          ],
+          "arabic_sha256": "2667c062012a6a6c1204d6a9d6f99c828909a090cb46b64d5b0accb8a19a6033",
+          "ayah": 21,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "b5954b0552dfaa4f0386782143d62b8a6f1ba7ecad0a714f7181fe297f23d5c9",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "22": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 18,
+              "rule": "ikhfa-syafawi",
+              "start": 16
+            }
+          ],
+          "arabic_sha256": "5f16099c0b1f7f57c46acc30b0a64c46268d37db63e4677a9b539a6d14f0e29d",
+          "ayah": 22,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "a5ea4363e1dda846f76d8c05525da385d78f25214345280ea8a1fb669f3b178e",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "23": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 11,
+              "rule": "ikhfa",
+              "start": 9
+            }
+          ],
+          "arabic_sha256": "7ebc8461a4bc71625af270ea232d7ba9b681e3886edc6248f84f11bc28d04c5d",
+          "ayah": 23,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "987a02689befd2e97f04af72591abe2c3fc7bc6cb7bff19321d23f5f2ec7e434",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "24": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "e3f0ca125bdc78dd74d11eeadd122ce3cece6f474e08f1a1cd8fa78be915f873",
+          "ayah": 24,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "8c6c3fa066328d3878cfa0c3825428f7008e3015bb2071b027f9a2ff17787aad",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "25": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            }
+          ],
+          "arabic_sha256": "51d22d407d2e0b794ac1f2d00ce9b4edb4f43f3097cc0652b236905195f274cb",
+          "ayah": 25,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "7ae6b17ac562361f1c1234296c8bf2bcc06a45d6e920e29b94c9f923d37d0af4",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "26": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            },
+            {
+              "end": 11,
+              "rule": "ghunnah",
+              "start": 8
+            }
+          ],
+          "arabic_sha256": "9d6350ba33926584e0e008cb3ec6d91a7b9eda6aae749f575d16deb7846c4ed0",
+          "ayah": 26,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "276a320a6ced459815eef92708f41e489c5055a7ca050218e363e93b6f12ee98",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "3": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 13,
+              "rule": "idgham-bighunnah",
+              "start": 7
+            }
+          ],
+          "arabic_sha256": "bd3cd96d1765c506d3ff414b0d8926dcc8f5ac3c8cd0b9176955f0b995f71f90",
+          "ayah": 3,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "da43720de422d7e5dabbdb45cc7c6c3ca6668589d4276ff332a8c3ce117dd0ab",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "4": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "70d309ffe595d009821199d368470fe075691cc7ef3dd6b30d78340403c1e09a",
+          "ayah": 4,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "d9a9faf8bc5375ff1252632b911784e012dcd8bb838ea40eb593bc19952b1fb8",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "5": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 12,
+              "rule": "izhar-halqi",
+              "start": 10
+            }
+          ],
+          "arabic_sha256": "15a12bb421e12873cc9cd312fcc468432b02edc16d60984c24f5d660a7e5ec7a",
+          "ayah": 5,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "ad76841a4ef9a8b32bbea3c04ecf2fb3431a6e84352e72a2f95dbd3571adf65a",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "6": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 13,
+              "rule": "izhar-syafawi",
+              "start": 11
+            },
+            {
+              "end": 33,
+              "rule": "ikhfa",
+              "start": 31
+            }
+          ],
+          "arabic_sha256": "edf3a0408bd1811a667137c73f2f250ffd5b4dea3f5ca705c68f5b05bad1728d",
+          "ayah": 6,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "7135906f5bb3c8c956fa3855e665bac41d5c312f6f1ccf9488566822982ea4dd",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "7": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 33,
+              "rule": "ikhfa",
+              "start": 31
+            }
+          ],
+          "arabic_sha256": "fb38cb9c3356a2ae413b72359e7497b5a5d64ac7ce529966b70a2526321045d8",
+          "ayah": 7,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "ff8d4aa944dd635875ce52470d993001cbcd6f79de38b5bd86e656a6d16e4c7e",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "8": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 12,
+              "rule": "idgham-bighunnah",
+              "start": 6
+            },
+            {
+              "end": 25,
+              "rule": "idgham-bighunnah",
+              "start": 19
+            }
+          ],
+          "arabic_sha256": "d16a99a6f5f833fcae03d0db5afb9cb8586a44898152f79f90b4112abc9482c9",
+          "ayah": 8,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "0d6ae998eff53fdbc21b5f7e31bbd21fa2a795a1472821d6c1d7ab4f1f81c9d7",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "9": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "431f6db200d97268b3eb31fb8947b6e29d46fa8ea584a76ead8d1b69d3b4dfa2",
+          "ayah": 9,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 88
+        },
+        "payload_sha256": "4dcaa86bbcfeec142e10ade60142548ec8dfd85ee77e8695a06a5f382ee77c18",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      }
+    },
+    "text": {
+      "1": "هَلْ اَتٰىكَ حَدِيْثُ الْغَاشِيَةِۗ",
+      "10": "فِيْ جَنَّةٍ عَالِيَةٍۙ",
+      "11": "لَّا تَسْمَعُ فِيْهَا لَاغِيَةً ۗ",
+      "12": "فِيْهَا عَيْنٌ جَارِيَةٌ  ۘ",
+      "13": "فِيْهَا سُرُرٌ مَّرْفُوْعَةٌ  ۙ",
+      "14": "وَّاَكْوَابٌ مَّوْضُوْعَةٌ  ۙ",
+      "15": "وَّنَمَارِقُ مَصْفُوْفَةٌ  ۙ ",
+      "16": "وَّزَرَابِيُّ مَبْثُوْثَةٌ  ۗ",
+      "17": "اَفَلَا يَنْظُرُوْنَ اِلَى الْاِبِلِ كَيْفَ خُلِقَتْۗ",
+      "18": "وَاِلَى السَّمَاۤءِ كَيْفَ رُفِعَتْۗ",
+      "19": "وَاِلَى الْجِبَالِ كَيْفَ نُصِبَتْۗ",
+      "2": "وُجُوْهٌ يَّوْمَىِٕذٍ خَاشِعَةٌ  ۙ",
+      "20": "وَاِلَى الْاَرْضِ كَيْفَ سُطِحَتْۗ ",
+      "21": "فَذَكِّرْۗ اِنَّمَآ اَنْتَ مُذَكِّرٌۙ",
+      "22": "لَّسْتَ عَلَيْهِمْ بِمُصَيْطِرٍۙ",
+      "23": "اِلَّا مَنْ تَوَلّٰى وَكَفَرَۙ",
+      "24": "فَيُعَذِّبُهُ اللّٰهُ الْعَذَابَ الْاَكْبَرَۗ",
+      "25": "اِنَّ اِلَيْنَآ اِيَابَهُمْ",
+      "26": "ثُمَّ اِنَّ عَلَيْنَا حِسَابَهُمْ ࣖ",
+      "3": "عَامِلَةٌ نَّاصِبَةٌ  ۙ",
+      "4": "تَصْلٰى نَارًا حَامِيَةً  ۙ",
+      "5": "تُسْقٰى مِنْ عَيْنٍ اٰنِيَةٍ ۗ",
+      "6": "لَيْسَ لَهُمْ طَعَامٌ اِلَّا مِنْ ضَرِيْعٍۙ",
+      "7": "لَّا يُسْمِنُ وَلَا يُغْنِيْ مِنْ جُوْعٍۗ",
+      "8": "وُجُوْهٌ يَّوْمَىِٕذٍ نَّاعِمَةٌ  ۙ",
+      "9": "لِّسَعْيِهَا رَاضِيَةٌ  ۙ "
+    },
+    "translations": {
+      "en": {
+        "name": "al-Ghasyiyah",
+        "text": {
+          "1": "Has there come to you the news of the overwhelming?",
+          "10": "In a lofty Garden.",
+          "11": "In it you will hear no nonsense.",
+          "12": "In it is a flowing spring.",
+          "13": "In it are raised beds.",
+          "14": "And cups set in place.",
+          "15": "And cushions set in rows.",
+          "16": "And carpets spread around.",
+          "17": "Do they not look at the camels-how they are created?",
+          "18": "And at the sky-how it is raised?",
+          "19": "And at the mountains-how they are installed?",
+          "2": "Faces on that Day will be shamed.",
+          "20": "And at the earth-how it is spread out?",
+          "21": "So remind. You are only a reminder.",
+          "22": "You have no control over them.",
+          "23": "But whoever turns away and disbelieves.",
+          "24": "God will punish him with the greatest punishment.",
+          "25": "To Us is their return.",
+          "26": "Then upon Us rests their reckoning.",
+          "3": "Laboring and exhausted.",
+          "4": "Roasting in a scorching Fire.",
+          "5": "Given to drink from a flaming spring.",
+          "6": "They will have no food except thorns.",
+          "7": "That neither nourishes, nor satisfies hunger.",
+          "8": "Faces on that Day will be joyful.",
+          "9": "Satisfied with their endeavor."
+        }
+      },
+      "id": {
+        "name": "Hari Kiamat Yang Menghilangkan Kesadaran",
+        "text": {
+          "1": "Sudahkah sampai kepadamu berita tentang al-Gāsyiyah (hari Kiamat yang menutupi kesadaran manusia dengan kedahsyatannya)?",
+          "10": "(Mereka) dalam surga yang tinggi. ",
+          "11": "Di sana kamu tidak mendengar (perkataan) yang tidak berguna.",
+          "12": "Di sana ada mata air yang mengalir.",
+          "13": "Di sana ada (pula) dipan-dipan yang ditinggikan,",
+          "14": "gelas-gelas yang tersedia (di dekatnya),",
+          "15": "bantal-bantal sandaran yang tersusun,",
+          "16": "dan permadani-permadani yang terhampar.",
+          "17": "Tidakkah mereka memperhatikan unta, bagaimana ia diciptakan?",
+          "18": "Bagaimana langit ditinggikan?",
+          "19": "Bagaimana gunung-gunung ditegakkan?",
+          "2": "Pada hari itu banyak wajah yang tertunduk hina",
+          "20": "Bagaimana pula bumi dihamparkan?",
+          "21": "Maka, berilah peringatan karena sesungguhnya engkau (Nabi Muhammad) hanyalah pemberi peringatan.",
+          "22": "Engkau bukanlah orang yang berkuasa atas mereka.",
+          "23": "Akan tetapi, orang yang berpaling dan kufur,",
+          "24": "Allah akan mengazabnya dengan azab yang paling besar.",
+          "25": "Sesungguhnya kepada Kamilah mereka kembali.",
+          "26": "Kemudian, sesungguhnya Kamilah yang berhak melakukan hisab (perhitungan) atas mereka.",
+          "3": "(karena) berusaha keras (menghindari azab neraka) lagi kepayahan (karena dibelenggu).",
+          "4": "Mereka memasuki api (neraka) yang sangat panas.",
+          "5": "(Mereka) diberi minum dari sumber mata air yang sangat panas.",
+          "6": "Tidak ada makanan bagi mereka selain dari pohon yang berduri,",
+          "7": "yang tidak menggemukkan dan tidak pula menghilangkan lapar.",
+          "8": "Pada hari itu banyak (pula) wajah yang berseri-seri,",
+          "9": "merasa puas karena usahanya."
+        }
+      }
     }
+  }
 }

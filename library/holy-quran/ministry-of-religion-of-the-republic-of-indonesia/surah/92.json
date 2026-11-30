@@ -1,263 +1,1448 @@
 {
-    "92": {
-        "number": "92",
-        "name": "الّيل",
-        "name_latin": "Al-Lail",
-        "number_of_ayah": "21",
-        "text": {
-            "1": "وَالَّيْلِ اِذَا يَغْشٰىۙ",
-            "2": "وَالنَّهَارِ اِذَا تَجَلّٰىۙ",
-            "3": "وَمَا خَلَقَ الذَّكَرَ وَالْاُنْثٰىٓ ۙ",
-            "4": "اِنَّ سَعْيَكُمْ لَشَتّٰىۗ",
-            "5": "فَاَمَّا مَنْ اَعْطٰى وَاتَّقٰىۙ",
-            "6": "وَصَدَّقَ بِالْحُسْنٰىۙ",
-            "7": "فَسَنُيَسِّرُهٗ لِلْيُسْرٰىۗ",
-            "8": "وَاَمَّا مَنْۢ بَخِلَ وَاسْتَغْنٰىۙ",
-            "9": "وَكَذَّبَ بِالْحُسْنٰىۙ",
-            "10": "فَسَنُيَسِّرُهٗ لِلْعُسْرٰىۗ",
-            "11": "وَمَا يُغْنِيْ عَنْهُ مَالُهٗٓ اِذَا تَرَدّٰىٓۙ",
-            "12": "اِنَّ عَلَيْنَا لَلْهُدٰىۖ",
-            "13": "وَاِنَّ لَنَا لَلْاٰخِرَةَ وَالْاُوْلٰىۗ",
-            "14": "فَاَنْذَرْتُكُمْ نَارًا تَلَظّٰىۚ",
-            "15": "لَا يَصْلٰىهَآ اِلَّا الْاَشْقَىۙ",
-            "16": "الَّذِيْ كَذَّبَ وَتَوَلّٰىۗ",
-            "17": "وَسَيُجَنَّبُهَا الْاَتْقَىۙ",
-            "18": "الَّذِيْ يُؤْتِيْ مَالَهٗ يَتَزَكّٰىۚ",
-            "19": "وَمَا لِاَحَدٍ عِنْدَهٗ مِنْ نِّعْمَةٍ تُجْزٰىٓۙ",
-            "20": "اِلَّا ابْتِغَاۤءَ وَجْهِ رَبِّهِ الْاَعْلٰىۚ",
-            "21": "وَلَسَوْفَ يَرْضٰى ࣖ"
+  "92": {
+    "kemenag": {
+      "ayah": {
+        "1": {
+          "arabic": "وَالَّيْلِ اِذَا يَغْشٰىۙ",
+          "arabic_words": [
+            "وَالَّيْلِ",
+            "اِذَا",
+            "يَغْشٰىۙ"
+          ],
+          "ayah": 1,
+          "footnotes": null,
+          "id": 6059,
+          "juz": 30,
+          "kitabah": "وَالَّيْلِ اِذَا يَغْشٰىۙ",
+          "latin": "Wal-laili iżā yagsyā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " الّيل",
+            "id": 92,
+            "latin": "Al-Lail",
+            "location": "Makkiyah",
+            "num_ayah": 21,
+            "page": 595,
+            "translation": "Malam",
+            "transliteration": "Al-Lail"
+          },
+          "surah_id": 92,
+          "translation": "Demi malam apabila menutupi (cahaya siang),",
+          "updated_at": null
         },
-        "translations": {
-            "id": {
-                "name": "Malam",
-                "text": {
-                    "1": "Demi malam apabila menutupi (cahaya siang),",
-                    "2": "demi siang apabila terang benderang,",
-                    "3": "demi penciptaan laki-laki dan perempuan,",
-                    "4": "sungguh, usahamu memang beraneka macam.",
-                    "5": "Maka barangsiapa memberikan (hartanya di jalan Allah) dan bertakwa,",
-                    "6": "dan membenarkan (adanya pahala) yang terbaik (surga),",
-                    "7": "maka akan Kami mudahkan baginya jalan menuju kemudahan (kebahagiaan),",
-                    "8": "dan adapun orang yang kikir dan merasa dirinya cukup (tidak perlu pertolongan Allah),",
-                    "9": "serta mendustakan (pahala) yang terbaik,",
-                    "10": "maka akan Kami mudahkan baginya jalan menuju kesukaran (kesengsaraan),",
-                    "11": "dan hartanya tidak bermanfaat baginya apabila dia telah binasa.",
-                    "12": "Sesungguhnya Kamilah yang memberi petunjuk,",
-                    "13": "dan sesungguhnya milik Kamilah akhirat dan dunia itu.",
-                    "14": "Maka Aku memperingatkan kamu dengan neraka yang menyala-nyala,",
-                    "15": "yang hanya dimasuki oleh orang yang paling celaka,",
-                    "16": "yang mendustakan (kebenaran) dan berpaling (dari iman).",
-                    "17": "Dan akan dijauhkan darinya (neraka) orang yang paling bertakwa, ",
-                    "18": "yang menginfakkan hartanya (di jalan Allah) untuk membersihkan (dirinya),",
-                    "19": "dan tidak ada seorang pun memberikan suatu nikmat padanya yang harus dibalasnya,",
-                    "20": "tetapi (dia memberikan itu semata-mata) karena mencari keridaan Tuhannya Yang Mahatinggi.",
-                    "21": "Dan niscaya kelak dia akan mendapat kesenangan (yang sempurna)."
-                }
-            },
-            "en": {
-                "name": " al-Lail ",
-                "text": {
-                    "1": "By the night as it covers.",
-                    "2": "And the day as it reveals.",
-                    "3": "And He who created the male and the female.",
-                    "4": "Your endeavors are indeed diverse.",
-                    "5": "As for him who gives and is righteous.",
-                    "6": "And confirms goodness.",
-                    "7": "We will ease his way towards ease.",
-                    "8": "But as for him who is stingy and complacent.",
-                    "9": "And denies goodness.",
-                    "10": "We will ease his way towards difficulty.",
-                    "11": "And his money will not avail him when he plummets.",
-                    "12": "It is upon Us to guide.",
-                    "13": "And to Us belong the Last and the First.",
-                    "14": "I have warned you of a Fierce Blaze.",
-                    "15": "None will burn in it except the very wicked.",
-                    "16": "He who denies and turns away.",
-                    "17": "But the devout will avoid it.",
-                    "18": "He who gives his money to become pure.",
-                    "19": "Seeking no favor in return.",
-                    "20": "Only seeking the acceptance of his Lord, the Most High.",
-                    "21": "And he will be satisfied."
-                }
-            }
+        "10": {
+          "arabic": "فَسَنُيَسِّرُهٗ لِلْعُسْرٰىۗ",
+          "arabic_words": [
+            "فَسَنُيَسِّرُهٗ",
+            "لِلْعُسْرٰىۗ"
+          ],
+          "ayah": 10,
+          "footnotes": null,
+          "id": 6068,
+          "juz": 30,
+          "kitabah": "فَسَنُيَسِّرُهٗ لِلْعُسْرٰىۗ",
+          "latin": "Fa sanuyassiruhū lil-‘usrā.   ",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " الّيل",
+            "id": 92,
+            "latin": "Al-Lail",
+            "location": "Makkiyah",
+            "num_ayah": 21,
+            "page": 595,
+            "translation": "Malam",
+            "transliteration": "Al-Lail"
+          },
+          "surah_id": 92,
+          "translation": "Kami akan memudahkannya menuju jalan kesengsaraan.",
+          "updated_at": null
         },
-        "tafsir": {
-            "id": {
-                "text": {
-                    "1": "Allah bersumpah dengan malam apabila menutupi, yaitu ketika malam sudah merata menutupi alam ini. Ini adalah waktu isya yaitu ketika cahaya merah sudah hilang di ufuk barat. Waktu itu manusia pada umumnya sudah mengakhiri aktivitasnya, dan ingin istirahat dan pergi tidur. Kemudian Allah bersumpah dengan aktivitas alam sebaliknya, yaitu siang ketika terang benderang. Waktu itu adalah waktu duha ketika cahaya matahari sudah merata menyinari alam ini, yang kontras dengan malam yang baru saja berakhir, dan manusia mulai bekerja.",
-                    "2": "Allah bersumpah dengan malam apabila menutupi, yaitu ketika malam sudah merata menutupi alam ini. Ini adalah waktu isya yaitu ketika cahaya merah sudah hilang di ufuk barat. Waktu itu manusia pada umumnya sudah mengakhiri aktivitasnya, dan ingin istirahat dan pergi tidur. Kemudian Allah bersumpah dengan aktivitas alam sebaliknya, yaitu siang ketika terang benderang. Waktu itu adalah waktu duha ketika cahaya matahari sudah merata menyinari alam ini, yang kontras dengan malam yang baru saja berakhir, dan manusia mulai bekerja.",
-                    "3": "Selanjutnya, Allah bersumpah dengan laki-laki dan perempuan yang telah diciptakan-Nya. Ini adalah juga dua makhluk yang berlawanan jenis dan kodratnya.",
-                    "4": "Setelah bersumpah dengan dua-dua makhluk-Nya yang berlawanan jenis dan sifatnya, Allah menegaskan bahwa perbuatan atau tingkah laku manusia itu memang bermacam-macam. Perbedaan itu terjadi karena perbedaan kemauannya, apakah mengikuti potensi positifnya ataukah mengikuti potensi negatifnya.",
-                    "5": "Dalam ayat ini, Allah menerangkan adanya tiga tingkah laku manusia. Pertama, suka memberi, yaitu menolong antara sesama manusia. Ia tidak hanya mengeluarkan zakat kekayaannya, yang merupakan kewajiban, tetapi juga berinfak, bersedekah, dan sebagainya yang bukan wajib. Kedua, bertakwa, yaitu takut mengabaikan perintah-Nya atau melanggar larangan-Nya. \n\nKetiga, membenarkan kebaikan Allah, yaitu mengakui nikmat-nikmat yang telah diberikan kepadanya lalu mensyukurinya. Nikmat terbesar Allah yang ia akui adalah surga. Oleh karena itu, ia tidak segan-segan beramal di dunia untuk memperolehnya, di antaranya membantu antara sesama manusia.\n\nKepada mereka yang melakukan tiga aspek perbuatan baik di atas, Allah akan memberikan kemudahan bagi mereka, yaitu kemudahan untuk memperoleh keberuntungan di dunia maupun di akhirat.",
-                    "6": "Dalam ayat ini, Allah menerangkan adanya tiga tingkah laku manusia. Pertama, suka memberi, yaitu menolong antara sesama manusia. Ia tidak hanya mengeluarkan zakat kekayaannya, yang merupakan kewajiban, tetapi juga berinfak, bersedekah, dan sebagainya yang bukan wajib. Kedua, bertakwa, yaitu takut mengabaikan perintah-Nya atau melanggar larangan-Nya. \n\nKetiga, membenarkan kebaikan Allah, yaitu mengakui nikmat-nikmat yang telah diberikan kepadanya lalu mensyukurinya. Nikmat terbesar Allah yang ia akui adalah surga. Oleh karena itu, ia tidak segan-segan beramal di dunia untuk memperolehnya, di antaranya membantu antara sesama manusia.\n\nKepada mereka yang melakukan tiga aspek perbuatan baik di atas, Allah akan memberikan kemudahan bagi mereka, yaitu kemudahan untuk memperoleh keberuntungan di dunia maupun di akhirat.",
-                    "7": "Dalam ayat ini, Allah menerangkan adanya tiga tingkah laku manusia. Pertama, suka memberi, yaitu menolong antara sesama manusia. Ia tidak hanya mengeluarkan zakat kekayaannya, yang merupakan kewajiban, tetapi juga berinfak, bersedekah, dan sebagainya yang bukan wajib. Kedua, bertakwa, yaitu takut mengabaikan perintah-Nya atau melanggar larangan-Nya. \n\nKetiga, membenarkan kebaikan Allah, yaitu mengakui nikmat-nikmat yang telah diberikan kepadanya lalu mensyukurinya. Nikmat terbesar Allah yang ia akui adalah surga. Oleh karena itu, ia tidak segan-segan beramal di dunia untuk memperolehnya, di antaranya membantu antara sesama manusia.\n\nKepada mereka yang melakukan tiga aspek perbuatan baik di atas, Allah akan memberikan kemudahan bagi mereka, yaitu kemudahan untuk memperoleh keberuntungan di dunia maupun di akhirat.",
-                    "8": "Sebaliknya, ada manusia yang bertingkah laku sebaliknya. Ia bakhil, pelit, tidak mau menolong antar sesama, apalagi mengeluarkan kewajibannya yaitu zakat. Di samping itu, ia sudah merasa cukup segala-galanya. Oleh karena itu, ia merasa tidak memerlukan orang lain bahkan Allah. Akibatnya, ia sombong dan tidak mengakui nikmat-nikmat Allah yang telah ia terima dan tidak mengharapkan nikmat-nikmat itu. Akibatnya ia tidak mengindahkan aturan-aturan Allah. Orang itu akan dimudahkan Allah menuju kesulitan, baik kesulitan di dunia maupun di akhirat. Kesulitan di dunia misalnya kejatuhan, penyakit, kecelakaan, musibah, dan sebagainya. Kesulitan di akhirat adalah ketersiksaan yang puncaknya adalah neraka.\n\nManusia, bila sudah mati tanpa memiliki amal dan kemudian masuk neraka di akhirat, maka harta benda dan kekayaan mereka tidak berguna apa pun. Hal itu karena harta itu tidak akan bisa digunakan untuk menebus dosa-dosa mereka.",
-                    "9": "Sebaliknya, ada manusia yang bertingkah laku sebaliknya. Ia bakhil, pelit, tidak mau menolong antar sesama, apalagi mengeluarkan kewajibannya yaitu zakat. Di samping itu, ia sudah merasa cukup segala-galanya. Oleh karena itu, ia merasa tidak memerlukan orang lain bahkan Allah. Akibatnya, ia sombong dan tidak mengakui nikmat-nikmat Allah yang telah ia terima dan tidak mengharapkan nikmat-nikmat itu. Akibatnya ia tidak mengindahkan aturan-aturan Allah. Orang itu akan dimudahkan Allah menuju kesulitan, baik kesulitan di dunia maupun di akhirat. Kesulitan di dunia misalnya kejatuhan, penyakit, kecelakaan, musibah, dan sebagainya. Kesulitan di akhirat adalah ketersiksaan yang puncaknya adalah neraka.\n\nManusia, bila sudah mati tanpa memiliki amal dan kemudian masuk neraka di akhirat, maka harta benda dan kekayaan mereka tidak berguna apa pun. Hal itu karena harta itu tidak akan bisa digunakan untuk menebus dosa-dosa mereka.",
-                    "10": "Sebaliknya, ada manusia yang bertingkah laku sebaliknya. Ia bakhil, pelit, tidak mau menolong antar sesama, apalagi mengeluarkan kewajibannya yaitu zakat. Di samping itu, ia sudah merasa cukup segala-galanya. Oleh karena itu, ia merasa tidak memerlukan orang lain bahkan Allah. Akibatnya, ia sombong dan tidak mengakui nikmat-nikmat Allah yang telah ia terima dan tidak mengharapkan nikmat-nikmat itu. Akibatnya ia tidak mengindahkan aturan-aturan Allah. Orang itu akan dimudahkan Allah menuju kesulitan, baik kesulitan di dunia maupun di akhirat. Kesulitan di dunia misalnya kejatuhan, penyakit, kecelakaan, musibah, dan sebagainya. Kesulitan di akhirat adalah ketersiksaan yang puncaknya adalah neraka.\n\nManusia, bila sudah mati tanpa memiliki amal dan kemudian masuk neraka di akhirat, maka harta benda dan kekayaan mereka tidak berguna apa pun. Hal itu karena harta itu tidak akan bisa digunakan untuk menebus dosa-dosa mereka.",
-                    "11": "Sebaliknya, ada manusia yang bertingkah laku sebaliknya. Ia bakhil, pelit, tidak mau menolong antar sesama, apalagi mengeluarkan kewajibannya yaitu zakat. Di samping itu, ia sudah merasa cukup segala-galanya. Oleh karena itu, ia merasa tidak memerlukan orang lain bahkan Allah. Akibatnya, ia sombong dan tidak mengakui nikmat-nikmat Allah yang telah ia terima dan tidak mengharapkan nikmat-nikmat itu. Akibatnya ia tidak mengindahkan aturan-aturan Allah. Orang itu akan dimudahkan Allah menuju kesulitan, baik kesulitan di dunia maupun di akhirat. Kesulitan di dunia misalnya kejatuhan, penyakit, kecelakaan, musibah, dan sebagainya. Kesulitan di akhirat adalah ketersiksaan yang puncaknya adalah neraka.\n\nManusia, bila sudah mati tanpa memiliki amal dan kemudian masuk neraka di akhirat, maka harta benda dan kekayaan mereka tidak berguna apa pun. Hal itu karena harta itu tidak akan bisa digunakan untuk menebus dosa-dosa mereka.",
-                    "12": "Allah menegaskan bahwa Ia berkewajiban menunjuki manusia mana jalan yang benar dan mana jalan yang salah, mana yang baik dan mana yang buruk, sebagaimana dinyatakan-Nya dalam ayat lain:\n\nDan apabila orang-orang yang beriman kepada ayat-ayat Kami datang kepadamu, maka katakanlah, \"Salamun 'alaikum (selamat sejahtera untuk kamu).\" Tuhanmu telah menetapkan sifat kasih sayang pada diri-Nya, (yaitu) barang siapa berbuat kejahatan di antara kamu karena kebodohan, kemudian dia bertobat setelah itu dan memperbaiki diri, maka Dia Maha Pengampun, Maha Penyayang. (al-An'am/6: 54)",
-                    "13": "Allah juga pemilik alam ini, baik alam akhirat maupun alam dunia. Bila Allah pemilik segala-galanya, maka tiada jalan bagi manusia selain meminta semuanya itu kepada-Nya dengan jalan mengimani dan bertakwa kepada-Nya.",
-                    "14": "Di samping Allah telah menunjuki manusia jalan yang benar, Ia juga memperingatkan manusia tentang adanya neraka yang senantiasa menyala-nyala. Penghuni neraka itu adalah mereka yang paling durhaka, yaitu orang-orang yang senantiasa memandang dusta wahyu-wahyu yang disampaikan kepadanya, dan karena itu tidak mau mengimaninya dan menjalankannya.",
-                    "15": "Di samping Allah telah menunjuki manusia jalan yang benar, Ia juga memperingatkan manusia tentang adanya neraka yang senantiasa menyala-nyala. Penghuni neraka itu adalah mereka yang paling durhaka, yaitu orang-orang yang senantiasa memandang dusta wahyu-wahyu yang disampaikan kepadanya, dan karena itu tidak mau mengimaninya dan menjalankannya.",
-                    "16": "Di samping Allah telah menunjuki manusia jalan yang benar, Ia juga memperingatkan manusia tentang adanya neraka yang senantiasa menyala-nyala. Penghuni neraka itu adalah mereka yang paling durhaka, yaitu orang-orang yang senantiasa memandang dusta wahyu-wahyu yang disampaikan kepadanya, dan karena itu tidak mau mengimaninya dan menjalankannya.",
-                    "17": "Sebaliknya adalah orang yang takwa, yaitu orang yang memberikan kekayaannya untuk membantu orang lain untuk menyucikan dirinya. Orang yang takwa itu akan terjauh dari neraka. Contoh orang yang paling takwa adalah Abu Bakar as-siddiq yang telah menggunakan seluruh kekayaannya untuk memerdekakan orang-orang lemah dan perempuan-perempuan yang masuk Islam dan membantu mereka.",
-                    "18": "Sebaliknya adalah orang yang takwa, yaitu orang yang memberikan kekayaannya untuk membantu orang lain untuk menyucikan dirinya. Orang yang takwa itu akan terjauh dari neraka. Contoh orang yang paling takwa adalah Abu Bakar as-siddiq yang telah menggunakan seluruh kekayaannya untuk memerdekakan orang-orang lemah dan perempuan-perempuan yang masuk Islam dan membantu mereka.",
-                    "19": "Orang-orang yang bertakwa membantu orang lain bukan karena orang itu berjasa kepadanya yang karena itu ia perlu membalasnya. Ia membantu orang itu semata-mata karena mengharapkan rida dan surga Allah di akhirat.",
-                    "20": "Orang-orang yang bertakwa membantu orang lain bukan karena orang itu berjasa kepadanya yang karena itu ia perlu membalasnya. Ia membantu orang itu semata-mata karena mengharapkan rida dan surga Allah di akhirat.",
-                    "21": "Orang takwa yang membantu orang lain untuk mencari rida Allah itu akhirnya akan memperolehnya. Orang itu terjauh dari neraka, dan pasti masuk surga."
-                }
-            }
+        "11": {
+          "arabic": "وَمَا يُغْنِيْ عَنْهُ مَالُهٗٓ اِذَا تَرَدّٰىٓۙ",
+          "arabic_words": [
+            "وَمَا",
+            "يُغْنِيْ",
+            "عَنْهُ",
+            "مَالُهٗٓ",
+            "اِذَا",
+            "تَرَدّٰىٓۙ"
+          ],
+          "ayah": 11,
+          "footnotes": null,
+          "id": 6069,
+          "juz": 30,
+          "kitabah": "وَمَا يُغْنِيْ عَنْهُ مَالُهٗٓ اِذَا تَرَدّٰىٓۙ",
+          "latin": "Wa mā yugnī ‘anhu māluhū iżā taraddā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " الّيل",
+            "id": 92,
+            "latin": "Al-Lail",
+            "location": "Makkiyah",
+            "num_ayah": 21,
+            "page": 595,
+            "translation": "Malam",
+            "transliteration": "Al-Lail"
+          },
+          "surah_id": 92,
+          "translation": "Hartanya tidak bermanfaat baginya apabila dia telah binasa.",
+          "updated_at": null
         },
-        "tajweed": {
-            "1": [],
-            "2": [
-                {
-                    "class": "ghunnah",
-                    "start": 4,
-                    "end": 6
-                }
-            ],
-            "3": [
-                {
-                    "class": "ikhfa",
-                    "start": 30,
-                    "end": 34
-                }
-            ],
-            "4": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                }
-            ],
-            "5": [
-                {
-                    "class": "ghunnah",
-                    "start": 4,
-                    "end": 6
-                }
-            ],
-            "6": [],
-            "7": [],
-            "8": [
-                {
-                    "class": "ghunnah",
-                    "start": 4,
-                    "end": 6
-                },
-                {
-                    "class": "iqlab",
-                    "start": 11,
-                    "end": 13
-                },
-                {
-                    "class": "iqlab",
-                    "start": 14,
-                    "end": 16
-                }
-            ],
-            "9": [],
-            "10": [],
-            "11": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 27,
-                    "end": 31
-                }
-            ],
-            "12": [
-                {
-                    "class": "ghunnah",
-                    "start": 2,
-                    "end": 4
-                }
-            ],
-            "13": [
-                {
-                    "class": "ghunnah",
-                    "start": 4,
-                    "end": 6
-                },
-                {
-                    "class": "madd-arid-lissukun",
-                    "start": 34,
-                    "end": 36
-                }
-            ],
-            "14": [
-                {
-                    "class": "ikhfa",
-                    "start": 4,
-                    "end": 8
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 20,
-                    "end": 22
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 23,
-                    "end": 25
-                }
-            ],
-            "15": [
-                {
-                    "class": "madd-jaiz",
-                    "start": 13,
-                    "end": 16
-                }
-            ],
-            "16": [],
-            "17": [
-                {
-                    "class": "ghunnah",
-                    "start": 8,
-                    "end": 10
-                }
-            ],
-            "18": [],
-            "19": [
-                {
-                    "class": "ikhfa",
-                    "start": 17,
-                    "end": 21
-                },
-                {
-                    "class": "idgham-bighunnah",
-                    "start": 26,
-                    "end": 31
-                },
-                {
-                    "class": "ikhfa",
-                    "start": 36,
-                    "end": 41
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 41,
-                    "end": 42
-                }
-            ],
-            "20": [
-                {
-                    "class": "qalqalah",
-                    "start": 8,
-                    "end": 9
-                },
-                {
-                    "class": "madd-wajib",
-                    "start": 14,
-                    "end": 16
-                },
-                {
-                    "class": "qalqalah",
-                    "start": 21,
-                    "end": 22
-                }
-            ],
-            "21": []
+        "12": {
+          "arabic": "اِنَّ عَلَيْنَا لَلْهُدٰىۖ",
+          "arabic_words": [
+            "اِنَّ",
+            "عَلَيْنَا",
+            "لَلْهُدٰىۖ"
+          ],
+          "ayah": 12,
+          "footnotes": null,
+          "id": 6070,
+          "juz": 30,
+          "kitabah": "اِنَّ عَلَيْنَا لَلْهُدٰىۖ",
+          "latin": "Inna ‘alainā lal-hudā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " الّيل",
+            "id": 92,
+            "latin": "Al-Lail",
+            "location": "Makkiyah",
+            "num_ayah": 21,
+            "page": 595,
+            "translation": "Malam",
+            "transliteration": "Al-Lail"
+          },
+          "surah_id": 92,
+          "translation": "Sesungguhnya Kamilah yang (berhak) memberi petunjuk.",
+          "updated_at": null
+        },
+        "13": {
+          "arabic": "وَاِنَّ لَنَا لَلْاٰخِرَةَ وَالْاُوْلٰىۗ",
+          "arabic_words": [
+            "وَاِنَّ",
+            "لَنَا",
+            "لَلْاٰخِرَةَ",
+            "وَالْاُوْلٰىۗ"
+          ],
+          "ayah": 13,
+          "footnotes": null,
+          "id": 6071,
+          "juz": 30,
+          "kitabah": "وَاِنَّ لَنَا لَلْاٰخِرَةَ وَالْاُوْلٰىۗ",
+          "latin": "Wa inna lanā lal-ākhirata wal-ūlā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " الّيل",
+            "id": 92,
+            "latin": "Al-Lail",
+            "location": "Makkiyah",
+            "num_ayah": 21,
+            "page": 595,
+            "translation": "Malam",
+            "transliteration": "Al-Lail"
+          },
+          "surah_id": 92,
+          "translation": "Sesungguhnya milik Kamilah akhirat dan dunia.",
+          "updated_at": null
+        },
+        "14": {
+          "arabic": "فَاَنْذَرْتُكُمْ نَارًا تَلَظّٰىۚ",
+          "arabic_words": [
+            "فَاَنْذَرْتُكُمْ",
+            "نَارًا",
+            "تَلَظّٰىۚ"
+          ],
+          "ayah": 14,
+          "footnotes": null,
+          "id": 6072,
+          "juz": 30,
+          "kitabah": "فَاَنْذَرْتُكُمْ نَارًا تَلَظّٰىۚ",
+          "latin": "Fa anżartukum nāran talaẓẓā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " الّيل",
+            "id": 92,
+            "latin": "Al-Lail",
+            "location": "Makkiyah",
+            "num_ayah": 21,
+            "page": 595,
+            "translation": "Malam",
+            "transliteration": "Al-Lail"
+          },
+          "surah_id": 92,
+          "translation": "Aku memperingatkanmu dengan neraka yang menyala-nyala.",
+          "updated_at": null
+        },
+        "15": {
+          "arabic": "لَا يَصْلٰىهَآ اِلَّا الْاَشْقَىۙ",
+          "arabic_words": [
+            "لَا",
+            "يَصْلٰىهَآ",
+            "اِلَّا",
+            "الْاَشْقَىۙ"
+          ],
+          "ayah": 15,
+          "footnotes": null,
+          "id": 6073,
+          "juz": 30,
+          "kitabah": "لَا يَصْلٰىهَآ اِلَّا الْاَشْقَىۙ",
+          "latin": "Lā yaṣlāhā illal-asyqā.",
+          "manzil": 7,
+          "page": 596,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " الّيل",
+            "id": 92,
+            "latin": "Al-Lail",
+            "location": "Makkiyah",
+            "num_ayah": 21,
+            "page": 595,
+            "translation": "Malam",
+            "transliteration": "Al-Lail"
+          },
+          "surah_id": 92,
+          "translation": "Tidak masuk ke dalamnya kecuali orang yang paling celaka,",
+          "updated_at": null
+        },
+        "16": {
+          "arabic": "الَّذِيْ كَذَّبَ وَتَوَلّٰىۗ",
+          "arabic_words": [
+            "الَّذِيْ",
+            "كَذَّبَ",
+            "وَتَوَلّٰىۗ"
+          ],
+          "ayah": 16,
+          "footnotes": null,
+          "id": 6074,
+          "juz": 30,
+          "kitabah": "الَّذِيْ كَذَّبَ وَتَوَلّٰىۗ",
+          "latin": "Allażī każżaba wa tawallā.",
+          "manzil": 7,
+          "page": 596,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " الّيل",
+            "id": 92,
+            "latin": "Al-Lail",
+            "location": "Makkiyah",
+            "num_ayah": 21,
+            "page": 595,
+            "translation": "Malam",
+            "transliteration": "Al-Lail"
+          },
+          "surah_id": 92,
+          "translation": "yang mendustakan (kebenaran) dan berpaling (dari keimanan).",
+          "updated_at": null
+        },
+        "17": {
+          "arabic": "وَسَيُجَنَّبُهَا الْاَتْقَىۙ",
+          "arabic_words": [
+            "وَسَيُجَنَّبُهَا",
+            "الْاَتْقَىۙ"
+          ],
+          "ayah": 17,
+          "footnotes": null,
+          "id": 6075,
+          "juz": 30,
+          "kitabah": "وَسَيُجَنَّبُهَا الْاَتْقَىۙ",
+          "latin": "Wa sayujannabuhal-atqā.",
+          "manzil": 7,
+          "page": 596,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " الّيل",
+            "id": 92,
+            "latin": "Al-Lail",
+            "location": "Makkiyah",
+            "num_ayah": 21,
+            "page": 595,
+            "translation": "Malam",
+            "transliteration": "Al-Lail"
+          },
+          "surah_id": 92,
+          "translation": "Akan dijauhkan darinya (neraka) orang yang paling bertakwa,",
+          "updated_at": null
+        },
+        "18": {
+          "arabic": "الَّذِيْ يُؤْتِيْ مَالَهٗ يَتَزَكّٰىۚ",
+          "arabic_words": [
+            "الَّذِيْ",
+            "يُؤْتِيْ",
+            "مَالَهٗ",
+            "يَتَزَكّٰىۚ"
+          ],
+          "ayah": 18,
+          "footnotes": null,
+          "id": 6076,
+          "juz": 30,
+          "kitabah": "الَّذِيْ يُؤْتِيْ مَالَهٗ يَتَزَكّٰىۚ",
+          "latin": "Allażī yu'tī mālahū yatazakkā.",
+          "manzil": 7,
+          "page": 596,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " الّيل",
+            "id": 92,
+            "latin": "Al-Lail",
+            "location": "Makkiyah",
+            "num_ayah": 21,
+            "page": 595,
+            "translation": "Malam",
+            "transliteration": "Al-Lail"
+          },
+          "surah_id": 92,
+          "translation": "yang menginfakkan hartanya (di jalan Allah) untuk membersihkan (diri dari sifat kikir dan tamak).",
+          "updated_at": null
+        },
+        "19": {
+          "arabic": "وَمَا لِاَحَدٍ عِنْدَهٗ مِنْ نِّعْمَةٍ تُجْزٰىٓۙ",
+          "arabic_words": [
+            "وَمَا",
+            "لِاَحَدٍ",
+            "عِنْدَهٗ",
+            "مِنْ",
+            "نِّعْمَةٍ",
+            "تُجْزٰىٓۙ"
+          ],
+          "ayah": 19,
+          "footnotes": "758) Maksudnya adalah bahwa orang-orang yang bertakwa membantu orang lain bukan karena orang itu berjasa kepadanya sehingga perlu membalasnya, melainkan hanya mengharap rida Allah.",
+          "id": 6077,
+          "juz": 30,
+          "kitabah": "وَمَا لِاَحَدٍ عِنْدَهٗ مِنْ نِّعْمَةٍ تُجْزٰىٓۙ",
+          "latin": "Wa mā li'aḥadin ‘indahū min ni‘matin tujzā.",
+          "manzil": 7,
+          "page": 596,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " الّيل",
+            "id": 92,
+            "latin": "Al-Lail",
+            "location": "Makkiyah",
+            "num_ayah": 21,
+            "page": 595,
+            "translation": "Malam",
+            "transliteration": "Al-Lail"
+          },
+          "surah_id": 92,
+          "translation": "Tidak ada suatu nikmat pun yang diberikan seseorang kepadanya yang harus dibalas,758)",
+          "updated_at": null
+        },
+        "2": {
+          "arabic": "وَالنَّهَارِ اِذَا تَجَلّٰىۙ",
+          "arabic_words": [
+            "وَالنَّهَارِ",
+            "اِذَا",
+            "تَجَلّٰىۙ"
+          ],
+          "ayah": 2,
+          "footnotes": null,
+          "id": 6060,
+          "juz": 30,
+          "kitabah": "وَالنَّهَارِ اِذَا تَجَلّٰىۙ",
+          "latin": "Wan-nahāri iżā tajallā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " الّيل",
+            "id": 92,
+            "latin": "Al-Lail",
+            "location": "Makkiyah",
+            "num_ayah": 21,
+            "page": 595,
+            "translation": "Malam",
+            "transliteration": "Al-Lail"
+          },
+          "surah_id": 92,
+          "translation": "demi siang apabila terang benderang,",
+          "updated_at": null
+        },
+        "20": {
+          "arabic": "اِلَّا ابْتِغَاۤءَ وَجْهِ رَبِّهِ الْاَعْلٰىۚ",
+          "arabic_words": [
+            "اِلَّا",
+            "ابْتِغَاۤءَ",
+            "وَجْهِ",
+            "رَبِّهِ",
+            "الْاَعْلٰىۚ"
+          ],
+          "ayah": 20,
+          "footnotes": null,
+          "id": 6078,
+          "juz": 30,
+          "kitabah": "اِلَّا ابْتِغَاۤءَ وَجْهِ رَبِّهِ الْاَعْلٰىۚ",
+          "latin": "Illabtigā'a wajhi rabbihil-a‘lā.",
+          "manzil": 7,
+          "page": 596,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " الّيل",
+            "id": 92,
+            "latin": "Al-Lail",
+            "location": "Makkiyah",
+            "num_ayah": 21,
+            "page": 595,
+            "translation": "Malam",
+            "transliteration": "Al-Lail"
+          },
+          "surah_id": 92,
+          "translation": "kecuali (dia memberikannya semata-mata) karena mencari keridaan Tuhannya Yang Maha Tinggi.",
+          "updated_at": null
+        },
+        "21": {
+          "arabic": "وَلَسَوْفَ يَرْضٰى ࣖ",
+          "arabic_words": [
+            "وَلَسَوْفَ",
+            "يَرْضٰى ࣖ"
+          ],
+          "ayah": 21,
+          "footnotes": null,
+          "id": 6079,
+          "juz": 30,
+          "kitabah": "وَلَسَوْفَ يَرْضٰى ࣖ",
+          "latin": "Wa lasaufa yarḍā.",
+          "manzil": 7,
+          "page": 596,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " الّيل",
+            "id": 92,
+            "latin": "Al-Lail",
+            "location": "Makkiyah",
+            "num_ayah": 21,
+            "page": 595,
+            "translation": "Malam",
+            "transliteration": "Al-Lail"
+          },
+          "surah_id": 92,
+          "translation": "Sungguh, kelak dia akan mendapatkan kepuasan (menerima balasan amalnya).",
+          "updated_at": null
+        },
+        "3": {
+          "arabic": "وَمَا خَلَقَ الذَّكَرَ وَالْاُنْثٰىٓ ۙ",
+          "arabic_words": [
+            "وَمَا",
+            "خَلَقَ",
+            "الذَّكَرَ",
+            "وَالْاُنْثٰىٓ ۙ"
+          ],
+          "ayah": 3,
+          "footnotes": null,
+          "id": 6061,
+          "juz": 30,
+          "kitabah": "وَمَا خَلَقَ الذَّكَرَ وَالْاُنْثٰىٓ ۙ",
+          "latin": "Wa mā khalaqaż-żakara wal-unṡā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " الّيل",
+            "id": 92,
+            "latin": "Al-Lail",
+            "location": "Makkiyah",
+            "num_ayah": 21,
+            "page": 595,
+            "translation": "Malam",
+            "transliteration": "Al-Lail"
+          },
+          "surah_id": 92,
+          "translation": "dan demi penciptaan laki-laki dan perempuan,",
+          "updated_at": null
+        },
+        "4": {
+          "arabic": "اِنَّ سَعْيَكُمْ لَشَتّٰىۗ",
+          "arabic_words": [
+            "اِنَّ",
+            "سَعْيَكُمْ",
+            "لَشَتّٰىۗ"
+          ],
+          "ayah": 4,
+          "footnotes": null,
+          "id": 6062,
+          "juz": 30,
+          "kitabah": "اِنَّ سَعْيَكُمْ لَشَتّٰىۗ",
+          "latin": "Inna sa‘yakum lasyattā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " الّيل",
+            "id": 92,
+            "latin": "Al-Lail",
+            "location": "Makkiyah",
+            "num_ayah": 21,
+            "page": 595,
+            "translation": "Malam",
+            "transliteration": "Al-Lail"
+          },
+          "surah_id": 92,
+          "translation": "sesungguhnya usahamu benar-benar beraneka ragam.",
+          "updated_at": null
+        },
+        "5": {
+          "arabic": "فَاَمَّا مَنْ اَعْطٰى وَاتَّقٰىۙ",
+          "arabic_words": [
+            "فَاَمَّا",
+            "مَنْ",
+            "اَعْطٰى",
+            "وَاتَّقٰىۙ"
+          ],
+          "ayah": 5,
+          "footnotes": null,
+          "id": 6063,
+          "juz": 30,
+          "kitabah": "فَاَمَّا مَنْ اَعْطٰى وَاتَّقٰىۙ",
+          "latin": "Fa ammā man a‘ṭā wattaqā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " الّيل",
+            "id": 92,
+            "latin": "Al-Lail",
+            "location": "Makkiyah",
+            "num_ayah": 21,
+            "page": 595,
+            "translation": "Malam",
+            "transliteration": "Al-Lail"
+          },
+          "surah_id": 92,
+          "translation": "Siapa yang memberikan (hartanya di jalan Allah) dan bertakwa",
+          "updated_at": null
+        },
+        "6": {
+          "arabic": "وَصَدَّقَ بِالْحُسْنٰىۙ",
+          "arabic_words": [
+            "وَصَدَّقَ",
+            "بِالْحُسْنٰىۙ"
+          ],
+          "ayah": 6,
+          "footnotes": null,
+          "id": 6064,
+          "juz": 30,
+          "kitabah": "وَصَدَّقَ بِالْحُسْنٰىۙ",
+          "latin": "Wa ṣaddaqa bil-ḥusnā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " الّيل",
+            "id": 92,
+            "latin": "Al-Lail",
+            "location": "Makkiyah",
+            "num_ayah": 21,
+            "page": 595,
+            "translation": "Malam",
+            "transliteration": "Al-Lail"
+          },
+          "surah_id": 92,
+          "translation": "serta membenarkan adanya (balasan) yang terbaik (surga),",
+          "updated_at": null
+        },
+        "7": {
+          "arabic": "فَسَنُيَسِّرُهٗ لِلْيُسْرٰىۗ",
+          "arabic_words": [
+            "فَسَنُيَسِّرُهٗ",
+            "لِلْيُسْرٰىۗ"
+          ],
+          "ayah": 7,
+          "footnotes": null,
+          "id": 6065,
+          "juz": 30,
+          "kitabah": "فَسَنُيَسِّرُهٗ لِلْيُسْرٰىۗ",
+          "latin": "Fa sanuyassiruhū lil-yusrā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " الّيل",
+            "id": 92,
+            "latin": "Al-Lail",
+            "location": "Makkiyah",
+            "num_ayah": 21,
+            "page": 595,
+            "translation": "Malam",
+            "transliteration": "Al-Lail"
+          },
+          "surah_id": 92,
+          "translation": "Kami akan melapangkan baginya jalan kemudahan (kebahagiaan).",
+          "updated_at": null
+        },
+        "8": {
+          "arabic": "وَاَمَّا مَنْۢ بَخِلَ وَاسْتَغْنٰىۙ",
+          "arabic_words": [
+            "وَاَمَّا",
+            "مَنْۢ",
+            "بَخِلَ",
+            "وَاسْتَغْنٰىۙ"
+          ],
+          "ayah": 8,
+          "footnotes": null,
+          "id": 6066,
+          "juz": 30,
+          "kitabah": "وَاَمَّا مَنْۢ بَخِلَ وَاسْتَغْنٰىۙ",
+          "latin": "Wa ammā man bakhila wastagnā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " الّيل",
+            "id": 92,
+            "latin": "Al-Lail",
+            "location": "Makkiyah",
+            "num_ayah": 21,
+            "page": 595,
+            "translation": "Malam",
+            "transliteration": "Al-Lail"
+          },
+          "surah_id": 92,
+          "translation": "Adapun orang yang kikir dan merasa dirinya cukup (tidak perlu pertolongan Allah)",
+          "updated_at": null
+        },
+        "9": {
+          "arabic": "وَكَذَّبَ بِالْحُسْنٰىۙ",
+          "arabic_words": [
+            "وَكَذَّبَ",
+            "بِالْحُسْنٰىۙ"
+          ],
+          "ayah": 9,
+          "footnotes": null,
+          "id": 6067,
+          "juz": 30,
+          "kitabah": "وَكَذَّبَ بِالْحُسْنٰىۙ",
+          "latin": "Wa każżaba bil-ḥusnā.",
+          "manzil": 7,
+          "page": 595,
+          "quarter_hizb": 60.25,
+          "surah": {
+            "arabic": " الّيل",
+            "id": 92,
+            "latin": "Al-Lail",
+            "location": "Makkiyah",
+            "num_ayah": 21,
+            "page": 595,
+            "translation": "Malam",
+            "transliteration": "Al-Lail"
+          },
+          "surah_id": 92,
+          "translation": "serta mendustakan (balasan) yang terbaik,",
+          "updated_at": null
         }
+      },
+      "surah": {
+        "arabic": " الّيل",
+        "id": 92,
+        "latin": "Al-Lail",
+        "location": "Makkiyah",
+        "num_ayah": 21,
+        "page": 595,
+        "translation": "Malam",
+        "transliteration": "Al-Lail"
+      }
+    },
+    "name": " الّيل",
+    "name_latin": "Al-Lail",
+    "number": "92",
+    "number_of_ayah": "21",
+    "tafsir": {
+      "id": {
+        "text": {
+          "1": "Allah bersumpah dengan malam apabila menutupi, yaitu ketika malam sudah merata menutupi alam ini. Ini adalah waktu isya yaitu ketika cahaya merah sudah hilang di ufuk barat. Waktu itu manusia pada umumnya sudah mengakhiri aktivitasnya, dan ingin istirahat dan pergi tidur. Kemudian Allah bersumpah dengan aktivitas alam sebaliknya, yaitu siang ketika terang benderang. Waktu itu adalah waktu duha ketika cahaya matahari sudah merata menyinari alam ini, yang kontras dengan malam yang baru saja berakhir, dan manusia mulai bekerja.",
+          "10": "Sebaliknya, ada manusia yang bertingkah laku sebaliknya. Ia bakhil, pelit, tidak mau menolong antar sesama, apalagi mengeluarkan kewajibannya yaitu zakat. Di samping itu, ia sudah merasa cukup segala-galanya. Oleh karena itu, ia merasa tidak memerlukan orang lain bahkan Allah. Akibatnya, ia sombong dan tidak mengakui nikmat-nikmat Allah yang telah ia terima dan tidak mengharapkan nikmat-nikmat itu. Akibatnya ia tidak mengindahkan aturan-aturan Allah. Orang itu akan dimudahkan Allah menuju kesulitan, baik kesulitan di dunia maupun di akhirat. Kesulitan di dunia misalnya kejatuhan, penyakit, kecelakaan, musibah, dan sebagainya. Kesulitan di akhirat adalah ketersiksaan yang puncaknya adalah neraka.\n\nManusia, bila sudah mati tanpa memiliki amal dan kemudian masuk neraka di akhirat, maka harta benda dan kekayaan mereka tidak berguna apa pun. Hal itu karena harta itu tidak akan bisa digunakan untuk menebus dosa-dosa mereka.",
+          "11": "Sebaliknya, ada manusia yang bertingkah laku sebaliknya. Ia bakhil, pelit, tidak mau menolong antar sesama, apalagi mengeluarkan kewajibannya yaitu zakat. Di samping itu, ia sudah merasa cukup segala-galanya. Oleh karena itu, ia merasa tidak memerlukan orang lain bahkan Allah. Akibatnya, ia sombong dan tidak mengakui nikmat-nikmat Allah yang telah ia terima dan tidak mengharapkan nikmat-nikmat itu. Akibatnya ia tidak mengindahkan aturan-aturan Allah. Orang itu akan dimudahkan Allah menuju kesulitan, baik kesulitan di dunia maupun di akhirat. Kesulitan di dunia misalnya kejatuhan, penyakit, kecelakaan, musibah, dan sebagainya. Kesulitan di akhirat adalah ketersiksaan yang puncaknya adalah neraka.\n\nManusia, bila sudah mati tanpa memiliki amal dan kemudian masuk neraka di akhirat, maka harta benda dan kekayaan mereka tidak berguna apa pun. Hal itu karena harta itu tidak akan bisa digunakan untuk menebus dosa-dosa mereka.",
+          "12": "Allah menegaskan bahwa Ia berkewajiban menunjuki manusia mana jalan yang benar dan mana jalan yang salah, mana yang baik dan mana yang buruk, sebagaimana dinyatakan-Nya dalam ayat lain:\n\nDan apabila orang-orang yang beriman kepada ayat-ayat Kami datang kepadamu, maka katakanlah, \"Salamun 'alaikum (selamat sejahtera untuk kamu).\" Tuhanmu telah menetapkan sifat kasih sayang pada diri-Nya, (yaitu) barang siapa berbuat kejahatan di antara kamu karena kebodohan, kemudian dia bertobat setelah itu dan memperbaiki diri, maka Dia Maha Pengampun, Maha Penyayang. (al-An'am/6: 54)",
+          "13": "Allah juga pemilik alam ini, baik alam akhirat maupun alam dunia. Bila Allah pemilik segala-galanya, maka tiada jalan bagi manusia selain meminta semuanya itu kepada-Nya dengan jalan mengimani dan bertakwa kepada-Nya.",
+          "14": "Di samping Allah telah menunjuki manusia jalan yang benar, Ia juga memperingatkan manusia tentang adanya neraka yang senantiasa menyala-nyala. Penghuni neraka itu adalah mereka yang paling durhaka, yaitu orang-orang yang senantiasa memandang dusta wahyu-wahyu yang disampaikan kepadanya, dan karena itu tidak mau mengimaninya dan menjalankannya.",
+          "15": "Di samping Allah telah menunjuki manusia jalan yang benar, Ia juga memperingatkan manusia tentang adanya neraka yang senantiasa menyala-nyala. Penghuni neraka itu adalah mereka yang paling durhaka, yaitu orang-orang yang senantiasa memandang dusta wahyu-wahyu yang disampaikan kepadanya, dan karena itu tidak mau mengimaninya dan menjalankannya.",
+          "16": "Di samping Allah telah menunjuki manusia jalan yang benar, Ia juga memperingatkan manusia tentang adanya neraka yang senantiasa menyala-nyala. Penghuni neraka itu adalah mereka yang paling durhaka, yaitu orang-orang yang senantiasa memandang dusta wahyu-wahyu yang disampaikan kepadanya, dan karena itu tidak mau mengimaninya dan menjalankannya.",
+          "17": "Sebaliknya adalah orang yang takwa, yaitu orang yang memberikan kekayaannya untuk membantu orang lain untuk menyucikan dirinya. Orang yang takwa itu akan terjauh dari neraka. Contoh orang yang paling takwa adalah Abu Bakar as-siddiq yang telah menggunakan seluruh kekayaannya untuk memerdekakan orang-orang lemah dan perempuan-perempuan yang masuk Islam dan membantu mereka.",
+          "18": "Sebaliknya adalah orang yang takwa, yaitu orang yang memberikan kekayaannya untuk membantu orang lain untuk menyucikan dirinya. Orang yang takwa itu akan terjauh dari neraka. Contoh orang yang paling takwa adalah Abu Bakar as-siddiq yang telah menggunakan seluruh kekayaannya untuk memerdekakan orang-orang lemah dan perempuan-perempuan yang masuk Islam dan membantu mereka.",
+          "19": "Orang-orang yang bertakwa membantu orang lain bukan karena orang itu berjasa kepadanya yang karena itu ia perlu membalasnya. Ia membantu orang itu semata-mata karena mengharapkan rida dan surga Allah di akhirat.",
+          "2": "Allah bersumpah dengan malam apabila menutupi, yaitu ketika malam sudah merata menutupi alam ini. Ini adalah waktu isya yaitu ketika cahaya merah sudah hilang di ufuk barat. Waktu itu manusia pada umumnya sudah mengakhiri aktivitasnya, dan ingin istirahat dan pergi tidur. Kemudian Allah bersumpah dengan aktivitas alam sebaliknya, yaitu siang ketika terang benderang. Waktu itu adalah waktu duha ketika cahaya matahari sudah merata menyinari alam ini, yang kontras dengan malam yang baru saja berakhir, dan manusia mulai bekerja.",
+          "20": "Orang-orang yang bertakwa membantu orang lain bukan karena orang itu berjasa kepadanya yang karena itu ia perlu membalasnya. Ia membantu orang itu semata-mata karena mengharapkan rida dan surga Allah di akhirat.",
+          "21": "Orang takwa yang membantu orang lain untuk mencari rida Allah itu akhirnya akan memperolehnya. Orang itu terjauh dari neraka, dan pasti masuk surga.",
+          "3": "Selanjutnya, Allah bersumpah dengan laki-laki dan perempuan yang telah diciptakan-Nya. Ini adalah juga dua makhluk yang berlawanan jenis dan kodratnya.",
+          "4": "Setelah bersumpah dengan dua-dua makhluk-Nya yang berlawanan jenis dan sifatnya, Allah menegaskan bahwa perbuatan atau tingkah laku manusia itu memang bermacam-macam. Perbedaan itu terjadi karena perbedaan kemauannya, apakah mengikuti potensi positifnya ataukah mengikuti potensi negatifnya.",
+          "5": "Dalam ayat ini, Allah menerangkan adanya tiga tingkah laku manusia. Pertama, suka memberi, yaitu menolong antara sesama manusia. Ia tidak hanya mengeluarkan zakat kekayaannya, yang merupakan kewajiban, tetapi juga berinfak, bersedekah, dan sebagainya yang bukan wajib. Kedua, bertakwa, yaitu takut mengabaikan perintah-Nya atau melanggar larangan-Nya. \n\nKetiga, membenarkan kebaikan Allah, yaitu mengakui nikmat-nikmat yang telah diberikan kepadanya lalu mensyukurinya. Nikmat terbesar Allah yang ia akui adalah surga. Oleh karena itu, ia tidak segan-segan beramal di dunia untuk memperolehnya, di antaranya membantu antara sesama manusia.\n\nKepada mereka yang melakukan tiga aspek perbuatan baik di atas, Allah akan memberikan kemudahan bagi mereka, yaitu kemudahan untuk memperoleh keberuntungan di dunia maupun di akhirat.",
+          "6": "Dalam ayat ini, Allah menerangkan adanya tiga tingkah laku manusia. Pertama, suka memberi, yaitu menolong antara sesama manusia. Ia tidak hanya mengeluarkan zakat kekayaannya, yang merupakan kewajiban, tetapi juga berinfak, bersedekah, dan sebagainya yang bukan wajib. Kedua, bertakwa, yaitu takut mengabaikan perintah-Nya atau melanggar larangan-Nya. \n\nKetiga, membenarkan kebaikan Allah, yaitu mengakui nikmat-nikmat yang telah diberikan kepadanya lalu mensyukurinya. Nikmat terbesar Allah yang ia akui adalah surga. Oleh karena itu, ia tidak segan-segan beramal di dunia untuk memperolehnya, di antaranya membantu antara sesama manusia.\n\nKepada mereka yang melakukan tiga aspek perbuatan baik di atas, Allah akan memberikan kemudahan bagi mereka, yaitu kemudahan untuk memperoleh keberuntungan di dunia maupun di akhirat.",
+          "7": "Dalam ayat ini, Allah menerangkan adanya tiga tingkah laku manusia. Pertama, suka memberi, yaitu menolong antara sesama manusia. Ia tidak hanya mengeluarkan zakat kekayaannya, yang merupakan kewajiban, tetapi juga berinfak, bersedekah, dan sebagainya yang bukan wajib. Kedua, bertakwa, yaitu takut mengabaikan perintah-Nya atau melanggar larangan-Nya. \n\nKetiga, membenarkan kebaikan Allah, yaitu mengakui nikmat-nikmat yang telah diberikan kepadanya lalu mensyukurinya. Nikmat terbesar Allah yang ia akui adalah surga. Oleh karena itu, ia tidak segan-segan beramal di dunia untuk memperolehnya, di antaranya membantu antara sesama manusia.\n\nKepada mereka yang melakukan tiga aspek perbuatan baik di atas, Allah akan memberikan kemudahan bagi mereka, yaitu kemudahan untuk memperoleh keberuntungan di dunia maupun di akhirat.",
+          "8": "Sebaliknya, ada manusia yang bertingkah laku sebaliknya. Ia bakhil, pelit, tidak mau menolong antar sesama, apalagi mengeluarkan kewajibannya yaitu zakat. Di samping itu, ia sudah merasa cukup segala-galanya. Oleh karena itu, ia merasa tidak memerlukan orang lain bahkan Allah. Akibatnya, ia sombong dan tidak mengakui nikmat-nikmat Allah yang telah ia terima dan tidak mengharapkan nikmat-nikmat itu. Akibatnya ia tidak mengindahkan aturan-aturan Allah. Orang itu akan dimudahkan Allah menuju kesulitan, baik kesulitan di dunia maupun di akhirat. Kesulitan di dunia misalnya kejatuhan, penyakit, kecelakaan, musibah, dan sebagainya. Kesulitan di akhirat adalah ketersiksaan yang puncaknya adalah neraka.\n\nManusia, bila sudah mati tanpa memiliki amal dan kemudian masuk neraka di akhirat, maka harta benda dan kekayaan mereka tidak berguna apa pun. Hal itu karena harta itu tidak akan bisa digunakan untuk menebus dosa-dosa mereka.",
+          "9": "Sebaliknya, ada manusia yang bertingkah laku sebaliknya. Ia bakhil, pelit, tidak mau menolong antar sesama, apalagi mengeluarkan kewajibannya yaitu zakat. Di samping itu, ia sudah merasa cukup segala-galanya. Oleh karena itu, ia merasa tidak memerlukan orang lain bahkan Allah. Akibatnya, ia sombong dan tidak mengakui nikmat-nikmat Allah yang telah ia terima dan tidak mengharapkan nikmat-nikmat itu. Akibatnya ia tidak mengindahkan aturan-aturan Allah. Orang itu akan dimudahkan Allah menuju kesulitan, baik kesulitan di dunia maupun di akhirat. Kesulitan di dunia misalnya kejatuhan, penyakit, kecelakaan, musibah, dan sebagainya. Kesulitan di akhirat adalah ketersiksaan yang puncaknya adalah neraka.\n\nManusia, bila sudah mati tanpa memiliki amal dan kemudian masuk neraka di akhirat, maka harta benda dan kekayaan mereka tidak berguna apa pun. Hal itu karena harta itu tidak akan bisa digunakan untuk menebus dosa-dosa mereka."
+        }
+      }
+    },
+    "tajweed": {
+      "1": [],
+      "10": [],
+      "11": [
+        {
+          "class": "madd-jaiz",
+          "end": 31,
+          "start": 27
+        }
+      ],
+      "12": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        }
+      ],
+      "13": [
+        {
+          "class": "ghunnah",
+          "end": 6,
+          "start": 4
+        },
+        {
+          "class": "madd-arid-lissukun",
+          "end": 36,
+          "start": 34
+        }
+      ],
+      "14": [
+        {
+          "class": "ikhfa",
+          "end": 8,
+          "start": 4
+        },
+        {
+          "class": "ikhfa",
+          "end": 22,
+          "start": 20
+        },
+        {
+          "class": "ikhfa",
+          "end": 25,
+          "start": 23
+        }
+      ],
+      "15": [
+        {
+          "class": "madd-jaiz",
+          "end": 16,
+          "start": 13
+        }
+      ],
+      "16": [],
+      "17": [
+        {
+          "class": "ghunnah",
+          "end": 10,
+          "start": 8
+        }
+      ],
+      "18": [],
+      "19": [
+        {
+          "class": "ikhfa",
+          "end": 21,
+          "start": 17
+        },
+        {
+          "class": "idgham-bighunnah",
+          "end": 31,
+          "start": 26
+        },
+        {
+          "class": "ikhfa",
+          "end": 41,
+          "start": 36
+        },
+        {
+          "class": "qalqalah",
+          "end": 42,
+          "start": 41
+        }
+      ],
+      "2": [
+        {
+          "class": "ghunnah",
+          "end": 6,
+          "start": 4
+        }
+      ],
+      "20": [
+        {
+          "class": "qalqalah",
+          "end": 9,
+          "start": 8
+        },
+        {
+          "class": "madd-wajib",
+          "end": 16,
+          "start": 14
+        },
+        {
+          "class": "qalqalah",
+          "end": 22,
+          "start": 21
+        }
+      ],
+      "21": [],
+      "3": [
+        {
+          "class": "ikhfa",
+          "end": 34,
+          "start": 30
+        }
+      ],
+      "4": [
+        {
+          "class": "ghunnah",
+          "end": 4,
+          "start": 2
+        }
+      ],
+      "5": [
+        {
+          "class": "ghunnah",
+          "end": 6,
+          "start": 4
+        }
+      ],
+      "6": [],
+      "7": [],
+      "8": [
+        {
+          "class": "ghunnah",
+          "end": 6,
+          "start": 4
+        },
+        {
+          "class": "iqlab",
+          "end": 13,
+          "start": 11
+        },
+        {
+          "class": "iqlab",
+          "end": 16,
+          "start": 14
+        }
+      ],
+      "9": []
+    },
+    "tajweed_basic": {
+      "1": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "8ca670a64f6c60fee9a86a492261dd08040bafc9e93645e38cfffb2ceea617d9",
+          "ayah": 1,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 92
+        },
+        "payload_sha256": "2b2b150e444463e2f8e3a1947b92e39af3979890dff20639124201416b646a39",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "10": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "b4fc2f0372f6236c0a0e88e2d3ca6f69e9d1a68a41a31e728333e7a263a3b137",
+          "ayah": 10,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 92
+        },
+        "payload_sha256": "e41084b836e1a65296ef717cf81be1ab4cf3b843f2b27f50c6091addf856fa03",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "11": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 19,
+              "rule": "izhar-halqi",
+              "start": 17
+            }
+          ],
+          "arabic_sha256": "90aedc7c3634f6340c4e49ecf640281cd11e7cc193cad28c112d8e65b030f573",
+          "ayah": 11,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 92
+        },
+        "payload_sha256": "5e8648a3da01ad87b73ad105a863c484b4c0cd53a21569915fed3e603775c5de",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "12": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            }
+          ],
+          "arabic_sha256": "d1dc2cf5b93752c78ec0509727e8abf1d322b1fa011ed66ef9c4fdabd984ca48",
+          "ayah": 12,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 92
+        },
+        "payload_sha256": "662d77595d8856a59982b91dc959a82a031caf72cdba31e687efb68fc0dd3660",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "13": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 7,
+              "rule": "ghunnah",
+              "start": 4
+            }
+          ],
+          "arabic_sha256": "0cab357a51f71c866a1d309abafe7cb6dd62bb09b6732b0e82303a8a108c1e60",
+          "ayah": 13,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 92
+        },
+        "payload_sha256": "75e5093d9c452067bf8c26559a4219beddab249358f3b8c8672f1309e52b2501",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "14": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 6,
+              "rule": "ikhfa",
+              "start": 4
+            },
+            {
+              "end": 16,
+              "rule": "izhar-syafawi",
+              "start": 14
+            }
+          ],
+          "arabic_sha256": "dbf5b24c038983ac0ff0da665b73460d31cd13057f041e03d22f5433972fc681",
+          "ayah": 14,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 92
+        },
+        "payload_sha256": "510b169bdbe417a01ef9a61374820fa7b7cdf39ef53ade288b225aadc7b748d3",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "15": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "531d4572b7ac96468a9e456b00101f596a0077489085d2cbd5b0359c4b2d8c10",
+          "ayah": 15,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 92
+        },
+        "payload_sha256": "b34978d775da6d679d6227a4acaac725461baf2bf03c05ce29439c46862069af",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "16": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "eeb39c132236d12e0475ae215a75a319eeb5c983718360f000c4164b9aec005c",
+          "ayah": 16,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 92
+        },
+        "payload_sha256": "4bb11f26f0ca45a05ccf291ba03453ed27d63b04105202df72c7181aa710adb6",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "17": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 11,
+              "rule": "ghunnah",
+              "start": 8
+            }
+          ],
+          "arabic_sha256": "5a548d078141ed75c72d3a0a4b2a2c3f654585cc4d596d326e258e0fd9f5785c",
+          "ayah": 17,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 92
+        },
+        "payload_sha256": "11d51aed0c98f3d718730a5b21d7dd035c7b29b7a0fac99493569bc96e01b8b8",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "18": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "1bbddbd8e9e8df541717ac4e70c4e137e8e1ea789e5754af2d9a4f2bd700b712",
+          "ayah": 18,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 92
+        },
+        "payload_sha256": "84085de40cb55a67b244e4c7d1cd8d9be19096a87cea7c22e8ded7dd5803e4cd",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "19": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 14,
+              "rule": "izhar-halqi",
+              "start": 12
+            },
+            {
+              "end": 19,
+              "rule": "ikhfa",
+              "start": 17
+            },
+            {
+              "end": 32,
+              "rule": "idgham-bighunnah",
+              "start": 26
+            },
+            {
+              "end": 38,
+              "rule": "ikhfa",
+              "start": 36
+            }
+          ],
+          "arabic_sha256": "55f19532dde4ae76388e3439172939e7d3afdea0aa0777b7e4da2662988a682d",
+          "ayah": 19,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 92
+        },
+        "payload_sha256": "3851078a75bb594a8ebde2ea094d76a1674868bcf512864b8b6611e0a4b50230",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "2": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 7,
+              "rule": "ghunnah",
+              "start": 4
+            }
+          ],
+          "arabic_sha256": "2c1558c605645d841f06fa781ea18a3c6641f94080a77b17beecbea85a4e6bff",
+          "ayah": 2,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 92
+        },
+        "payload_sha256": "7537159db1155791c66bcb37d7e0c6724240f7c49f34750a4151bf0c434980d7",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "20": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "f9aa242002bacd2f64a3b0426d40d6a1b1291ca180368a0a53ae066f4f424daa",
+          "ayah": 20,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 92
+        },
+        "payload_sha256": "1e578b24d19eaba1fdad4dbf80463868f486b24baa8b150598ab14102543b8d7",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "21": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "1b12376197ad3d32ff9d2acbc33e218043e8a3f756d1ee332f6ceb8719681369",
+          "ayah": 21,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 92
+        },
+        "payload_sha256": "0a449702efa24619449137343d60337af7472dab0a391fcdd677211409a24915",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "3": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "267679b5e351db420c578e2942710ab63f776a9d5c1736dd37aacfb84c8141d8",
+          "ayah": 3,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 92
+        },
+        "payload_sha256": "615129cb4ad364f45ed4833d5e83fed563bab7bd00dd3be6197605a5c288b61e",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "4": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 5,
+              "rule": "ghunnah",
+              "start": 2
+            },
+            {
+              "end": 16,
+              "rule": "izhar-syafawi",
+              "start": 14
+            }
+          ],
+          "arabic_sha256": "bdc7a21c5fe486334c1158e1d7cfb491671888e34c092fd3f3e4bba7e483ccc5",
+          "ayah": 4,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 92
+        },
+        "payload_sha256": "4fa8be73d6cbd0ca54f5fc106631ed37f85425b3e47d04e496709e1d58bfcc92",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "5": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 7,
+              "rule": "ghunnah",
+              "start": 4
+            }
+          ],
+          "arabic_sha256": "15a9c4f6eb5f0b0d31f70c243333ea629ebaf57cb25afc24a3922cce258abb0a",
+          "ayah": 5,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 92
+        },
+        "payload_sha256": "385d97e1413208c03afc4854457a3b49579cf0000a7c0045c762a6229eabceb6",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "6": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "454451bc1c3ead0a3ea314ffb4fbaa977acb1f75c0631f77a8da9b842e9aa6ba",
+          "ayah": 6,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 92
+        },
+        "payload_sha256": "c64d0af8456c99b86748aba5d298f8b39333d8aef4f57fa2f09f4032a4327ad8",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "7": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "5b34b8a45857e8f92ad9c120585c39678a420cc1a6be8a449b84fc636992d977",
+          "ayah": 7,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 92
+        },
+        "payload_sha256": "91f5bfddc710fe166c6978f876fc69e902aaeb01c5efcff9b2d6c5d6afbf5052",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "8": {
+        "certified": false,
+        "payload": {
+          "annotations": [
+            {
+              "end": 7,
+              "rule": "ghunnah",
+              "start": 4
+            },
+            {
+              "end": 14,
+              "rule": "iqlab",
+              "start": 11
+            }
+          ],
+          "arabic_sha256": "d66c580e760cc659d350470c3ab82e124b216d56499587bca89d56cf6069fe13",
+          "ayah": 8,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 92
+        },
+        "payload_sha256": "7bbf22cf653f7bbd6de3a23f73310c32ae8239d08bee26dd5738b398cb6fb898",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      },
+      "9": {
+        "certified": false,
+        "payload": {
+          "annotations": [],
+          "arabic_sha256": "57730cea9c76919854404676e3159f8d4e25ae410be5c745177bdf682c18ac16",
+          "ayah": 9,
+          "boundary_policy": "base-plus-marks-v1",
+          "context": "cross-word-wasal-potential; no-cross-ayah",
+          "generator_sha256": "0587f5cbda2e1daab688a3d61545c6a002a83c5e33bab507e3e1209b4873a381",
+          "generator_version": "basic-reference-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "disallow",
+          "reference": "Hafs an Asim via Ash-Shatibiyyah",
+          "reference_document": "docs/quran-basic-tajweed.md",
+          "surah": 92
+        },
+        "payload_sha256": "71d47caccd7589513326bdd092320e9b51247f0f42eef98cfdbbaeb77c56d1f1",
+        "schema": "quran-basic-annotation/1",
+        "scholarly": null,
+        "state": "basic-reference-partial"
+      }
+    },
+    "text": {
+      "1": "وَالَّيْلِ اِذَا يَغْشٰىۙ",
+      "10": "فَسَنُيَسِّرُهٗ لِلْعُسْرٰىۗ",
+      "11": "وَمَا يُغْنِيْ عَنْهُ مَالُهٗٓ اِذَا تَرَدّٰىٓۙ",
+      "12": "اِنَّ عَلَيْنَا لَلْهُدٰىۖ",
+      "13": "وَاِنَّ لَنَا لَلْاٰخِرَةَ وَالْاُوْلٰىۗ",
+      "14": "فَاَنْذَرْتُكُمْ نَارًا تَلَظّٰىۚ",
+      "15": "لَا يَصْلٰىهَآ اِلَّا الْاَشْقَىۙ",
+      "16": "الَّذِيْ كَذَّبَ وَتَوَلّٰىۗ",
+      "17": "وَسَيُجَنَّبُهَا الْاَتْقَىۙ",
+      "18": "الَّذِيْ يُؤْتِيْ مَالَهٗ يَتَزَكّٰىۚ",
+      "19": "وَمَا لِاَحَدٍ عِنْدَهٗ مِنْ نِّعْمَةٍ تُجْزٰىٓۙ",
+      "2": "وَالنَّهَارِ اِذَا تَجَلّٰىۙ",
+      "20": "اِلَّا ابْتِغَاۤءَ وَجْهِ رَبِّهِ الْاَعْلٰىۚ",
+      "21": "وَلَسَوْفَ يَرْضٰى ࣖ",
+      "3": "وَمَا خَلَقَ الذَّكَرَ وَالْاُنْثٰىٓ ۙ",
+      "4": "اِنَّ سَعْيَكُمْ لَشَتّٰىۗ",
+      "5": "فَاَمَّا مَنْ اَعْطٰى وَاتَّقٰىۙ",
+      "6": "وَصَدَّقَ بِالْحُسْنٰىۙ",
+      "7": "فَسَنُيَسِّرُهٗ لِلْيُسْرٰىۗ",
+      "8": "وَاَمَّا مَنْۢ بَخِلَ وَاسْتَغْنٰىۙ",
+      "9": "وَكَذَّبَ بِالْحُسْنٰىۙ"
+    },
+    "translations": {
+      "en": {
+        "name": " al-Lail ",
+        "text": {
+          "1": "By the night as it covers.",
+          "10": "We will ease his way towards difficulty.",
+          "11": "And his money will not avail him when he plummets.",
+          "12": "It is upon Us to guide.",
+          "13": "And to Us belong the Last and the First.",
+          "14": "I have warned you of a Fierce Blaze.",
+          "15": "None will burn in it except the very wicked.",
+          "16": "He who denies and turns away.",
+          "17": "But the devout will avoid it.",
+          "18": "He who gives his money to become pure.",
+          "19": "Seeking no favor in return.",
+          "2": "And the day as it reveals.",
+          "20": "Only seeking the acceptance of his Lord, the Most High.",
+          "21": "And he will be satisfied.",
+          "3": "And He who created the male and the female.",
+          "4": "Your endeavors are indeed diverse.",
+          "5": "As for him who gives and is righteous.",
+          "6": "And confirms goodness.",
+          "7": "We will ease his way towards ease.",
+          "8": "But as for him who is stingy and complacent.",
+          "9": "And denies goodness."
+        }
+      },
+      "id": {
+        "name": "Malam",
+        "text": {
+          "1": "Demi malam apabila menutupi (cahaya siang),",
+          "10": "Kami akan memudahkannya menuju jalan kesengsaraan.",
+          "11": "Hartanya tidak bermanfaat baginya apabila dia telah binasa.",
+          "12": "Sesungguhnya Kamilah yang (berhak) memberi petunjuk.",
+          "13": "Sesungguhnya milik Kamilah akhirat dan dunia.",
+          "14": "Aku memperingatkanmu dengan neraka yang menyala-nyala.",
+          "15": "Tidak masuk ke dalamnya kecuali orang yang paling celaka,",
+          "16": "yang mendustakan (kebenaran) dan berpaling (dari keimanan).",
+          "17": "Akan dijauhkan darinya (neraka) orang yang paling bertakwa,",
+          "18": "yang menginfakkan hartanya (di jalan Allah) untuk membersihkan (diri dari sifat kikir dan tamak).",
+          "19": "Tidak ada suatu nikmat pun yang diberikan seseorang kepadanya yang harus dibalas,758)",
+          "2": "demi siang apabila terang benderang,",
+          "20": "kecuali (dia memberikannya semata-mata) karena mencari keridaan Tuhannya Yang Maha Tinggi.",
+          "21": "Sungguh, kelak dia akan mendapatkan kepuasan (menerima balasan amalnya).",
+          "3": "dan demi penciptaan laki-laki dan perempuan,",
+          "4": "sesungguhnya usahamu benar-benar beraneka ragam.",
+          "5": "Siapa yang memberikan (hartanya di jalan Allah) dan bertakwa",
+          "6": "serta membenarkan adanya (balasan) yang terbaik (surga),",
+          "7": "Kami akan melapangkan baginya jalan kemudahan (kebahagiaan).",
+          "8": "Adapun orang yang kikir dan merasa dirinya cukup (tidak perlu pertolongan Allah)",
+          "9": "serta mendustakan (balasan) yang terbaik,"
+        }
+      }
     }
+  }
 }
