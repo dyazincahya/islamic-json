@@ -2,6 +2,8 @@
 
 Data Al-Qur'an dari Kementerian Agama Republik Indonesia, termasuk indeks surah dan juz serta file surah individual. Setiap data surah memuat teks Arab, terjemahan Indonesia dan English, serta tafsir Kemenag.
 
+Dokumentasi lengkap tentang asal data, struktur JSON, sumber dan lapisan anotasi tajweed, konteks bacaan, validasi, keterbatasan, serta atribusi tersedia di [README dataset Kemenag](ministry-of-religion-of-the-republic-of-indonesia/README.md).
+
 ## Files
 
 - `ministry-of-religion-of-the-republic-of-indonesia/surah.json` — indeks 114 surah.
