@@ -1704,6 +1704,4389 @@
         "state": "basic-reference-partial"
       }
     },
+    "tajweed_reference": {
+      "1": {
+        "arabic_sha256": "fde13269b454a4bbfa4c3255f26f10aab4ab7134ca7517b11f46fc01f0759725",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT69"
+              ],
+              "contexts": [
+                "ibtida",
+                "wasal"
+              ],
+              "id": "consonants-88-1-22-hamzat-wasl-IBTIDA, WASAL",
+              "references": [
+                {
+                  "ayah": 1,
+                  "exact": "ا",
+                  "range_utf16": [
+                    22,
+                    23
+                  ],
+                  "surah": 88,
+                  "text_sha256": "fde13269b454a4bbfa4c3255f26f10aab4ab7134ca7517b11f46fc01f0759725"
+                }
+              ],
+              "rule_id": "hamzat-wasl"
+            },
+            {
+              "citations": [
+                "AT44"
+              ],
+              "contexts": [
+                "wasal",
+                "ibtida"
+              ],
+              "id": "consonants-88-1-23-lam-moon-WASAL, IBTIDA",
+              "references": [
+                {
+                  "ayah": 1,
+                  "exact": "لْغَ",
+                  "range_utf16": [
+                    23,
+                    27
+                  ],
+                  "surah": 88,
+                  "text_sha256": "fde13269b454a4bbfa4c3255f26f10aab4ab7134ca7517b11f46fc01f0759725"
+                }
+              ],
+              "rule_id": "lam-moon"
+            },
+            {
+              "citations": [
+                "AT108"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-1-17-madd-arid",
+              "references": [
+                {
+                  "ayah": 1,
+                  "exact": "يْ",
+                  "range_utf16": [
+                    17,
+                    19
+                  ],
+                  "surah": 88,
+                  "text_sha256": "fde13269b454a4bbfa4c3255f26f10aab4ab7134ca7517b11f46fc01f0759725"
+                }
+              ],
+              "rule_id": "madd-arid"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "madd-88-1-17-madd-natural",
+              "references": [
+                {
+                  "ayah": 1,
+                  "exact": "يْ",
+                  "range_utf16": [
+                    17,
+                    19
+                  ],
+                  "surah": 88,
+                  "text_sha256": "fde13269b454a4bbfa4c3255f26f10aab4ab7134ca7517b11f46fc01f0759725"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-1-27-madd-natural",
+              "references": [
+                {
+                  "ayah": 1,
+                  "exact": "ا",
+                  "range_utf16": [
+                    27,
+                    28
+                  ],
+                  "surah": 88,
+                  "text_sha256": "fde13269b454a4bbfa4c3255f26f10aab4ab7134ca7517b11f46fc01f0759725"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-1-7-madd-natural",
+              "references": [
+                {
+                  "ayah": 1,
+                  "exact": "تٰ",
+                  "range_utf16": [
+                    7,
+                    9
+                  ],
+                  "surah": 88,
+                  "text_sha256": "fde13269b454a4bbfa4c3255f26f10aab4ab7134ca7517b11f46fc01f0759725"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 1,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "d32211b54e64402dde6073538ae6b15bcd414181c5c2d8f09a99138ec12a8ae2",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "10": {
+        "arabic_sha256": "2bfdcc550384356078cafdb50cb33d3f844308f2bdc1e29e9dfc93a8102378b8",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT35"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-10-10-izhar-halqi-WASAL",
+              "references": [
+                {
+                  "ayah": 10,
+                  "exact": "ةٍ عَ",
+                  "range_utf16": [
+                    10,
+                    15
+                  ],
+                  "surah": 88,
+                  "text_sha256": "2bfdcc550384356078cafdb50cb33d3f844308f2bdc1e29e9dfc93a8102378b8"
+                }
+              ],
+              "rule_id": "izhar-halqi"
+            },
+            {
+              "citations": [
+                "AT36"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-10-20-idgham-bilaghunnah-WASAL",
+              "references": [
+                {
+                  "ayah": 10,
+                  "exact": "ةٍۙ",
+                  "range_utf16": [
+                    20,
+                    23
+                  ],
+                  "surah": 88,
+                  "text_sha256": "2bfdcc550384356078cafdb50cb33d3f844308f2bdc1e29e9dfc93a8102378b8"
+                },
+                {
+                  "ayah": 11,
+                  "exact": "لَّ",
+                  "range_utf16": [
+                    0,
+                    3
+                  ],
+                  "surah": 88,
+                  "text_sha256": "12ed913e5832327b353d7cbf4ea22dffec629fc36cd550154adffc7a28b84529"
+                }
+              ],
+              "rule_id": "idgham-bilaghunnah"
+            },
+            {
+              "citations": [
+                "AT18"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "consonants-88-10-7-ghunnah-WASAL, WAQAF",
+              "references": [
+                {
+                  "ayah": 10,
+                  "exact": "نَّ",
+                  "range_utf16": [
+                    7,
+                    10
+                  ],
+                  "surah": 88,
+                  "text_sha256": "2bfdcc550384356078cafdb50cb33d3f844308f2bdc1e29e9dfc93a8102378b8"
+                }
+              ],
+              "rule_id": "ghunnah"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-10-15-madd-natural",
+              "references": [
+                {
+                  "ayah": 10,
+                  "exact": "ا",
+                  "range_utf16": [
+                    15,
+                    16
+                  ],
+                  "surah": 88,
+                  "text_sha256": "2bfdcc550384356078cafdb50cb33d3f844308f2bdc1e29e9dfc93a8102378b8"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-10-2-madd-natural",
+              "references": [
+                {
+                  "ayah": 10,
+                  "exact": "يْ",
+                  "range_utf16": [
+                    2,
+                    4
+                  ],
+                  "surah": 88,
+                  "text_sha256": "2bfdcc550384356078cafdb50cb33d3f844308f2bdc1e29e9dfc93a8102378b8"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 10,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "feefc7314682d5b92bf3ff10b97e9e731377119d982db090a268b5cbd27d0f11",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "11": {
+        "arabic_sha256": "12ed913e5832327b353d7cbf4ea22dffec629fc36cd550154adffc7a28b84529",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT40"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-11-29-ikhfa-WASAL",
+              "references": [
+                {
+                  "ayah": 11,
+                  "exact": "ةً",
+                  "range_utf16": [
+                    29,
+                    31
+                  ],
+                  "surah": 88,
+                  "text_sha256": "12ed913e5832327b353d7cbf4ea22dffec629fc36cd550154adffc7a28b84529"
+                },
+                {
+                  "ayah": 12,
+                  "exact": "فِ",
+                  "range_utf16": [
+                    0,
+                    2
+                  ],
+                  "surah": 88,
+                  "text_sha256": "02cbf23bfb2e8acb75d858db96e3289b58f2bea38ea32e1aa2148d8c7756f4d5"
+                }
+              ],
+              "rule_id": "ikhfa"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-11-16-madd-natural",
+              "references": [
+                {
+                  "ayah": 11,
+                  "exact": "يْ",
+                  "range_utf16": [
+                    16,
+                    18
+                  ],
+                  "surah": 88,
+                  "text_sha256": "12ed913e5832327b353d7cbf4ea22dffec629fc36cd550154adffc7a28b84529"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-11-20-madd-natural",
+              "references": [
+                {
+                  "ayah": 11,
+                  "exact": "ا",
+                  "range_utf16": [
+                    20,
+                    21
+                  ],
+                  "surah": 88,
+                  "text_sha256": "12ed913e5832327b353d7cbf4ea22dffec629fc36cd550154adffc7a28b84529"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-11-24-madd-natural",
+              "references": [
+                {
+                  "ayah": 11,
+                  "exact": "ا",
+                  "range_utf16": [
+                    24,
+                    25
+                  ],
+                  "surah": 88,
+                  "text_sha256": "12ed913e5832327b353d7cbf4ea22dffec629fc36cd550154adffc7a28b84529"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-11-3-madd-natural",
+              "references": [
+                {
+                  "ayah": 11,
+                  "exact": "ا",
+                  "range_utf16": [
+                    3,
+                    4
+                  ],
+                  "surah": 88,
+                  "text_sha256": "12ed913e5832327b353d7cbf4ea22dffec629fc36cd550154adffc7a28b84529"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 11,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "505739c423b2f4b8043bdc695c1c03fc5943c17f7a876430b6e2b602aba55213",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "12": {
+        "arabic_sha256": "02cbf23bfb2e8acb75d858db96e3289b58f2bea38ea32e1aa2148d8c7756f4d5",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT40"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-12-12-ikhfa-WASAL",
+              "references": [
+                {
+                  "ayah": 12,
+                  "exact": "نٌ جَ",
+                  "range_utf16": [
+                    12,
+                    17
+                  ],
+                  "surah": 88,
+                  "text_sha256": "02cbf23bfb2e8acb75d858db96e3289b58f2bea38ea32e1aa2148d8c7756f4d5"
+                }
+              ],
+              "rule_id": "ikhfa"
+            },
+            {
+              "citations": [
+                "AT60"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "consonants-88-12-18-ra-light-WASAL, WAQAF",
+              "references": [
+                {
+                  "ayah": 12,
+                  "exact": "رِ",
+                  "range_utf16": [
+                    18,
+                    20
+                  ],
+                  "surah": 88,
+                  "text_sha256": "02cbf23bfb2e8acb75d858db96e3289b58f2bea38ea32e1aa2148d8c7756f4d5"
+                }
+              ],
+              "rule_id": "ra-light"
+            },
+            {
+              "citations": [
+                "AT40"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-12-22-ikhfa-WASAL",
+              "references": [
+                {
+                  "ayah": 12,
+                  "exact": "ةٌ",
+                  "range_utf16": [
+                    22,
+                    24
+                  ],
+                  "surah": 88,
+                  "text_sha256": "02cbf23bfb2e8acb75d858db96e3289b58f2bea38ea32e1aa2148d8c7756f4d5"
+                },
+                {
+                  "ayah": 13,
+                  "exact": "فِ",
+                  "range_utf16": [
+                    0,
+                    2
+                  ],
+                  "surah": 88,
+                  "text_sha256": "3f49a6effec3517c5e0927350d3d033a997e6f7aae7f4a0da1203a8f8ea84610"
+                }
+              ],
+              "rule_id": "ikhfa"
+            },
+            {
+              "citations": [
+                "AT108"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-12-10-madd-leen",
+              "references": [
+                {
+                  "ayah": 12,
+                  "exact": "يْ",
+                  "range_utf16": [
+                    10,
+                    12
+                  ],
+                  "surah": 88,
+                  "text_sha256": "02cbf23bfb2e8acb75d858db96e3289b58f2bea38ea32e1aa2148d8c7756f4d5"
+                }
+              ],
+              "rule_id": "madd-leen"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-12-17-madd-natural",
+              "references": [
+                {
+                  "ayah": 12,
+                  "exact": "ا",
+                  "range_utf16": [
+                    17,
+                    18
+                  ],
+                  "surah": 88,
+                  "text_sha256": "02cbf23bfb2e8acb75d858db96e3289b58f2bea38ea32e1aa2148d8c7756f4d5"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-12-2-madd-natural",
+              "references": [
+                {
+                  "ayah": 12,
+                  "exact": "يْ",
+                  "range_utf16": [
+                    2,
+                    4
+                  ],
+                  "surah": 88,
+                  "text_sha256": "02cbf23bfb2e8acb75d858db96e3289b58f2bea38ea32e1aa2148d8c7756f4d5"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-12-6-madd-natural",
+              "references": [
+                {
+                  "ayah": 12,
+                  "exact": "ا",
+                  "range_utf16": [
+                    6,
+                    7
+                  ],
+                  "surah": 88,
+                  "text_sha256": "02cbf23bfb2e8acb75d858db96e3289b58f2bea38ea32e1aa2148d8c7756f4d5"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 12,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "b1d78033e872dd8383332790727a996a6aac3e63e3de65360e5d6bea318f79e3",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "13": {
+        "arabic_sha256": "3f49a6effec3517c5e0927350d3d033a997e6f7aae7f4a0da1203a8f8ea84610",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT59"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "consonants-88-13-10-ra-heavy-WASAL, WAQAF",
+              "references": [
+                {
+                  "ayah": 13,
+                  "exact": "رُ",
+                  "range_utf16": [
+                    10,
+                    12
+                  ],
+                  "surah": 88,
+                  "text_sha256": "3f49a6effec3517c5e0927350d3d033a997e6f7aae7f4a0da1203a8f8ea84610"
+                }
+              ],
+              "rule_id": "ra-heavy"
+            },
+            {
+              "citations": [
+                "AT37"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-13-12-idgham-bighunnah-WASAL",
+              "references": [
+                {
+                  "ayah": 13,
+                  "exact": "رٌ مَّ",
+                  "range_utf16": [
+                    12,
+                    18
+                  ],
+                  "surah": 88,
+                  "text_sha256": "3f49a6effec3517c5e0927350d3d033a997e6f7aae7f4a0da1203a8f8ea84610"
+                }
+              ],
+              "rule_id": "idgham-bighunnah"
+            },
+            {
+              "citations": [
+                "AT59"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "consonants-88-13-12-ra-heavy-WAQAF",
+              "references": [
+                {
+                  "ayah": 13,
+                  "exact": "رٌ",
+                  "range_utf16": [
+                    12,
+                    14
+                  ],
+                  "surah": 88,
+                  "text_sha256": "3f49a6effec3517c5e0927350d3d033a997e6f7aae7f4a0da1203a8f8ea84610"
+                }
+              ],
+              "rule_id": "ra-heavy"
+            },
+            {
+              "citations": [
+                "AT59"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-13-12-ra-heavy-WASAL",
+              "references": [
+                {
+                  "ayah": 13,
+                  "exact": "رٌ",
+                  "range_utf16": [
+                    12,
+                    14
+                  ],
+                  "surah": 88,
+                  "text_sha256": "3f49a6effec3517c5e0927350d3d033a997e6f7aae7f4a0da1203a8f8ea84610"
+                }
+              ],
+              "rule_id": "ra-heavy"
+            },
+            {
+              "citations": [
+                "AT18"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "consonants-88-13-15-ghunnah-WASAL, WAQAF",
+              "references": [
+                {
+                  "ayah": 13,
+                  "exact": "مَّ",
+                  "range_utf16": [
+                    15,
+                    18
+                  ],
+                  "surah": 88,
+                  "text_sha256": "3f49a6effec3517c5e0927350d3d033a997e6f7aae7f4a0da1203a8f8ea84610"
+                }
+              ],
+              "rule_id": "ghunnah"
+            },
+            {
+              "citations": [
+                "AT59"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "consonants-88-13-18-ra-heavy-WASAL, WAQAF",
+              "references": [
+                {
+                  "ayah": 13,
+                  "exact": "رْ",
+                  "range_utf16": [
+                    18,
+                    20
+                  ],
+                  "surah": 88,
+                  "text_sha256": "3f49a6effec3517c5e0927350d3d033a997e6f7aae7f4a0da1203a8f8ea84610"
+                }
+              ],
+              "rule_id": "ra-heavy"
+            },
+            {
+              "citations": [
+                "AT37"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-13-26-idgham-bighunnah-WASAL",
+              "references": [
+                {
+                  "ayah": 13,
+                  "exact": "ةٌ",
+                  "range_utf16": [
+                    26,
+                    28
+                  ],
+                  "surah": 88,
+                  "text_sha256": "3f49a6effec3517c5e0927350d3d033a997e6f7aae7f4a0da1203a8f8ea84610"
+                },
+                {
+                  "ayah": 14,
+                  "exact": "وَّ",
+                  "range_utf16": [
+                    0,
+                    3
+                  ],
+                  "surah": 88,
+                  "text_sha256": "a05d632632a14ebdddb8809be7936712c633029486389913a5108b83f296503b"
+                }
+              ],
+              "rule_id": "idgham-bighunnah"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-13-2-madd-natural",
+              "references": [
+                {
+                  "ayah": 13,
+                  "exact": "يْ",
+                  "range_utf16": [
+                    2,
+                    4
+                  ],
+                  "surah": 88,
+                  "text_sha256": "3f49a6effec3517c5e0927350d3d033a997e6f7aae7f4a0da1203a8f8ea84610"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-13-22-madd-natural",
+              "references": [
+                {
+                  "ayah": 13,
+                  "exact": "وْ",
+                  "range_utf16": [
+                    22,
+                    24
+                  ],
+                  "surah": 88,
+                  "text_sha256": "3f49a6effec3517c5e0927350d3d033a997e6f7aae7f4a0da1203a8f8ea84610"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-13-6-madd-natural",
+              "references": [
+                {
+                  "ayah": 13,
+                  "exact": "ا",
+                  "range_utf16": [
+                    6,
+                    7
+                  ],
+                  "surah": 88,
+                  "text_sha256": "3f49a6effec3517c5e0927350d3d033a997e6f7aae7f4a0da1203a8f8ea84610"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 13,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "b4fa93801547076144d1c54c268ca3c0d0f37a6e21dd0bf42cda8f41620e7d34",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "14": {
+        "arabic_sha256": "a05d632632a14ebdddb8809be7936712c633029486389913a5108b83f296503b",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT37"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-14-10-idgham-bighunnah-WASAL",
+              "references": [
+                {
+                  "ayah": 14,
+                  "exact": "بٌ مَّ",
+                  "range_utf16": [
+                    10,
+                    16
+                  ],
+                  "surah": 88,
+                  "text_sha256": "a05d632632a14ebdddb8809be7936712c633029486389913a5108b83f296503b"
+                }
+              ],
+              "rule_id": "idgham-bighunnah"
+            },
+            {
+              "citations": [
+                "AT46"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "consonants-88-14-10-qalqalah-WAQAF",
+              "references": [
+                {
+                  "ayah": 14,
+                  "exact": "بٌ",
+                  "range_utf16": [
+                    10,
+                    12
+                  ],
+                  "surah": 88,
+                  "text_sha256": "a05d632632a14ebdddb8809be7936712c633029486389913a5108b83f296503b"
+                }
+              ],
+              "rule_id": "qalqalah"
+            },
+            {
+              "citations": [
+                "AT18"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "consonants-88-14-13-ghunnah-WASAL, WAQAF",
+              "references": [
+                {
+                  "ayah": 14,
+                  "exact": "مَّ",
+                  "range_utf16": [
+                    13,
+                    16
+                  ],
+                  "surah": 88,
+                  "text_sha256": "a05d632632a14ebdddb8809be7936712c633029486389913a5108b83f296503b"
+                }
+              ],
+              "rule_id": "ghunnah"
+            },
+            {
+              "citations": [
+                "AT37"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-14-24-idgham-bighunnah-WASAL",
+              "references": [
+                {
+                  "ayah": 14,
+                  "exact": "ةٌ",
+                  "range_utf16": [
+                    24,
+                    26
+                  ],
+                  "surah": 88,
+                  "text_sha256": "a05d632632a14ebdddb8809be7936712c633029486389913a5108b83f296503b"
+                },
+                {
+                  "ayah": 15,
+                  "exact": "وَّ",
+                  "range_utf16": [
+                    0,
+                    3
+                  ],
+                  "surah": 88,
+                  "text_sha256": "9d13273b19435f2846341a67c9494ee937a6af94d11ba5f87257bb86b5708b23"
+                }
+              ],
+              "rule_id": "idgham-bighunnah"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-14-20-madd-natural",
+              "references": [
+                {
+                  "ayah": 14,
+                  "exact": "وْ",
+                  "range_utf16": [
+                    20,
+                    22
+                  ],
+                  "surah": 88,
+                  "text_sha256": "a05d632632a14ebdddb8809be7936712c633029486389913a5108b83f296503b"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT108"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-14-9-madd-arid",
+              "references": [
+                {
+                  "ayah": 14,
+                  "exact": "ا",
+                  "range_utf16": [
+                    9,
+                    10
+                  ],
+                  "surah": 88,
+                  "text_sha256": "a05d632632a14ebdddb8809be7936712c633029486389913a5108b83f296503b"
+                }
+              ],
+              "rule_id": "madd-arid"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "madd-88-14-9-madd-natural",
+              "references": [
+                {
+                  "ayah": 14,
+                  "exact": "ا",
+                  "range_utf16": [
+                    9,
+                    10
+                  ],
+                  "surah": 88,
+                  "text_sha256": "a05d632632a14ebdddb8809be7936712c633029486389913a5108b83f296503b"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 14,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "ff15573e37814e56961e5143c6873a506a270682edac0e1480a5126a30364744",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "15": {
+        "arabic_sha256": "9d13273b19435f2846341a67c9494ee937a6af94d11ba5f87257bb86b5708b23",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT46"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "consonants-88-15-10-qalqalah-WAQAF",
+              "references": [
+                {
+                  "ayah": 15,
+                  "exact": "قُ",
+                  "range_utf16": [
+                    10,
+                    12
+                  ],
+                  "surah": 88,
+                  "text_sha256": "9d13273b19435f2846341a67c9494ee937a6af94d11ba5f87257bb86b5708b23"
+                }
+              ],
+              "rule_id": "qalqalah"
+            },
+            {
+              "citations": [
+                "AT37"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-15-23-idgham-bighunnah-WASAL",
+              "references": [
+                {
+                  "ayah": 15,
+                  "exact": "ةٌ",
+                  "range_utf16": [
+                    23,
+                    25
+                  ],
+                  "surah": 88,
+                  "text_sha256": "9d13273b19435f2846341a67c9494ee937a6af94d11ba5f87257bb86b5708b23"
+                },
+                {
+                  "ayah": 16,
+                  "exact": "وَّ",
+                  "range_utf16": [
+                    0,
+                    3
+                  ],
+                  "surah": 88,
+                  "text_sha256": "78899862d2d9fba996dedbd7325526d10d1ed76e81fa5e1017bc5a39e1e8e5c2"
+                }
+              ],
+              "rule_id": "idgham-bighunnah"
+            },
+            {
+              "citations": [
+                "AT60"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "consonants-88-15-8-ra-light-WASAL, WAQAF",
+              "references": [
+                {
+                  "ayah": 15,
+                  "exact": "رِ",
+                  "range_utf16": [
+                    8,
+                    10
+                  ],
+                  "surah": 88,
+                  "text_sha256": "9d13273b19435f2846341a67c9494ee937a6af94d11ba5f87257bb86b5708b23"
+                }
+              ],
+              "rule_id": "ra-light"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-15-19-madd-natural",
+              "references": [
+                {
+                  "ayah": 15,
+                  "exact": "وْ",
+                  "range_utf16": [
+                    19,
+                    21
+                  ],
+                  "surah": 88,
+                  "text_sha256": "9d13273b19435f2846341a67c9494ee937a6af94d11ba5f87257bb86b5708b23"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-15-7-madd-natural",
+              "references": [
+                {
+                  "ayah": 15,
+                  "exact": "ا",
+                  "range_utf16": [
+                    7,
+                    8
+                  ],
+                  "surah": 88,
+                  "text_sha256": "9d13273b19435f2846341a67c9494ee937a6af94d11ba5f87257bb86b5708b23"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 15,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "11f3bcdb00c54d5ba05ba71a245db2e262f91d8d1a865e684ac7876b58c74cae",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "16": {
+        "arabic_sha256": "78899862d2d9fba996dedbd7325526d10d1ed76e81fa5e1017bc5a39e1e8e5c2",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT46"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "consonants-88-16-16-qalqalah-WASAL, WAQAF",
+              "references": [
+                {
+                  "ayah": 16,
+                  "exact": "بْ",
+                  "range_utf16": [
+                    16,
+                    18
+                  ],
+                  "surah": 88,
+                  "text_sha256": "78899862d2d9fba996dedbd7325526d10d1ed76e81fa5e1017bc5a39e1e8e5c2"
+                }
+              ],
+              "rule_id": "qalqalah"
+            },
+            {
+              "citations": [
+                "AT59"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "consonants-88-16-5-ra-heavy-WASAL, WAQAF",
+              "references": [
+                {
+                  "ayah": 16,
+                  "exact": "رَ",
+                  "range_utf16": [
+                    5,
+                    7
+                  ],
+                  "surah": 88,
+                  "text_sha256": "78899862d2d9fba996dedbd7325526d10d1ed76e81fa5e1017bc5a39e1e8e5c2"
+                }
+              ],
+              "rule_id": "ra-heavy"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-16-20-madd-natural",
+              "references": [
+                {
+                  "ayah": 16,
+                  "exact": "وْ",
+                  "range_utf16": [
+                    20,
+                    22
+                  ],
+                  "surah": 88,
+                  "text_sha256": "78899862d2d9fba996dedbd7325526d10d1ed76e81fa5e1017bc5a39e1e8e5c2"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-16-7-madd-natural",
+              "references": [
+                {
+                  "ayah": 16,
+                  "exact": "ا",
+                  "range_utf16": [
+                    7,
+                    8
+                  ],
+                  "surah": 88,
+                  "text_sha256": "78899862d2d9fba996dedbd7325526d10d1ed76e81fa5e1017bc5a39e1e8e5c2"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 16,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "2af7fc261b81e6b5ece78ba746e26bbe79df15cf9eac11362b974332bc0fc785",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "17": {
+        "arabic_sha256": "93bf216ffe60d8ab138cfd662ee9e207d724483bf90b7989ef0eade3d501eb1c",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT40"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "consonants-88-17-10-ikhfa-WASAL, WAQAF",
+              "references": [
+                {
+                  "ayah": 17,
+                  "exact": "نْظُ",
+                  "range_utf16": [
+                    10,
+                    14
+                  ],
+                  "surah": 88,
+                  "text_sha256": "93bf216ffe60d8ab138cfd662ee9e207d724483bf90b7989ef0eade3d501eb1c"
+                }
+              ],
+              "rule_id": "ikhfa"
+            },
+            {
+              "citations": [
+                "AT59"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "consonants-88-17-14-ra-heavy-WASAL, WAQAF",
+              "references": [
+                {
+                  "ayah": 17,
+                  "exact": "رُ",
+                  "range_utf16": [
+                    14,
+                    16
+                  ],
+                  "surah": 88,
+                  "text_sha256": "93bf216ffe60d8ab138cfd662ee9e207d724483bf90b7989ef0eade3d501eb1c"
+                }
+              ],
+              "rule_id": "ra-heavy"
+            },
+            {
+              "citations": [
+                "AT108"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-17-16-madd-arid",
+              "references": [
+                {
+                  "ayah": 17,
+                  "exact": "وْ",
+                  "range_utf16": [
+                    16,
+                    18
+                  ],
+                  "surah": 88,
+                  "text_sha256": "93bf216ffe60d8ab138cfd662ee9e207d724483bf90b7989ef0eade3d501eb1c"
+                }
+              ],
+              "rule_id": "madd-arid"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "madd-88-17-16-madd-natural",
+              "references": [
+                {
+                  "ayah": 17,
+                  "exact": "وْ",
+                  "range_utf16": [
+                    16,
+                    18
+                  ],
+                  "surah": 88,
+                  "text_sha256": "93bf216ffe60d8ab138cfd662ee9e207d724483bf90b7989ef0eade3d501eb1c"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-17-25-madd-natural",
+              "references": [
+                {
+                  "ayah": 17,
+                  "exact": "ى",
+                  "range_utf16": [
+                    25,
+                    26
+                  ],
+                  "surah": 88,
+                  "text_sha256": "93bf216ffe60d8ab138cfd662ee9e207d724483bf90b7989ef0eade3d501eb1c"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT108"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-17-39-madd-leen",
+              "references": [
+                {
+                  "ayah": 17,
+                  "exact": "يْ",
+                  "range_utf16": [
+                    39,
+                    41
+                  ],
+                  "surah": 88,
+                  "text_sha256": "93bf216ffe60d8ab138cfd662ee9e207d724483bf90b7989ef0eade3d501eb1c"
+                }
+              ],
+              "rule_id": "madd-leen"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-17-6-madd-natural",
+              "references": [
+                {
+                  "ayah": 17,
+                  "exact": "ا",
+                  "range_utf16": [
+                    6,
+                    7
+                  ],
+                  "surah": 88,
+                  "text_sha256": "93bf216ffe60d8ab138cfd662ee9e207d724483bf90b7989ef0eade3d501eb1c"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 17,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "15e844a264dcb01157d7b94b363bfe2614a6a3d6c6b2b08a9c5a46b724545a51",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "18": {
+        "arabic_sha256": "dc9c308f4e45aa795e0794e59ce5bf358d4c356e4a9796b266d8c7eb4f5faff6",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT59"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "consonants-88-18-27-ra-heavy-WASAL, WAQAF",
+              "references": [
+                {
+                  "ayah": 18,
+                  "exact": "رُ",
+                  "range_utf16": [
+                    27,
+                    29
+                  ],
+                  "surah": 88,
+                  "text_sha256": "dc9c308f4e45aa795e0794e59ce5bf358d4c356e4a9796b266d8c7eb4f5faff6"
+                }
+              ],
+              "rule_id": "ra-heavy"
+            },
+            {
+              "citations": [
+                "AT69"
+              ],
+              "contexts": [
+                "ibtida",
+                "wasal"
+              ],
+              "id": "consonants-88-18-8-hamzat-wasl-IBTIDA, WASAL",
+              "references": [
+                {
+                  "ayah": 18,
+                  "exact": "ا",
+                  "range_utf16": [
+                    8,
+                    9
+                  ],
+                  "surah": 88,
+                  "text_sha256": "dc9c308f4e45aa795e0794e59ce5bf358d4c356e4a9796b266d8c7eb4f5faff6"
+                }
+              ],
+              "rule_id": "hamzat-wasl"
+            },
+            {
+              "citations": [
+                "AT44"
+              ],
+              "contexts": [
+                "wasal",
+                "ibtida"
+              ],
+              "id": "consonants-88-18-9-lam-sun-WASAL, IBTIDA",
+              "references": [
+                {
+                  "ayah": 18,
+                  "exact": "لسَّ",
+                  "range_utf16": [
+                    9,
+                    13
+                  ],
+                  "surah": 88,
+                  "text_sha256": "dc9c308f4e45aa795e0794e59ce5bf358d4c356e4a9796b266d8c7eb4f5faff6"
+                }
+              ],
+              "rule_id": "lam-sun"
+            },
+            {
+              "citations": [
+                "AT109"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-18-15-madd-muttasil",
+              "references": [
+                {
+                  "ayah": 18,
+                  "exact": "اۤ",
+                  "range_utf16": [
+                    15,
+                    17
+                  ],
+                  "surah": 88,
+                  "text_sha256": "dc9c308f4e45aa795e0794e59ce5bf358d4c356e4a9796b266d8c7eb4f5faff6"
+                }
+              ],
+              "rule_id": "madd-muttasil"
+            },
+            {
+              "citations": [
+                "AT108"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-18-22-madd-leen",
+              "references": [
+                {
+                  "ayah": 18,
+                  "exact": "يْ",
+                  "range_utf16": [
+                    22,
+                    24
+                  ],
+                  "surah": 88,
+                  "text_sha256": "dc9c308f4e45aa795e0794e59ce5bf358d4c356e4a9796b266d8c7eb4f5faff6"
+                }
+              ],
+              "rule_id": "madd-leen"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-18-6-madd-natural",
+              "references": [
+                {
+                  "ayah": 18,
+                  "exact": "ى",
+                  "range_utf16": [
+                    6,
+                    7
+                  ],
+                  "surah": 88,
+                  "text_sha256": "dc9c308f4e45aa795e0794e59ce5bf358d4c356e4a9796b266d8c7eb4f5faff6"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 18,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "eaab251166d75772340accea3f7f31158a77b21bb34be500cd4c0b1bfcb1c105",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "19": {
+        "arabic_sha256": "ec0c9962045a4e52148f1125c170704e75ec61c3bfd212b0521a848d6e9e1fcd",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT69"
+              ],
+              "contexts": [
+                "ibtida",
+                "wasal"
+              ],
+              "id": "consonants-88-19-8-hamzat-wasl-IBTIDA, WASAL",
+              "references": [
+                {
+                  "ayah": 19,
+                  "exact": "ا",
+                  "range_utf16": [
+                    8,
+                    9
+                  ],
+                  "surah": 88,
+                  "text_sha256": "ec0c9962045a4e52148f1125c170704e75ec61c3bfd212b0521a848d6e9e1fcd"
+                }
+              ],
+              "rule_id": "hamzat-wasl"
+            },
+            {
+              "citations": [
+                "AT44"
+              ],
+              "contexts": [
+                "wasal",
+                "ibtida"
+              ],
+              "id": "consonants-88-19-9-lam-moon-WASAL, IBTIDA",
+              "references": [
+                {
+                  "ayah": 19,
+                  "exact": "لْجِ",
+                  "range_utf16": [
+                    9,
+                    13
+                  ],
+                  "surah": 88,
+                  "text_sha256": "ec0c9962045a4e52148f1125c170704e75ec61c3bfd212b0521a848d6e9e1fcd"
+                }
+              ],
+              "rule_id": "lam-moon"
+            },
+            {
+              "citations": [
+                "AT108"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-19-15-madd-arid",
+              "references": [
+                {
+                  "ayah": 19,
+                  "exact": "ا",
+                  "range_utf16": [
+                    15,
+                    16
+                  ],
+                  "surah": 88,
+                  "text_sha256": "ec0c9962045a4e52148f1125c170704e75ec61c3bfd212b0521a848d6e9e1fcd"
+                }
+              ],
+              "rule_id": "madd-arid"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "madd-88-19-15-madd-natural",
+              "references": [
+                {
+                  "ayah": 19,
+                  "exact": "ا",
+                  "range_utf16": [
+                    15,
+                    16
+                  ],
+                  "surah": 88,
+                  "text_sha256": "ec0c9962045a4e52148f1125c170704e75ec61c3bfd212b0521a848d6e9e1fcd"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT108"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-19-21-madd-leen",
+              "references": [
+                {
+                  "ayah": 19,
+                  "exact": "يْ",
+                  "range_utf16": [
+                    21,
+                    23
+                  ],
+                  "surah": 88,
+                  "text_sha256": "ec0c9962045a4e52148f1125c170704e75ec61c3bfd212b0521a848d6e9e1fcd"
+                }
+              ],
+              "rule_id": "madd-leen"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-19-6-madd-natural",
+              "references": [
+                {
+                  "ayah": 19,
+                  "exact": "ى",
+                  "range_utf16": [
+                    6,
+                    7
+                  ],
+                  "surah": 88,
+                  "text_sha256": "ec0c9962045a4e52148f1125c170704e75ec61c3bfd212b0521a848d6e9e1fcd"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 19,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "27903b9eb91e3a1a09c5221ba301fd54c72de643c6a7d8816fb8caabfc8995b2",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "2": {
+        "arabic_sha256": "ef0a26eb6bd28dac70b7dc15c5d214d3fdc7bafc330f117afb7078d236e6a057",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT35"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-2-19-izhar-halqi-WASAL",
+              "references": [
+                {
+                  "ayah": 2,
+                  "exact": "ذٍ خَ",
+                  "range_utf16": [
+                    19,
+                    24
+                  ],
+                  "surah": 88,
+                  "text_sha256": "ef0a26eb6bd28dac70b7dc15c5d214d3fdc7bafc330f117afb7078d236e6a057"
+                }
+              ],
+              "rule_id": "izhar-halqi"
+            },
+            {
+              "citations": [
+                "AT35"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-2-29-izhar-halqi-WASAL",
+              "references": [
+                {
+                  "ayah": 2,
+                  "exact": "ةٌ",
+                  "range_utf16": [
+                    29,
+                    31
+                  ],
+                  "surah": 88,
+                  "text_sha256": "ef0a26eb6bd28dac70b7dc15c5d214d3fdc7bafc330f117afb7078d236e6a057"
+                },
+                {
+                  "ayah": 3,
+                  "exact": "عَ",
+                  "range_utf16": [
+                    0,
+                    2
+                  ],
+                  "surah": 88,
+                  "text_sha256": "bd3cd96d1765c506d3ff414b0d8926dcc8f5ac3c8cd0b9176955f0b995f71f90"
+                }
+              ],
+              "rule_id": "izhar-halqi"
+            },
+            {
+              "citations": [
+                "AT37"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-2-6-idgham-bighunnah-WASAL",
+              "references": [
+                {
+                  "ayah": 2,
+                  "exact": "هٌ يَّ",
+                  "range_utf16": [
+                    6,
+                    12
+                  ],
+                  "surah": 88,
+                  "text_sha256": "ef0a26eb6bd28dac70b7dc15c5d214d3fdc7bafc330f117afb7078d236e6a057"
+                }
+              ],
+              "rule_id": "idgham-bighunnah"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-2-24-madd-natural",
+              "references": [
+                {
+                  "ayah": 2,
+                  "exact": "ا",
+                  "range_utf16": [
+                    24,
+                    25
+                  ],
+                  "surah": 88,
+                  "text_sha256": "ef0a26eb6bd28dac70b7dc15c5d214d3fdc7bafc330f117afb7078d236e6a057"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT108"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-2-4-madd-arid",
+              "references": [
+                {
+                  "ayah": 2,
+                  "exact": "وْ",
+                  "range_utf16": [
+                    4,
+                    6
+                  ],
+                  "surah": 88,
+                  "text_sha256": "ef0a26eb6bd28dac70b7dc15c5d214d3fdc7bafc330f117afb7078d236e6a057"
+                }
+              ],
+              "rule_id": "madd-arid"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "madd-88-2-4-madd-natural",
+              "references": [
+                {
+                  "ayah": 2,
+                  "exact": "وْ",
+                  "range_utf16": [
+                    4,
+                    6
+                  ],
+                  "surah": 88,
+                  "text_sha256": "ef0a26eb6bd28dac70b7dc15c5d214d3fdc7bafc330f117afb7078d236e6a057"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 2,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "231d229063d5bde53992a65029843208212b8ffa2a483549fc92683088a928b3",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "20": {
+        "arabic_sha256": "168a87027d346fd48249e161c526ed4dbda9f00cef30d0c7db7b4e5de709350f",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT59"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "consonants-88-20-13-ra-heavy-WASAL, WAQAF",
+              "references": [
+                {
+                  "ayah": 20,
+                  "exact": "رْ",
+                  "range_utf16": [
+                    13,
+                    15
+                  ],
+                  "surah": 88,
+                  "text_sha256": "168a87027d346fd48249e161c526ed4dbda9f00cef30d0c7db7b4e5de709350f"
+                }
+              ],
+              "rule_id": "ra-heavy"
+            },
+            {
+              "citations": [
+                "AT69"
+              ],
+              "contexts": [
+                "ibtida",
+                "wasal"
+              ],
+              "id": "consonants-88-20-8-hamzat-wasl-IBTIDA, WASAL",
+              "references": [
+                {
+                  "ayah": 20,
+                  "exact": "ا",
+                  "range_utf16": [
+                    8,
+                    9
+                  ],
+                  "surah": 88,
+                  "text_sha256": "168a87027d346fd48249e161c526ed4dbda9f00cef30d0c7db7b4e5de709350f"
+                }
+              ],
+              "rule_id": "hamzat-wasl"
+            },
+            {
+              "citations": [
+                "AT44"
+              ],
+              "contexts": [
+                "wasal",
+                "ibtida"
+              ],
+              "id": "consonants-88-20-9-lam-moon-WASAL, IBTIDA",
+              "references": [
+                {
+                  "ayah": 20,
+                  "exact": "لْاَ",
+                  "range_utf16": [
+                    9,
+                    13
+                  ],
+                  "surah": 88,
+                  "text_sha256": "168a87027d346fd48249e161c526ed4dbda9f00cef30d0c7db7b4e5de709350f"
+                }
+              ],
+              "rule_id": "lam-moon"
+            },
+            {
+              "citations": [
+                "AT108"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-20-20-madd-leen",
+              "references": [
+                {
+                  "ayah": 20,
+                  "exact": "يْ",
+                  "range_utf16": [
+                    20,
+                    22
+                  ],
+                  "surah": 88,
+                  "text_sha256": "168a87027d346fd48249e161c526ed4dbda9f00cef30d0c7db7b4e5de709350f"
+                }
+              ],
+              "rule_id": "madd-leen"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-20-6-madd-natural",
+              "references": [
+                {
+                  "ayah": 20,
+                  "exact": "ى",
+                  "range_utf16": [
+                    6,
+                    7
+                  ],
+                  "surah": 88,
+                  "text_sha256": "168a87027d346fd48249e161c526ed4dbda9f00cef30d0c7db7b4e5de709350f"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 20,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "db3c131c6d5cbfaa57139a564f7b7d37558591e793cac845544d3cc5d83e666a",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "21": {
+        "arabic_sha256": "2667c062012a6a6c1204d6a9d6f99c828909a090cb46b64d5b0accb8a19a6033",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT18"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "consonants-88-21-13-ghunnah-WASAL, WAQAF",
+              "references": [
+                {
+                  "ayah": 21,
+                  "exact": "نَّ",
+                  "range_utf16": [
+                    13,
+                    16
+                  ],
+                  "surah": 88,
+                  "text_sha256": "2667c062012a6a6c1204d6a9d6f99c828909a090cb46b64d5b0accb8a19a6033"
+                }
+              ],
+              "rule_id": "ghunnah"
+            },
+            {
+              "citations": [
+                "AT40"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "consonants-88-21-23-ikhfa-WASAL, WAQAF",
+              "references": [
+                {
+                  "ayah": 21,
+                  "exact": "نْتَ",
+                  "range_utf16": [
+                    23,
+                    27
+                  ],
+                  "surah": 88,
+                  "text_sha256": "2667c062012a6a6c1204d6a9d6f99c828909a090cb46b64d5b0accb8a19a6033"
+                }
+              ],
+              "rule_id": "ikhfa"
+            },
+            {
+              "citations": [
+                "AT36"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-21-35-idgham-bilaghunnah-WASAL",
+              "references": [
+                {
+                  "ayah": 21,
+                  "exact": "رٌۙ",
+                  "range_utf16": [
+                    35,
+                    38
+                  ],
+                  "surah": 88,
+                  "text_sha256": "2667c062012a6a6c1204d6a9d6f99c828909a090cb46b64d5b0accb8a19a6033"
+                },
+                {
+                  "ayah": 22,
+                  "exact": "لَّ",
+                  "range_utf16": [
+                    0,
+                    3
+                  ],
+                  "surah": 88,
+                  "text_sha256": "5f16099c0b1f7f57c46acc30b0a64c46268d37db63e4677a9b539a6d14f0e29d"
+                }
+              ],
+              "rule_id": "idgham-bilaghunnah"
+            },
+            {
+              "citations": [
+                "AT59"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-21-35-ra-heavy-WASAL",
+              "references": [
+                {
+                  "ayah": 21,
+                  "exact": "رٌۙ",
+                  "range_utf16": [
+                    35,
+                    38
+                  ],
+                  "surah": 88,
+                  "text_sha256": "2667c062012a6a6c1204d6a9d6f99c828909a090cb46b64d5b0accb8a19a6033"
+                }
+              ],
+              "rule_id": "ra-heavy"
+            },
+            {
+              "citations": [
+                "AT60"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "consonants-88-21-35-ra-light-WAQAF",
+              "references": [
+                {
+                  "ayah": 21,
+                  "exact": "رٌۙ",
+                  "range_utf16": [
+                    35,
+                    38
+                  ],
+                  "surah": 88,
+                  "text_sha256": "2667c062012a6a6c1204d6a9d6f99c828909a090cb46b64d5b0accb8a19a6033"
+                }
+              ],
+              "rule_id": "ra-light"
+            },
+            {
+              "citations": [
+                "AT60"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "consonants-88-21-7-ra-light-WAQAF",
+              "references": [
+                {
+                  "ayah": 21,
+                  "exact": "رْۗ",
+                  "range_utf16": [
+                    7,
+                    10
+                  ],
+                  "surah": 88,
+                  "text_sha256": "2667c062012a6a6c1204d6a9d6f99c828909a090cb46b64d5b0accb8a19a6033"
+                }
+              ],
+              "rule_id": "ra-light"
+            },
+            {
+              "citations": [
+                "AT60"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-21-7-ra-light-WASAL",
+              "references": [
+                {
+                  "ayah": 21,
+                  "exact": "رْۗ",
+                  "range_utf16": [
+                    7,
+                    10
+                  ],
+                  "surah": 88,
+                  "text_sha256": "2667c062012a6a6c1204d6a9d6f99c828909a090cb46b64d5b0accb8a19a6033"
+                }
+              ],
+              "rule_id": "ra-light"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-21-18-madd-natural",
+              "references": [
+                {
+                  "ayah": 21,
+                  "exact": "آ",
+                  "range_utf16": [
+                    18,
+                    20
+                  ],
+                  "surah": 88,
+                  "text_sha256": "2667c062012a6a6c1204d6a9d6f99c828909a090cb46b64d5b0accb8a19a6033"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 21,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "33d37e9ed034932be53f0d224f87d6966038f877ca234131d1441e1e0ba855c2",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "22": {
+        "arabic_sha256": "5f16099c0b1f7f57c46acc30b0a64c46268d37db63e4677a9b539a6d14f0e29d",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT41"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-22-16-ikhfa-syafawi-WASAL",
+              "references": [
+                {
+                  "ayah": 22,
+                  "exact": "مْ بِ",
+                  "range_utf16": [
+                    16,
+                    21
+                  ],
+                  "surah": 88,
+                  "text_sha256": "5f16099c0b1f7f57c46acc30b0a64c46268d37db63e4677a9b539a6d14f0e29d"
+                }
+              ],
+              "rule_id": "ikhfa-syafawi"
+            },
+            {
+              "citations": [
+                "AT35"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-22-29-izhar-halqi-WASAL",
+              "references": [
+                {
+                  "ayah": 22,
+                  "exact": "رٍۙ",
+                  "range_utf16": [
+                    29,
+                    32
+                  ],
+                  "surah": 88,
+                  "text_sha256": "5f16099c0b1f7f57c46acc30b0a64c46268d37db63e4677a9b539a6d14f0e29d"
+                },
+                {
+                  "ayah": 23,
+                  "exact": "اِ",
+                  "range_utf16": [
+                    0,
+                    2
+                  ],
+                  "surah": 88,
+                  "text_sha256": "7ebc8461a4bc71625af270ea232d7ba9b681e3886edc6248f84f11bc28d04c5d"
+                }
+              ],
+              "rule_id": "izhar-halqi"
+            },
+            {
+              "citations": [
+                "AT60"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "consonants-88-22-29-ra-light-WAQAF",
+              "references": [
+                {
+                  "ayah": 22,
+                  "exact": "رٍۙ",
+                  "range_utf16": [
+                    29,
+                    32
+                  ],
+                  "surah": 88,
+                  "text_sha256": "5f16099c0b1f7f57c46acc30b0a64c46268d37db63e4677a9b539a6d14f0e29d"
+                }
+              ],
+              "rule_id": "ra-light"
+            },
+            {
+              "citations": [
+                "AT60"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-22-29-ra-light-WASAL",
+              "references": [
+                {
+                  "ayah": 22,
+                  "exact": "رٍۙ",
+                  "range_utf16": [
+                    29,
+                    32
+                  ],
+                  "surah": 88,
+                  "text_sha256": "5f16099c0b1f7f57c46acc30b0a64c46268d37db63e4677a9b539a6d14f0e29d"
+                }
+              ],
+              "rule_id": "ra-light"
+            }
+          ],
+          "ayah": 22,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "31f8556821448b416e98dcca7483adcef37926efcd8af3ce2d86d061d2fab274",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "23": {
+        "arabic_sha256": "7ebc8461a4bc71625af270ea232d7ba9b681e3886edc6248f84f11bc28d04c5d",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT59"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "consonants-88-23-27-ra-heavy-WAQAF",
+              "references": [
+                {
+                  "ayah": 23,
+                  "exact": "رَۙ",
+                  "range_utf16": [
+                    27,
+                    30
+                  ],
+                  "surah": 88,
+                  "text_sha256": "7ebc8461a4bc71625af270ea232d7ba9b681e3886edc6248f84f11bc28d04c5d"
+                }
+              ],
+              "rule_id": "ra-heavy"
+            },
+            {
+              "citations": [
+                "AT59"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-23-27-ra-heavy-WASAL",
+              "references": [
+                {
+                  "ayah": 23,
+                  "exact": "رَۙ",
+                  "range_utf16": [
+                    27,
+                    30
+                  ],
+                  "surah": 88,
+                  "text_sha256": "7ebc8461a4bc71625af270ea232d7ba9b681e3886edc6248f84f11bc28d04c5d"
+                }
+              ],
+              "rule_id": "ra-heavy"
+            },
+            {
+              "citations": [
+                "AT40"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-23-9-ikhfa-WASAL",
+              "references": [
+                {
+                  "ayah": 23,
+                  "exact": "نْ تَ",
+                  "range_utf16": [
+                    9,
+                    14
+                  ],
+                  "surah": 88,
+                  "text_sha256": "7ebc8461a4bc71625af270ea232d7ba9b681e3886edc6248f84f11bc28d04c5d"
+                }
+              ],
+              "rule_id": "ikhfa"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-23-16-madd-natural",
+              "references": [
+                {
+                  "ayah": 23,
+                  "exact": "لّٰ",
+                  "range_utf16": [
+                    16,
+                    19
+                  ],
+                  "surah": 88,
+                  "text_sha256": "7ebc8461a4bc71625af270ea232d7ba9b681e3886edc6248f84f11bc28d04c5d"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-23-5-madd-natural",
+              "references": [
+                {
+                  "ayah": 23,
+                  "exact": "ا",
+                  "range_utf16": [
+                    5,
+                    6
+                  ],
+                  "surah": 88,
+                  "text_sha256": "7ebc8461a4bc71625af270ea232d7ba9b681e3886edc6248f84f11bc28d04c5d"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 23,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "e11516d660f950a68ba369ab6918fea0d5b71d394061a073cc972dd9c55b6e13",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "24": {
+        "arabic_sha256": "e3f0ca125bdc78dd74d11eeadd122ce3cece6f474e08f1a1cd8fa78be915f873",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT69"
+              ],
+              "contexts": [
+                "ibtida",
+                "wasal"
+              ],
+              "id": "consonants-88-24-14-hamzat-wasl-IBTIDA, WASAL",
+              "references": [
+                {
+                  "ayah": 24,
+                  "exact": "ا",
+                  "range_utf16": [
+                    14,
+                    15
+                  ],
+                  "surah": 88,
+                  "text_sha256": "e3f0ca125bdc78dd74d11eeadd122ce3cece6f474e08f1a1cd8fa78be915f873"
+                }
+              ],
+              "rule_id": "hamzat-wasl"
+            },
+            {
+              "citations": [
+                "AT44"
+              ],
+              "contexts": [
+                "wasal",
+                "ibtida"
+              ],
+              "id": "consonants-88-24-15-lam-sun-WASAL, IBTIDA",
+              "references": [
+                {
+                  "ayah": 24,
+                  "exact": "للّٰ",
+                  "range_utf16": [
+                    15,
+                    19
+                  ],
+                  "surah": 88,
+                  "text_sha256": "e3f0ca125bdc78dd74d11eeadd122ce3cece6f474e08f1a1cd8fa78be915f873"
+                }
+              ],
+              "rule_id": "lam-sun"
+            },
+            {
+              "citations": [
+                "AT58"
+              ],
+              "contexts": [
+                "ibtida"
+              ],
+              "id": "consonants-88-24-16-lam-divine-heavy-IBTIDA",
+              "references": [
+                {
+                  "ayah": 24,
+                  "exact": "لّٰ",
+                  "range_utf16": [
+                    16,
+                    19
+                  ],
+                  "surah": 88,
+                  "text_sha256": "e3f0ca125bdc78dd74d11eeadd122ce3cece6f474e08f1a1cd8fa78be915f873"
+                }
+              ],
+              "rule_id": "lam-divine-heavy"
+            },
+            {
+              "citations": [
+                "AT58"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-24-16-lam-divine-heavy-WASAL",
+              "references": [
+                {
+                  "ayah": 24,
+                  "exact": "لّٰ",
+                  "range_utf16": [
+                    16,
+                    19
+                  ],
+                  "surah": 88,
+                  "text_sha256": "e3f0ca125bdc78dd74d11eeadd122ce3cece6f474e08f1a1cd8fa78be915f873"
+                }
+              ],
+              "rule_id": "lam-divine-heavy"
+            },
+            {
+              "citations": [
+                "AT69"
+              ],
+              "contexts": [
+                "ibtida",
+                "wasal"
+              ],
+              "id": "consonants-88-24-22-hamzat-wasl-IBTIDA, WASAL",
+              "references": [
+                {
+                  "ayah": 24,
+                  "exact": "ا",
+                  "range_utf16": [
+                    22,
+                    23
+                  ],
+                  "surah": 88,
+                  "text_sha256": "e3f0ca125bdc78dd74d11eeadd122ce3cece6f474e08f1a1cd8fa78be915f873"
+                }
+              ],
+              "rule_id": "hamzat-wasl"
+            },
+            {
+              "citations": [
+                "AT44"
+              ],
+              "contexts": [
+                "wasal",
+                "ibtida"
+              ],
+              "id": "consonants-88-24-23-lam-moon-WASAL, IBTIDA",
+              "references": [
+                {
+                  "ayah": 24,
+                  "exact": "لْعَ",
+                  "range_utf16": [
+                    23,
+                    27
+                  ],
+                  "surah": 88,
+                  "text_sha256": "e3f0ca125bdc78dd74d11eeadd122ce3cece6f474e08f1a1cd8fa78be915f873"
+                }
+              ],
+              "rule_id": "lam-moon"
+            },
+            {
+              "citations": [
+                "AT46"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "consonants-88-24-30-qalqalah-WAQAF",
+              "references": [
+                {
+                  "ayah": 24,
+                  "exact": "بَ",
+                  "range_utf16": [
+                    30,
+                    32
+                  ],
+                  "surah": 88,
+                  "text_sha256": "e3f0ca125bdc78dd74d11eeadd122ce3cece6f474e08f1a1cd8fa78be915f873"
+                }
+              ],
+              "rule_id": "qalqalah"
+            },
+            {
+              "citations": [
+                "AT59"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "consonants-88-24-42-ra-heavy-WAQAF",
+              "references": [
+                {
+                  "ayah": 24,
+                  "exact": "رَۗ",
+                  "range_utf16": [
+                    42,
+                    45
+                  ],
+                  "surah": 88,
+                  "text_sha256": "e3f0ca125bdc78dd74d11eeadd122ce3cece6f474e08f1a1cd8fa78be915f873"
+                }
+              ],
+              "rule_id": "ra-heavy"
+            },
+            {
+              "citations": [
+                "AT59"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-24-42-ra-heavy-WASAL",
+              "references": [
+                {
+                  "ayah": 24,
+                  "exact": "رَۗ",
+                  "range_utf16": [
+                    42,
+                    45
+                  ],
+                  "surah": 88,
+                  "text_sha256": "e3f0ca125bdc78dd74d11eeadd122ce3cece6f474e08f1a1cd8fa78be915f873"
+                }
+              ],
+              "rule_id": "ra-heavy"
+            },
+            {
+              "citations": [
+                "AT108"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-24-16-madd-arid",
+              "references": [
+                {
+                  "ayah": 24,
+                  "exact": "لّٰ",
+                  "range_utf16": [
+                    16,
+                    19
+                  ],
+                  "surah": 88,
+                  "text_sha256": "e3f0ca125bdc78dd74d11eeadd122ce3cece6f474e08f1a1cd8fa78be915f873"
+                }
+              ],
+              "rule_id": "madd-arid"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "madd-88-24-16-madd-natural",
+              "references": [
+                {
+                  "ayah": 24,
+                  "exact": "لّٰ",
+                  "range_utf16": [
+                    16,
+                    19
+                  ],
+                  "surah": 88,
+                  "text_sha256": "e3f0ca125bdc78dd74d11eeadd122ce3cece6f474e08f1a1cd8fa78be915f873"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT108"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-24-29-madd-arid",
+              "references": [
+                {
+                  "ayah": 24,
+                  "exact": "ا",
+                  "range_utf16": [
+                    29,
+                    30
+                  ],
+                  "surah": 88,
+                  "text_sha256": "e3f0ca125bdc78dd74d11eeadd122ce3cece6f474e08f1a1cd8fa78be915f873"
+                }
+              ],
+              "rule_id": "madd-arid"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "madd-88-24-29-madd-natural",
+              "references": [
+                {
+                  "ayah": 24,
+                  "exact": "ا",
+                  "range_utf16": [
+                    29,
+                    30
+                  ],
+                  "surah": 88,
+                  "text_sha256": "e3f0ca125bdc78dd74d11eeadd122ce3cece6f474e08f1a1cd8fa78be915f873"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 24,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "0ff7f9d9b7ed8a22e19b48c0470c418f1272619895d8fb1ce29c5d1f5914adaf",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "25": {
+        "arabic_sha256": "51d22d407d2e0b794ac1f2d00ce9b4edb4f43f3097cc0652b236905195f274cb",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT18"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "consonants-88-25-2-ghunnah-WASAL, WAQAF",
+              "references": [
+                {
+                  "ayah": 25,
+                  "exact": "نَّ",
+                  "range_utf16": [
+                    2,
+                    5
+                  ],
+                  "surah": 88,
+                  "text_sha256": "51d22d407d2e0b794ac1f2d00ce9b4edb4f43f3097cc0652b236905195f274cb"
+                }
+              ],
+              "rule_id": "ghunnah"
+            },
+            {
+              "citations": [
+                "AT43"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-25-26-izhar-syafawi-WASAL",
+              "references": [
+                {
+                  "ayah": 25,
+                  "exact": "مْ",
+                  "range_utf16": [
+                    26,
+                    28
+                  ],
+                  "surah": 88,
+                  "text_sha256": "51d22d407d2e0b794ac1f2d00ce9b4edb4f43f3097cc0652b236905195f274cb"
+                },
+                {
+                  "ayah": 26,
+                  "exact": "ثُ",
+                  "range_utf16": [
+                    0,
+                    2
+                  ],
+                  "surah": 88,
+                  "text_sha256": "9d6350ba33926584e0e008cb3ec6d91a7b9eda6aae749f575d16deb7846c4ed0"
+                }
+              ],
+              "rule_id": "izhar-syafawi"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-25-14-madd-natural",
+              "references": [
+                {
+                  "ayah": 25,
+                  "exact": "آ",
+                  "range_utf16": [
+                    14,
+                    16
+                  ],
+                  "surah": 88,
+                  "text_sha256": "51d22d407d2e0b794ac1f2d00ce9b4edb4f43f3097cc0652b236905195f274cb"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-25-21-madd-natural",
+              "references": [
+                {
+                  "ayah": 25,
+                  "exact": "ا",
+                  "range_utf16": [
+                    21,
+                    22
+                  ],
+                  "surah": 88,
+                  "text_sha256": "51d22d407d2e0b794ac1f2d00ce9b4edb4f43f3097cc0652b236905195f274cb"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 25,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "745ff64cc0e3c4de40165dd6cfb04d9b8b4d3f7a8e1741b09f636282ab04078f",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "26": {
+        "arabic_sha256": "9d6350ba33926584e0e008cb3ec6d91a7b9eda6aae749f575d16deb7846c4ed0",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT18"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "consonants-88-26-2-ghunnah-WASAL, WAQAF",
+              "references": [
+                {
+                  "ayah": 26,
+                  "exact": "مَّ",
+                  "range_utf16": [
+                    2,
+                    5
+                  ],
+                  "surah": 88,
+                  "text_sha256": "9d6350ba33926584e0e008cb3ec6d91a7b9eda6aae749f575d16deb7846c4ed0"
+                }
+              ],
+              "rule_id": "ghunnah"
+            },
+            {
+              "citations": [
+                "AT18"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "consonants-88-26-8-ghunnah-WASAL, WAQAF",
+              "references": [
+                {
+                  "ayah": 26,
+                  "exact": "نَّ",
+                  "range_utf16": [
+                    8,
+                    11
+                  ],
+                  "surah": 88,
+                  "text_sha256": "9d6350ba33926584e0e008cb3ec6d91a7b9eda6aae749f575d16deb7846c4ed0"
+                }
+              ],
+              "rule_id": "ghunnah"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-26-20-madd-natural",
+              "references": [
+                {
+                  "ayah": 26,
+                  "exact": "ا",
+                  "range_utf16": [
+                    20,
+                    21
+                  ],
+                  "surah": 88,
+                  "text_sha256": "9d6350ba33926584e0e008cb3ec6d91a7b9eda6aae749f575d16deb7846c4ed0"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-26-26-madd-natural",
+              "references": [
+                {
+                  "ayah": 26,
+                  "exact": "ا",
+                  "range_utf16": [
+                    26,
+                    27
+                  ],
+                  "surah": 88,
+                  "text_sha256": "9d6350ba33926584e0e008cb3ec6d91a7b9eda6aae749f575d16deb7846c4ed0"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 26,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "9782cca45b1f5545e8a0e998769539863888f3bebb58d149e23f863813d3df6a",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "3": {
+        "arabic_sha256": "bd3cd96d1765c506d3ff414b0d8926dcc8f5ac3c8cd0b9176955f0b995f71f90",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT18"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "consonants-88-3-10-ghunnah-WASAL, WAQAF",
+              "references": [
+                {
+                  "ayah": 3,
+                  "exact": "نَّ",
+                  "range_utf16": [
+                    10,
+                    13
+                  ],
+                  "surah": 88,
+                  "text_sha256": "bd3cd96d1765c506d3ff414b0d8926dcc8f5ac3c8cd0b9176955f0b995f71f90"
+                }
+              ],
+              "rule_id": "ghunnah"
+            },
+            {
+              "citations": [
+                "AT40"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-3-18-ikhfa-WASAL",
+              "references": [
+                {
+                  "ayah": 3,
+                  "exact": "ةٌ",
+                  "range_utf16": [
+                    18,
+                    20
+                  ],
+                  "surah": 88,
+                  "text_sha256": "bd3cd96d1765c506d3ff414b0d8926dcc8f5ac3c8cd0b9176955f0b995f71f90"
+                },
+                {
+                  "ayah": 4,
+                  "exact": "تَ",
+                  "range_utf16": [
+                    0,
+                    2
+                  ],
+                  "surah": 88,
+                  "text_sha256": "70d309ffe595d009821199d368470fe075691cc7ef3dd6b30d78340403c1e09a"
+                }
+              ],
+              "rule_id": "ikhfa"
+            },
+            {
+              "citations": [
+                "AT37"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-3-7-idgham-bighunnah-WASAL",
+              "references": [
+                {
+                  "ayah": 3,
+                  "exact": "ةٌ نَّ",
+                  "range_utf16": [
+                    7,
+                    13
+                  ],
+                  "surah": 88,
+                  "text_sha256": "bd3cd96d1765c506d3ff414b0d8926dcc8f5ac3c8cd0b9176955f0b995f71f90"
+                }
+              ],
+              "rule_id": "idgham-bighunnah"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-3-13-madd-natural",
+              "references": [
+                {
+                  "ayah": 3,
+                  "exact": "ا",
+                  "range_utf16": [
+                    13,
+                    14
+                  ],
+                  "surah": 88,
+                  "text_sha256": "bd3cd96d1765c506d3ff414b0d8926dcc8f5ac3c8cd0b9176955f0b995f71f90"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-3-2-madd-natural",
+              "references": [
+                {
+                  "ayah": 3,
+                  "exact": "ا",
+                  "range_utf16": [
+                    2,
+                    3
+                  ],
+                  "surah": 88,
+                  "text_sha256": "bd3cd96d1765c506d3ff414b0d8926dcc8f5ac3c8cd0b9176955f0b995f71f90"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 3,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "0bc00959aa40e481cffd1a2659640f554107451b5739c2df7eaca21d1ac46d66",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "4": {
+        "arabic_sha256": "70d309ffe595d009821199d368470fe075691cc7ef3dd6b30d78340403c1e09a",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT35"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-4-11-izhar-halqi-WASAL",
+              "references": [
+                {
+                  "ayah": 4,
+                  "exact": "رًا حَ",
+                  "range_utf16": [
+                    11,
+                    17
+                  ],
+                  "surah": 88,
+                  "text_sha256": "70d309ffe595d009821199d368470fe075691cc7ef3dd6b30d78340403c1e09a"
+                }
+              ],
+              "rule_id": "izhar-halqi"
+            },
+            {
+              "citations": [
+                "AT59"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "consonants-88-4-11-ra-heavy-WASAL, WAQAF",
+              "references": [
+                {
+                  "ayah": 4,
+                  "exact": "رً",
+                  "range_utf16": [
+                    11,
+                    13
+                  ],
+                  "surah": 88,
+                  "text_sha256": "70d309ffe595d009821199d368470fe075691cc7ef3dd6b30d78340403c1e09a"
+                }
+              ],
+              "rule_id": "ra-heavy"
+            },
+            {
+              "citations": [
+                "AT40"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-4-22-ikhfa-WASAL",
+              "references": [
+                {
+                  "ayah": 4,
+                  "exact": "ةً",
+                  "range_utf16": [
+                    22,
+                    24
+                  ],
+                  "surah": 88,
+                  "text_sha256": "70d309ffe595d009821199d368470fe075691cc7ef3dd6b30d78340403c1e09a"
+                },
+                {
+                  "ayah": 5,
+                  "exact": "تُ",
+                  "range_utf16": [
+                    0,
+                    2
+                  ],
+                  "surah": 88,
+                  "text_sha256": "15a12bb421e12873cc9cd312fcc468432b02edc16d60984c24f5d660a7e5ec7a"
+                }
+              ],
+              "rule_id": "ikhfa"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-4-10-madd-natural",
+              "references": [
+                {
+                  "ayah": 4,
+                  "exact": "ا",
+                  "range_utf16": [
+                    10,
+                    11
+                  ],
+                  "surah": 88,
+                  "text_sha256": "70d309ffe595d009821199d368470fe075691cc7ef3dd6b30d78340403c1e09a"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT104"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-4-11-madd-iwadh",
+              "references": [
+                {
+                  "ayah": 4,
+                  "exact": "رً",
+                  "range_utf16": [
+                    11,
+                    13
+                  ],
+                  "surah": 88,
+                  "text_sha256": "70d309ffe595d009821199d368470fe075691cc7ef3dd6b30d78340403c1e09a"
+                }
+              ],
+              "rule_id": "madd-iwadh"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-4-17-madd-natural",
+              "references": [
+                {
+                  "ayah": 4,
+                  "exact": "ا",
+                  "range_utf16": [
+                    17,
+                    18
+                  ],
+                  "surah": 88,
+                  "text_sha256": "70d309ffe595d009821199d368470fe075691cc7ef3dd6b30d78340403c1e09a"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-4-4-madd-natural",
+              "references": [
+                {
+                  "ayah": 4,
+                  "exact": "لٰ",
+                  "range_utf16": [
+                    4,
+                    6
+                  ],
+                  "surah": 88,
+                  "text_sha256": "70d309ffe595d009821199d368470fe075691cc7ef3dd6b30d78340403c1e09a"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 4,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "cf4a532e273aff7ebba1b106704653f4215ac01b8c77c49a750c1ebcc7a517fc",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "5": {
+        "arabic_sha256": "15a12bb421e12873cc9cd312fcc468432b02edc16d60984c24f5d660a7e5ec7a",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT35"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-5-10-izhar-halqi-WASAL",
+              "references": [
+                {
+                  "ayah": 5,
+                  "exact": "نْ عَ",
+                  "range_utf16": [
+                    10,
+                    15
+                  ],
+                  "surah": 88,
+                  "text_sha256": "15a12bb421e12873cc9cd312fcc468432b02edc16d60984c24f5d660a7e5ec7a"
+                }
+              ],
+              "rule_id": "izhar-halqi"
+            },
+            {
+              "citations": [
+                "AT36"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-5-26-idgham-bilaghunnah-WASAL",
+              "references": [
+                {
+                  "ayah": 5,
+                  "exact": "ةٍ",
+                  "range_utf16": [
+                    26,
+                    28
+                  ],
+                  "surah": 88,
+                  "text_sha256": "15a12bb421e12873cc9cd312fcc468432b02edc16d60984c24f5d660a7e5ec7a"
+                },
+                {
+                  "ayah": 6,
+                  "exact": "لَ",
+                  "range_utf16": [
+                    0,
+                    2
+                  ],
+                  "surah": 88,
+                  "text_sha256": "edf3a0408bd1811a667137c73f2f250ffd5b4dea3f5ca705c68f5b05bad1728d"
+                }
+              ],
+              "rule_id": "idgham-bilaghunnah"
+            },
+            {
+              "citations": [
+                "AT108"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-5-15-madd-leen",
+              "references": [
+                {
+                  "ayah": 5,
+                  "exact": "يْ",
+                  "range_utf16": [
+                    15,
+                    17
+                  ],
+                  "surah": 88,
+                  "text_sha256": "15a12bb421e12873cc9cd312fcc468432b02edc16d60984c24f5d660a7e5ec7a"
+                }
+              ],
+              "rule_id": "madd-leen"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-5-4-madd-natural",
+              "references": [
+                {
+                  "ayah": 5,
+                  "exact": "قٰ",
+                  "range_utf16": [
+                    4,
+                    6
+                  ],
+                  "surah": 88,
+                  "text_sha256": "15a12bb421e12873cc9cd312fcc468432b02edc16d60984c24f5d660a7e5ec7a"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 5,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "0a79f550666845f81fa5bc7f6f352d2dd9636eaa3da54189aaeb86b83c1b4dcb",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "6": {
+        "arabic_sha256": "edf3a0408bd1811a667137c73f2f250ffd5b4dea3f5ca705c68f5b05bad1728d",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT43"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-6-11-izhar-syafawi-WASAL",
+              "references": [
+                {
+                  "ayah": 6,
+                  "exact": "مْ طَ",
+                  "range_utf16": [
+                    11,
+                    16
+                  ],
+                  "surah": 88,
+                  "text_sha256": "edf3a0408bd1811a667137c73f2f250ffd5b4dea3f5ca705c68f5b05bad1728d"
+                }
+              ],
+              "rule_id": "izhar-syafawi"
+            },
+            {
+              "citations": [
+                "AT35"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-6-19-izhar-halqi-WASAL",
+              "references": [
+                {
+                  "ayah": 6,
+                  "exact": "مٌ اِ",
+                  "range_utf16": [
+                    19,
+                    24
+                  ],
+                  "surah": 88,
+                  "text_sha256": "edf3a0408bd1811a667137c73f2f250ffd5b4dea3f5ca705c68f5b05bad1728d"
+                }
+              ],
+              "rule_id": "izhar-halqi"
+            },
+            {
+              "citations": [
+                "AT40"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-6-31-ikhfa-WASAL",
+              "references": [
+                {
+                  "ayah": 6,
+                  "exact": "نْ ضَ",
+                  "range_utf16": [
+                    31,
+                    36
+                  ],
+                  "surah": 88,
+                  "text_sha256": "edf3a0408bd1811a667137c73f2f250ffd5b4dea3f5ca705c68f5b05bad1728d"
+                }
+              ],
+              "rule_id": "ikhfa"
+            },
+            {
+              "citations": [
+                "AT60"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "consonants-88-6-36-ra-light-WASAL, WAQAF",
+              "references": [
+                {
+                  "ayah": 6,
+                  "exact": "رِ",
+                  "range_utf16": [
+                    36,
+                    38
+                  ],
+                  "surah": 88,
+                  "text_sha256": "edf3a0408bd1811a667137c73f2f250ffd5b4dea3f5ca705c68f5b05bad1728d"
+                }
+              ],
+              "rule_id": "ra-light"
+            },
+            {
+              "citations": [
+                "AT36"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-6-40-idgham-bilaghunnah-WASAL",
+              "references": [
+                {
+                  "ayah": 6,
+                  "exact": "عٍۙ",
+                  "range_utf16": [
+                    40,
+                    43
+                  ],
+                  "surah": 88,
+                  "text_sha256": "edf3a0408bd1811a667137c73f2f250ffd5b4dea3f5ca705c68f5b05bad1728d"
+                },
+                {
+                  "ayah": 7,
+                  "exact": "لَّ",
+                  "range_utf16": [
+                    0,
+                    3
+                  ],
+                  "surah": 88,
+                  "text_sha256": "fb38cb9c3356a2ae413b72359e7497b5a5d64ac7ce529966b70a2526321045d8"
+                }
+              ],
+              "rule_id": "idgham-bilaghunnah"
+            },
+            {
+              "citations": [
+                "AT108"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-6-18-madd-arid",
+              "references": [
+                {
+                  "ayah": 6,
+                  "exact": "ا",
+                  "range_utf16": [
+                    18,
+                    19
+                  ],
+                  "surah": 88,
+                  "text_sha256": "edf3a0408bd1811a667137c73f2f250ffd5b4dea3f5ca705c68f5b05bad1728d"
+                }
+              ],
+              "rule_id": "madd-arid"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "madd-88-6-18-madd-natural",
+              "references": [
+                {
+                  "ayah": 6,
+                  "exact": "ا",
+                  "range_utf16": [
+                    18,
+                    19
+                  ],
+                  "surah": 88,
+                  "text_sha256": "edf3a0408bd1811a667137c73f2f250ffd5b4dea3f5ca705c68f5b05bad1728d"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT108"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-6-2-madd-leen",
+              "references": [
+                {
+                  "ayah": 6,
+                  "exact": "يْ",
+                  "range_utf16": [
+                    2,
+                    4
+                  ],
+                  "surah": 88,
+                  "text_sha256": "edf3a0408bd1811a667137c73f2f250ffd5b4dea3f5ca705c68f5b05bad1728d"
+                }
+              ],
+              "rule_id": "madd-leen"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-6-27-madd-natural",
+              "references": [
+                {
+                  "ayah": 6,
+                  "exact": "ا",
+                  "range_utf16": [
+                    27,
+                    28
+                  ],
+                  "surah": 88,
+                  "text_sha256": "edf3a0408bd1811a667137c73f2f250ffd5b4dea3f5ca705c68f5b05bad1728d"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT108"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-6-38-madd-arid",
+              "references": [
+                {
+                  "ayah": 6,
+                  "exact": "يْ",
+                  "range_utf16": [
+                    38,
+                    40
+                  ],
+                  "surah": 88,
+                  "text_sha256": "edf3a0408bd1811a667137c73f2f250ffd5b4dea3f5ca705c68f5b05bad1728d"
+                }
+              ],
+              "rule_id": "madd-arid"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "madd-88-6-38-madd-natural",
+              "references": [
+                {
+                  "ayah": 6,
+                  "exact": "يْ",
+                  "range_utf16": [
+                    38,
+                    40
+                  ],
+                  "surah": 88,
+                  "text_sha256": "edf3a0408bd1811a667137c73f2f250ffd5b4dea3f5ca705c68f5b05bad1728d"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 6,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "a19c1e3b43a927fa8544251131ef9fa59fe72bde7b17f7f98f2a7a2dba52fc8b",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "7": {
+        "arabic_sha256": "fb38cb9c3356a2ae413b72359e7497b5a5d64ac7ce529966b70a2526321045d8",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT40"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-7-31-ikhfa-WASAL",
+              "references": [
+                {
+                  "ayah": 7,
+                  "exact": "نْ جُ",
+                  "range_utf16": [
+                    31,
+                    36
+                  ],
+                  "surah": 88,
+                  "text_sha256": "fb38cb9c3356a2ae413b72359e7497b5a5d64ac7ce529966b70a2526321045d8"
+                }
+              ],
+              "rule_id": "ikhfa"
+            },
+            {
+              "citations": [
+                "AT37"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-7-38-idgham-bighunnah-WASAL",
+              "references": [
+                {
+                  "ayah": 7,
+                  "exact": "عٍۗ",
+                  "range_utf16": [
+                    38,
+                    41
+                  ],
+                  "surah": 88,
+                  "text_sha256": "fb38cb9c3356a2ae413b72359e7497b5a5d64ac7ce529966b70a2526321045d8"
+                },
+                {
+                  "ayah": 8,
+                  "exact": "وُ",
+                  "range_utf16": [
+                    0,
+                    2
+                  ],
+                  "surah": 88,
+                  "text_sha256": "d16a99a6f5f833fcae03d0db5afb9cb8586a44898152f79f90b4112abc9482c9"
+                }
+              ],
+              "rule_id": "idgham-bighunnah"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-7-18-madd-natural",
+              "references": [
+                {
+                  "ayah": 7,
+                  "exact": "ا",
+                  "range_utf16": [
+                    18,
+                    19
+                  ],
+                  "surah": 88,
+                  "text_sha256": "fb38cb9c3356a2ae413b72359e7497b5a5d64ac7ce529966b70a2526321045d8"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-7-26-madd-natural",
+              "references": [
+                {
+                  "ayah": 7,
+                  "exact": "يْ",
+                  "range_utf16": [
+                    26,
+                    28
+                  ],
+                  "surah": 88,
+                  "text_sha256": "fb38cb9c3356a2ae413b72359e7497b5a5d64ac7ce529966b70a2526321045d8"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-7-3-madd-natural",
+              "references": [
+                {
+                  "ayah": 7,
+                  "exact": "ا",
+                  "range_utf16": [
+                    3,
+                    4
+                  ],
+                  "surah": 88,
+                  "text_sha256": "fb38cb9c3356a2ae413b72359e7497b5a5d64ac7ce529966b70a2526321045d8"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT108"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-7-36-madd-arid",
+              "references": [
+                {
+                  "ayah": 7,
+                  "exact": "وْ",
+                  "range_utf16": [
+                    36,
+                    38
+                  ],
+                  "surah": 88,
+                  "text_sha256": "fb38cb9c3356a2ae413b72359e7497b5a5d64ac7ce529966b70a2526321045d8"
+                }
+              ],
+              "rule_id": "madd-arid"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "madd-88-7-36-madd-natural",
+              "references": [
+                {
+                  "ayah": 7,
+                  "exact": "وْ",
+                  "range_utf16": [
+                    36,
+                    38
+                  ],
+                  "surah": 88,
+                  "text_sha256": "fb38cb9c3356a2ae413b72359e7497b5a5d64ac7ce529966b70a2526321045d8"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 7,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "537cd975ff68a9724e787d3db37d5a7e5d55e53e108606cfab137179f5198143",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "8": {
+        "arabic_sha256": "d16a99a6f5f833fcae03d0db5afb9cb8586a44898152f79f90b4112abc9482c9",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT37"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-8-19-idgham-bighunnah-WASAL",
+              "references": [
+                {
+                  "ayah": 8,
+                  "exact": "ذٍ نَّ",
+                  "range_utf16": [
+                    19,
+                    25
+                  ],
+                  "surah": 88,
+                  "text_sha256": "d16a99a6f5f833fcae03d0db5afb9cb8586a44898152f79f90b4112abc9482c9"
+                }
+              ],
+              "rule_id": "idgham-bighunnah"
+            },
+            {
+              "citations": [
+                "AT18"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "consonants-88-8-22-ghunnah-WASAL, WAQAF",
+              "references": [
+                {
+                  "ayah": 8,
+                  "exact": "نَّ",
+                  "range_utf16": [
+                    22,
+                    25
+                  ],
+                  "surah": 88,
+                  "text_sha256": "d16a99a6f5f833fcae03d0db5afb9cb8586a44898152f79f90b4112abc9482c9"
+                }
+              ],
+              "rule_id": "ghunnah"
+            },
+            {
+              "citations": [
+                "AT36"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-8-30-idgham-bilaghunnah-WASAL",
+              "references": [
+                {
+                  "ayah": 8,
+                  "exact": "ةٌ",
+                  "range_utf16": [
+                    30,
+                    32
+                  ],
+                  "surah": 88,
+                  "text_sha256": "d16a99a6f5f833fcae03d0db5afb9cb8586a44898152f79f90b4112abc9482c9"
+                },
+                {
+                  "ayah": 9,
+                  "exact": "لِّ",
+                  "range_utf16": [
+                    0,
+                    3
+                  ],
+                  "surah": 88,
+                  "text_sha256": "431f6db200d97268b3eb31fb8947b6e29d46fa8ea584a76ead8d1b69d3b4dfa2"
+                }
+              ],
+              "rule_id": "idgham-bilaghunnah"
+            },
+            {
+              "citations": [
+                "AT37"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-8-6-idgham-bighunnah-WASAL",
+              "references": [
+                {
+                  "ayah": 8,
+                  "exact": "هٌ يَّ",
+                  "range_utf16": [
+                    6,
+                    12
+                  ],
+                  "surah": 88,
+                  "text_sha256": "d16a99a6f5f833fcae03d0db5afb9cb8586a44898152f79f90b4112abc9482c9"
+                }
+              ],
+              "rule_id": "idgham-bighunnah"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-8-25-madd-natural",
+              "references": [
+                {
+                  "ayah": 8,
+                  "exact": "ا",
+                  "range_utf16": [
+                    25,
+                    26
+                  ],
+                  "surah": 88,
+                  "text_sha256": "d16a99a6f5f833fcae03d0db5afb9cb8586a44898152f79f90b4112abc9482c9"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT108"
+              ],
+              "contexts": [
+                "waqaf"
+              ],
+              "id": "madd-88-8-4-madd-arid",
+              "references": [
+                {
+                  "ayah": 8,
+                  "exact": "وْ",
+                  "range_utf16": [
+                    4,
+                    6
+                  ],
+                  "surah": 88,
+                  "text_sha256": "d16a99a6f5f833fcae03d0db5afb9cb8586a44898152f79f90b4112abc9482c9"
+                }
+              ],
+              "rule_id": "madd-arid"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "madd-88-8-4-madd-natural",
+              "references": [
+                {
+                  "ayah": 8,
+                  "exact": "وْ",
+                  "range_utf16": [
+                    4,
+                    6
+                  ],
+                  "surah": 88,
+                  "text_sha256": "d16a99a6f5f833fcae03d0db5afb9cb8586a44898152f79f90b4112abc9482c9"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 8,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "cf0f4ecb410c3fb6efb0c8845b62229ef0c4972a8ad2447a47a475e9e1d9c349",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      },
+      "9": {
+        "arabic_sha256": "431f6db200d97268b3eb31fb8947b6e29d46fa8ea584a76ead8d1b69d3b4dfa2",
+        "catalog_sha256": "1caae69c85e9e765675eaa83f3ed27020fcd1ee9c8e7364c31ef605a158d3fd7",
+        "catalog_version": "contextual-catalog-v1",
+        "certified": false,
+        "generator_sha256": "3e0aa076ccaa7b54a4f0fb53e80116f1feb938510d69aee83856c5085007d489",
+        "generator_version": "contextual-runtime-v1",
+        "payload": {
+          "annotations": [
+            {
+              "citations": [
+                "AT59"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "consonants-88-9-13-ra-heavy-WASAL, WAQAF",
+              "references": [
+                {
+                  "ayah": 9,
+                  "exact": "رَ",
+                  "range_utf16": [
+                    13,
+                    15
+                  ],
+                  "surah": 88,
+                  "text_sha256": "431f6db200d97268b3eb31fb8947b6e29d46fa8ea584a76ead8d1b69d3b4dfa2"
+                }
+              ],
+              "rule_id": "ra-heavy"
+            },
+            {
+              "citations": [
+                "AT40"
+              ],
+              "contexts": [
+                "wasal"
+              ],
+              "id": "consonants-88-9-20-ikhfa-WASAL",
+              "references": [
+                {
+                  "ayah": 9,
+                  "exact": "ةٌ",
+                  "range_utf16": [
+                    20,
+                    22
+                  ],
+                  "surah": 88,
+                  "text_sha256": "431f6db200d97268b3eb31fb8947b6e29d46fa8ea584a76ead8d1b69d3b4dfa2"
+                },
+                {
+                  "ayah": 10,
+                  "exact": "فِ",
+                  "range_utf16": [
+                    0,
+                    2
+                  ],
+                  "surah": 88,
+                  "text_sha256": "2bfdcc550384356078cafdb50cb33d3f844308f2bdc1e29e9dfc93a8102378b8"
+                }
+              ],
+              "rule_id": "ikhfa"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-9-11-madd-natural",
+              "references": [
+                {
+                  "ayah": 9,
+                  "exact": "ا",
+                  "range_utf16": [
+                    11,
+                    12
+                  ],
+                  "surah": 88,
+                  "text_sha256": "431f6db200d97268b3eb31fb8947b6e29d46fa8ea584a76ead8d1b69d3b4dfa2"
+                }
+              ],
+              "rule_id": "madd-natural"
+            },
+            {
+              "citations": [
+                "AT101"
+              ],
+              "contexts": [
+                "wasal",
+                "waqaf"
+              ],
+              "id": "madd-88-9-15-madd-natural",
+              "references": [
+                {
+                  "ayah": 9,
+                  "exact": "ا",
+                  "range_utf16": [
+                    15,
+                    16
+                  ],
+                  "surah": 88,
+                  "text_sha256": "431f6db200d97268b3eb31fb8947b6e29d46fa8ea584a76ead8d1b69d3b4dfa2"
+                }
+              ],
+              "rule_id": "madd-natural"
+            }
+          ],
+          "ayah": 9,
+          "boundary_policy": "base-plus-marks-v1",
+          "index_convention": "utf16-half-open",
+          "overlap_policy": "semantic-overlap",
+          "surah": 88
+        },
+        "payload_sha256": "2b1e53ffe026404fa3a196f69973a7596462241a3e22626785bff4fce12c94da",
+        "reading": "HafsShatibiyyah",
+        "schema": "quran-contextual-reference/1",
+        "scholarly": null,
+        "status": "reference-derived-noncertified"
+      }
+    },
     "text": {
       "1": "هَلْ اَتٰىكَ حَدِيْثُ الْغَاشِيَةِۗ",
       "10": "فِيْ جَنَّةٍ عَالِيَةٍۙ",

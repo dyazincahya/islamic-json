@@ -1,0 +1,2460 @@
+{
+  "certified": false,
+  "limitations": [
+    "77:20 incomplete-face permission: HQ-1-254/255 generally permits both; MA-1-30 Hafs/Shatibiyyah comparison says complete only, with flattened table and unavailable scan. Complete corroborated; incomplete needs adjudication.",
+    "26:63 stopping ra: AT60 heavy-only contradicts AT99 allowing heavy/light when stopping. Newly found primary-source conflict needs adjudication before automatic stop-specific instruction.",
+    "Primary assimilation parts 4–6 have empty retrieved bodies; this is a provenance limitation, not an omission of supplementary-supported families.",
+    "Tamkin uses a narrow authorized supplementary definition from a teaching source with no explicit Shatibiyyah attribution; that definition is not path-specific scholarly certification, and broader terminology is not claimed.",
+    "Simple-sukun stopping conditions do not claim comprehensive rawm/ishmam combinations; not every source image has been visually audited.",
+    "All 42 rule families have reference-supported implementations and corpus observations; this is not complete coverage, imported approval or scholarly certification. Only the 77:20 incomplete face and 26:63 stopping ra remain unresolved release decisions; conservative lexical omissions remain observable diagnostics, not additional reading permissions.",
+    "Silah exceptions 25:69 and 39:7 belong to madd-silah-short.",
+    "Duration arrays are default applicable counts, not unrestricted combinations. Contextual alternatives and conditions govern; opening-letters has no single duration."
+  ],
+  "reading": "HafsShatibiyyah",
+  "rules": [
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "AT35"
+      ],
+      "conditions": {
+        "exception": "Do not call clear noon before waw/ya in the four within-word exceptions halqi; it is absolute clarity, not a throat trigger.",
+        "negative": "Vowelled noon, or following letter outside the six throat letters.",
+        "positive": "Pronounced noon sakin or tanween immediately before ء ه ع ح غ خ; preserve clear noon articulation without prolonged ghunnah."
+      },
+      "contexts": [
+        "wasal",
+        "waqaf"
+      ],
+      "display_role": "noon-meem",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "noon-meem",
+      "guidance": {
+        "en": "Pronounced noon sakin or tanween immediately before ء ه ع ح غ خ; preserve clear noon articulation without prolonged ghunnah. Do not call clear noon before waw/ya in the four within-word exceptions halqi; it is absolute clarity, not a throat trigger.",
+        "id": "Baca jelas tanpa dengung panjang"
+      },
+      "id": "izhar-halqi",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Izhar Halqi",
+        "id": "Izhar halqi"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Pronounced noon sakin or tanween immediately before ء ه ع ح غ خ; preserve clear noon articulation without prolonged ghunnah.",
+        "id": "Nun sukun/tanwin sebelum huruf tenggorokan"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "AT40",
+        "AT30"
+      ],
+      "conditions": {
+        "exception": "An actual stop or sakt breaks the encounter. Do not assign a fixed two-count ghunnah from this source.",
+        "negative": "Noon vowelled, receiver a throat letter, baa, or an idgham letter.",
+        "positive": "Noon sakin or pronounced tanween before ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك; retain ghunnah without tongue contact at noon articulation."
+      },
+      "contexts": [
+        "wasal",
+        "waqaf"
+      ],
+      "display_role": "noon-meem",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "noon-meem",
+      "guidance": {
+        "en": "Noon sakin or pronounced tanween before ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك; retain ghunnah without tongue contact at noon articulation. An actual stop or sakt breaks the encounter. Do not assign a fixed two-count ghunnah from this source.",
+        "id": "Samarkan dengan dengung tanpa menetapkan hitungan tetap dari bukti ini"
+      },
+      "id": "ikhfa",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Ikhfa",
+        "id": "Ikhfa"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Noon sakin or pronounced tanween before ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك; retain ghunnah without tongue contact at noon articulation.",
+        "id": "Nun sukun/tanwin sebelum 15 huruf ikhfa"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "AT39"
+      ],
+      "conditions": {
+        "exception": "Small meem can corroborate but does not license matching an arbitrary sign or modifying Quran text; tanween carrier alif is not a pronounced intervening letter.",
+        "negative": "Meem sakin before baa is ikhfa shafawi, not iqlab.",
+        "positive": "Noon sakin or pronounced tanween immediately before baa, within or between words: change pronunciation to hidden meem with ghunnah."
+      },
+      "contexts": [
+        "wasal",
+        "waqaf"
+      ],
+      "display_role": "noon-meem",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "noon-meem",
+      "guidance": {
+        "en": "Noon sakin or pronounced tanween immediately before baa, within or between words: change pronunciation to hidden meem with ghunnah. Small meem can corroborate but does not license matching an arbitrary sign or modifying Quran text; tanween carrier alif is not a pronounced intervening letter.",
+        "id": "Ucapkan mim tersembunyi dengan dengung"
+      },
+      "id": "iqlab",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Iqlab",
+        "id": "Iqlab"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Noon sakin or pronounced tanween immediately before baa, within or between words: change pronunciation to hidden meem with ghunnah.",
+        "id": "Nun sukun/tanwin sebelum ba"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "AT37",
+        "AT38",
+        "AT30",
+        "AT105"
+      ],
+      "conditions": {
+        "exception": "Within-word دنيا بنيان صنوان قنوان stay clear; opening sin of 36:1 before 36:2 waw and nun of 68:1 before waw stay clear on this path.",
+        "negative": "Same-word noon before ya/waw does not merge.",
+        "positive": "Word-final noon sakin/tanween meets next lexical word starting ي ن م و; nasal assimilation; ya/waw retain noon ghunnah, noon/meem complete merging."
+      },
+      "contexts": [
+        "wasal"
+      ],
+      "display_role": "noon-meem",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "noon-meem",
+      "guidance": {
+        "en": "Word-final noon sakin/tanween meets next lexical word starting ي ن م و; nasal assimilation; ya/waw retain noon ghunnah, noon/meem complete merging. Within-word دنيا بنيان صنوان قنوان stay clear; opening sin of 36:1 before 36:2 waw and nun of 68:1 before waw stay clear on this path.",
+        "id": "Leburkan dengan dengung; pengecualian dalam kata dan huruf pembuka tetap jelas"
+      },
+      "id": "idgham-bighunnah",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Idgham Bighunnah",
+        "id": "Idgham bighunnah"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Word-final noon sakin/tanween meets next lexical word starting ي ن م و; nasal assimilation; ya/waw retain noon ghunnah, noon/meem complete merging.",
+        "id": "Nun sukun/tanwin akhir kata sebelum ya nun mim waw"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "AT36",
+        "AT38"
+      ],
+      "conditions": {
+        "exception": "75:27 mandatory continuation sakt prevents noon-to-ra merging.",
+        "negative": "Receiver outside lam/ra, vowelled noon, or no word boundary.",
+        "positive": "Word-final noon sakin/tanween meets next lexical word starting lam or ra; complete assimilation without noon ghunnah."
+      },
+      "contexts": [
+        "wasal"
+      ],
+      "display_role": "noon-meem",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "noon-meem",
+      "guidance": {
+        "en": "Word-final noon sakin/tanween meets next lexical word starting lam or ra; complete assimilation without noon ghunnah. 75:27 mandatory continuation sakt prevents noon-to-ra merging.",
+        "id": "Leburkan tanpa dengung; sakt 75:27 memutus pertemuan"
+      },
+      "id": "idgham-bilaghunnah",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Idgham Bilaghunnah",
+        "id": "Idgham bilaghunnah"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Word-final noon sakin/tanween meets next lexical word starting lam or ra; complete assimilation without noon ghunnah.",
+        "id": "Nun sukun/tanwin akhir kata sebelum lam ra"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "AT41"
+      ],
+      "conditions": {
+        "exception": "Do not hide before fa or waw; those are oral clarity despite lip proximity.",
+        "negative": "Meem acquired a joining vowel or receiver is not baa.",
+        "positive": "Meem with fixed sukun meets baa at next word; closed lips with ghunnah, then release for baa."
+      },
+      "contexts": [
+        "wasal"
+      ],
+      "display_role": "noon-meem",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "noon-meem",
+      "guidance": {
+        "en": "Meem with fixed sukun meets baa at next word; closed lips with ghunnah, then release for baa. Do not hide before fa or waw; those are oral clarity despite lip proximity.",
+        "id": "Samarkan dengan dengung dan bibir tertutup"
+      },
+      "id": "ikhfa-syafawi",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Ikhfa Syafawi",
+        "id": "Ikhfa syafawi"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Meem with fixed sukun meets baa at next word; closed lips with ghunnah, then release for baa.",
+        "id": "Mim sukun tetap sebelum ba"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "AT42",
+        "AT105"
+      ],
+      "conditions": {
+        "exception": "Opening 2:1 requires expanded letter names, not adjacent written lam and mim treated as ordinary consonants.",
+        "negative": "First meem vowelled or second letter not meem.",
+        "positive": "Meem sakin meets vowelled meem: merge with ghunnah; ordinary words cross a boundary, opening spelled lam-to-mim also qualifies."
+      },
+      "contexts": [
+        "wasal"
+      ],
+      "display_role": "noon-meem",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "noon-meem",
+      "guidance": {
+        "en": "Meem sakin meets vowelled meem: merge with ghunnah; ordinary words cross a boundary, opening spelled lam-to-mim also qualifies. Opening 2:1 requires expanded letter names, not adjacent written lam and mim treated as ordinary consonants.",
+        "id": "Leburkan dengan dengung; nama huruf pembuka memerlukan metadata"
+      },
+      "id": "idgham-mimi",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Idgham Mimi",
+        "id": "Idgham mimi"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Meem sakin meets vowelled meem: merge with ghunnah; ordinary words cross a boundary, opening spelled lam-to-mim also qualifies.",
+        "id": "Mim sukun bertemu mim berharakat"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "AT43"
+      ],
+      "conditions": {
+        "exception": "Fa and waw require particular care for clear complete lip closure; inherent ghunnah is not absent.",
+        "negative": "Baa or meem receiver.",
+        "positive": "Meem with fixed sukun before any consonant other than baa/meem is pronounced clearly without prolonged ghunnah."
+      },
+      "contexts": [
+        "wasal",
+        "waqaf"
+      ],
+      "display_role": "noon-meem",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "noon-meem",
+      "guidance": {
+        "en": "Meem with fixed sukun before any consonant other than baa/meem is pronounced clearly without prolonged ghunnah. Fa and waw require particular care for clear complete lip closure; inherent ghunnah is not absent.",
+        "id": "Baca jelas; hati-hati sebelum fa waw"
+      },
+      "id": "izhar-syafawi",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Izhar Syafawi",
+        "id": "Izhar syafawi"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Meem with fixed sukun before any consonant other than baa/meem is pronounced clearly without prolonged ghunnah.",
+        "id": "Mim sukun sebelum selain ba mim"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "AT18",
+        "AT30"
+      ],
+      "conditions": {
+        "exception": "Keep contextual idgham and shadda semantic overlap without duplicate instructions. Primary rejects a fixed harakah duration for ghunnah.",
+        "negative": "Do not classify every plain vowelled noon/meem as the prolonged shadda category.",
+        "positive": "Noon or meem with shadda: sustain the nasal characteristic; retain ghunnah on stopping too."
+      },
+      "contexts": [
+        "wasal",
+        "waqaf"
+      ],
+      "display_role": "noon-meem",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "noon-meem",
+      "guidance": {
+        "en": "Noon or meem with shadda: sustain the nasal characteristic; retain ghunnah on stopping too. Keep contextual idgham and shadda semantic overlap without duplicate instructions. Primary rejects a fixed harakah duration for ghunnah.",
+        "id": "Pertahankan dengung; sumber tidak menetapkan hitungan harakat tetap"
+      },
+      "id": "ghunnah",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Ghunnah",
+        "id": "Ghunnah"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Noon or meem with shadda: sustain the nasal characteristic; retain ghunnah on stopping too.",
+        "id": "Nun mim bertasydid saat sambung atau berhenti"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "AT101",
+        "AT103",
+        "AT105"
+      ],
+      "conditions": {
+        "exception": "Stopping may change natural to arid; seven-alif/silent-alif words need lexical context rather than glyph matching.",
+        "negative": "Silent written alif, leen letter, or stronger cause on the same sounded vowel.",
+        "positive": "Sounded alif after fatha, sakin ya after kasra, or sakin waw after damma; no preceding hamzah or following hamzah/sukun cause; two counts."
+      },
+      "contexts": [
+        "wasal",
+        "waqaf"
+      ],
+      "display_role": "madd",
+      "duration_counts": [
+        2
+      ],
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "madd",
+      "guidance": {
+        "en": "Sounded alif after fatha, sakin ya after kasra, or sakin waw after damma; no preceding hamzah or following hamzah/sukun cause; two counts. Stopping may change natural to arid; seven-alif/silent-alif words need lexical context rather than glyph matching.",
+        "id": "Dua harakat; periksa alif yang tidak dibunyikan"
+      },
+      "id": "madd-natural",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Madd Natural",
+        "id": "Mad asli"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Sounded alif after fatha, sakin ya after kasra, or sakin waw after damma; no preceding hamzah or following hamzah/sukun cause; two counts.",
+        "id": "Vokal panjang tanpa sebab hamzah/sukun yang lebih kuat"
+      }
+    },
+    {
+      "aliases": [
+        "madd-wajib"
+      ],
+      "alternatives": [
+        {
+          "en": "Wasal: four or five consistently.",
+          "id": "Sambung: empat atau lima secara konsisten."
+        },
+        {
+          "en": "Waqaf with final hamzah receiving sukun: four/five/six, never two.",
+          "id": "Berhenti dengan hamzah akhir bersukun: empat/lima/enam, bukan dua."
+        }
+      ],
+      "citations": [
+        "AT109",
+        "AT103"
+      ],
+      "conditions": {
+        "exception": "Final hamzah with presented stopping sukun allows 4/5/6 subject to the selected consistent face; never 2. Fathatan substitution after hamzah is a separate following vowel, not that final-sukun case.",
+        "negative": "Hamzat wasl, or hamzah in a different lexical word.",
+        "positive": "Sounded madd immediately followed by hamzat qat in the same lexical word; four or five counts in continuation."
+      },
+      "contexts": [
+        "wasal",
+        "waqaf"
+      ],
+      "display_role": "madd",
+      "duration_counts": [
+        4,
+        5
+      ],
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "madd",
+      "guidance": {
+        "en": "Sounded madd immediately followed by hamzat qat in the same lexical word; four or five counts in continuation. Final hamzah with presented stopping sukun allows 4/5/6 subject to the selected consistent face; never 2. Fathatan substitution after hamzah is a separate following vowel, not that final-sukun case.",
+        "id": "Sambung empat/lima; hamzah akhir dengan sukun berhenti empat/lima/enam sesuai wajah konsisten, bukan dua"
+      },
+      "id": "madd-muttasil",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Madd Muttasil",
+        "id": "Mad muttasil"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Sounded madd immediately followed by hamzat qat in the same lexical word; four or five counts in continuation.",
+        "id": "Mad diikuti hamzah qat dalam kata"
+      }
+    },
+    {
+      "aliases": [
+        "madd-jaiz"
+      ],
+      "alternatives": [
+        {
+          "en": "Wasal: four or five, consistent with muttasil.",
+          "id": "Sambung: empat atau lima, konsisten dengan muttasil."
+        }
+      ],
+      "citations": [
+        "AT110",
+        "AT103"
+      ],
+      "conditions": {
+        "exception": "Vocative ya and demonstrative ha may be graphically joined to the next word; whitespace is insufficient. Two counts belong to a different transmission path.",
+        "negative": "Stopping on first word; following hamzat wasl; hamzah in same lexical word.",
+        "positive": "Sounded madd ends one lexical word and next lexical word begins hamzat qat; four or five counts, consistent with muttasil."
+      },
+      "contexts": [
+        "wasal"
+      ],
+      "display_role": "madd",
+      "duration_counts": [
+        4,
+        5
+      ],
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "madd",
+      "guidance": {
+        "en": "Sounded madd ends one lexical word and next lexical word begins hamzat qat; four or five counts, consistent with muttasil. Vocative ya and demonstrative ha may be graphically joined to the next word; whitespace is insufficient. Two counts belong to a different transmission path.",
+        "id": "Empat/lima konsisten dengan muttasil; dua bukan jalur ini"
+      },
+      "id": "madd-munfasil",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Madd Munfasil",
+        "id": "Mad munfasil"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Sounded madd ends one lexical word and next lexical word begins hamzat qat; four or five counts, consistent with muttasil.",
+        "id": "Mad akhir kata sebelum hamzah qat saat sambung"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "AT106",
+        "AT103",
+        "AT71-image"
+      ],
+      "conditions": {
+        "exception": "Stronger following hamzah/permanent sukun overrides badal timing. Starting wasl before sakin hamzah can create badal; continuation does not.",
+        "negative": "Hamzah is after the madd rather than before it.",
+        "positive": "Vowelled hamzah immediately precedes its matching sounded madd vowel; two counts, including cases not historically two hamzahs."
+      },
+      "contexts": [
+        "wasal",
+        "waqaf",
+        "ibtida"
+      ],
+      "display_role": "madd",
+      "duration_counts": [
+        2
+      ],
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "madd",
+      "guidance": {
+        "en": "Vowelled hamzah immediately precedes its matching sounded madd vowel; two counts, including cases not historically two hamzahs. Stronger following hamzah/permanent sukun overrides badal timing. Starting wasl before sakin hamzah can create badal; continuation does not.",
+        "id": "Dua kecuali sebab berikut lebih kuat; permulaan wasl dapat membentuk badal"
+      },
+      "id": "madd-badal",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Madd Badal",
+        "id": "Mad badal"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Vowelled hamzah immediately precedes its matching sounded madd vowel; two counts, including cases not historically two hamzahs.",
+        "id": "Hamzah mendahului vokal panjang yang sesuai"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [
+        {
+          "en": "Questioning hamzah+article: ibdal six or tashil without replacement madd.",
+          "id": "Pertanyaan+artikel: ibdal enam atau tashil tanpa mad pengganti."
+        }
+      ],
+      "citations": [
+        "AT107",
+        "AT76",
+        "AT103"
+      ],
+      "conditions": {
+        "exception": "Questioning hamzah plus article can allow ibdal six OR tashil without madd; do not make six unconditional across alternatives.",
+        "negative": "Sukun exists only because of stopping, or no madd before shadda.",
+        "positive": "Sounded madd followed by permanent sukun represented by shadda in the same word; six counts."
+      },
+      "contexts": [
+        "wasal",
+        "waqaf"
+      ],
+      "display_role": "madd",
+      "duration_counts": [
+        6
+      ],
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "madd",
+      "guidance": {
+        "en": "Sounded madd followed by permanent sukun represented by shadda in the same word; six counts. Questioning hamzah plus article can allow ibdal six OR tashil without madd; do not make six unconditional across alternatives.",
+        "id": "Enam pada wajah yang memenuhi syarat; pertanyaan dan artikel dapat memiliki alternatif tashil"
+      },
+      "id": "madd-lazim-kalimi-heavy",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Madd Lazim Kalimi Heavy",
+        "id": "Mad lazim kalimi mutsaqqal"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Sounded madd followed by permanent sukun represented by shadda in the same word; six counts.",
+        "id": "Mad sebelum sukun tetap berupa tasydid dalam kata"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [
+        {
+          "en": "10:51 and 10:91: ibdal six or tashil without replacement madd.",
+          "id": "10:51 dan 10:91: ibdal enam atau tashil tanpa mad pengganti."
+        }
+      ],
+      "citations": [
+        "AT107",
+        "AT76"
+      ],
+      "conditions": {
+        "exception": "Only 10:51 and 10:91 in this class in primary lesson images; questioning-hamzah tashil alternative has no six-count replacement.",
+        "negative": "Presented sukun, shadda-heavy case, or arbitrary visible alif+sukun not proved sounded.",
+        "positive": "Sounded madd followed by original unmerged sukun within word; six counts on the ibdal face of آلآن."
+      },
+      "contexts": [
+        "wasal",
+        "waqaf"
+      ],
+      "display_role": "madd",
+      "duration_counts": [
+        6
+      ],
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "madd",
+      "guidance": {
+        "en": "Sounded madd followed by original unmerged sukun within word; six counts on the ibdal face of آلآن. Only 10:51 and 10:91 in this class in primary lesson images; questioning-hamzah tashil alternative has no six-count replacement.",
+        "id": "Enam pada ibdal, bukan pada alternatif tashil"
+      },
+      "id": "madd-lazim-kalimi-light",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Madd Lazim Kalimi Light",
+        "id": "Mad lazim kalimi mukhaffaf"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Sounded madd followed by original unmerged sukun within word; six counts on the ibdal face of آلآن.",
+        "id": "Mad sebelum sukun asli tanpa peleburan pada ibdal 10:51 dan 10:91"
+      }
+    },
+    {
+      "aliases": [
+        "madd-lazim-mutsaqal-harfi"
+      ],
+      "alternatives": [],
+      "citations": [
+        "AT105",
+        "AT42",
+        "AT37"
+      ],
+      "conditions": {
+        "exception": "Use pronunciation metadata: sin-final noon to mim is nasal idgham, not literal written sin-to-mim consonant replacement.",
+        "negative": "Alif name has no madd, ح ي ط ه ر have two, ayn has leen 4/6, unmerged name is light.",
+        "positive": "Opening letter name is three letters with middle madd and permanent final consonant merging into next pronounced name; six counts (lam before mim; sin before mim)."
+      },
+      "contexts": [
+        "wasal"
+      ],
+      "display_role": "madd",
+      "duration_counts": [
+        6
+      ],
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "madd",
+      "guidance": {
+        "en": "Opening letter name is three letters with middle madd and permanent final consonant merging into next pronounced name; six counts (lam before mim; sin before mim). Use pronunciation metadata: sin-final noon to mim is nasal idgham, not literal written sin-to-mim consonant replacement.",
+        "id": "Enam; gunakan nama yang diucapkan, bukan aksara tampak"
+      },
+      "id": "madd-lazim-harfi-heavy",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Madd Lazim Harfi Heavy",
+        "id": "Mad lazim harfi mutsaqqal"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Opening letter name is three letters with middle madd and permanent final consonant merging into next pronounced name; six counts (lam before mim; sin before mim).",
+        "id": "Nama pembuka tiga huruf dengan mad tengah dan akhir melebur"
+      }
+    },
+    {
+      "aliases": [
+        "madd-lazim-mukhofaf-harfi"
+      ],
+      "alternatives": [],
+      "citations": [
+        "AT105",
+        "HQ-1-339"
+      ],
+      "conditions": {
+        "exception": "Ayn is explicitly a follower of leen with 4/6, not an ordinary six-count name.",
+        "negative": "Merged heavy name or ordinary word not a verified opening.",
+        "positive": "Opening three-letter name has middle madd and permanent final consonant not merged into next name; six counts."
+      },
+      "contexts": [
+        "wasal",
+        "waqaf"
+      ],
+      "display_role": "madd",
+      "duration_counts": [
+        6
+      ],
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "madd",
+      "guidance": {
+        "en": "Opening three-letter name has middle madd and permanent final consonant not merged into next name; six counts. Ayn is explicitly a follower of leen with 4/6, not an ordinary six-count name.",
+        "id": "Enam; ain memiliki lin empat/enam, bukan enam biasa"
+      },
+      "id": "madd-lazim-harfi-light",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Madd Lazim Harfi Light",
+        "id": "Mad lazim harfi mukhaffaf"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Opening three-letter name has middle madd and permanent final consonant not merged into next name; six counts.",
+        "id": "Nama pembuka tiga huruf dengan mad tengah tanpa peleburan akhir"
+      }
+    },
+    {
+      "aliases": [
+        "madd-arid-lissukun"
+      ],
+      "alternatives": [
+        {
+          "en": "Waqaf: two/four/six; final hamzah follows muttasil constraints.",
+          "id": "Berhenti: dua/empat/enam; hamzah akhir mengikuti muttasil."
+        }
+      ],
+      "citations": [
+        "AT108",
+        "AT103"
+      ],
+      "conditions": {
+        "exception": "Final hamzah after madd invokes stronger muttasil constraints, so no 2-count stop there. Rawm/ishmam stop faces need separate analysis; no blanket sukun assumption.",
+        "negative": "Continuation, permanent final sukun, or more than one consonant after madd.",
+        "positive": "A sounded madd is followed by exactly one word-final consonant whose vowel is replaced by presented sukun on stopping; 2/4/6."
+      },
+      "contexts": [
+        "waqaf"
+      ],
+      "display_role": "madd",
+      "duration_counts": [
+        2,
+        4,
+        6
+      ],
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "madd",
+      "guidance": {
+        "en": "A sounded madd is followed by exactly one word-final consonant whose vowel is replaced by presented sukun on stopping; 2/4/6. Final hamzah after madd invokes stronger muttasil constraints, so no 2-count stop there. Rawm/ishmam stop faces need separate analysis; no blanket sukun assumption.",
+        "id": "Dua/empat/enam; hamzah akhir tunduk batas muttasil, bukan dua"
+      },
+      "id": "madd-arid",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Madd Arid",
+        "id": "Mad arid lissukun"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "A sounded madd is followed by exactly one word-final consonant whose vowel is replaced by presented sukun on stopping; 2/4/6.",
+        "id": "Mad sebelum satu konsonan akhir yang menjadi sukun saat berhenti"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [
+        {
+          "en": "Waqaf: two/four/six; arid must not be shorter than leen.",
+          "id": "Berhenti: dua/empat/enam; arid tidak lebih pendek daripada lin."
+        }
+      ],
+      "citations": [
+        "AT108",
+        "AT105"
+      ],
+      "conditions": {
+        "exception": "Continuation is not a 2/4/6 stopping madd. Across chosen stops arid must be at least as long as leen, not independent unrestricted choices.",
+        "negative": "Waw after damma or ya after kasra is ordinary madd, not leen.",
+        "positive": "Sakin waw/ya after fatha followed by exactly one final consonant; stop on that consonant with presented sukun; 2/4/6."
+      },
+      "contexts": [
+        "waqaf",
+        "wasal"
+      ],
+      "display_role": "madd",
+      "duration_counts": [
+        2,
+        4,
+        6
+      ],
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "madd",
+      "guidance": {
+        "en": "Sakin waw/ya after fatha followed by exactly one final consonant; stop on that consonant with presented sukun; 2/4/6. Continuation is not a 2/4/6 stopping madd. Across chosen stops arid must be at least as long as leen, not independent unrestricted choices.",
+        "id": "Dua/empat/enam saat berhenti; pilihan arid tidak lebih pendek daripada lin"
+      },
+      "id": "madd-leen",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Madd Leen",
+        "id": "Mad lin"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Sakin waw/ya after fatha followed by exactly one final consonant; stop on that consonant with presented sukun; 2/4/6.",
+        "id": "Waw ya sukun setelah fathah sebelum satu konsonan akhir yang dihentikan"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "AT104",
+        "AT109"
+      ],
+      "conditions": {
+        "exception": "Ta marbuta stops as sakin ha without substituted alif. Light emphatic noon forms 12:32 and 96:15 follow the same stop substitution; 18:1 sakt needs the exact-location reading record.",
+        "negative": "Continuation applies noon/tanween rule, not iwadh.",
+        "positive": "Stop on fathatan by substituting sounded alif, two counts, whether carrier alif is written or not."
+      },
+      "contexts": [
+        "waqaf"
+      ],
+      "display_role": "madd",
+      "duration_counts": [
+        2
+      ],
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "madd",
+      "guidance": {
+        "en": "Stop on fathatan by substituting sounded alif, two counts, whether carrier alif is written or not. Ta marbuta stops as sakin ha without substituted alif. Light emphatic noon forms 12:32 and 96:15 follow the same stop substitution; 18:1 sakt needs the exact-location reading record.",
+        "id": "Dua; ta marbutah menjadi ha sukun tanpa alif pengganti; sakt 18:1 khusus"
+      },
+      "id": "madd-iwadh",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Madd Iwadh",
+        "id": "Mad iwadh"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Stop on fathatan by substituting sounded alif, two counts, whether carrier alif is written or not.",
+        "id": "Berhenti pada fathatan dengan penggantian alif"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "AT102"
+      ],
+      "conditions": {
+        "exception": "25:69 فيه مهانا lengthens despite preceding sakin; 39:7 يرضه لكم omits despite vowels. Demonstrative هذه follows the same rules; identify lexically.",
+        "negative": "Ha sakin, stopping, adjacent pronounced sakin, or ha is lexical rather than pronoun.",
+        "positive": "Final singular third-person pronoun ha with damma/kasra, between pronounced vowelled letters, no next hamzat qat: two counts."
+      },
+      "contexts": [
+        "wasal"
+      ],
+      "display_role": "madd",
+      "duration_counts": [
+        2
+      ],
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "madd",
+      "guidance": {
+        "en": "Final singular third-person pronoun ha with damma/kasra, between pronounced vowelled letters, no next hamzat qat: two counts. 25:69 فيه مهانا lengthens despite preceding sakin; 39:7 يرضه لكم omits despite vowels. Demonstrative هذه follows the same rules; identify lexically.",
+        "id": "Dua saat sambung, hilang saat berhenti; 25:69 diperpanjang meski sebelumnya sukun, 39:7 tidak"
+      },
+      "id": "madd-silah-short",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Madd Silah Short",
+        "id": "Mad silah pendek"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Final singular third-person pronoun ha with damma/kasra, between pronounced vowelled letters, no next hamzat qat: two counts.",
+        "id": "Ha pronomina/demonstratif yang memenuhi syarat di antara huruf berharakat tanpa hamzah berikut"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "AT110",
+        "AT102"
+      ],
+      "conditions": {
+        "exception": "Do not classify lexical ha, plural pronouns or feminine ha-alif as this male pronoun rule; exception table precedes generic inference.",
+        "negative": "No next hamzah, hamzat wasl, preceding sakin, or stopping.",
+        "positive": "Same eligible pronoun/demonstrative ha as short silah, but next pronounced letter is hamzat qat; four/five matching munfasil."
+      },
+      "contexts": [
+        "wasal"
+      ],
+      "display_role": "madd",
+      "duration_counts": [
+        4,
+        5
+      ],
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "madd",
+      "guidance": {
+        "en": "Same eligible pronoun/demonstrative ha as short silah, but next pronounced letter is hamzat qat; four/five matching munfasil. Do not classify lexical ha, plural pronouns or feminine ha-alif as this male pronoun rule; exception table precedes generic inference.",
+        "id": "Empat/lima mengikuti munfasil; bukan ha leksikal atau pronomina jamak"
+      },
+      "id": "madd-silah-long",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Madd Silah Long",
+        "id": "Mad silah panjang"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Same eligible pronoun/demonstrative ha as short silah, but next pronounced letter is hamzat qat; four/five matching munfasil.",
+        "id": "Ha yang memenuhi silah diikuti hamzah qat saat sambung"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "SUP-TAMKIN",
+        "AT101",
+        "AT63"
+      ],
+      "conditions": {
+        "exception": "This is a subtype/instruction on the natural vowel, not an additional duration; at word end stronger arid stopping cause wins. Broader tamkin terminology not adopted.",
+        "negative": "Two arbitrary yas, or only one shadda ya with no following sounded long ya.",
+        "positive": "Narrow adopted definition: within one word, ya with shadda and kasra followed by sounded sakin ya (including verified small-ya spelling); natural two counts unless stronger cause."
+      },
+      "contexts": [
+        "wasal",
+        "waqaf"
+      ],
+      "display_role": "madd",
+      "duration_counts": [
+        2
+      ],
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. supplementary-definition; primary has no named tamkin section",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: supplementary-definition; primary has no named tamkin section"
+      },
+      "family": "madd",
+      "guidance": {
+        "en": "Narrow adopted definition: within one word, ya with shadda and kasra followed by sounded sakin ya (including verified small-ya spelling); natural two counts unless stronger cause. This is a subtype/instruction on the natural vowel, not an additional duration; at word end stronger arid stopping cause wins. Broader tamkin terminology not adopted.",
+        "id": "Definisi sempit tambahan: dua sebagai bagian mad asli, bukan durasi tambahan; arid dapat mengatasi"
+      },
+      "id": "madd-tamkin",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Madd Tamkin",
+        "id": "Mad tamkin"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Narrow adopted definition: within one word, ya with shadda and kasra followed by sounded sakin ya (including verified small-ya spelling); natural two counts unless stronger cause.",
+        "id": "Ya bertasydid berkasrah diikuti ya sukun panjang dalam satu kata"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "AT46"
+      ],
+      "conditions": {
+        "exception": "Shadda first component is closure, not a separate echo; if stopping, release second component with qalqalah. Resolve assimilation first.",
+        "negative": "Vowelled letter, or assimilated first component that is not independently released.",
+        "positive": "Pronounced ق ط ب ج د is sakin: echoing release without adding a vowel; greater ring on stopping, lesser on continuing."
+      },
+      "contexts": [
+        "wasal",
+        "waqaf"
+      ],
+      "display_role": "qalqalah",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "qalqalah",
+      "guidance": {
+        "en": "Pronounced ق ط ب ج د is sakin: echoing release without adding a vowel; greater ring on stopping, lesser on continuing. Shadda first component is closure, not a separate echo; if stopping, release second component with qalqalah. Resolve assimilation first.",
+        "id": "Pantulkan tanpa menambah vokal; lebih kuat saat berhenti; selesaikan peleburan dahulu"
+      },
+      "id": "qalqalah",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Qalqalah",
+        "id": "Qalqalah"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Pronounced ق ط ب ج د is sakin: echoing release without adding a vowel; greater ring on stopping, lesser on continuing.",
+        "id": "Qaf ta tebal ba jim dal yang diucapkan sukun"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "AT44"
+      ],
+      "conditions": {
+        "exception": "Allah includes article-like sun lam and can overlap divine-name heavy/light; never classify all lam+shadda pairs as article.",
+        "negative": "Lexical lam or article followed by a moon letter.",
+        "positive": "Verified definite article lam before ت ث د ذ ر ز س ش ص ض ط ظ ل ن merges into following letter."
+      },
+      "contexts": [
+        "wasal",
+        "ibtida"
+      ],
+      "display_role": "lam",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "lam",
+      "guidance": {
+        "en": "Verified definite article lam before ت ث د ذ ر ز س ش ص ض ط ظ ل ن merges into following letter. Allah includes article-like sun lam and can overlap divine-name heavy/light; never classify all lam+shadda pairs as article.",
+        "id": "Leburkan; bukan setiap lam sebelum tasydid adalah artikel"
+      },
+      "id": "lam-sun",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Lam Sun",
+        "id": "Lam syamsiyah"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Verified definite article lam before ت ث د ذ ر ز س ش ص ض ط ظ ل ن merges into following letter.",
+        "id": "Lam artikel sebelum huruf syamsiyah"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "AT44"
+      ],
+      "conditions": {
+        "exception": "Attached prefixes do not remove article identity; written hamzah-wasl form varies by source convention.",
+        "negative": "Sun receiver or lam not the definite article.",
+        "positive": "Verified definite article lam before ء ب ج ح خ ع غ ف ق ك م ه و ي is clear."
+      },
+      "contexts": [
+        "wasal",
+        "ibtida"
+      ],
+      "display_role": "lam",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "lam",
+      "guidance": {
+        "en": "Verified definite article lam before ء ب ج ح خ ع غ ف ق ك م ه و ي is clear. Attached prefixes do not remove article identity; written hamzah-wasl form varies by source convention.",
+        "id": "Baca jelas; awalan tidak menghapus artikel"
+      },
+      "id": "lam-moon",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Lam Moon",
+        "id": "Lam qamariyah"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Verified definite article lam before ء ب ج ح خ ع غ ف ق ك م ه و ي is clear.",
+        "id": "Lam artikel sebelum huruf qamariyah"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "AT58",
+        "AT74"
+      ],
+      "conditions": {
+        "exception": "Determine sounded connecting vowel after dropping wasl/resolving two sakins, not simply last written mark of previous token.",
+        "negative": "Preceding pronounced original or acquired kasra.",
+        "positive": "Lam in Allah after pronounced fatha/damma; pronounced preceding sakin follows vowel before it; starting Allah uses article fatha, hence heavy."
+      },
+      "contexts": [
+        "wasal",
+        "ibtida"
+      ],
+      "display_role": "lam",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "lam",
+      "guidance": {
+        "en": "Lam in Allah after pronounced fatha/damma; pronounced preceding sakin follows vowel before it; starting Allah uses article fatha, hence heavy. Determine sounded connecting vowel after dropping wasl/resolving two sakins, not simply last written mark of previous token.",
+        "id": "Baca tebal; telusuri vokal sambung sebenarnya"
+      },
+      "id": "lam-divine-heavy",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Lam Divine Heavy",
+        "id": "Lam Allah tebal"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Lam in Allah after pronounced fatha/damma; pronounced preceding sakin follows vowel before it; starting Allah uses article fatha, hence heavy.",
+        "id": "Lam Allah setelah fathah/dammah yang diucapkan atau saat mulai"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "AT58"
+      ],
+      "conditions": {
+        "exception": "A temporary joining kasra counts; no carrying previous-ayah kasra across an actual stop.",
+        "negative": "Fatha/damma or beginning directly on Allah.",
+        "positive": "Lam in Allah after pronounced original or acquired kasra, joined or separate; through preceding sakin inspect vowel before it."
+      },
+      "contexts": [
+        "wasal"
+      ],
+      "display_role": "lam",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "lam",
+      "guidance": {
+        "en": "Lam in Allah after pronounced original or acquired kasra, joined or separate; through preceding sakin inspect vowel before it. A temporary joining kasra counts; no carrying previous-ayah kasra across an actual stop.",
+        "id": "Baca tipis; jangan bawa kasrah melewati berhenti"
+      },
+      "id": "lam-divine-light",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Lam Divine Light",
+        "id": "Lam Allah tipis"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Lam in Allah after pronounced original or acquired kasra, joined or separate; through preceding sakin inspect vowel before it.",
+        "id": "Lam Allah setelah kasrah asli/sementara yang diucapkan"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [
+        {
+          "en": "26:63 wasal: heavy or light. Waqaf: unresolved AT60 (heavy only) versus AT99 (heavy/light); suppress automatic stop-specific instruction. Misr/al-qitr permit both faces at waqaf.",
+          "id": "26:63 saat sambung: tebal atau tipis. Saat berhenti: konflik AT60 (tebal saja) dan AT99 (tebal/tipis), belum diputuskan; jangan beri instruksi otomatis. Misr/al-qitr boleh dua wajah saat berhenti."
+        }
+      ],
+      "citations": [
+        "AT59",
+        "AT60",
+        "AT99"
+      ],
+      "conditions": {
+        "exception": "26:63 فرق has heavy/light in continuation per primary, heavy on stop per that lesson. Stop مصر and القطر permits both; 11:41 imalah overrides ordinary fatha inference. Do not extend same-word isti-la trigger across words. Newly found source conflict: AT99 explicitly permits both at 26:63 when stopping, contrary to AT60 heavy-only. Suppress automatic stop-specific instruction pending adjudication; continuation alternatives remain supported.",
+        "negative": "Ra with kasra, or eligible light sakin-ra conditions.",
+        "positive": "Ra with fatha/damma; or sakin after fatha/damma (possibly through preceding sakin); or sakin after wasl acquired kasra; after original kasra if following same-word isti-la consonant is not kasra."
+      },
+      "contexts": [
+        "wasal",
+        "waqaf",
+        "ibtida"
+      ],
+      "display_role": "ra",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. ordinary conditions supported; 26:63 stopping conflict",
+        "id": "Syarat biasa terbukti; penghentian ra 26:63 memiliki konflik sumber primer AT60/AT99. Riset nonsertifikasi; mesin belum tersedia."
+      },
+      "family": "ra",
+      "guidance": {
+        "en": "Ra with fatha/damma; or sakin after fatha/damma (possibly through preceding sakin); or sakin after wasl acquired kasra; after original kasra if following same-word isti-la consonant is not kasra. 26:63 فرق has heavy/light in continuation per primary, heavy on stop per that lesson. Stop مصر and القطر permits both; 11:41 imalah overrides ordinary fatha inference. Do not extend same-word isti-la trigger across words. Newly found source conflict: AT99 explicitly permits both at 26:63 when stopping, contrary to AT60 heavy-only. Suppress automatic stop-specific instruction pending adjudication; continuation alternatives remain supported.",
+        "id": "Periksa kasrah asli/sementara dan isti-la dalam kata; imalah 11:41 mengatasi inferensi biasa Pada 26:63 saat berhenti, AT60 hanya mengizinkan tebal sedangkan AT99 mengizinkan tebal/tipis. Jangan beri instruksi otomatis khusus berhenti sebelum konflik diputuskan; dua wajah saat sambung tetap terbukti."
+      },
+      "id": "ra-heavy",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Ra Heavy",
+        "id": "Ra tebal"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Ra with fatha/damma; or sakin after fatha/damma (possibly through preceding sakin); or sakin after wasl acquired kasra; after original kasra if following same-word isti-la consonant is not kasra.",
+        "id": "Ra dengan sebab penebalan yang terverifikasi"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [
+        {
+          "en": "26:63 wasal: heavy or light. Waqaf: unresolved AT60 (heavy only) versus AT99 (heavy/light); suppress automatic stop-specific instruction. Misr/al-qitr permit both faces at waqaf.",
+          "id": "26:63 saat sambung: tebal atau tipis. Saat berhenti: konflik AT60 (tebal saja) dan AT99 (tebal/tipis), belum diputuskan; jangan beri instruksi otomatis. Misr/al-qitr boleh dua wajah saat berhenti."
+        }
+      ],
+      "citations": [
+        "AT60",
+        "AT59",
+        "AT99"
+      ],
+      "conditions": {
+        "exception": "Both faces at 26:63 in continuation and مصر / القطر at stopping need alternatives, not two conflicting unconditional classifications. Unknown deleted-ya stopping cases require evidence. Newly found source conflict: AT99 explicitly permits both at 26:63 when stopping, contrary to AT60 heavy-only. Suppress automatic stop-specific instruction pending adjudication; continuation alternatives remain supported.",
+        "negative": "Fatha/damma ra or wasl acquired-kasra heavy case.",
+        "positive": "Ra with kasra; or sakin after original kasra absent heavy trigger; stopping sakin ra after sakin ya; or through non-isti-la sakin preceded by kasra."
+      },
+      "contexts": [
+        "wasal",
+        "waqaf"
+      ],
+      "display_role": "ra",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. ordinary conditions supported; 26:63 stopping conflict",
+        "id": "Syarat biasa terbukti; penghentian ra 26:63 memiliki konflik sumber primer AT60/AT99. Riset nonsertifikasi; mesin belum tersedia."
+      },
+      "family": "ra",
+      "guidance": {
+        "en": "Ra with kasra; or sakin after original kasra absent heavy trigger; stopping sakin ra after sakin ya; or through non-isti-la sakin preceded by kasra. Both faces at 26:63 in continuation and مصر / القطر at stopping need alternatives, not two conflicting unconditional classifications. Unknown deleted-ya stopping cases require evidence. Newly found source conflict: AT99 explicitly permits both at 26:63 when stopping, contrary to AT60 heavy-only. Suppress automatic stop-specific instruction pending adjudication; continuation alternatives remain supported.",
+        "id": "Periksa alternatif 26:63 dan penghentian misr/al-qitr; ya terhapus yang belum terbukti tetap tertunda Pada 26:63 saat berhenti, AT60 hanya mengizinkan tebal sedangkan AT99 mengizinkan tebal/tipis. Jangan beri instruksi otomatis khusus berhenti sebelum konflik diputuskan; dua wajah saat sambung tetap terbukti."
+      },
+      "id": "ra-light",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Ra Light",
+        "id": "Ra tipis"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Ra with kasra; or sakin after original kasra absent heavy trigger; stopping sakin ra after sakin ya; or through non-isti-la sakin preceded by kasra.",
+        "id": "Ra berkasrah atau sukun dengan sebab penipisan"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [
+        {
+          "en": "69:28/29: clear sakt or assimilation.",
+          "id": "69:28/29: sakt jelas atau peleburan."
+        }
+      ],
+      "citations": [
+        "AT63",
+        "AT64"
+      ],
+      "conditions": {
+        "exception": "69:28/29 ماليه هلك has permitted clear sakt OR merging; not forced. 12:11 and lexical big-idgham forms are exact records, not generic vowelled-pair inference.",
+        "negative": "First is a madd ya/waw, second is sakin, or both vowelled absent exact lexical exception.",
+        "positive": "Same consonant: first sakin, second vowelled, adjacent in pronunciation; merge, preserving special noon/meem family identities."
+      },
+      "contexts": [
+        "wasal",
+        "waqaf"
+      ],
+      "display_role": "assimilation",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "assimilation",
+      "guidance": {
+        "en": "Same consonant: first sakin, second vowelled, adjacent in pronunciation; merge, preserving special noon/meem family identities. 69:28/29 ماليه هلك has permitted clear sakt OR merging; not forced. 12:11 and lexical big-idgham forms are exact records, not generic vowelled-pair inference.",
+        "id": "Leburkan; pertahankan keluarga nun/mim; 69:28/29 boleh sakt jelas atau melebur"
+      },
+      "id": "idgham-identical",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Idgham Identical",
+        "id": "Idgham mutamatsilain"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Same consonant: first sakin, second vowelled, adjacent in pronunciation; merge, preserving special noon/meem family identities.",
+        "id": "Konsonan sama: pertama sukun kedua berharakat berdekatan dalam ucapan"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "AT65",
+        "SUP-IDGHAM"
+      ],
+      "conditions": {
+        "exception": "ط→ت retains itbaq (incomplete merging); ب→م in 11:42 needs ghunnah. Primary chart visually inspected; missing primary parts 4–6 supplemented, not silently treated as retrieved.",
+        "negative": "Do not merge every pair with same makhraj, reverse pairs automatically, or two vowelled consonants.",
+        "positive": "Allowlisted directed pairs only: ت→د, ت→ط, د→ت, ط→ت, ذ→ظ, ث→ذ, ب→م; first sakin, second vowelled, no barrier."
+      },
+      "contexts": [
+        "wasal",
+        "waqaf"
+      ],
+      "display_role": "assimilation",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. primary-chart plus qualified supplement",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: primary-chart plus qualified supplement"
+      },
+      "family": "assimilation",
+      "guidance": {
+        "en": "Allowlisted directed pairs only: ت→د, ت→ط, د→ت, ط→ت, ذ→ظ, ث→ذ, ب→م; first sakin, second vowelled, no barrier. ط→ت retains itbaq (incomplete merging); ب→م in 11:42 needs ghunnah. Primary chart visually inspected; missing primary parts 4–6 supplemented, not silently treated as retrieved.",
+        "id": "Hanya pasangan terbukti; ta tebal ke ta mempertahankan itbaq; ba ke mim 11:42 berdengung"
+      },
+      "id": "idgham-similar",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Idgham Similar",
+        "id": "Idgham mutajanisain"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Allowlisted directed pairs only: ت→د, ت→ط, د→ت, ط→ت, ذ→ظ, ث→ذ, ب→م; first sakin, second vowelled, no barrier.",
+        "id": "Pasangan terarah yang diizinkan, pertama sukun kedua berharakat"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "AT45",
+        "SUP-IDGHAM",
+        "HQ-1-254",
+        "HQ-1-255",
+        "HQ-2-577",
+        "MA-1-30"
+      ],
+      "conditions": {
+        "exception": "83:14 sakt forbids lam-to-ra merging. At 77:20 complete qaf-to-kaf merging without qaf qalqalah is corroborated. HQ-1-254/255 permits incomplete merging retaining isti-la generally; MA-1-30 says complete only in a Hafs/Shatibiyyah comparison. Incomplete permission remains an explicit source conflict, not enabled.",
+        "negative": "Other allegedly close pair, reversed pair, first vowelled or stop/sakt barrier.",
+        "positive": "Allowlisted lam sakin→ra and qaf sakin→kaf (77:20); noon pairs stay linked to their dedicated families; never infer from distance classes."
+      },
+      "contexts": [
+        "wasal",
+        "waqaf"
+      ],
+      "display_role": "assimilation",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. complete corroborated; incomplete route-source conflict HQ permits both generally; MA-1-30 is a flattened route-comparison table with unavailable scan. Do not invent reconciliation or enable the unresolved incomplete face.",
+        "id": "Peleburan lengkap terkonfirmasi; izin wajah tidak lengkap memiliki konflik sumber jalur. MA-1-30 berupa tabel teks mendatar dengan pindai tidak tersedia; jangan reka rekonsiliasi. Mesin belum tersedia."
+      },
+      "family": "assimilation",
+      "guidance": {
+        "en": "Allowlisted lam sakin→ra and qaf sakin→kaf (77:20); noon pairs stay linked to their dedicated families; never infer from distance classes. 83:14 sakt forbids lam-to-ra merging. At 77:20 complete qaf-to-kaf merging without qaf qalqalah is corroborated. HQ-1-254/255 permits incomplete merging retaining isti-la generally; MA-1-30 says complete only in a Hafs/Shatibiyyah comparison. Incomplete permission remains an explicit source conflict, not enabled.",
+        "id": "Sakt 83:14 melarang peleburan lam ke ra. Pada 77:20 peleburan lengkap qaf ke kaf tanpa qalqalah qaf terkonfirmasi. HQ-1-254/255 mengizinkan wajah tidak lengkap dengan isti-la secara umum, tetapi perbandingan Hafs/Shatibiyyah MA-1-30 menyebut lengkap saja. Izin wajah tidak lengkap belum diputuskan, bukan diaktifkan atau dinyatakan terlarang untuk semua Hafs."
+      },
+      "id": "idgham-close",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Idgham Close",
+        "id": "Idgham mutaqaribain"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Allowlisted lam sakin→ra and qaf sakin→kaf (77:20); noon pairs stay linked to their dedicated families; never infer from distance classes.",
+        "id": "Lam sukun ke ra atau qaf sukun ke kaf 77:20"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "AT69",
+        "AT70",
+        "AT71",
+        "AT72",
+        "AT73",
+        "AT74",
+        "AT75",
+        "AT76",
+        "AT71-image"
+      ],
+      "conditions": {
+        "exception": "Presented-damma verbs begin kasra; prefixed wa/fa must be retained. Starting wasl+sakin hamzah creates matching badal. 49:11 الاسم permits two starts. Questioning+article has ibdal six or tashil, unlike ordinary wasl deletion. Visually verified presented-damma forms: اقضوا (10:71), ابنوا (18:21), امضوا (15:65), امشوا (38:6), ائتوا (20:64), ائتوني (46:4). Start kasra; initial wasl+sakin hamzah in the latter forms creates ya badal. Inflected/prefixed forms need lexical mapping, not blind literal substring matching.",
+        "negative": "Hamzat qat is not dropped; do not identify wasl solely from any bare alif or choose vowel from displayed third code point.",
+        "positive": "Drop verified wasl on joining; pronounce on starting: article fatha, nouns kasra, verbs damma if third counted letter original damma otherwise kasra; count shadda as two and wasl as first."
+      },
+      "contexts": [
+        "wasal",
+        "ibtida"
+      ],
+      "display_role": "contextual",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; runtime pending. reference-derived",
+        "id": "Riset nonsertifikasi; mesin belum tersedia. Status bukti sumber: reference-derived"
+      },
+      "family": "contextual",
+      "guidance": {
+        "en": "Drop verified wasl on joining; pronounce on starting: article fatha, nouns kasra, verbs damma if third counted letter original damma otherwise kasra; count shadda as two and wasl as first. Presented-damma verbs begin kasra; prefixed wa/fa must be retained. Starting wasl+sakin hamzah creates matching badal. 49:11 الاسم permits two starts. Questioning+article has ibdal six or tashil, unlike ordinary wasl deletion. Visually verified presented-damma forms: اقضوا (10:71), ابنوا (18:21), امضوا (15:65), امشوا (38:6), ائتوا (20:64), ائتوني (46:4). Start kasra; initial wasl+sakin hamzah in the latter forms creates ya badal. Inflected/prefixed forms need lexical mapping, not blind literal substring matching.",
+        "id": "Gugurkan saat sambung; mulai artikel fathah, nomina kasrah, verba sesuai dammah asli huruf ketiga; periksa pengecualian Bentuk dammah sementara yang diverifikasi visual: اقضوا (10:71), ابنوا (18:21), امضوا (15:65), امشوا (38:6), ائتوا (20:64), ائتوني (46:4). Mulai dengan kasrah; dua bentuk terakhir menghasilkan badal ya. Bentuk berimbuhan perlu pemetaan leksikal, bukan pencocokan substring buta."
+      },
+      "id": "hamzat-wasl",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Hamzat Wasl",
+        "id": "Hamzah wasl"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Drop verified wasl on joining; pronounce on starting: article fatha, nouns kasra, verbs damma if third counted letter original damma otherwise kasra; count shadda as two and wasl as first.",
+        "id": "Hamzah wasl terverifikasi saat sambung/mulai"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [
+        {
+          "en": "Alif no madd; two-letter names two; three-letter names six; ayn four/six.",
+          "id": "Alif tanpa mad; nama dua huruf dua; nama tiga huruf enam; ain empat/enam."
+        },
+        {
+          "en": "Join 3:1 to 3:2: final meem acquires fatha, Allah wasl omitted, meem-name vowel six (preferred) or two; stop at 3:1: final meem sakin and six only.",
+          "id": "Sambung 3:1 ke 3:2: mim akhir fathah, wasl Allah gugur, mad nama mim enam (utama) atau dua; berhenti 3:1: mim akhir sukun dan enam saja."
+        }
+      ],
+      "citations": [
+        "AT105",
+        "AT38",
+        "AT42",
+        "HQ-1-339",
+        "HQ-2-570",
+        "HQ-2-571",
+        "HQ-2-577"
+      ],
+      "conditions": {
+        "exception": "36:1/2 and 68:1 nun-to-waw remain clear; 42:1/2 requires multi-ayah metadata. At 3:1 joining 3:2, final pronounced meem acquires fatha, Allah wasl is omitted, and the meem-name vowel permits 6 (preferred) or 2 counts. Stopping on 3:1 retains final sakin meem and 6 only. Do not shorten other opening names.",
+        "negative": "Ordinary occurrences of these written letters outside known opening prefixes.",
+        "positive": "Use exact coordinate+source-bound opening sequence and pronounced names: alif no madd; ح ي ط ه ر two; ن ق ص س ل ك م six subject to merging; ع four/six."
+      },
+      "contexts": [
+        "wasal",
+        "waqaf",
+        "ibtida"
+      ],
+      "display_role": "contextual",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "3:1 to 3:2 evidence resolved by HQ-1-339, HQ-2-570/571 with scope HQ-2-577; reference-derived, not certification. Runtime pending.",
+        "id": "Bukti sambung 3:1 ke 3:2 terselesaikan melalui HQ-1-339, HQ-2-570/571 dan lingkup HQ-2-577. Bukan sertifikasi; mesin belum tersedia."
+      },
+      "family": "contextual",
+      "guidance": {
+        "en": "Use exact coordinate+source-bound opening sequence and pronounced names: alif no madd; ح ي ط ه ر two; ن ق ص س ل ك م six subject to merging; ع four/six. 36:1/2 and 68:1 nun-to-waw remain clear; 42:1/2 requires multi-ayah metadata. At 3:1 joining 3:2, final pronounced meem acquires fatha, Allah wasl is omitted, and the meem-name vowel permits 6 (preferred) or 2 counts. Stopping on 3:1 retains final sakin meem and 6 only. Do not shorten other opening names.",
+        "id": "Gunakan nama pembuka terikat lokasi dan teks: alif tanpa mad; nama dua huruf dua; nama tiga huruf enam sesuai peleburan; ain empat/enam. Saat menyambung 3:1 ke 3:2, mim akhir mendapat fathah, wasl Allah gugur, dan vokal nama mim enam (utama) atau dua. Saat berhenti pada 3:1, mim akhir sukun dan enam saja. Jangan pendekkan nama pembuka lain."
+      },
+      "id": "opening-letters",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Opening Letters",
+        "id": "Huruf muqattaah"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Use exact coordinate+source-bound opening sequence and pronounced names: alif no madd; ح ي ط ه ر two; ن ق ص س ل ك م six subject to merging; ع four/six.",
+        "id": "Pembuka terikat lokasi dan teks dengan nama yang diucapkan"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "SPECIAL-sakt"
+      ],
+      "conditions": {
+        "exception": "Brief breathless pause, shorter than a stop; prevents assimilation. Normal stopping evidenced at first two locations only.",
+        "negative": "Do not generalize outside verified lexical/location context.",
+        "positive": "Continuation at 18:1/2, 36:52, 75:27, 83:14"
+      },
+      "contexts": [
+        "wasal"
+      ],
+      "display_role": "special-marker",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; see special-reading evidence documentation. Runtime pending.",
+        "id": "Riset nonsertifikasi; lihat bukti khusus. Mesin belum tersedia."
+      },
+      "family": "special-reading",
+      "guidance": {
+        "en": "Brief breathless pause, shorter than a stop; prevents assimilation. Normal stopping evidenced at first two locations only.",
+        "id": "Jeda singkat tanpa napas, lebih pendek dari berhenti; cegah peleburan. Berhenti biasa terbukti di dua lokasi pertama saja."
+      },
+      "id": "sakt",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Sakt",
+        "id": "Sakt"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Continuation at 18:1/2, 36:52, 75:27, 83:14",
+        "id": "18:1/2, 36:52, 75:27, 83:14 saat meneruskan"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "SPECIAL-imalah"
+      ],
+      "conditions": {
+        "exception": "Incline fatha toward kasrah and alif toward ya; light ra.",
+        "negative": "Do not generalize outside verified lexical/location context.",
+        "positive": "Exact text-bound word at 11:41"
+      },
+      "contexts": [
+        "wasal",
+        "waqaf"
+      ],
+      "display_role": "special-marker",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; see special-reading evidence documentation. Runtime pending.",
+        "id": "Riset nonsertifikasi; lihat bukti khusus. Mesin belum tersedia."
+      },
+      "family": "special-reading",
+      "guidance": {
+        "en": "Incline fatha toward kasrah and alif toward ya; light ra.",
+        "id": "Dekatkan fathah ke kasrah dan alif ke ya; ra tipis."
+      },
+      "id": "imalah",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Imalah",
+        "id": "Imalah"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Exact text-bound word at 11:41",
+        "id": "Lafaz terikat teks 11:41"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [
+        {
+          "en": "Merged noons with lip rounding OR distinct noons with ikhtilas of first dammah, two thirds remaining. Precise gesture timing not established.",
+          "id": "Nun melebur dengan pembulatan bibir ATAU nun terpisah dengan ikhtilas dammah pertama, dua pertiga tersisa. Waktu gerak tepat belum terbukti."
+        }
+      ],
+      "citations": [
+        "SPECIAL-ishmam"
+      ],
+      "conditions": {
+        "exception": "Merged noons with lip rounding OR distinct noons with ikhtilas of first dammah, two thirds remaining. Precise gesture timing not established.",
+        "negative": "Do not generalize outside verified lexical/location context.",
+        "positive": "Exact text-bound word at 12:11"
+      },
+      "contexts": [
+        "wasal"
+      ],
+      "display_role": "special-marker",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; see special-reading evidence documentation. Runtime pending.",
+        "id": "Riset nonsertifikasi; lihat bukti khusus. Mesin belum tersedia."
+      },
+      "family": "special-reading",
+      "guidance": {
+        "en": "Merged noons with lip rounding OR distinct noons with ikhtilas of first dammah, two thirds remaining. Precise gesture timing not established.",
+        "id": "Nun melebur dengan pembulatan bibir ATAU nun terpisah dengan ikhtilas dammah pertama, dua pertiga tersisa. Waktu gerak tepat belum terbukti."
+      },
+      "id": "ishmam",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Ishmam",
+        "id": "Isymam"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Exact text-bound word at 12:11",
+        "id": "Lafaz terikat teks 12:11"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "SPECIAL-tashil"
+      ],
+      "conditions": {
+        "exception": "Second hamzah between hamzah and alif; only this face.",
+        "negative": "Do not generalize outside verified lexical/location context.",
+        "positive": "Exact text-bound word at 41:44"
+      },
+      "contexts": [
+        "wasal",
+        "ibtida"
+      ],
+      "display_role": "special-marker",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; see special-reading evidence documentation. Runtime pending.",
+        "id": "Riset nonsertifikasi; lihat bukti khusus. Mesin belum tersedia."
+      },
+      "family": "special-reading",
+      "guidance": {
+        "en": "Second hamzah between hamzah and alif; only this face.",
+        "id": "Hamzah kedua antara hamzah dan alif; hanya wajah ini."
+      },
+      "id": "tashil",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Tashil",
+        "id": "Tashil"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Exact text-bound word at 41:44",
+        "id": "Lafaz terikat teks 41:44"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [
+        {
+          "en": "Continuation drops alif; stop retains alif OR drops it and stops on lam with sukun.",
+          "id": "Sambung gugurkan alif; berhenti pertahankan alif ATAU gugurkan dan berhenti pada lam sukun."
+        }
+      ],
+      "citations": [
+        "SPECIAL-special_alif"
+      ],
+      "conditions": {
+        "exception": "Continuation drops alif; stop retains alif OR drops it and stops on lam with sukun.",
+        "negative": "Do not generalize outside verified lexical/location context.",
+        "positive": "Exact text-bound word at 76:4"
+      },
+      "contexts": [
+        "wasal",
+        "waqaf"
+      ],
+      "display_role": "special-marker",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; see special-reading evidence documentation. Runtime pending.",
+        "id": "Riset nonsertifikasi; lihat bukti khusus. Mesin belum tersedia."
+      },
+      "family": "special-reading",
+      "guidance": {
+        "en": "Continuation drops alif; stop retains alif OR drops it and stops on lam with sukun.",
+        "id": "Sambung gugurkan alif; berhenti pertahankan alif ATAU gugurkan dan berhenti pada lam sukun."
+      },
+      "id": "special-stopping",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Special Stopping",
+        "id": "Penghentian khusus"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Exact text-bound word at 76:4",
+        "id": "Lafaz terikat teks 76:4"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [],
+      "citations": [
+        "SPECIAL-ana"
+      ],
+      "conditions": {
+        "exception": "Drop final alif in continuation; retain on stopping; includes both 20:14 spellings.",
+        "negative": "Do not generalize outside verified lexical/location context.",
+        "positive": "Whole ana pronoun including attached wa/fa, not arbitrary alif endings"
+      },
+      "contexts": [
+        "wasal",
+        "waqaf"
+      ],
+      "display_role": "special-marker",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "Noncertified research; see special-reading evidence documentation. Runtime pending.",
+        "id": "Riset nonsertifikasi; lihat bukti khusus. Mesin belum tersedia."
+      },
+      "family": "special-reading",
+      "guidance": {
+        "en": "Drop final alif in continuation; retain on stopping; includes both 20:14 spellings.",
+        "id": "Gugurkan alif akhir saat sambung, pertahankan saat berhenti; kedua ejaan 20:14 termasuk."
+      },
+      "id": "ana",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Ana",
+        "id": "Alif ana"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Whole ana pronoun including attached wa/fa, not arbitrary alif endings",
+        "id": "Pronomina ana utuh, termasuk awalan wa/fa, bukan sembarang akhir alif"
+      }
+    },
+    {
+      "aliases": [],
+      "alternatives": [
+        {
+          "en": "At 8:75 to 9:1, no basmalah: join without pause/breath OR breathless sakt OR stop with breath then start 9:1. No fixed sakt count. HQ-2-568/569, the Shatibiyyah scope at HQ-2-577, and AT84 corroborate path applicability. Wasl tanween before baa invokes iqlab; sakt/waqf break the encounter. Do not generalize these choices to arbitrary transitions back into Baraah.",
+          "id": "Tanpa basmalah pada 8:75 ke 9:1: sambung tanpa jeda/napas ATAU sakt tanpa napas ATAU berhenti bernapas lalu mulai 9:1. Tidak ada hitungan sakt tetap. Buku HQ-2-568/569 dan lingkup Shatibiyyah HQ-2-577, bersama AT84, mengonfirmasi jalur. Saat sambung tanwin sebelum ba mengikuti iqlab; sakt/berhenti memutus pertemuan. Jangan perluas pilihan ini ke sembarang peralihan kembali ke Baraah."
+        }
+      ],
+      "citations": [
+        "SPECIAL-surah_boundary",
+        "SPECIAL-sakt",
+        "HQ-2-568",
+        "HQ-2-569",
+        "HQ-2-570",
+        "HQ-2-577",
+        "AT84",
+        "AT39"
+      ],
+      "conditions": {
+        "exception": "At 8:75 to 9:1, no basmalah: join without pause/breath OR breathless sakt OR stop with breath then start 9:1. No fixed sakt count. HQ-2-568/569, the Shatibiyyah scope at HQ-2-577, and AT84 corroborate path applicability. Wasl tanween before baa invokes iqlab; sakt/waqf break the encounter. Do not generalize these choices to arbitrary transitions back into Baraah.",
+        "negative": "Do not generalize outside verified lexical/location context.",
+        "positive": "Boundary 8:75 to 9:1; both texts hash-bound"
+      },
+      "contexts": [
+        "surah-boundary"
+      ],
+      "display_role": "boundary-instruction",
+      "duration_counts": null,
+      "evidence_note": {
+        "en": "8/9 path corroborated by scholarly book and AT84, no longer dependent only on an unattributed teaching blog. Noncertified; runtime pending.",
+        "id": "Atribusi jalur 8/9 terkonfirmasi oleh buku keilmuan dan AT84; bukan lagi hanya blog tanpa atribusi. Tetap nonsertifikasi dan belum diimplementasikan."
+      },
+      "family": "special-reading",
+      "guidance": {
+        "en": "At 8:75 to 9:1, no basmalah: join without pause/breath OR breathless sakt OR stop with breath then start 9:1. No fixed sakt count. HQ-2-568/569, the Shatibiyyah scope at HQ-2-577, and AT84 corroborate path applicability. Wasl tanween before baa invokes iqlab; sakt/waqf break the encounter. Do not generalize these choices to arbitrary transitions back into Baraah.",
+        "id": "Tanpa basmalah pada 8:75 ke 9:1: sambung tanpa jeda/napas ATAU sakt tanpa napas ATAU berhenti bernapas lalu mulai 9:1. Tidak ada hitungan sakt tetap. Buku HQ-2-568/569 dan lingkup Shatibiyyah HQ-2-577, bersama AT84, mengonfirmasi jalur. Saat sambung tanwin sebelum ba mengikuti iqlab; sakt/berhenti memutus pertemuan. Jangan perluas pilihan ini ke sembarang peralihan kembali ke Baraah."
+      },
+      "id": "surah-boundary",
+      "implementation_status": "reference-supported",
+      "name": {
+        "en": "Surah Boundary",
+        "id": "Peralihan Al-Anfal ke At-Tawbah"
+      },
+      "reading": "HafsShatibiyyah",
+      "trigger": {
+        "en": "Boundary 8:75 to 9:1; both texts hash-bound",
+        "id": "Batas 8:75 ke 9:1; kedua teks terikat hash"
+      }
+    }
+  ],
+  "schema": "quran-contextual-catalog/1",
+  "scholarly": null,
+  "source_registry": {
+    "AT101": {
+      "cache": "build/tajweed-matrix/101-the-mudood-lengthenings-part-1.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "c3e36507b8eb93c39d3a5739beffc8e4f5cfde3b8a24750c3565e3ed0cd82ea3",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/49-the-mudood-the-lengthenings/101-the-mudood-lengthenings-part-1"
+    },
+    "AT102": {
+      "cache": "build/tajweed-matrix/102-the-mudood-lengthenings-part-2.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "c9036982177a94f24742a60977fddbaf1172746bb927fa2b0ddfc5f53d65452c",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/49-the-mudood-the-lengthenings/102-the-mudood-lengthenings-part-2"
+    },
+    "AT103": {
+      "cache": "build/tajweed-matrix/103-the-mudood-lengthenings-part-10.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "a3fbf41d53740ed9ab5bc802408480cffdc78f925950f49d05d6a666a7c58ce6",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/49-the-mudood-the-lengthenings/103-the-mudood-lengthenings-part-10"
+    },
+    "AT104": {
+      "cache": "build/tajweed-matrix/104-the-mudood-lengthenings-part-3.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "228b6adb71c3d9729f66301c07ce098ce56cd90b7083a95b8d7dc4bde9442695",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/49-the-mudood-the-lengthenings/104-the-mudood-lengthenings-part-3"
+    },
+    "AT105": {
+      "cache": "build/tajweed-matrix/105-the-mudood-lengthenings-part-9.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "b0f2e8b50451e5619e2cea5653eb6afa602f80447674e9791a46484866548001",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/49-the-mudood-the-lengthenings/105-the-mudood-lengthenings-part-9"
+    },
+    "AT106": {
+      "cache": "build/tajweed-matrix/106-the-mudood-lengthenings-part-4.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "6112afcf790fb9bbf233fe1ac8d08297969cc7ac0f900a6d0465f6c228698f1a",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/49-the-mudood-the-lengthenings/106-the-mudood-lengthenings-part-4"
+    },
+    "AT107": {
+      "cache": "build/tajweed-matrix/107-the-mudood-lengthenings-part-8.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "0f5995eb8680a451aa2cc50a796653e46a304a01fa153cb79470fd9e8ff7b8d9",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/49-the-mudood-the-lengthenings/107-the-mudood-lengthenings-part-8"
+    },
+    "AT108": {
+      "cache": "build/tajweed-matrix/108-the-mudood-lengthenings-part-7.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "f0c85681d48bd81fb269f26b477cebba0b51a8f427d0dcd6a0bb169c3a8af220",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/49-the-mudood-the-lengthenings/108-the-mudood-lengthenings-part-7"
+    },
+    "AT109": {
+      "cache": "build/tajweed-matrix/109-the-mudood-lengthenings-part-5.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "9fcef539734efc96b20088a10ac6cd87650f2405bf2cfedce513b08e0e5a3beb",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/49-the-mudood-the-lengthenings/109-the-mudood-lengthenings-part-5"
+    },
+    "AT110": {
+      "cache": "build/tajweed-matrix/110-the-mudood-lengthenings-part-6.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "71f1590a27ba81fe5cf10f52073f9536f2dc215ca7ca6d7d7cc7abbf3263836f",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/49-the-mudood-the-lengthenings/110-the-mudood-lengthenings-part-6"
+    },
+    "AT18": {
+      "cache": "build/tajweed-matrix/18-the-ghunnah.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "b83aa725e2c0dbc317ee02654764bc19d8a4d3d2b2d53535061f91622258fb37",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/46-the-ghunnah-and-its-ranks/18-the-ghunnah"
+    },
+    "AT253": {
+      "cache": "build/tajweed-matrix/253-the-two-the-same-the-two-similar-the-two-close-and-the-two-far-part-4.html",
+      "evidence_status": "empty-lesson-body",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "cc7d102de0d4ef4c4c67df71f3122a9e46c8f695800e281851408924dba57179",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/54-the-two-same-similar-close-and-far/253-the-two-the-same-the-two-similar-the-two-close-and-the-two-far-part-4"
+    },
+    "AT254": {
+      "cache": "build/tajweed-matrix/254-the-two-the-same-the-two-similar-the-two-close-and-the-two-far-part-5.html",
+      "evidence_status": "empty-lesson-body",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "45092cdba488638d13da6b1a51b76ec8d4f3ad41a3496c3f2a6fe3068540c286",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/54-the-two-same-similar-close-and-far/254-the-two-the-same-the-two-similar-the-two-close-and-the-two-far-part-5"
+    },
+    "AT255": {
+      "cache": "build/tajweed-matrix/255-the-two-the-same-the-two-similar-the-two-close-and-the-two-far-part-6.html",
+      "evidence_status": "empty-lesson-body",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "155e25d408ea4b3c896cd9b64f780c94ad6ff4447ffd35622d4e157f02149b8d",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/54-the-two-same-similar-close-and-far/255-the-two-the-same-the-two-similar-the-two-close-and-the-two-far-part-6"
+    },
+    "AT30": {
+      "cache": "build/tajweed-matrix/30-ranks-of-the-ghunnah.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "f27d20d071e67b32bdd58e423bd2227b53e7b51acd31c7eda1832f2913f07543",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/46-the-ghunnah-and-its-ranks/30-ranks-of-the-ghunnah"
+    },
+    "AT34": {
+      "cache": "build/tajweed-matrix/34-noon-saakinah-and-tanween.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "2117dcbc486f02daa399958e40e242f64feba92c57696092624ebef50dee12b2",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/47-the-noon-saakinah-and-tanween/34-noon-saakinah-and-tanween"
+    },
+    "AT35": {
+      "cache": "build/tajweed-matrix/35-the-making-clear-of-the-noon-saakinah-and-tanween.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "fa99ebe2c9119b1b74fa9a071e3bc30c528a44d6470b55bda0745157567c7a30",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/47-the-noon-saakinah-and-tanween/35-the-making-clear-of-the-noon-saakinah-and-tanween"
+    },
+    "AT36": {
+      "cache": "build/tajweed-matrix/36-merging-of-the-noon-saakinah-and-tanween-part-1.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "2638f19db0761ade4c20250190d73311e1f65cd2a8563263df23a45a41637116",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/47-the-noon-saakinah-and-tanween/36-merging-of-the-noon-saakinah-and-tanween-part-1"
+    },
+    "AT37": {
+      "cache": "build/tajweed-matrix/37-merging-of-the-noon-saakinah-and-tanween-part-2.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "ad11b6c7cbcff549d181ffa8aab09ad95a74fb46aa83a49af5d97161b2b77c4c",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/47-the-noon-saakinah-and-tanween/37-merging-of-the-noon-saakinah-and-tanween-part-2"
+    },
+    "AT38": {
+      "cache": "build/tajweed-matrix/38-exceptions-to-the-idghaam-rule-of-the-noon-saakinah.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "5b28186af6f7e8753b1fe17a5b970626fb3a3844b16ecf1b21a30e6178bef3f5",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/47-the-noon-saakinah-and-tanween/38-exceptions-to-the-idghaam-rule-of-the-noon-saakinah"
+    },
+    "AT39": {
+      "cache": "build/tajweed-matrix/39-changing-iqlaab-rule-of-the-noon-saakinah-and-tanween.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "5addc5d17c7192337cae6b148c675861e50962a7ba14f798b663dd5cb2aa7921",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/47-the-noon-saakinah-and-tanween/39-changing-iqlaab-rule-of-the-noon-saakinah-and-tanween"
+    },
+    "AT40": {
+      "cache": "build/tajweed-matrix/40-hiding-ikhfa-rule-of-the-noon-saakinah-and-tanween.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "85c17ca7b103c56243f969e7f5eb3aba1c4f13e410a9a313a82d379a2b44af28",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/47-the-noon-saakinah-and-tanween/40-hiding-ikhfa-rule-of-the-noon-saakinah-and-tanween"
+    },
+    "AT41": {
+      "cache": "build/tajweed-matrix/41-the-meem-saakinah-rules-part-1-ikhfa-shafawee.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "9abb8e999c5ebe10ab8a80b4cc8746d9878068aa62f75d39885c200e87bdcad2",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/65-the-meem-saakinah/41-the-meem-saakinah-rules-part-1-ikhfa-shafawee"
+    },
+    "AT42": {
+      "cache": "build/tajweed-matrix/42-the-meem-saakinah-rules-part-2-idghaam-mithlayn-sagheer.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "80166edf8f90edcbae06d4f1c301f74b1fbcb6b6d0f3276f02e93ae911623638",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/65-the-meem-saakinah/42-the-meem-saakinah-rules-part-2-idghaam-mithlayn-sagheer"
+    },
+    "AT43": {
+      "cache": "build/tajweed-matrix/43-the-meem-saakinah-rules-part-3-ithhaar-shafawee.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "9b9f9c1e7dc298a21fd8d3f28c7a67575906f8aa32693abbca7f8863ad702769",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/65-the-meem-saakinah/43-the-meem-saakinah-rules-part-3-ithhaar-shafawee"
+    },
+    "AT44": {
+      "cache": "build/tajweed-matrix/44-laam-saakinah-rules-part-1-laam-of-the-definite-article-the.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "bf2766a7b7400068a23a92e38b24d242f8d41aff3a33d10d9a5aafac8c799949",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/48-the-laam-saakinah/44-laam-saakinah-rules-part-1-laam-of-the-definite-article-the"
+    },
+    "AT45": {
+      "cache": "build/tajweed-matrix/45-laam-saakinah-rules-part-2-laam-saakinah-in-verbs-nouns-and-participles.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "808665dd685f91c5799a71fb473faff6ab85d02818f00cf328c5d5ada8399f62",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/48-the-laam-saakinah/45-laam-saakinah-rules-part-2-laam-saakinah-in-verbs-nouns-and-participles"
+    },
+    "AT46": {
+      "cache": "build/tajweed-matrix/46-the-qalqalah-mechanism.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "38c5c5b2d422b07331f6d73b50ff2ef031b108d29112a93a88122604013d9e2a",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/50-the-qalqalah/46-the-qalqalah-mechanism"
+    },
+    "AT47": {
+      "cache": "build/tajweed-matrix/47-the-accent-in-recitation-of-the-glorious-qur-an-part-1.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "9d96ac1c8e8cb60bf97a2bf09744a35762e8bc40169b3c5863d9e7e26b8be43c",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/51-the-accent-in-recitation-of-the-glorious-qur-an/47-the-accent-in-recitation-of-the-glorious-qur-an-part-1"
+    },
+    "AT48": {
+      "cache": "build/tajweed-matrix/48-the-accent-in-recitation-of-the-glorious-qur-an-part-2.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "344c93a6b59d23e46022005a5d8e904b9a2d29661280cc0e389601c63324d347",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/51-the-accent-in-recitation-of-the-glorious-qur-an/48-the-accent-in-recitation-of-the-glorious-qur-an-part-2"
+    },
+    "AT49": {
+      "cache": "build/tajweed-matrix/49-the-characteristics-of-the-letters-part-1.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "467ae923e242951680e9cf3fb7dd0f829f12098e33e95c3b8995af8f4ae34c71",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/52-the-characteristics-of-the-arabic-letters/49-the-characteristics-of-the-letters-part-1"
+    },
+    "AT50": {
+      "cache": "build/tajweed-matrix/50-the-characteristics-of-the-letters-part-2-al-hams-and-al-jahr.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "3221bc0e6f0b09f450d4a7f6f063e81d46b9ba92387c43eab513f5b0bc52f674",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/52-the-characteristics-of-the-arabic-letters/50-the-characteristics-of-the-letters-part-2-al-hams-and-al-jahr"
+    },
+    "AT53": {
+      "cache": "build/tajweed-matrix/53-the-characteristics-of-the-letters-part-5-al-itbaaq-and-al-infitaah.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "fca6c5d7be1b4cbcf82812df318e83a54185b3ca2724eca710cf5a7142a2d8f7",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/52-the-characteristics-of-the-arabic-letters/53-the-characteristics-of-the-letters-part-5-al-itbaaq-and-al-infitaah"
+    },
+    "AT54": {
+      "cache": "build/tajweed-matrix/54-the-characteristics-of-the-letters-part-6-ath-thalaaqah-and-al-ismaat.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "944649e8efd0cc741c59bd2c3f1a34b409b92dd1c6ed540674d6abb602f0014d",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/52-the-characteristics-of-the-arabic-letters/54-the-characteristics-of-the-letters-part-6-ath-thalaaqah-and-al-ismaat"
+    },
+    "AT56": {
+      "cache": "build/tajweed-matrix/56-characteristics-of-the-letters-part-8-characteristics-without-opposites-2.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "9e010490a7c6875beab87c918774622398128967d30353d68babad91c12a394c",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/52-the-characteristics-of-the-arabic-letters/56-characteristics-of-the-letters-part-8-characteristics-without-opposites-2"
+    },
+    "AT57": {
+      "cache": "build/tajweed-matrix/57-tafkheem-and-tarqeeq-part-1.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "04a2253f5234d7a2bf17ddc6a6a7dd62de1b2f049af4e76c6f5193cfe5629552",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/53-tafkheem-and-tarqeeq/57-tafkheem-and-tarqeeq-part-1"
+    },
+    "AT58": {
+      "cache": "build/tajweed-matrix/58-tafkheem-and-tarqeeq-part-2.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "677dd064c532f1e7acefc79e900b12ae8aa1435c1106197139c24ea46ef636f6",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/53-tafkheem-and-tarqeeq/58-tafkheem-and-tarqeeq-part-2"
+    },
+    "AT59": {
+      "cache": "build/tajweed-matrix/59-tafkheem-and-tarqeeq-part-3.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "a613363f9b64f43fc160b7b6f203668edec67e02678641ba785046ac0cb4af7f",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/53-tafkheem-and-tarqeeq/59-tafkheem-and-tarqeeq-part-3"
+    },
+    "AT60": {
+      "cache": "build/tajweed-matrix/60-tafkheem-and-tarqeeq-part-4.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "e32529d028cbf7b4829df97b2b0c8cfcd636b147b3730d193aacd73599a2ae9e",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/53-tafkheem-and-tarqeeq/60-tafkheem-and-tarqeeq-part-4"
+    },
+    "AT63": {
+      "cache": "build/tajweed-matrix/63-the-two-the-same-the-two-similar-the-two-close-and-the-two-far-part-1.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "d575918eccf6ac393d6d4f8d564b2069866bc8b81f9564186225663701e6d89e",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/54-the-two-same-similar-close-and-far/63-the-two-the-same-the-two-similar-the-two-close-and-the-two-far-part-1"
+    },
+    "AT64": {
+      "cache": "build/tajweed-matrix/64-the-two-the-same-the-two-similar-the-two-close-and-the-two-far-part-2.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "91eeddba85a580e107d1876075d741621f43ab126e1267d170ee59f437c316af",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/54-the-two-same-similar-close-and-far/64-the-two-the-same-the-two-similar-the-two-close-and-the-two-far-part-2"
+    },
+    "AT65": {
+      "cache": "build/tajweed-matrix/65-the-two-the-same-the-two-similar-the-two-close-and-the-two-far-part-3.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "bd6e652b93959287a93495801261b16aeaca741d19bc3d9d34addb2a28391bcf",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/54-the-two-same-similar-close-and-far/65-the-two-the-same-the-two-similar-the-two-close-and-the-two-far-part-3"
+    },
+    "AT69": {
+      "cache": "build/tajweed-matrix/69-hamzah-al-wasl-lesson-1.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "84b5a0e7b57d8e4c7d82e18567965de53212759a5962ebd0f0f76243d20f7edc",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/56-hamzah-al-wasl/69-hamzah-al-wasl-lesson-1"
+    },
+    "AT70": {
+      "cache": "build/tajweed-matrix/70-hamzah-al-wasl-lesson-2.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "03b826524a81ae2743eb02319f4b7acf9024e878dcd09b698ea3b4eb63f6b521",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/56-hamzah-al-wasl/70-hamzah-al-wasl-lesson-2"
+    },
+    "AT71": {
+      "cache": "build/tajweed-matrix/71-hamzah-al-wasl-lesson-3.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "32b4582d04a385ead4f7de32c4220a4d8c994922477f0d9b08da65a89f21ae8c",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/56-hamzah-al-wasl/71-hamzah-al-wasl-lesson-3"
+    },
+    "AT71-image": {
+      "cache": "build/tajweed-matrix/wasl-presented-damma.jpg",
+      "evidence_status": "six examples visually inspected: 10:71 اقضوا, 18:21 ابنوا, 15:65 امضوا, 38:6 امشوا, 20:64 ائتوا, 46:4 ائتوني; start kasra, not damma",
+      "provenance": "primary-about-tajweed-image-visually-inspected",
+      "response_sha256": "354ef754ab4767d4d6ba501e983271dee23bbde0d834fdca07ae35fbafbdaf8a",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/hamzah%20al-wasl%20dhmprest.jpg"
+    },
+    "AT72": {
+      "cache": "build/tajweed-matrix/72-hamzah-al-wasl-lesson-4.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "735c55b20ef3870e4794c9e88a59da4446d9146119262236e01754257f14d922",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/56-hamzah-al-wasl/72-hamzah-al-wasl-lesson-4"
+    },
+    "AT73": {
+      "cache": "build/tajweed-matrix/73-hamzah-al-wasl-lesson-5.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "bfe140ffe573d429b98cac4ff51ba523114148bd7c5f28646dfe586d2f3265b0",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/56-hamzah-al-wasl/73-hamzah-al-wasl-lesson-5"
+    },
+    "AT74": {
+      "cache": "build/tajweed-matrix/74-hamzah-al-wasl-lesson-6.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "5e5cb498a2eb85a590a32e7fe7f3a5715411473aa9b5f4992167d26efaa0dc06",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/56-hamzah-al-wasl/74-hamzah-al-wasl-lesson-6"
+    },
+    "AT75": {
+      "cache": "build/tajweed-matrix/75-hamzah-al-wasl-lesson-7.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "86d9ecce2d58ed6119d5279949d777bc70971b8d013fd11e3da109b9b58058d5",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/56-hamzah-al-wasl/75-hamzah-al-wasl-lesson-7"
+    },
+    "AT76": {
+      "cache": "build/tajweed-matrix/76-hamzah-al-wasl-lesson-8.html",
+      "evidence_status": "prose-retrieved; embedded Arabic images not all inspected",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "268532d5f5dc30cc85b82a66a8d5c00e62ab5a181ad59ecf781d497b798ae75a",
+      "retrieval": "curl -sSL -A Mozilla/5.0; actual response bytes cached locally",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/56-hamzah-al-wasl/76-hamzah-al-wasl-lesson-8"
+    },
+    "AT84": {
+      "cache": "build/tajweed-matrix/AT84.html",
+      "evidence_status": "Primary About Tajweed actual prose; explicit Shatibiyyah boundary sakt",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "ba634689758b08c19a5e853cf3cc80479fcbc18e3ff7a08869bfd62c3346e7e8",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/59-as-sakt-the-breathless-pause/84-the-sakt"
+    },
+    "AT99": {
+      "cache": "build/tajweed-matrix/AT99.html",
+      "evidence_status": "Primary About Tajweed actual prose; stopping-ra contradicts AT60",
+      "provenance": "primary-about-tajweed",
+      "response_sha256": "da85b8ac254a232a87acf49f7d28578f7ee9c8ff27f50e333184b352451b80f9",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/66-words-hafs-an-aasim-min-tareeq-ash-shatibiyy/99-special-words-for-hafs-an-aasim-by-the-way-of-ash-shaatibiyyah-2"
+    },
+    "HQ-1-254": {
+      "author": "عبد الفتاح المرصفي",
+      "cache": "build/tajweed-matrix/HQ-1-254.json",
+      "evidence_status": "Actual reader JSON page body, not search snippet. Part-2 scans returned HTML, not verified images.",
+      "page": 254,
+      "provenance": "authorized-supplementary-source",
+      "response_sha256": "c4b4ced3392924f5efd708000321f142a12a6f29c31ccf582460f375a79e4f1a",
+      "retrieval_url": "https://quranpedia.net/book/get-content/302/1/254",
+      "retrieved_on": "2026-12-01",
+      "route_attribution": "HQ-2-577 explicitly identifies adopted Hafs/Shatibiyyah scope; HQ-2-571 names Hafs; general-reader permission includes Hafs, not an invented path quotation on every page.",
+      "title": "هداية القاري إلى تجويد كلام الباري",
+      "url": "https://quranpedia.net/book/302/1/254",
+      "volume": 1
+    },
+    "HQ-1-255": {
+      "author": "عبد الفتاح المرصفي",
+      "cache": "build/tajweed-matrix/HQ-1-255.json",
+      "evidence_status": "Actual reader JSON page body, not search snippet. Part-2 scans returned HTML, not verified images.",
+      "page": 255,
+      "provenance": "authorized-supplementary-source",
+      "response_sha256": "1c39c9ed1e8edd87af5c3b6c1db6edc8713448da8b6b1eeba6f1187145b8823d",
+      "retrieval_url": "https://quranpedia.net/book/get-content/302/1/255",
+      "retrieved_on": "2026-12-01",
+      "route_attribution": "HQ-2-577 explicitly identifies adopted Hafs/Shatibiyyah scope; HQ-2-571 names Hafs; general-reader permission includes Hafs, not an invented path quotation on every page.",
+      "title": "هداية القاري إلى تجويد كلام الباري",
+      "url": "https://quranpedia.net/book/302/1/255",
+      "volume": 1
+    },
+    "HQ-1-255-image": {
+      "cache": "build/tajweed-matrix/HQ-1-255.jpeg",
+      "evidence_status": "Visually inspected printed page 255: both faces generally; complete preferred; not route-specific reconciliation",
+      "provenance": "authorized-supplementary-source",
+      "response_sha256": "cbda60297964c25771559ea3c6ad3ad105385713e42cf0c57c0795183cf19fa7",
+      "retrieved_on": "2026-12-01",
+      "url": "https://files.quranpedia.net/attachments/books-images/302/1/255.jpeg"
+    },
+    "HQ-1-339": {
+      "author": "عبد الفتاح المرصفي",
+      "cache": "build/tajweed-matrix/HQ-1-339.json",
+      "evidence_status": "Actual reader JSON page body, not search snippet. Part-2 scans returned HTML, not verified images.",
+      "page": 339,
+      "provenance": "authorized-supplementary-source",
+      "response_sha256": "ad4de84597569cfa069da0c3343b8fc60a998ac9c9368854826286f3127f2842",
+      "retrieval_url": "https://quranpedia.net/book/get-content/302/1/339",
+      "retrieved_on": "2026-12-01",
+      "route_attribution": "HQ-2-577 explicitly identifies adopted Hafs/Shatibiyyah scope; HQ-2-571 names Hafs; general-reader permission includes Hafs, not an invented path quotation on every page.",
+      "title": "هداية القاري إلى تجويد كلام الباري",
+      "url": "https://quranpedia.net/book/302/1/339",
+      "volume": 1
+    },
+    "HQ-2-568": {
+      "author": "عبد الفتاح المرصفي",
+      "cache": "build/tajweed-matrix/HQ-2-568.json",
+      "evidence_status": "Actual reader JSON page body, not search snippet. Part-2 scans returned HTML, not verified images.",
+      "page": 568,
+      "provenance": "authorized-supplementary-source",
+      "response_sha256": "47a40d18f58df98bd1bfa5bd91c6e39491058d1893249f7e856f5322705218cd",
+      "retrieval_url": "https://quranpedia.net/book/get-content/302/2/568",
+      "retrieved_on": "2026-12-01",
+      "route_attribution": "HQ-2-577 explicitly identifies adopted Hafs/Shatibiyyah scope; HQ-2-571 names Hafs; general-reader permission includes Hafs, not an invented path quotation on every page.",
+      "title": "هداية القاري إلى تجويد كلام الباري",
+      "url": "https://quranpedia.net/book/302/2/568",
+      "volume": 2
+    },
+    "HQ-2-569": {
+      "author": "عبد الفتاح المرصفي",
+      "cache": "build/tajweed-matrix/HQ-2-569.json",
+      "evidence_status": "Actual reader JSON page body, not search snippet. Part-2 scans returned HTML, not verified images.",
+      "page": 569,
+      "provenance": "authorized-supplementary-source",
+      "response_sha256": "8689be0c238691ccfd6581f587855364579c12d3751bc4287e6dbffd0a749f6e",
+      "retrieval_url": "https://quranpedia.net/book/get-content/302/2/569",
+      "retrieved_on": "2026-12-01",
+      "route_attribution": "HQ-2-577 explicitly identifies adopted Hafs/Shatibiyyah scope; HQ-2-571 names Hafs; general-reader permission includes Hafs, not an invented path quotation on every page.",
+      "title": "هداية القاري إلى تجويد كلام الباري",
+      "url": "https://quranpedia.net/book/302/2/569",
+      "volume": 2
+    },
+    "HQ-2-570": {
+      "author": "عبد الفتاح المرصفي",
+      "cache": "build/tajweed-matrix/HQ-2-570.json",
+      "evidence_status": "Actual reader JSON page body, not search snippet. Part-2 scans returned HTML, not verified images.",
+      "page": 570,
+      "provenance": "authorized-supplementary-source",
+      "response_sha256": "2333eb7fd0e29d8f888c1a78ddd047151ab1a8b517896f62d1cb35554dc40f5f",
+      "retrieval_url": "https://quranpedia.net/book/get-content/302/2/570",
+      "retrieved_on": "2026-12-01",
+      "route_attribution": "HQ-2-577 explicitly identifies adopted Hafs/Shatibiyyah scope; HQ-2-571 names Hafs; general-reader permission includes Hafs, not an invented path quotation on every page.",
+      "title": "هداية القاري إلى تجويد كلام الباري",
+      "url": "https://quranpedia.net/book/302/2/570",
+      "volume": 2
+    },
+    "HQ-2-571": {
+      "author": "عبد الفتاح المرصفي",
+      "cache": "build/tajweed-matrix/HQ-2-571.json",
+      "evidence_status": "Actual reader JSON page body, not search snippet. Part-2 scans returned HTML, not verified images.",
+      "page": 571,
+      "provenance": "authorized-supplementary-source",
+      "response_sha256": "b5df6b8b01f16f0b1866ffa9b30c872affc1b23df2682663b21d681bbb59098d",
+      "retrieval_url": "https://quranpedia.net/book/get-content/302/2/571",
+      "retrieved_on": "2026-12-01",
+      "route_attribution": "HQ-2-577 explicitly identifies adopted Hafs/Shatibiyyah scope; HQ-2-571 names Hafs; general-reader permission includes Hafs, not an invented path quotation on every page.",
+      "title": "هداية القاري إلى تجويد كلام الباري",
+      "url": "https://quranpedia.net/book/302/2/571",
+      "volume": 2
+    },
+    "HQ-2-577": {
+      "author": "عبد الفتاح المرصفي",
+      "cache": "build/tajweed-matrix/HQ-2-577.json",
+      "evidence_status": "Actual reader JSON page body, not search snippet. Part-2 scans returned HTML, not verified images.",
+      "page": 577,
+      "provenance": "authorized-supplementary-source",
+      "response_sha256": "28ccf68cf989396390e3a0e6aed30c3cfae150d5970d3ee086520b8e48b21f54",
+      "retrieval_url": "https://quranpedia.net/book/get-content/302/2/577",
+      "retrieved_on": "2026-12-01",
+      "route_attribution": "HQ-2-577 explicitly identifies adopted Hafs/Shatibiyyah scope; HQ-2-571 names Hafs; general-reader permission includes Hafs, not an invented path quotation on every page.",
+      "title": "هداية القاري إلى تجويد كلام الباري",
+      "url": "https://quranpedia.net/book/302/2/577",
+      "volume": 2
+    },
+    "MA-1-30": {
+      "author": "حسان بن سالم عيد",
+      "cache": "build/tajweed-matrix/MA-1-30.json",
+      "evidence_status": "Actual Hafs/Shatibiyyah comparison text says complete merging with no qaf trace; flattened table, scan HTTP 404; contrary permission not adjudicated",
+      "provenance": "authorized-supplementary-source",
+      "response_sha256": "58d1a06305451be48fbb94d4b7a6fd3c3af98dcf3b4c173f6543b5e1f8288bef",
+      "retrieval_url": "https://quranpedia.net/book/get-content/1061/1/30",
+      "retrieved_on": "2026-12-01",
+      "title": "رواية حفص من طريق المعدل",
+      "url": "https://quranpedia.net/book/1061/1/30"
+    },
+    "MA-metadata": {
+      "cache": "build/tajweed-matrix/MA-metadata.html",
+      "evidence_status": "Actual Book structured metadata verifies title and author",
+      "provenance": "authorized-supplementary-source",
+      "response_sha256": "62b7e310debd870a050c6f25d97015b0ab50c3069cd55b0efcd45f15764b4e89",
+      "retrieved_on": "2026-12-01",
+      "url": "https://quranpedia.net/book/1061"
+    },
+    "SPECIAL-ana": {
+      "evidence_status": "Documented in docs/quran-contextual-tajweed-research.md task 1.2; noncertified",
+      "provenance": "primary",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/61-stopping-on-the-ends-of-words/160-stopping-on-the-ends-of-words-with-weak-endings-1"
+    },
+    "SPECIAL-imalah": {
+      "evidence_status": "Documented in docs/quran-contextual-tajweed-research.md task 1.2; noncertified",
+      "provenance": "primary",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/66-words-hafs-an-aasim-min-tareeq-ash-shatibiyy/100-special-words-for-hafs-an-aasim-by-the-way-of-ash-shaatibiyyah-3"
+    },
+    "SPECIAL-ishmam": {
+      "evidence_status": "Documented in docs/quran-contextual-tajweed-research.md task 1.2; noncertified",
+      "provenance": "primary",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/66-words-hafs-an-aasim-min-tareeq-ash-shatibiyy/98-special-words-for-hafs-an-aasim-by-the-way-of-ash-shaatibiyyah-1"
+    },
+    "SPECIAL-sakt": {
+      "evidence_status": "Documented in docs/quran-contextual-tajweed-research.md task 1.2; noncertified",
+      "provenance": "primary",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/59-as-sakt-the-breathless-pause/84-the-sakt"
+    },
+    "SPECIAL-silah": {
+      "evidence_status": "Documented in docs/quran-contextual-tajweed-research.md task 1.2; noncertified",
+      "provenance": "primary",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/49-the-mudood-the-lengthenings/102-the-mudood-lengthenings-part-2"
+    },
+    "SPECIAL-special_alif": {
+      "evidence_status": "Documented in docs/quran-contextual-tajweed-research.md task 1.2; noncertified",
+      "provenance": "primary",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/66-words-hafs-an-aasim-min-tareeq-ash-shatibiyy/99-special-words-for-hafs-an-aasim-by-the-way-of-ash-shaatibiyyah-2"
+    },
+    "SPECIAL-surah_boundary": {
+      "evidence_status": "Documented in docs/quran-contextual-tajweed-research.md task 1.2; noncertified",
+      "provenance": "supplementary",
+      "retrieved_on": "2026-12-01",
+      "url": "https://heesbees.wordpress.com/2011/06/30/tajweed-recitation-rules-for-al-basmalah-and-al-istiaathah/"
+    },
+    "SPECIAL-tashil": {
+      "evidence_status": "Documented in docs/quran-contextual-tajweed-research.md task 1.2; noncertified",
+      "provenance": "primary",
+      "retrieved_on": "2026-12-01",
+      "url": "https://www.abouttajweed.com/tajweed-rules/66-words-hafs-an-aasim-min-tareeq-ash-shatibiyy/100-special-words-for-hafs-an-aasim-by-the-way-of-ash-shaatibiyyah-3"
+    },
+    "SUP-IDGHAM": {
+      "cache": "build/tajweed-matrix/SUP-IDGHAM.html",
+      "evidence_status": "prose retrieved using fetch; pair list corroborates primary image; no explicit Shatibiyyah attribution; do not adopt general kabeer statements",
+      "provenance": "supplementary-teaching-source",
+      "response_sha256": "6663c2cecd0995d06d26bafaafbfcbad55f03a481ce76512ea270ea989a81999",
+      "retrieved_on": "2026-12-01",
+      "url": "https://heesbees.wordpress.com/2013/02/24/al-idghaam-and-its-branches-tajweed-rules/"
+    },
+    "SUP-TAMKIN": {
+      "cache": "build/tajweed-matrix/SUP-TAMKIN.html",
+      "evidence_status": "prose retrieved using fetch; narrow definition; no explicit Shatibiyyah attribution",
+      "provenance": "supplementary-teaching-source",
+      "response_sha256": "52ee7e58d959e836b1252fa1e1faa3d90a213adc75403c37a4f64bcbb7f2f78a",
+      "retrieved_on": "2026-12-01",
+      "url": "https://heesbees.wordpress.com/2011/07/12/al-madd-al-tamkeen-tajweed-rule/"
+    }
+  },
+  "status": "reference-derived-noncertified",
+  "version": "contextual-catalog-v1"
+}
