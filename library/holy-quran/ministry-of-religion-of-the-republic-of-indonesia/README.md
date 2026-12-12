@@ -21,6 +21,7 @@ Dataset memuat **114 surah, 6.236 ayat, dan indeks 30 juz**. Teks Arab dan terje
 11. [Contoh pembacaan data](#contoh-pembacaan-data)
 12. [Validasi dan pembaruan](#validasi-dan-pembaruan)
 13. [Snapshot dan batas cakupan](#snapshot-dan-batas-cakupan)
+14. [Database SQLite dan ekspor SQL](databases/README.md)
 
 
 ## Isi direktori
@@ -28,6 +29,12 @@ Dataset memuat **114 surah, 6.236 ayat, dan indeks 30 juz**. Teks Arab dan terje
 ```text
 .
 ├── README.md
+├── databases/
+│   ├── README.md
+│   ├── manifest.json
+│   ├── sqlite/quran.db
+│   ├── mysql/quran.sql
+│   └── postgresql/quran.sql
 ├── surah.json
 ├── juz.json
 ├── tajweed-rules.json
@@ -44,6 +51,7 @@ Dataset memuat **114 surah, 6.236 ayat, dan indeks 30 juz**. Teks Arab dan terje
 | [juz.json](juz.json) | Batas awal dan akhir 30 juz. |
 | [tajweed-rules.json](tajweed-rules.json) | Katalog hukum, petunjuk, konteks, sumber, dan keterbatasan tajweed. |
 | [surah/{nomor}.json](surah/1.json) | Teks, terjemahan, tafsir, metadata Kemenag, dan anotasi satu surah. |
+| [databases/README.md](databases/README.md) | SQLite, ekspor MySQL/PostgreSQL, skema, kueri, dan pemeriksaan rilis. |
 
 Terdapat **117 file JSON**: tiga file indeks/katalog dan 114 file surah. README ini bukan bagian dari identitas JSON dataset. Daftar endpoint repositori tersedia di [catalog.json](../../../catalog.json); ringkasan koleksi berada di [README induk](../README.md).
 
