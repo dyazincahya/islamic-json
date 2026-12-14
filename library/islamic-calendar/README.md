@@ -4,7 +4,7 @@ Dataset bilingual Indonesia–Inggris untuk 12 bulan Hijriah dan hari atau perio
 
 ## JSON
 
-- [`calendar.json`](./calendar.json) — 12 bulan dan 8 event
+- [`calendar.json`](./calendar.json) — 12 bulan dan 14 event
 
 ## Struktur
 
