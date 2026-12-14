@@ -1,4 +1,5 @@
 import asmaulHusna from "../../data/library/asmaul-husna/asmaul-husna.json";
+import islamicCalendar from "../../data/library/islamic-calendar/calendar.json";
 import dua from "../../data/library/dua/data/daily-dua.json";
 import pillarsOfFaith from "../../data/library/pillars-of-faith/main.json";
 import surahList from "../../data/library/holy-quran/ministry-of-religion-of-the-republic-of-indonesia/surah.json";
@@ -88,6 +89,7 @@ export const stats = {
 };
 
 export const getAsmaulHusna = () => asmaulHusna;
+export const getIslamicCalendar = () => islamicCalendar;
 export const getDua = () => dua;
 export const getPillarsOfFaith = () => pillarsOfFaith;
 export const getSurahList = () => surahList;
